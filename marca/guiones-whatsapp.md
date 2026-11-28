@@ -21,6 +21,10 @@ Cuando pregunta por un modelo puntual:
 
 *(La pregunta del final abre la conversación y te dice qué mensaje usar después.)*
 
+Si el mensaje **no** empieza con "Hola, vengo de Instagram." (vino por el botón del perfil o tenía el
+número agendado), sumá al final: "¿Cómo nos conociste?". Si fue por Instagram, etiqueta **Instagram** en
+WhatsApp Business; si compra, también **Vendido**. Se cuentan los lunes.
+
 ---
 
 ## 2. Recomendación
@@ -64,8 +68,10 @@ Si la más barata le sirve más, decíselo:
 **"Lo voy a pensar."**
 > Dale, tranqui. Cualquier duda me escribís. Te dejo el test de un minuto para comparar: [link a
 > elegir.html].
-*(Sin "últimas unidades" ni apuro. Si en 3 o 4 días no volvió, un solo mensaje: "¡Hola! ¿Pudiste
-pensarlo? Si querés lo vemos juntos.")*
+*(Sin "últimas unidades" ni apuro. Si a los 2 o 3 días no volvió, un solo mensaje, y nada más:
+"¡Hola [nombre]! ¿Pudiste pensarlo? Te dejo un video de 30 segundos de cómo se hace un café con leche con
+la [modelo], por si te ayuda. Si querés lo vemos juntos, sin apuro." Detalle en
+`marketing/estudio/ventas.md`, sección 4.)*
 
 ---
 
@@ -91,40 +97,17 @@ Si contesta bien:
 
 *(Solo se publica con permiso y textual. Nunca se inventa ni se "mejora" un testimonio.)*
 
----
+**Al mes y a los 3 meses (recordatorio de limpieza):**
+> ¡Hola [nombre]! Pasó [un mes / tres meses] desde que llegó tu [modelo]. Un consejo para que siga
+> igual que el primer día: [enjuagá el grupo y vaciá la bandeja de borra una vez por semana / hacé la
+> descalcificación con el producto que indica el manual]. Cualquier duda, acá estoy.
 
-## 6. Biografía de Instagram
-
-Tres opciones, de la más corta a la más completa (máximo 150 caracteres):
-
-**A**
-> Café de cafetería, en tu casa ☕
-> Superautomáticas De'Longhi y Krups
-> 20% OFF por transferencia o cuotas sin interés
-> 👇 Te ayudamos a elegir
-
-**B**
-> Tu casa merece café de verdad. Vos también.
-> Cafeteras De'Longhi y Krups · Envío a todo el país
-> 👇 ¿Cuál es la tuya? Test de un minuto
-
-**C**
-> El lujo de todos los días ☕
-> Café en grano, recién molido, con un botón
-> 20% OFF transferencia · Cuotas en ML
-> 👇 Escribinos
-
-Recomendada: **B**. Dice el concepto, qué vendemos y qué hacer. El link de la bio, a `elegir.html`.
+*(Confirmar cada indicación con el manual del modelo antes de mandarla. Nada de "service" ni garantía.)*
 
 ---
 
-## 7. Destacadas
+## 6 y 7. Nombre, biografía y destacadas
 
-| Destacada | Qué va adentro |
-|---|---|
-| **Elegí** | El test de un minuto y "cuál es para vos" de cada modelo. |
-| **Cápsulas no** | Las piezas de comparación con cápsulas. |
-| **Mañanas** | Escenas de café, rituales y fotos de clientes (con permiso). |
-| **Clientes** | Testimonios reales y opiniones de Mercado Libre. |
-| **Comprar** | Transferencia 20% OFF, cuotas en ML, envíos. |
-| **Tips** | Limpieza, granos, molienda, recetas. |
+Reemplazadas el 28/11/2026 por las de `marketing/estudio/ventas.md` (sección 1): nombre "Café en tu Casa ·
+Cafeteras en grano", bio de 3 líneas, link con `utm_source=instagram` y cuatro destacadas (Precios,
+Envíos, Cuál elegir, Clientes) con sus placas.
