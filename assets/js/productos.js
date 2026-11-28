@@ -191,7 +191,28 @@ const P = {
 
 const fmt = n => '$' + Math.round(n).toLocaleString('es-AR');
 
-const waLink = texto => `https://wa.me/${TIENDA.whatsapp}?text=${encodeURIComponent(texto)}`;
+/* ---------- Visitas que vienen de Instagram ----------
+   Si el link trae ?utm_source=instagram (el de la bio y las historias), todos
+   los mensajes de WhatsApp arrancan con "Hola, vengo de Instagram." Así Lucas
+   cuenta en el celular cuántas consultas llegan desde Instagram.
+   Se recuerda mientras dure la visita (sessionStorage), para que no se pierda
+   al pasar de la portada a una ficha o al test. No se manda nada a ningún lado. */
+const VIENE_DE_IG = (() => {
+  if (typeof location === 'undefined') return false;
+  const fuente = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+  try {
+    if (fuente === 'instagram') sessionStorage.setItem('cetc_ig', '1');
+    else if (fuente) sessionStorage.removeItem('cetc_ig');
+    return sessionStorage.getItem('cetc_ig') === '1';
+  } catch (e) {
+    return fuente === 'instagram';
+  }
+})();
+
+const waLink = texto => {
+  if (VIENE_DE_IG) texto = 'Hola, vengo de Instagram. ' + texto.replace(/^hola!?\s*/i, '');
+  return `https://wa.me/${TIENDA.whatsapp}?text=${encodeURIComponent(texto)}`;
+};
 
 const waProducto = p => waLink(
   `Hola! Quiero comprar la ${P.nombre(p)} por transferencia con el ` +
