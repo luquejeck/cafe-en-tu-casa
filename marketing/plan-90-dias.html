@@ -1,0 +1,206 @@
+<title>Plan para revivir Instagram</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: una columna de lectura con bandas de fase; marca Café en tu Casa (negro, gris claro, un acento oliva) */
+:root{
+  --bg:#f5f5f7; --surface:#ffffff; --fg:#101012; --muted:#5c5f55; --line:#dfe1d9;
+  --accent:#5b6e32; --accent-soft:#e8eedb; --mark:#a3c26a; --warn:#8a5a12; --warn-soft:#fbf1df;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif; --body:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101012; --surface:#1a1b1d; --fg:#f2f3ee; --muted:#a6a99f; --line:#2c2e2a;
+  --accent:#a3c26a; --accent-soft:#232a18; --mark:#a3c26a; --warn:#e7b660; --warn-soft:#2b2214; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101012; --surface:#1a1b1d; --fg:#f2f3ee; --muted:#a6a99f; --line:#2c2e2a;
+  --accent:#a3c26a; --accent-soft:#232a18; --mark:#a3c26a; --warn:#e7b660; --warn-soft:#2b2214; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.55rem;font-weight:700;letter-spacing:-.01em}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0;max-width:68ch}
+.eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.mark{background:linear-gradient(transparent 58%,var(--mark) 58%);padding:0 .1em}
+header{display:flex;flex-direction:column;gap:14px}
+.lede{font-size:1.15rem;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:16px}
+.thesis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.thesis div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.big{font-family:var(--display);font-size:2rem;font-weight:800;color:var(--accent);line-height:1;font-variant-numeric:tabular-nums}
+.then{background:var(--fg);color:var(--bg);border-radius:12px;padding:20px 22px}
+.then p{max-width:none}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td strong{color:var(--accent)}
+.lever{display:flex;flex-direction:column;gap:10px;padding-top:18px;border-top:2px solid var(--fg)}
+.lever .who{font-size:.8rem;color:var(--muted);font-weight:600}
+ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px;max-width:72ch}
+.bio{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:.95rem;display:flex;flex-direction:column;gap:4px}
+.bio b{font-weight:600}
+code{font-size:.85em;background:var(--accent-soft);padding:1px 5px;border-radius:4px;word-break:break-all}
+.phases{display:flex;flex-direction:column;gap:12px}
+.phase{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.phase .when{font-family:var(--display);font-weight:700}
+.phase .when span{display:block;font-family:var(--body);font-weight:500;font-size:.85rem;color:var(--muted)}
+.asks{counter-reset:a;list-style:none;padding:0;display:flex;flex-direction:column;gap:10px}
+.asks li{counter-increment:a;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start}
+.asks li::before{content:counter(a);font-family:var(--display);font-weight:800;background:var(--accent);color:var(--bg);width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:.9rem}
+.fix{background:var(--warn-soft);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.fix h3{color:var(--warn)}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:640px){.thesis{grid-template-columns:1fr}.phase{grid-template-columns:1fr;gap:6px}}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Café en tu Casa · @cafentucasa · 30/11/2026 al 28/2/2027</div>
+  <h1>Plan para revivir <span class="mark">Instagram</span></h1>
+  <p class="lede">Lo armó el Gerente de Marketing el 28/11 con los estudios de cinco agentes: analista, creativo, crecimiento, comunidad y ventas. Noventa días, cinco palancas y tres fases.</p>
+</header>
+
+<section>
+  <h2>Qué encontramos</h2>
+  <div class="thesis">
+    <div><span class="big">1.384</span><b>Lo que sale de la burbuja no vende</b><span>"Por dentro", "Dos vecinos" e "italianos" son reels de historia, humor o curiosidad sin precio. Todo lo que llevó precio quedó en 40 a 90 vistas.</span></div>
+    <div><span class="big">1</span><b>Llegar no alcanza</b><span>La semana de los dos reels más vistos sumó unas 3.200 cuentas de alcance y ganó un solo seguidor. Quien llega ve un catálogo, no una razón para seguir.</span></div>
+    <div><span class="big">+67%</span><b>Hay un hueco</b><span>Crece la compra de café en grano y caen las cápsulas (−46%). Nadie en Argentina hace contenido de café en casa para gente de 40 a 60, y ninguna tienda de cafeteras entretiene.</span></div>
+  </div>
+  <div class="then"><p><b>La decisión:</b> dejamos de ser un catálogo y pasamos a ser la cuenta de café en casa para los de 40 a 60. Series fijas que den ganas de volver, colaboraciones que nos presten audiencia, un perfil que convierta y WhatsApp que se pueda contar.</p></div>
+</section>
+
+<section>
+  <h2>Metas a 90 días</h2>
+  <div class="tbl"><table>
+    <tr><th>Métrica</th><th>Hoy</th><th>Al 28/2</th></tr>
+    <tr><td>Seguidores</td><td class="num">810 (bajando)</td><td class="num"><strong>880</strong></td></tr>
+    <tr><td>Mediana de vistas por reel</td><td class="num">112</td><td class="num"><strong>400</strong></td></tr>
+    <tr><td>Reels de más de 1.000 vistas</td><td class="num">2 en 3 meses</td><td class="num"><strong>1 por mes</strong></td></tr>
+    <tr><td>Guardados + compartidos por semana</td><td class="num">0</td><td class="num"><strong>10</strong></td></tr>
+    <tr><td>Reels en coautoría</td><td class="num">0</td><td class="num"><strong>6</strong></td></tr>
+    <tr><td>WhatsApp con "Hola, vengo de Instagram"</td><td class="num">sin medir</td><td>se mide 4 semanas y se fija la meta a fin de diciembre</td></tr>
+  </table></div>
+  <p style="color:var(--muted);font-size:.9rem">Las 880 dependen de las colaboraciones: sin ellas, el analista espera entre 5 y 10 seguidores más. Metricool no da alcance de no seguidores ni clics en el link, así que esas dos no se miden.</p>
+</section>
+
+<section>
+  <h2>Las cinco palancas</h2>
+
+  <div class="lever">
+    <div class="who">Ventas</div>
+    <h3>1. La vidriera: que quien llega se quede</h3>
+    <div class="bio">
+      <span><b>Nombre:</b> Café en tu Casa · Cafeteras en grano</span>
+      <span><b>Bio:</b> Cafeteras De'Longhi de café en grano para tu casa / Te ayudamos a elegir la tuya · Envío gratis / Precios y WhatsApp acá abajo</span>
+      <span><b>Link:</b> <code>cafe-en-tu-casa.vercel.app/?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=bio</code></span>
+    </div>
+    <ul>
+      <li>Destacadas: Precios, Envíos, Cuál elegir y Clientes (esta cuando haya dos testimonios reales).</li>
+      <li>Tres publicaciones fijadas: el mejor reel de serie, "por dentro" y un carrusel útil.</li>
+      <li>En el sitio, si la visita viene de Instagram, el WhatsApp arranca con "Hola, vengo de Instagram." Está hecho y probado; falta publicarlo.</li>
+      <li>Etiquetas "Instagram" y "Vendido" en WhatsApp Business, contadas los lunes.</li>
+    </ul>
+  </div>
+
+  <div class="lever">
+    <div class="who">Creativo</div>
+    <h3>2. Series fijas: una razón para seguir la cuenta</h3>
+    <div class="tbl"><table>
+      <tr><th>Día</th><th>Serie</th><th>Qué es</th><th>Cómo</th></tr>
+      <tr><td>Lunes</td><td><b>La cuenta de Rubén</b></td><td>Rubén, 54, descubre cuánto gasta en café afuera y qué podría hacer con esa plata.</td><td>Animada, con voz</td></tr>
+      <tr><td>Miércoles</td><td><b>Los del PH</b></td><td>Sigue "Dos vecinos": uno de cápsulas y uno de grano. La apuesta más segura.</td><td>Animada, con voz</td></tr>
+      <tr><td>Viernes, desde enero</td><td><b>Primer sorbo</b></td><td>Gente real de 40 a 60 prueba un café recién molido. La idea nueva.</td><td>Filmada por Lucas</td></tr>
+    </table></div>
+    <ul>
+      <li>Cada reel de serie sale primero como reel de prueba, que Instagram muestra solo a gente que no nos sigue. Si a las 72 h rinde, pasa al feed.</li>
+      <li>Carruseles siempre con música, con la placa 2 como segundo gancho. Un mes sin bloque de hashtags.</li>
+      <li>Precio en una de cada cinco piezas. Ningún reel nombra un modelo antes del segundo 5.</li>
+    </ul>
+  </div>
+
+  <div class="lever">
+    <div class="who">Crecimiento</div>
+    <h3>3. Audiencia prestada: colaboraciones y un tostador socio</h3>
+    <ul>
+      <li>Reels en coautoría con tostadores, cafeterías, cocina y deco: en cuentas chicas rinden unas cinco veces más. Diez cuentas con el mensaje listo, cinco por semana.</li>
+      <li>Tostador del mes, empezando por Alma del Norte: su grano y nuestra máquina, contenido para los dos. Unos $60.000 por mes.</li>
+      <li>Los mismos reels subidos a mano en TikTok, que no gastan créditos.</li>
+      <li>En Mercado Libre, corregir el título de la Dedica, que dice "portátil" y "automática" sin serlo.</li>
+    </ul>
+  </div>
+
+  <div class="lever">
+    <div class="who">Comunidad</div>
+    <h3>4. Una cuenta que conversa</h3>
+    <ul>
+      <li>15 minutos por día hábil: contestar, comentar en diez cuentas del nicho y una historia con sticker.</li>
+      <li>Reactivar a los 810: cinco historias con encuestas y quiz la primera semana, y un mensaje corto a quien vota.</li>
+      <li>Canal de difusión "El primer café", uno o dos mensajes por semana.</li>
+      <li>Programa "Tu primer café": a los 7 a 14 días de la entrega se le pide al cliente una foto u opinión, con permiso por escrito. Sin descuentos.</li>
+    </ul>
+  </div>
+
+  <div class="lever">
+    <div class="who">Gerente</div>
+    <h3>5. Pauta chica, solo sobre lo que ya funcionó</h3>
+    <ul>
+      <li>Solo para empujar un reel que pase tres veces la mediana, con objetivo mensajes de WhatsApp, para gente de 25 a 60.</li>
+      <li>$8.000 por día durante 7 días ($56.000 por empuje). Se corta si cada conversación pasa los $5.000; la referencia del mercado es de $930 a $3.630.</li>
+      <li>Tope de $112.000 por mes. Cada empuje lo aprueba Lucas.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Las tres fases</h2>
+  <div class="phases">
+    <div class="phase"><div class="when">Arreglar y reactivar<span>30/11 al 27/12</span></div><div>Perfil nuevo, WhatsApp medible, reels de prueba, pilotos de "Los del PH" y "La cuenta de Rubén", reactivación con historias, canal de difusión, primeros cinco mensajes de colaboración y el primer tostador.</div></div>
+    <div class="phase"><div class="when">Salir de la burbuja<span>28/12 al 31/1</span></div><div>Dos series por semana, dos o tres reels en coautoría, el primer empuje de pauta sobre un reel ganador, TikTok, y "Primer sorbo" filmado en vacaciones.</div></div>
+    <div class="phase"><div class="when">Que hablen los clientes<span>1/2 al 28/2</span></div><div>Programa "Tu primer café", destacada de Clientes, las tres series, dos o tres coautorías más y la propuesta de referidos con un kilo de grano.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Presupuesto</h2>
+  <div class="tbl"><table>
+    <tr><th>Concepto</th><th>Por mes</th><th>90 días</th><th>Cuándo</th></tr>
+    <tr><td>Kilo de grano para el tostador socio</td><td class="num">$60.000</td><td class="num">$180.000</td><td>Desde diciembre</td></tr>
+    <tr><td>Pauta sobre reels ganadores</td><td class="num">hasta $112.000</td><td class="num">hasta $336.000</td><td>Solo si un reel pasa 3× la mediana</td></tr>
+    <tr><td>Kit de bienvenida con 250 g de grano (opcional)</td><td class="num">~$15.500 por venta</td><td>—</td><td>A decidir</td></tr>
+    <tr><td>Referidos: un kilo por amigo que compra (opcional)</td><td class="num">~$60.000 por venta</td><td>—</td><td>Febrero</td></tr>
+    <tr><td><b>Para arrancar</b></td><td class="num"><strong>$60.000</strong></td><td></td><td></td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Lo que necesito de Lucas</h2>
+  <ol class="asks">
+    <li><span><b>Cambiar el perfil</b> desde la app: nombre, bio, link y tres fijadas. Diez minutos.</span></li>
+    <li><span><b>Publicar el cambio del sitio</b> del WhatsApp y sacar el "Termina en…" de la barra de Black Friday, que es urgencia falsa porque el 20% sigue.</span></li>
+    <li><span><b>Crear las etiquetas</b> "Instagram" y "Vendido" en WhatsApp Business.</span></li>
+    <li><span><b>Mandar los cinco primeros mensajes</b> de colaboración, mirando antes cada perfil.</span></li>
+    <li><span><b>Aprobar $60.000</b> para el tostador del mes y el tope de pauta.</span></li>
+    <li><span><b>15 minutos por día</b> de la rutina de comunidad.</span></li>
+    <li><span><b>Confirmar tres datos:</b> que todo el stock es De'Longhi original y nuevo; si entregás en persona o hay punto de retiro; si prestarías una máquina para una colaboración.</span></li>
+  </ol>
+</section>
+
+<div class="fix">
+  <h3>Para corregir</h3>
+  <ul>
+    <li>Algunos guiones de WhatsApp todavía nombran la Krups, que está sin stock.</li>
+    <li>El sitio guarda "garantía 12 meses" en sus datos: revisar que no se muestre como garantía oficial.</li>
+    <li>Las historias armadas sobre memes ajenos pueden restar por la regla de originalidad de Instagram.</li>
+    <li>Nueve piezas de diciembre tienen el precio viejo de la Magnifica S; lo corrige la corrida del lunes.</li>
+  </ul>
+</div>
+
+<footer>Detalle y fuentes en el repo: <code>marketing/PLAN-90-DIAS.md</code> y <code>marketing/estudio/</code>. Datos de Metricool al 27/11/2026; precios del sitio al 28/11/2026.</footer>
+</div>

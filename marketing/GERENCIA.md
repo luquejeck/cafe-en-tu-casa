@@ -12,12 +12,17 @@
 
 **Que Instagram traiga conversaciones de venta, no solo vistas.**
 
-| Nivel | Métrica | Hoy (nov 2026) | Meta a 90 días (fin de febrero 2027) |
+| Nivel | Métrica | Hoy (nov 2026) | Meta a 90 días (28/2/2027) |
 |---|---|---|---|
-| **Norte** | Conversaciones de WhatsApp que vienen de Instagram, por semana | sin medir | 5 por semana |
-| Alcance nuevo | Cuentas alcanzadas que **no** nos siguen, por semana | ~300 | 3.000 |
-| Señal de calidad | Guardados + compartidos, por semana | 0 | 40 |
-| Comunidad | Seguidores netos ganados, por mes | -3 | +150 |
+| **Norte** | WhatsApp que llegan con "Hola, vengo de Instagram", por semana | sin medir | se fija a fin de diciembre, tras 4 semanas de medición |
+| Seguidores | Seguidores totales | 810 (−3 a −5 por mes) | 880 |
+| Alcance | Mediana de vistas por reel | 112 | 400 (y 1 reel de 1.000+ por mes) |
+| Señal de calidad | Guardados + compartidos, por semana | 0 | 10 |
+| Audiencia prestada | Reels en coautoría | 0 | 6 |
+
+Metas ajustadas el 28/11 con el estudio del analista; el plan completo está en `marketing/PLAN-90-DIAS.md`
+(página: https://claude.ai/artifact/7xiAaG9DoFNqf721uQPhZe). Metricool no da alcance de no seguidores ni
+clics en el link: no se usan.
 
 Regla del Gerente: **cada semana se elige UNA de estas métricas como foco** y todos los agentes trabajan
 para moverla. Las otras se miran, pero no se optimizan esa semana.

@@ -3,6 +3,11 @@
 > Lo actualiza el Gerente cada lunes. Es la memoria del equipo: el próximo Gerente arranca leyendo esto.
 > Las secciones se reescriben; el historial de métricas se agrega abajo de todo.
 
+## Plan vigente
+
+`marketing/PLAN-90-DIAS.md` (30/11/2026 al 28/2/2027), página https://claude.ai/artifact/7xiAaG9DoFNqf721uQPhZe.
+Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
+
 ## Semana actual
 
 **Semana del 30/11 al 6/12/2026**
