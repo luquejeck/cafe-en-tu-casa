@@ -18,7 +18,6 @@
 | Alcance nuevo | Cuentas alcanzadas que **no** nos siguen, por semana | ~300 | 3.000 |
 | Señal de calidad | Guardados + compartidos, por semana | 0 | 40 |
 | Comunidad | Seguidores netos ganados, por mes | -3 | +150 |
-| Tráfico | Clics al sitio o WhatsApp desde la bio, por semana | sin medir | 30 |
 
 Regla del Gerente: **cada semana se elige UNA de estas métricas como foco** y todos los agentes trabajan
 para moverla. Las otras se miran, pero no se optimizan esa semana.
@@ -44,7 +43,7 @@ mensaje de WhatsApp precargado distinto para Instagram ("Hola, vengo de Instagra
 | Agente | Archivo | Qué hace | Qué entrega |
 |---|---|---|---|
 | **Gerente** | `.claude/agents/gerente-marketing.md` | Lee el tablero y los datos, elige el foco de la semana, reparte el trabajo, decide qué se publica con los 20 créditos y le pide a Lucas solo lo que necesita. | El mail semanal y `TABLERO.md` actualizado. |
-| **Analista** | `.claude/agents/analista.md` | Métricas de Metricool, sitio (Vercel) y WhatsApp. Separa alcance de seguidores y de no seguidores. Da veredicto de los experimentos. | Números de la semana + qué funcionó y por qué + veredictos. |
+| **Analista** | `.claude/agents/analista.md` | Métricas de Metricool y WhatsApp (no se miden visitas del sitio: decisión de Lucas, 28/11). Separa alcance de seguidores y de no seguidores. Da veredicto de los experimentos. | Números de la semana + qué funcionó y por qué + veredictos. |
 | **Creativo** | `.claude/agents/creativo.md` | Ideas, ganchos y guiones. Estudia qué funciona en cuentas de café y de cocina en Argentina y lo adapta. Va por entretenimiento e historias, no por avisos. | 5-8 ideas por semana con gancho, guion y por qué deberían salir de la burbuja. |
 | **Productor** | `.claude/agents/productor.md` | Hace las piezas con el sistema del repo (reels, placas, fotos) y las programa en Metricool. Es el "Claude de contenido" de siempre. | Piezas programadas + tabla de lo que hizo. |
 | **Crecimiento** | `.claude/agents/crecimiento.md` | Trae gente de afuera: colaboraciones con cuentas y creadores, pauta chica, SEO de Instagram y Google, Google Business, Mercado Libre. | Lista de cuentas para colaborar con mensaje listo, propuestas de pauta con presupuesto, mejoras de SEO. |
