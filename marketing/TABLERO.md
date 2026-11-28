@@ -26,7 +26,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Pedido | Para qué | Desde |
 |---|---|---|
-| Decir si se activa el Gerente semanal y si reemplaza al "Reporte semanal" y al "Aplicar el informe". | Que no corran dos sistemas a la vez. | 28/11 |
+| Pasar estos archivos a main (aprobar el PR de la rama claude/funny-rubin-8e9bnn) cuando le guste. Mientras tanto el Gerente lee la rama. | Que todo quede en un solo lugar. | 28/11 |
 | Anotar cada lunes cuántos WhatsApp llegaron "de Instagram" (o contestar el mail con el número). | Medir la métrica norte. | 28/11 |
 | Hacer la rutina de comunidad 15 min por día (viene en el mail). | E3. | 30/11 |
 
