@@ -272,3 +272,12 @@ celular— en una barra fija abajo de la pantalla con los dos botones siempre a 
   varios lugares. Si no aplica siempre, hay que matizarlo.
 - **Google Analytics o Meta Pixel**, si querés medir cuántos tocan cada botón. Los botones ya
   tienen `data-evento` (`wa-comprar`, `ml-comprar`, `wa-barra`, etc.) listos para enganchar.
+
+---
+
+## Gerencia de Marketing (desde el 28/11/2026)
+
+Un gerente de marketing y seis agentes trabajan juntos para hacer crecer la cuenta y las ventas:
+manual en `marketing/GERENCIA.md`, memoria del equipo en `marketing/TABLERO.md`, diagnóstico de partida
+en `marketing/DIAGNOSTICO-2026-11-28.md` y los agentes en `.claude/agents/` (gerente-marketing, analista,
+creativo, productor, crecimiento, comunidad, ventas).
