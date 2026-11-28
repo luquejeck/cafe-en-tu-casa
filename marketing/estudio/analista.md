@@ -158,3 +158,33 @@ Cuando las herramientas estén disponibles, correr y completar este archivo:
 4. `getBrandSettings` (brandId 7276711): cantidad de competidores y sus métricas.
 5. Verificar dos datos inconsistentes del repo: "Por dentro" 1.310 vs 1.330; "Dos vecinos" 1.227 vs
    1.231 y si la versión de las 9:00 es otro video.
+
+---
+
+## Anexo del Gerente: datos de primera mano de Metricool (28/11)
+
+El analista no tuvo Metricool en su sesión; estos números los sacó el Gerente directamente.
+
+**Reels de septiembre y octubre** (vistas / alcance / guardados / compartidos / tiempo medio en s):
+
+| Publicado (UTC) | Vistas | Alcance | Guard. | Comp. | Tiempo medio |
+|---|---|---|---|---|---|
+| 29/10 00:58 ("por dentro") | 1.384 | 1.290 | 1 | 2 | 7,0 |
+| 27/10 20:06 ("Dos vecinos") | 1.233 | 1.076 | 2 | 0 | 11,9 |
+| 26/10 13:05 | 330 | 249 | 0 | 2 | 4,9 |
+| 07/10 13:31 | 225 | 124 | 0 | 0 | 5,9 |
+| 29/10 01:02 | 221 | 195 | 0 | 3 | 9,9 |
+| 16/10 13:04 | 168 | 109 | 0 | 1 | 3,2 |
+| 27/10 12:00 ("Dos vecinos", 9:00 AR) | 130 | 113 | 0 | 0 | 11,1 |
+| 09/10, 12/10, 19/10, 21/10, 23/10 | 70-117 | 36-64 | 0 | 0 | 3,2-8,3 |
+
+Se resuelven dos dudas: "por dentro" = 1.384 vistas y "Dos vecinos" = 1.233. La versión de las 9:00 de "Dos vecinos"
+tuvo el mismo tiempo medio (11,1 s) y 130 vistas: **mismo video, distinto destino**, lo que sugiere que la
+distribución inicial (quién lo ve primero) pesa más que el video.
+
+**Métricas que NO existen en Metricool para esta cuenta:** alcance de no seguidores, visitas al perfil y
+clics en el link (todas marcadas "Deprecated" o ausentes en el conector `evolution`). Para medir la
+conversión del perfil quedan: seguidores ganados (IGEV43) y los WhatsApp "Hola, vengo de Instagram".
+
+**Confirmado:** la semana del 26/10 al 1/11 la cuenta sumó ~3.200 de alcance diario y ganó **1 seguidor**. El
+cuello de botella no es solo el alcance: es que el perfil no convierte a quien llega.
