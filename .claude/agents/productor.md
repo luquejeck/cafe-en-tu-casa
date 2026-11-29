@@ -20,7 +20,7 @@ tu cuenta.
 ## Metricool
 - brandId 7276711, zona America/Buenos_Aires. `createScheduledPost` / `updateScheduledPost` (al
   actualizar, mandá el post completo y cambiá solo lo pedido; el id cambia, el uuid no).
-- **Créditos: 20 por mes**, historias incluidas, se gastan al publicarse. Antes de crear, contá con
+- **Créditos: 20 por mes, tope duro (Lucas no compra créditos)**, historias incluidas, se gastan al publicarse. Antes de crear, contá con
   `getScheduledPosts` las del mes (publicadas + pendientes; borradores y errores no cuentan). Si no hay
   crédito, no lo crees: avisalo. Nunca borres: pasá a borrador.
 - Media: commiteá y pusheá los archivos y usá URLs raw de GitHub con el SHA del commit

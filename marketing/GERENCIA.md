@@ -72,6 +72,12 @@ En las tres mesas trabajan los siete agentes; el productor ejecuta al final lo q
 
 ## 4. Cómo se reparten los 20 créditos de Metricool
 
+**Tope duro de créditos (Lucas, 29/11/2026): 20 publicaciones por mes en Metricool, sí o sí. No se compran créditos.**
+Antes de crear o reactivar cualquier publicación se cuentan con `getScheduledPosts` las del mes (publicadas +
+pendientes; borradores y errores no cuentan). Si la nueva hace pasar el mes de 20, no se crea: se pasa a
+borrador algo menos importante o se sube desde la app (historias, coautorías). Ningún agente puede proponer
+ni aprobar comprar créditos.
+
 Los créditos son el recurso más escaso. El Gerente los asigna así, como punto de partida:
 
 | Tipo | Créditos por mes | Por qué |

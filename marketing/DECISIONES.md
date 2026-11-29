@@ -19,6 +19,8 @@
 | 28/11 | El Gerente semanal reemplaza al reporte y al aplicador | Sí |
 | 28/11 | Analytics del sitio | No: se mide con los WhatsApp de Instagram |
 | 29/11 | El equipo hace lo operativo, debate y a Lucas le llegan solo decisiones estratégicas | Sí |
+| 29/11 | Créditos de Metricool | 20 por mes sí o sí; no se compran créditos |
+| 29/11 | Aplicar en Metricool los cambios de diciembre | Sí: aplicado el 29/11 (13 activas + 2 borradores; quedan 7 lugares para las 6 piezas nuevas) |
 
 ## Actas
 
