@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Carta de agradecimiento — variante 7</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Variante 7: la estructura de la 6 (ganadora: pedido claro con QR y talón para guardar) con más calidez.
+   Nota personal firmada con el concepto de marca, "Tus primeros cafés" para el día 1 y tipografía con serifa
+   para lo emocional. A4, blanco y negro, sin fondos llenos. Sin WhatsApp, web ni beneficios a cambio de opinar. */
+@page { size: A4; margin: 0; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --serif: 'Instrument Serif', Georgia, serif; --sans: 'Inter', -apple-system, Helvetica, Arial, sans-serif; }
+body { font-family: var(--sans); color: #000; -webkit-font-smoothing: antialiased; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.hoja { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: #fff; padding: 16mm 17mm 0; display: flex; flex-direction: column; }
+.top { display: flex; justify-content: space-between; align-items: center; }
+.marca { display: flex; align-items: center; gap: 2.6mm; font-size: 5.4mm; font-weight: 600; letter-spacing: -.02em; }
+.marca i { width: 2.6mm; height: 2.6mm; border-radius: 50%; background: #000; }
+.ep { font-size: 3.1mm; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #333; }
+.gracias { font-family: var(--serif); font-size: 40mm; line-height: .82; letter-spacing: -.02em; margin-top: 9mm; }
+.gracias em { font-style: italic; }
+.nota { display: grid; grid-template-columns: 1fr 52mm; gap: 9mm; margin-top: 7mm; align-items: end; }
+.nota p { font-family: var(--serif); font-size: 7.4mm; line-height: 1.18; }
+.firma { border-left: .3mm solid #000; padding-left: 4mm; font-size: 3.4mm; line-height: 1.45; color: #333; }
+.firma b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 8mm; color: #000; line-height: 1; margin-bottom: 1.5mm; }
+.regla { height: .3mm; background: #000; margin: 7mm 0 5.5mm; }
+.pedido { display: grid; grid-template-columns: 1fr 50mm; gap: 9mm; align-items: start; }
+.pedido h2 { font-size: 7.6mm; font-weight: 600; letter-spacing: -.03em; line-height: 1.1; margin: 2mm 0 4.5mm; }
+.pasos { display: flex; flex-direction: column; gap: 2.8mm; }
+.paso { display: grid; grid-template-columns: 8mm 1fr; gap: 3mm; align-items: center; font-size: 3.6mm; line-height: 1.35; color: #333; }
+.paso i { width: 8mm; height: 8mm; border-radius: 50%; border: .35mm solid #000; display: grid; place-items: center; font-style: normal; font-weight: 600; font-size: 3.6mm; color: #000; }
+.paso b { color: #000; font-weight: 600; }
+.qr { border: .35mm solid #000; border-radius: 3.5mm; padding: 3.2mm; text-align: center; }
+.qr img { width: 100%; display: block; }
+.qr small { display: block; margin-top: 1.8mm; font-size: 2.9mm; font-weight: 600; color: #333; }
+.alcanza { font-family: var(--serif); font-style: italic; font-size: 5mm; text-align: center; margin-top: 2.5mm; }
+.notas { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin: 5mm 0 8mm; font-size: 3.3mm; line-height: 1.45; color: #333; }
+.notas b { color: #000; }
+.corte { margin: auto -17mm 0; border-top: .3mm dashed #777; position: relative; height: 0; }
+.corte span { position: absolute; right: 17mm; top: -2.2mm; background: #fff; padding: 0 2.5mm; font-size: 2.8mm; letter-spacing: .14em; text-transform: uppercase; color: #555; }
+.talon { padding: 6mm 0 7mm; display: grid; grid-template-columns: 1fr 1fr 30mm; gap: 7mm; }
+.talon h3 { font-family: var(--serif); font-size: 7.2mm; font-weight: 400; line-height: 1.02; margin: 2.5mm 0 3mm; }
+.talon h3 em { font-style: italic; }
+.talon ol { list-style: none; display: flex; flex-direction: column; gap: 2.2mm; }
+.talon li { display: grid; grid-template-columns: 4.5mm 1fr; font-size: 3.05mm; line-height: 1.4; color: #222; }
+.talon li b { font-weight: 700; color: #000; }
+.mini { display: flex; flex-direction: column; justify-content: flex-end; gap: 2mm; text-align: center; font-size: 2.9mm; font-weight: 600; line-height: 1.3; }
+.mini .qr { padding: 2mm; border-radius: 2.5mm; }
+.pie { grid-column: 1 / -1; font-size: 3mm; color: #444; border-top: .2mm solid #bbb; padding-top: 3mm; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<section class="hoja">
+  <div class="top"><div class="marca"><i></i> Café en tu Casa</div><span class="ep" id="ep"></span></div>
+
+  <p class="gracias"><em>Gracias.</em></p>
+
+  <div class="nota">
+    <p id="nota"></p>
+    <div class="firma"><b>Lucas</b>y el equipo de<br>Café en tu Casa</div>
+  </div>
+
+  <div class="regla"></div>
+
+  <div class="pedido">
+    <div>
+      <p class="ep">Cuando ya la hayas probado</p>
+      <h2>¿Nos contás qué te pareció?</h2>
+      <div class="pasos">
+        <div class="paso"><i>1</i><div><b>Escaneá el código.</b> Te lleva a Mis compras en Mercado Libre.</div></div>
+        <div class="paso"><i>2</i><div><b>Elegí tu cafetera</b> y tocá «Opinar sobre el producto».</div></div>
+        <div class="paso"><i>3</i><div><b>Contanos cómo te fue.</b> Tu opinión ayuda a que más gente nos encuentre.</div></div>
+      </div>
+    </div>
+    <div><div class="qr"><img src="qr-opinar.svg" alt=""><small>mercadolibre.com.ar</small></div><p class="alcanza">Con una o dos líneas alcanza.</p></div>
+  </div>
+
+  <div class="notas">
+    <p><b>¿Sin QR?</b> Entrá a Mercado Libre → Mis compras → tu cafetera → Opinar.</p>
+    <p><b>¿Fue un regalo?</b> Mostrale esta carta a quien la compró: la opinión se deja desde su cuenta.</p>
+  </div>
+
+  <div class="corte"><span>✂ Recortá y guardala junto a la cafetera</span></div>
+
+  <div class="talon">
+    <div>
+      <p class="ep">Los primeros días</p>
+      <h3 id="h-primeros"></h3>
+      <ol id="primeros"></ol>
+    </div>
+    <div>
+      <p class="ep">Para que dure años</p>
+      <h3 id="h-cuidados"></h3>
+      <ol id="cuidados"></ol>
+    </div>
+    <div class="mini"><div class="qr"><img src="qr-opinar.svg" alt=""></div>¿Ya la probaste?<br>Opiná acá</div>
+    <div class="pie"><span>Más ideas y recetas en <b>@cafentucasa</b></span><span>El lujo de todos los días.</span></div>
+  </div>
+</section>
+<script>
+  const T = {
+    magnifica: {
+      ep: 'Tu Magnifica S',
+      nota: 'Elegiste darte un gusto que se repite todas las mañanas. Desde hoy, el mejor café del día lo hacés vos: grano recién molido, con un botón.',
+      hp: 'Tus <em>primeros</em> cafés',
+      primeros: [
+        'Los primeros cafés pueden salir más suaves: la máquina se está acomodando. Después de 4 o 5, ya está.',
+        '¿Lo querés más intenso? Girá la perilla de intensidad hacia la derecha.',
+        'Para un cortado de verdad: espresso corto y la leche con el espumador, a tu gusto.'],
+      hc: 'Como el <em>primer día</em>',
+      cuidados: [
+        'Enjuagá la unidad de infusión con agua una vez por semana: se saca por la puerta del costado.',
+        'Después de espumar, abrí el vapor un segundo y pasale un trapo húmedo al espumador.',
+        'Cuando se encienda la luz de descalcificación, usá descalcificador. Con agua filtrada, aparece menos seguido.'] },
+    dedica: {
+      ep: 'Tu Dedica',
+      nota: 'Elegiste darte un gusto que se repite todas las mañanas. Desde hoy, el mejor café del día lo hacés vos: tu espresso, a tu manera.',
+      hp: 'Tus <em>primeros</em> cafés',
+      primeros: [
+        'Precalentá el portafiltro y la taza: el espresso sale más rico y más caliente.',
+        'Usá café molido para espresso y presionalo parejo, sin apretar de más.',
+        'Para un cortado de verdad: espresso corto y la leche con el vaporizador, a tu gusto.'],
+      hc: 'Como el <em>primer día</em>',
+      cuidados: [
+        'Enjuagá el portafiltro y el filtro después de cada uso.',
+        'Después de espumar, abrí el vapor un segundo y pasale un trapo húmedo al vaporizador.',
+        'Cuando la máquina lo indique, usá descalcificador. Con agua filtrada, hace falta menos seguido.'] }
+  };
+  const m = T[new URLSearchParams(location.search).get('m')] || T.magnifica;
+  document.getElementById('ep').textContent = m.ep;
+  document.getElementById('nota').textContent = m.nota;
+  document.getElementById('h-primeros').innerHTML = m.hp;
+  document.getElementById('h-cuidados').innerHTML = m.hc;
+  const li = a => a.map((x, i) => `<li><b>${i + 1}</b>${x}</li>`).join('');
+  document.getElementById('primeros').innerHTML = li(m.primeros);
+  document.getElementById('cuidados').innerHTML = li(m.cuidados);
+</script>
+</body>
+</html>
