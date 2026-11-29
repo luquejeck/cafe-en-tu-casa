@@ -844,7 +844,7 @@ const PIEZAS = [
       'Mandáselo al grupo de la familia.\n\n' +
       '¿Vos cuál sos?',
     placas: [
-      { t: 'tapa', ep: 'Sobremesa', h: 'Cómo toma el café <mark>cada uno</mark> en tu familia', img: F + 'sobremesa-dedica.jpg', desliza: 'Empezá por el abuelo' },
+      { t: 'tapa', ep: 'Sobremesa', h: 'Cómo toma el café <mark>cada uno</mark> en tu familia', img: F + 'familia-cafe-mesa.jpg', desliza: 'Empezá por el abuelo' },
       { t: 'texto', icono: 'vaso', h: 'El abuelo.', p: 'En vaso. Con soda al lado. <mark>Sin discusión.</mark>', sigue: 'La tía' },
       { t: 'texto', tono: 'gris', icono: 'taza', h: 'La tía.', p: 'Cortado en jarrito. <mark>Y te cuenta la vida.</mark>', sigue: 'El hijo' },
       { t: 'texto', icono: 'leche', h: 'El hijo.', p: 'Latte con avena. <mark>Pide perdón por pedirlo.</mark>', sigue: 'Y vos' },
