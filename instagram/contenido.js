@@ -831,6 +831,27 @@ const PIEZAS = [
       { t: 'cta', tono: 'oscuro', ep: '¿Otra duda?', h: 'Escribinos.', sub: 'Contestamos en el día.', boton: 'WhatsApp · link en la bio' }
     ]
   }
+,
+  {
+    /* Carrusel de identificación para compartir ("Mandáselo al grupo de la familia").
+       Sin precio. Foto de Flow: marcar como IA en Metricool. */
+    id: 'dic-vie-carrusel-familia', semana: 0, dia: 'Viernes', tipo: 'carrusel', fecha: '2026-12-04', estilo: 'pop',
+    titulo: 'Cómo toma el café cada uno en tu familia',
+    caption:
+      'Cómo toma el café cada uno en tu familia. ☕👇\n\n' +
+      'El abuelo, en vaso y con soda. La tía, cortado en jarrito. El hijo, latte con avena. Y vos, que hacés los tres.\n\n' +
+      'Con una cafetera en casa, cada uno el suyo.\n\n' +
+      'Mandáselo al grupo de la familia.\n\n' +
+      '¿Vos cuál sos?',
+    placas: [
+      { t: 'tapa', ep: 'Sobremesa', h: 'Cómo toma el café <mark>cada uno</mark> en tu familia', img: F + 'sobremesa-dedica.jpg', desliza: 'Empezá por el abuelo' },
+      { t: 'texto', icono: 'vaso', h: 'El abuelo.', p: 'En vaso. Con soda al lado. <mark>Sin discusión.</mark>', sigue: 'La tía' },
+      { t: 'texto', tono: 'gris', icono: 'taza', h: 'La tía.', p: 'Cortado en jarrito. <mark>Y te cuenta la vida.</mark>', sigue: 'El hijo' },
+      { t: 'texto', icono: 'leche', h: 'El hijo.', p: 'Latte con avena. <mark>Pide perdón por pedirlo.</mark>', sigue: 'Y vos' },
+      { t: 'texto', tono: 'gris', icono: 'casa', h: 'Vos.', p: 'Hacés los tres <mark>sin quejarte.</mark>', chica: 'Con una cafetera en casa, cada uno el suyo.', sigue: 'Una pregunta' },
+      { t: 'cta', tono: 'oscuro', h: 'Mandáselo al grupo de la familia.', sub: '¿Vos cuál sos?', boton: 'Precios en el link de la bio' }
+    ]
+  }
 
 
 ,
