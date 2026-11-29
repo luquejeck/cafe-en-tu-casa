@@ -1,0 +1,103 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8">
+<title>Clientes · historias v2</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Tres direcciones para la destacada "Clientes" (1080x1920). Zona segura: 250 px arriba, 340 abajo, 120 a los costados.
+   ?d=1 Fotográfica · ?d=2 Editorial · ?d=3 Táctil ; ?n=0..4 */
+:root{--crema:#F3EEE6;--trav:#E8DFD2;--roble:#C9AE86;--negro:#101012;--oliva:#5b6e32;--oliva2:#A3C26A;--gris:#6b6d64;
+--serif:"Instrument Serif",Georgia,serif;--sans:Inter,-apple-system,Helvetica,Arial,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:var(--sans);-webkit-font-smoothing:antialiased;color:var(--negro);position:relative;background:var(--crema)}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");mix-blend-mode:multiply}
+.stars{display:flex;gap:14px}
+.stars svg{width:46px;height:46px}
+.brand{font-weight:600;font-size:30px;letter-spacing:.01em;display:flex;align-items:center;gap:12px}
+.brand i{width:13px;height:13px;border-radius:50%;background:var(--oliva2);display:inline-block}
+.eyebrow{font-weight:600;font-size:26px;letter-spacing:.16em;text-transform:uppercase}
+.ilu{font-size:20px;letter-spacing:.04em;opacity:.7}
+
+/* ---------- D1 · Fotográfica ---------- */
+.d1 .ph{position:absolute;inset:0;background-size:cover;background-position:center}
+.d1 .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,14,10,.55) 0%,rgba(16,14,10,0) 26%,rgba(16,14,10,0) 40%,rgba(16,14,10,.78) 66%,rgba(16,14,10,.92) 100%)}
+.d1 .top{position:absolute;top:270px;left:120px;right:120px;display:flex;justify-content:space-between;align-items:center;color:#F7F3EC}
+.d1 .bot{position:absolute;left:120px;right:120px;bottom:360px;color:#F7F3EC;display:flex;flex-direction:column;gap:30px}
+.d1 .q{font-family:var(--serif);font-size:100px;line-height:1.02;letter-spacing:-.01em}
+.d1 .q em{color:#CFE08F;font-style:italic}
+.d1 .meta{display:flex;align-items:center;gap:22px;font-size:28px;color:#E9E2D6}
+.d1 .meta .bar{flex:0 0 60px;height:2px;background:#CFE08F}
+.d1 .big{font-family:var(--serif);font-size:300px;line-height:.8}
+.d1 .cta{align-self:flex-start;background:#F7F3EC;color:var(--negro);border-radius:999px;padding:26px 46px;font-weight:600;font-size:34px;display:flex;gap:14px;align-items:center}
+
+/* ---------- D2 · Editorial ---------- */
+.d2{background:var(--crema)}
+.d2 .frame{position:absolute;top:250px;bottom:340px;left:100px;right:100px;border-top:2px solid var(--negro);border-bottom:2px solid var(--negro);display:flex;flex-direction:column;padding:34px 0}
+.d2 .head{display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding-bottom:24px;border-bottom:1px solid rgba(16,16,18,.25)}
+.d2 .mark{font-family:var(--serif);font-size:420px;line-height:.62;color:var(--oliva);margin-top:70px;height:190px}
+.d2 .q{font-family:var(--serif);font-size:104px;line-height:1.0;letter-spacing:-.015em}
+.d2 .q em{font-style:italic;color:var(--oliva)}
+.d2 .foot{margin-top:auto;display:flex;gap:34px;align-items:flex-end}
+.d2 .inset{width:300px;height:375px;background-size:cover;background-position:center;border-radius:4px;flex:none}
+.d2 .cap{display:flex;flex-direction:column;gap:18px;font-size:27px;color:var(--gris);line-height:1.35;padding-bottom:6px}
+.d2 .cap b{color:var(--negro);font-weight:600}
+.d2 .score{display:flex;align-items:baseline;gap:30px;margin-top:60px}
+.d2 .score .n{font-family:var(--serif);font-size:380px;line-height:.75}
+.d2 .score .t{font-size:34px;line-height:1.35}
+
+/* ---------- D3 · Táctil ---------- */
+.d3{background:linear-gradient(180deg,var(--trav) 0%,#E2D6C5 58%,#C7A67A 58%,#B8956A 100%)}
+.d3 .oak{position:absolute;left:0;right:0;top:58%;bottom:0;background:repeating-linear-gradient(92deg,rgba(255,255,255,.06) 0 3px,transparent 3px 22px),repeating-linear-gradient(88deg,rgba(90,60,25,.10) 0 2px,transparent 2px 37px);opacity:.9}
+.d3 .light{position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 15% 10%,rgba(255,248,232,.85),transparent 60%)}
+.d3 .card{position:absolute;left:130px;right:130px;top:430px;background:#FBF8F2;border-radius:14px;padding:70px 70px 60px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 60px 90px -40px rgba(70,45,15,.55),0 18px 30px -18px rgba(70,45,15,.35);transform:rotate(-1.6deg);display:flex;flex-direction:column;gap:38px}
+.d3 .card::after{content:"";position:absolute;left:40%;top:-26px;width:170px;height:56px;background:rgba(214,206,186,.82);transform:rotate(3deg);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.d3 .q{font-family:var(--serif);font-size:84px;line-height:1.04}
+.d3 .meta{font-size:26px;color:var(--gris);display:flex;justify-content:space-between;border-top:1px dashed rgba(16,16,18,.25);padding-top:26px}
+.d3 .cup{position:absolute;width:460px;height:460px;border-radius:50%;background-size:cover;background-position:center;right:70px;bottom:330px;box-shadow:0 40px 70px -30px rgba(60,35,10,.6);border:10px solid #FBF8F2}
+.d3 .sprig{position:absolute;left:110px;bottom:420px;width:330px;opacity:.9}
+.d3 .hdr{position:absolute;top:280px;left:130px;right:130px;display:flex;justify-content:space-between;align-items:center}
+.d3 .big{font-family:var(--serif);font-size:300px;line-height:.8}
+.d3 .pill{align-self:flex-start;background:var(--negro);color:#F5F5F7;border-radius:999px;padding:24px 44px;font-weight:600;font-size:32px}
+</style></head><body><div id="r"></div><div class="grain"></div>
+<script>
+const F='../../fotos/';
+const star=(c)=>`<svg viewBox="0 0 24 24"><path fill="${c}" d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.5l-5.9 3.2 1.3-6.6L2.5 9.5l6.6-.8z"/></svg>`;
+const stars=(c)=>`<div class="stars">${star(c).repeat(5)}</div>`;
+const Q=[
+ {q:'La amo, es una <em>excelente compra.</em> No se van a arrepentir.',f:'Hace 4 meses',img:'manana-manos-taza.jpg'},
+ {q:'Muy conforme con la cafetera, funciona muy bien <em>fácil de manejar.</em>',f:'Hace 4 semanas',img:'espresso-magnifica.jpg'},
+ {q:'Excelente calidad, <em>buenísimos cafés.</em>',f:'Hace 5 meses',img:'magnifica-latte-cenital.jpg'}];
+const p=new URLSearchParams(location.search), d=+p.get('d')||1, n=+p.get('n')||0;
+document.body.classList.add('d'+d);
+const brand=`<div class="brand"><i></i>Café en tu Casa</div>`;
+const wa=`Escribinos por WhatsApp`;
+let h='';
+if(d===1){
+  const img = n===0?'pareja-domingo-60.jpg': n===4?'pareja-domingo-60-b.jpg': Q[n-1].img;
+  h=`<div class="ph" style="background-image:url(${F+img})"></div><div class="veil"></div>
+  <div class="top">${brand}<span class="eyebrow" style="font-size:22px">${n===0?'Opiniones':n<4?n+' / 3':''}</span></div>`;
+  if(n===0) h+=`<div class="bot"><span class="eyebrow" style="color:#CFE08F">Lo que dicen en Mercado Libre</span><div class="big">5,0</div>${stars('#CFE08F')}<div class="q" style="font-size:84px">3 opiniones.<br><em>Las 3, de 5 estrellas.</em></div><span class="ilu">Imagen ilustrativa</span></div>`;
+  else if(n<4){const x=Q[n-1];h+=`<div class="bot">${stars('#CFE08F')}<div class="q">“${x.q}”</div><div class="meta"><span class="bar"></span>Opinión real en Mercado Libre · ${x.f}</div><span class="ilu">Imagen ilustrativa</span></div>`}
+  else h+=`<div class="bot"><div class="q">¿Querés <em>la tuya?</em></div><div style="font-size:36px;line-height:1.35;color:#E9E2D6">Te ayudamos a elegir según cómo tomás el café.</div><div class="cta">${wa} →</div><span class="ilu">Imagen ilustrativa</span></div>`;
+}
+if(d===2){
+  if(n===0) h=`<div class="frame"><div class="head"><span>Café en tu Casa</span><span>Opiniones · Dic 2026</span></div>
+   <div class="score"><span class="n">5,0</span><span class="t">${stars('#5b6e32')}<br>de 5, en<br>Mercado Libre</span></div>
+   <div class="q" style="margin-top:70px">3 opiniones.<br><em>Las 3, de cinco estrellas.</em></div>
+   <div class="foot"><div class="cap"><b>Lo que nos dicen</b>Compradores reales, frases textuales.<br>Deslizá para leerlas →</div></div></div>`;
+  else if(n<4){const x=Q[n-1];h=`<div class="frame"><div class="head"><span>Café en tu Casa</span><span>Opinión ${n} de 3</span></div>
+   <div class="mark">“</div><div class="q">${x.q}</div>
+   <div class="foot"><div class="inset" style="background-image:url(${F+x.img})"></div><div class="cap">${stars('#5b6e32')}<b>Comprador en Mercado Libre</b>${x.f}<span class="ilu">Imagen ilustrativa</span></div></div></div>`}
+  else h=`<div class="frame" style="justify-content:center"><div class="head"><span>Café en tu Casa</span><span>Tu turno</span></div>
+   <div class="q" style="font-size:150px;margin-top:auto">¿Querés<br><em>la tuya?</em></div>
+   <div style="font-size:38px;line-height:1.35;color:var(--gris);margin-top:40px">Te ayudamos a elegir según cómo tomás el café. Sin apuro.</div>
+   <div style="margin-top:50px;margin-bottom:auto;align-self:flex-start;background:var(--negro);color:#F5F5F7;border-radius:999px;padding:26px 46px;font-weight:600;font-size:34px">${wa} →</div></div>`;
+}
+if(d===3){
+  const sprig=`<svg class="sprig" viewBox="0 0 330 160"><path d="M10 140 C90 110 180 70 320 20" stroke="#6f7a3f" stroke-width="4" fill="none"/>${[0,1,2,3,4,5,6].map(i=>{const x=40+i*40,y=128-i*16;return `<ellipse cx="${x}" cy="${y-18}" rx="28" ry="9" transform="rotate(-35 ${x} ${y-18})" fill="#7d8a49"/><ellipse cx="${x+8}" cy="${y+12}" rx="26" ry="8" transform="rotate(25 ${x+8} ${y+12})" fill="#93a05a"/>`}).join('')}</svg>`;
+  h=`<div class="oak"></div><div class="light"></div><div class="hdr">${brand}<span class="eyebrow" style="font-size:22px;color:var(--oliva)">${n===0?'Opiniones':n<4?n+' / 3':''}</span></div>`;
+  if(n===0) h+=`<div class="card"><span class="eyebrow" style="color:var(--oliva)">Mercado Libre</span><div class="big">5,0</div>${stars('#5b6e32')}<div class="q">3 opiniones. Las 3, de cinco estrellas.</div><div class="meta"><span>Compradores reales</span><span>Frases textuales</span></div></div>${sprig}`;
+  else if(n<4){const x=Q[n-1];h+=`<div class="card">${stars('#5b6e32')}<div class="q">“${x.q.replace(/<\/?em>/g,'')}”</div><div class="meta"><span>Comprador en Mercado Libre</span><span>${x.f}</span></div></div><div class="cup" style="background-image:url(${F+x.img})"></div>${sprig}`}
+  else h+=`<div class="card"><div class="q" style="font-size:120px">¿Querés la tuya?</div><div style="font-size:36px;line-height:1.35;color:var(--gris)">Te ayudamos a elegir según cómo tomás el café.</div><div class="pill">${wa} →</div></div><div class="cup" style="background-image:url(${F}pareja-domingo-60-b.jpg)"></div>`;
+}
+document.getElementById('r').innerHTML=h;
+</script></body></html>
