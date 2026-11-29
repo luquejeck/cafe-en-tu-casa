@@ -21,6 +21,7 @@
 | 29/11 | El equipo hace lo operativo, debate y a Lucas le llegan solo decisiones estratégicas | Sí |
 | 29/11 | Créditos de Metricool | 20 por mes sí o sí; no se compran créditos |
 | 29/11 | Aplicar en Metricool los cambios de diciembre | Sí: aplicado. Programadas además: reel PH ep. 1 (2/12, Trial), reel Rubén ep. 1 (3/12), carrusel familia (4/12). Diciembre: 16 de 20 |
+| 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
 
