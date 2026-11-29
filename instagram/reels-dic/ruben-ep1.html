@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>La cuenta de Rubén · Ep. 1 · El cortado de las 11</title>
+<style>
+/* "La cuenta de Rubén", episodio 1: "El cortado de las 11". 12 s, 1080x1920, 30 fps.
+   Ilustración plana con la paleta de la marca: blanco, gris claro #F5F5F7, negro #101012 y
+   un solo acento oliva (#5b6e32 / #A3C26A). Números de TIENDA (assets/js/productos.js):
+   café afuera $4.000, kilo $60.000, 130 cafés por kilo -> 4.000 x 365 = 1.460.000;
+   60.000 / 130 x 365 = 168.462 ("unos $168.000").
+   Zona segura (APRENDIZAJES.md): texto y datos entre y=250 y y=1570, x entre 150 y 930,
+   y nada a la derecha de x=940 desde y=1000. window.CAJAS guarda cada cuadro las cajas de
+   lo que hay que controlar; filmar.cjs las mide.
+   Se filma con: node instagram/reels-dic/ruben-ep1-filmar.cjs */
+:root { --blanco: #fff; --gris: #F5F5F7; --negro: #101012; --oliva: #5b6e32; --olivaCl: #A3C26A; --gris2: #6e6e73;
+        --disp: 'Inter', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: var(--gris); color: var(--negro); font-family: var(--disp); -webkit-font-smoothing: antialiased; }
+canvas { position: absolute; left: 0; top: 0; }
+.capa { position: absolute; left: 150px; width: 780px; text-align: center; }
+.ep { top: 278px; font-size: 26px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--oliva); }
+.tit { top: 330px; font-weight: 700; font-size: 74px; letter-spacing: -.035em; line-height: 1.08; }
+.tit span { display: inline-block; white-space: pre; }
+.s { background: linear-gradient(transparent 62%, rgba(163,194,106,.55) 62%, rgba(163,194,106,.55) 92%, transparent 92%); }
+#t2 { font-size: 124px; top: 340px; font-variant-numeric: tabular-nums; }
+#t2 .x { color: var(--oliva); }
+#t3 { top: 560px; left: 200px; width: 680px; background: #fff; border-radius: 36px; padding: 40px 20px 46px; box-shadow: 0 30px 60px -30px rgba(16,16,18,.45); }
+#t3 .e { font-size: 26px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--oliva); }
+#t3 .n { font-size: 134px; font-weight: 800; letter-spacing: -.05em; line-height: 1; margin-top: 14px; }
+#t3 .p { font-size: 64px; font-weight: 600; letter-spacing: -.03em; margin-top: 6px; }
+#t4 { top: 300px; }
+#t4 .a { font-size: 64px; font-weight: 600; letter-spacing: -.03em; }
+#t4 .n { font-size: 132px; font-weight: 800; letter-spacing: -.05em; line-height: 1.05; margin-top: 6px; }
+#t4 .n em { font-style: normal; font-size: 72px; font-weight: 600; letter-spacing: -.03em; }
+#t4 .c { font-size: 44px; font-weight: 500; color: var(--gris2); margin-top: 8px; }
+#t5 { top: 1488px; left: 190px; width: 700px; font-size: 25px; font-weight: 500; color: var(--gris2); background: #fff; border-radius: 999px; padding: 12px 20px; }
+#t6 { top: 292px; font-size: 72px; }
+#logo { top: 612px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 40px; font-weight: 600; letter-spacing: -.03em; }
+#logo i { width: 18px; height: 18px; border-radius: 50%; background: var(--oliva); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<canvas id="b" width="1080" height="1920"></canvas>
+<div class="capa ep" id="ep">La cuenta de Rubén · Ep. 1</div>
+<div class="capa tit" id="t1">Un cortado por día.<br>¿Cuánto es <span class="s">por año?</span></div>
+<div class="capa tit" id="t2">$4.000 <span class="x">×</span> <span id="n365">365</span></div>
+<div class="capa" id="t3"><div class="e">Un cortado por día</div><div class="n">$1.460.000</div><div class="p">por <span class="s">año</span></div></div>
+<div class="capa" id="t4"><div class="a">Con grano en casa:</div><div class="n"><em>unos </em><span class="s">$168.000</span></div><div class="c">(solo el café)</div></div>
+<div class="capa" id="t5">Valores aproximados · relevamiento del 26/10/2026</div>
+<div class="capa tit" id="t6">Mandáselo al que dice<br>que un cafecito<br>no es <span class="s">nada.</span></div>
+<div class="capa" id="logo"><i></i>Café en tu Casa</div>
+
+<script>
+const FPS = 30, DUR = 12;
+window.TOTAL = DUR * FPS;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const tramo = (t, a, b) => clamp((t - a) / (b - a));
+const suave = (x) => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const salida = (x) => 1 - Math.pow(1 - clamp(x), 4);
+const rebote = (x, c = 1.6) => { x = clamp(x); return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const ruido = (t, s) => Math.sin(t * 91.7 + s) * Math.sin(t * 57.3 + s * 2.1);
+const fmt = (n) => Math.round(n).toLocaleString("es-AR");
+
+const BL = "#ffffff", GR = "#F5F5F7", NG = "#101012", OL = "#5b6e32", OC = "#A3C26A";
+const G2 = "#E6E6EA", G3 = "#CFCFD4", G4 = "#8E8E94", PIEL = "#EBCBAE", PIEL2 = "#DDB393", PELO = "#BDBDC3", CAFE = "#6b4a32";
+
+// Efectos de sonido (los lee sonido.py): [segundo, tipo, parámetro]
+const EV = [[.22, "golpe"], [.24, "clac"]];
+// Pila de tickets: cuántos hay en cada momento (de 1 a 365, acelerando)
+const N_A = 1.05, N_B = 4.35;
+const nTickets = (t) => t < N_A ? 1 : Math.max(1, Math.round(1 + 364 * Math.pow(tramo(t, N_A, N_B), 2.6)));
+const llegada = (k) => N_A + (N_B - N_A) * Math.pow((k - 1) / 364, 1 / 2.6);   // segundo en que cae el ticket k
+for (let k = 2; k <= 365; k++) if (k < 12 || k % 14 === 0) EV.push([llegada(k), "papel", k / 365]);
+EV.push([4.42, "caja"], [4.44, "golpe"], [6.86, "whoosh"], [7.35, "pop"], [9.88, "whoosh"], [10.35, "pop"], [10.9, "acorde"]);
+window.EVENTOS = EV.map(([t, tipo, a]) => ({ t, tipo, altura: a ?? .5 }));
+
+const c = $("c").getContext("2d"), cb = $("b").getContext("2d");
+let CAJAS = [];
+const caja = (nombre, x, y, w, h) => CAJAS.push({ nombre, x, y, w, h });
+
+// ---------- primitivas (coordenadas de mundo; la cámara las transforma con setTransform)
+function rr(x, y, w, h, r, fill, stroke = NG, lw = 4) {
+  c.beginPath(); c.roundRect(x, y, w, h, r);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); }
+}
+function circ(x, y, r, fill, stroke = NG, lw = 4) {
+  c.beginPath(); c.arc(x, y, r, 0, Math.PI * 2);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); }
+}
+function elip(x, y, rx, ry, fill, stroke = NG, lw = 4, rot = 0) {
+  c.beginPath(); c.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); }
+}
+function lin(pts, col = NG, lw = 4) { c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.strokeStyle = col; c.lineWidth = lw; c.lineCap = "round"; c.lineJoin = "round"; c.stroke(); }
+function txt(s, x, y, tam, col = NG, peso = 600, al = "center") { c.fillStyle = col; c.font = `${peso} ${tam}px Inter`; c.textAlign = al; c.textBaseline = "middle"; c.fillText(s, x, y); }
+
+// ---------- Rubén: 54 años, simpático, lentes, bigote canoso, pulóver oliva
+// p: { s, mira (-1 arriba), sorpresa 0..1, lentes 0..1 (0 puestos, 1 en la mano), boca 0..1 (abre) }
+function ruben(x, y, p) {
+  const s = p.s || 1, sor = p.sorpresa || 0, len = p.lentes || 0, ab = p.boca || 0, mira = p.mira || 0;
+  c.save(); c.translate(x, y); c.scale(s, s);
+  // torso y cuello
+  rr(-34, 92, 68, 90, 20, PIEL, NG, 4);
+  rr(-190, 170, 380, 560, 130, OL, NG, 5);
+  c.beginPath(); c.moveTo(-60, 172); c.lineTo(0, 250); c.lineTo(60, 172); c.closePath(); c.fillStyle = BL; c.fill(); c.strokeStyle = NG; c.lineWidth = 4; c.stroke();
+  c.beginPath(); c.moveTo(-34, 172); c.lineTo(0, 222); c.lineTo(34, 172); c.closePath(); c.fillStyle = PIEL; c.fill();
+  lin([[-120, 300], [-118, 420]], "rgba(16,16,18,.35)", 4); lin([[120, 300], [118, 420]], "rgba(16,16,18,.35)", 4);
+  // orejas y cabeza
+  circ(-104, 12, 24, PIEL, NG, 4); circ(104, 12, 24, PIEL, NG, 4);
+  elip(0, 0, 106, 126, PIEL, NG, 5);
+  // pelo canoso: costados y un poco arriba (pelado simpático)
+  elip(-88, -38, 26, 58, PELO, null, 0, .15); elip(88, -38, 26, 58, PELO, null, 0, -.15);
+  c.beginPath(); c.ellipse(0, -112, 62, 20, 0, Math.PI, 0); c.fillStyle = PELO; c.fill();
+  lin([[-30, -118], [-10, -126], [14, -122]], G4, 3);
+  // cachetes
+  c.globalAlpha = .35; circ(-62, 40, 20, "#E9A98F", null); circ(62, 40, 20, "#E9A98F", null); c.globalAlpha = 1;
+  // cejas (suben con la sorpresa)
+  const cy = -52 - sor * 22;
+  lin([[-66, cy + 4], [-20, cy - 2]], G4, 9); lin([[20, cy - 2], [66, cy + 4]], G4, 9);
+  // ojos
+  [-42, 42].forEach((ox) => {
+    if (sor > .3) { circ(ox, -12, 13 + sor * 4, BL, NG, 3); circ(ox, -12 + mira * 5, 6.5, NG, null); }
+    else { elip(ox, -12 + mira * 4, 8, 9.5, NG, null); }
+  });
+  // nariz, bigote y boca
+  elip(0, 26, 15, 20, PIEL2, null);
+  if (ab > .05) elip(0, 82, 16 * (.6 + ab * .4), 20 * ab, NG, null);
+  else lin([[-26, 76], [0, 88], [26, 76]], NG, 5);
+  c.beginPath(); c.moveTo(-52, 64); c.quadraticCurveTo(-26, 44, 0, 56); c.quadraticCurveTo(26, 44, 52, 64); c.quadraticCurveTo(26, 70, 0, 64); c.quadraticCurveTo(-26, 70, -52, 64);
+  c.fillStyle = PELO; c.fill(); c.strokeStyle = G4; c.lineWidth = 2.5; c.stroke();
+  // lentes: puestos, o en la mano cuando se los saca
+  const gx = len * 175, gy = len * 150, gr = len * -.35;
+  if (len > 0) {   // brazo que sube con los lentes
+    lin([[150, 300], [120 + gx * .6, 180 + gy * .2], [80 + gx, -10 + gy]], NG, 66);
+    lin([[150, 300], [120 + gx * .6, 180 + gy * .2], [80 + gx, -10 + gy]], OL, 58);
+    circ(80 + gx, -10 + gy, 30, PIEL, NG, 4);
+  }
+  c.save(); c.translate(gx, gy); c.rotate(gr);
+  rr(-80, -38, 72, 52, 18, "rgba(255,255,255,.35)", NG, 7); rr(8, -38, 72, 52, 18, "rgba(255,255,255,.35)", NG, 7);
+  lin([[-8, -18], [8, -18]], NG, 6);
+  if (len < .05) { lin([[-80, -22], [-104, -14]], NG, 6); lin([[80, -22], [104, -14]], NG, 6); }
+  lin([[-64, -24], [-50, -6]], "rgba(255,255,255,.9)", 4); lin([[24, -24], [38, -6]], "rgba(255,255,255,.9)", 4);
+  c.restore();
+  c.restore();
+}
+
+// ---------- objetos
+function calculadora(x, y, w, h, pantalla) {
+  rr(x, y, w, h, 16, NG, NG, 4);
+  rr(x + 12, y + 12, w - 24, 46, 8, "#E8EFD8", null);
+  c.fillStyle = NG; c.font = "600 30px Inter"; c.textAlign = "right"; c.textBaseline = "middle"; c.fillText(pantalla, x + w - 22, y + 36);
+  for (let f = 0; f < 3; f++) for (let k = 0; k < 4; k++) rr(x + 14 + k * (w - 28) / 4 + 3, y + 70 + f * 26, (w - 28) / 4 - 6, 18, 5, k === 3 && f === 2 ? OC : "#3a3a3e", null);
+}
+function ticket(x, y, w, h, rot = 0, detalle = true) {
+  c.save(); c.translate(x + w / 2, y + h / 2); c.rotate(rot); c.translate(-w / 2, -h / 2);
+  c.beginPath(); c.moveTo(0, 0); c.lineTo(w, 0); c.lineTo(w, h);
+  for (let i = 8; i >= 0; i--) c.lineTo(i * w / 8, h - (i % 2 ? 9 : 0));
+  c.closePath(); c.fillStyle = BL; c.fill(); c.strokeStyle = NG; c.lineWidth = 3.5; c.stroke();
+  if (detalle) {
+    txt("BAR · 11:00", w / 2, 26, 19, OL, 700);
+    lin([[16, 50], [w - 16, 50]], G3, 3);
+    txt("Cortado", w / 2, 74, 20, NG, 500); txt("$4.000", w / 2, 104, 28, NG, 700);
+    lin([[16, 128], [w - 40, 128]], G3, 3);
+  }
+  c.restore();
+}
+function reloj(x, y, r) {
+  circ(x, y, r, BL, NG, 5);
+  for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; lin([[x + Math.cos(a) * r * .78, y + Math.sin(a) * r * .78], [x + Math.cos(a) * r * .9, y + Math.sin(a) * r * .9]], G4, 3); }
+  lin([[x, y], [x, y - r * .7]], NG, 5);                                              // minutero en las 12
+  lin([[x, y], [x + Math.cos(-Math.PI / 2 - Math.PI / 6) * r * .48, y + Math.sin(-Math.PI / 2 - Math.PI / 6) * r * .48]], NG, 6);  // las 11
+  circ(x, y, 5, OL, null);
+}
+
+// ---------- escena del bar (0 a 7 s): mesa, Rubén, calculadora, ticket y la pila
+const MESA = 1250, PILA = { x: 708, w: 150 }, TECHO = -560;
+const GRUESO = (MESA - 6 - TECHO) / 365;
+function camaraBar(t) {
+  const z = 1 - .385 * suave(tramo(t, 2.5, 4.4));
+  const sacudon = Math.max(t >= .22 ? clamp(1 - (t - .22) / .3) : 0, t >= 4.42 ? clamp(1 - (t - 4.42) / .45) : 0);
+  const dx = ruido(t, 1) * 16 * sacudon, dy = ruido(t, 2) * 16 * sacudon;
+  return { z, px: 540, py: 1500, dx, dy };
+}
+function aPantalla(cam, x, y) { return [cam.px + (x - cam.px) * cam.z + cam.dx, cam.py + (y - cam.py) * cam.z + cam.dy]; }
+function escenaBar(t) {
+  const cam = camaraBar(t);
+  c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = GR; c.fillRect(0, 0, 1080, 1920);
+  c.setTransform(cam.z, 0, 0, cam.z, cam.px * (1 - cam.z) + cam.dx, cam.py * (1 - cam.z) + cam.dy);
+  // pared, zócalo y techo (se ve cuando la cámara se aleja)
+  c.fillStyle = GR; c.fillRect(-1400, TECHO - 900, 3900, 3600);
+  c.fillStyle = BL; c.fillRect(-1400, 1050, 3900, 200); lin([[-1400, 1050], [2500, 1050]], G3, 4);
+  c.fillStyle = G2; c.fillRect(-1400, TECHO - 900, 3900, 900); lin([[-1400, TECHO], [2500, TECHO]], NG, 6);
+  for (let i = -6; i < 12; i++) lin([[i * 240, TECHO - 4], [i * 240 + 60, TECHO - 900]], G3, 3);
+  reloj(850, 700, 58);
+  // Rubén: arranca con la mano en el aire y golpea en .22 s
+  const sube = t < .22 ? 1 - suave(tramo(t, 0, .22)) : 0;
+  const mira = -clamp(tramo(t, 1.3, 2.0)) ;
+  const sor = clamp(tramo(t, 4.35, 4.6)) * .9;
+  ruben(360, 880, { mira, sorpresa: sor, boca: clamp(tramo(t, 4.35, 4.55)) });
+  // mesa
+  c.fillStyle = BL; c.fillRect(-1400, MESA, 3900, 90); lin([[-1400, MESA], [2500, MESA]], NG, 5);
+  c.fillStyle = G2; c.fillRect(-1400, MESA + 90, 3900, 1400); lin([[-1400, MESA + 90], [2500, MESA + 90]], NG, 5);
+  // brazo izquierdo apoyado
+  lin([[200, 1110], [240, 1240], [330, 1262]], NG, 70); lin([[200, 1110], [240, 1240], [330, 1262]], OL, 62); circ(350, 1262, 30, PIEL, NG, 4);
+  // calculadora + brazo derecho que golpea
+  const calY = MESA - 150 + (t >= .22 && t < .4 ? -14 * Math.sin(Math.PI * tramo(t, .22, .4)) : 0);
+  const pantalla = t < 1.05 ? "4.000" : t < N_B ? "×" + nTickets(t) : "1.460.000";
+  const hx = 600, hy = calY + 128 - sube * 290;
+  const codo = [700, Math.min(1150, hy - 30)];
+  lin([[520, 1080], codo, [hx, hy]], NG, 70); lin([[520, 1080], codo, [hx, hy]], OL, 62);
+  calculadora(430, calY, 200, 150, pantalla);
+  circ(hx, hy, 34, PIEL, NG, 4);
+  if (t >= .22 && t < .55) {   // líneas del golpe
+    const k = tramo(t, .22, .55); c.globalAlpha = 1 - k;
+    [[-1, -.5], [-1, .2], [1, -.6], [1, .1]].forEach(([sx, sy]) => lin([[530 + sx * (130 + k * 60), MESA - 60 + sy * 100], [530 + sx * (175 + k * 80), MESA - 60 + sy * 130]], NG, 6));
+    c.globalAlpha = 1;
+  }
+  // la pila de tickets
+  const n = nTickets(t);
+  const topeY = MESA - 6 - n * GRUESO;
+  const toca = t >= 4.42 ? 1 : 0;
+  const aplasta = toca ? 1 - .06 * Math.sin(Math.PI * tramo(t, 4.42, 4.75)) : 1;
+  for (let k = 1; k < n; k++) {
+    const y = MESA - 6 - k * GRUESO * aplasta, j = Math.sin(k * 12.9898) * 7 + Math.sin(t * 3 + k) * (toca ? 2 : 0);
+    c.fillStyle = k % 2 ? BL : "#ECECF0"; c.fillRect(PILA.x + j, y, PILA.w, GRUESO + .6);
+    c.fillStyle = NG; c.fillRect(PILA.x + j - 2, y, 3, GRUESO + .6); c.fillRect(PILA.x + j + PILA.w - 1, y, 3, GRUESO + .6);
+    if (k % 6 === 0) { c.fillStyle = G3; c.fillRect(PILA.x + j + 12, y + GRUESO * .4, PILA.w - 24, 1.5); }
+  }
+  // tickets en el aire hacia la punta
+  for (let k = n + 1; k <= Math.min(365, n + 10); k++) {
+    const a = llegada(k), k0 = tramo(t, a - .32, a); if (k0 <= 0 || k0 >= 1 || k % 2) continue;
+    const ox = 860, oy = 1080, dx = PILA.x, dy = MESA - 6 - k * GRUESO - 150;
+    const x = ox + (dx - ox) * k0 + Math.sin(k) * 40 * (1 - k0), y = oy + (dy - oy) * k0 - 160 * Math.sin(Math.PI * k0);
+    ticket(x, y, PILA.w, 150 * (.4 + .6 * k0), (1 - k0) * (k % 4 ? .5 : -.5), false);
+  }
+  const arribaEnPantalla = aPantalla(cam, 0, topeY - 150)[1];
+  ticket(PILA.x + (n > 1 ? Math.sin(n * 12.9898) * 7 : 0), topeY - 150, PILA.w, 150, n > 1 ? 0 : .06, arribaEnPantalla > 270);
+  // techo: rajadura y polvo cuando la pila llega
+  if (t >= 4.42) {
+    const k = tramo(t, 4.42, 5.4);
+    lin([[PILA.x + 20, TECHO + 2], [PILA.x - 20, TECHO - 40], [PILA.x - 70, TECHO - 46], [PILA.x - 110, TECHO - 90]], NG, 5);
+    lin([[PILA.x + 110, TECHO + 2], [PILA.x + 150, TECHO - 50], [PILA.x + 210, TECHO - 60]], NG, 5);
+    for (let i = 0; i < 16; i++) { const px = PILA.x + 75 + Math.sin(i * 7.1) * 140 * (k + .2), py = TECHO + 20 + k * (120 + i * 22) + 300 * k * k; c.globalAlpha = 1 - k; circ(px, py, 5 + (i % 3) * 3, G4, null); }
+    c.globalAlpha = 1;
+  }
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  // cajas a controlar (en pantalla)
+  const [cx0, cy0] = aPantalla(cam, 430, calY), [cx1, cy1] = aPantalla(cam, 630, calY + 150); caja("calculadora", cx0, cy0, cx1 - cx0, cy1 - cy0);
+  const [tx0, ty0] = aPantalla(cam, PILA.x - 8, topeY - 150), [tx1, ty1] = aPantalla(cam, PILA.x + PILA.w + 8, MESA); caja("ticket y pila", tx0, Math.max(ty0, 250), tx1 - tx0, ty1 - Math.max(ty0, 250));
+  const [rx0, ry0] = aPantalla(cam, 170, 754), [rx1] = aPantalla(cam, 630, 0); caja("Rubén", rx0, ry0, rx1 - rx0, aPantalla(cam, 0, MESA)[1] - ry0);
+}
+
+// ---------- cocina con luz de ventana (7 a 10 s)
+function escenaCocina(t) {
+  const lt = t - 7, z = 1 + .05 * lt;
+  c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = GR; c.fillRect(0, 0, 1080, 1920);
+  c.setTransform(z, 0, 0, z, 540 * (1 - z), 1200 * (1 - z));
+  // ventana a la izquierda y la luz que entra
+  rr(120, 640, 330, 420, 14, "#EEF3F6", NG, 6);
+  lin([[285, 640], [285, 1060]], NG, 5); lin([[120, 850], [450, 850]], NG, 5);
+  rr(100, 1056, 370, 22, 6, BL, NG, 4);
+  c.fillStyle = "rgba(163,194,106,.25)"; circ(360, 740, 46, "rgba(163,194,106,.35)", null);
+  const g = c.createLinearGradient(300, 800, 760, 1400); g.addColorStop(0, "rgba(255,255,255,.95)"); g.addColorStop(1, "rgba(255,255,255,0)");
+  c.fillStyle = g; c.beginPath(); c.moveTo(130, 650); c.lineTo(450, 650); c.lineTo(980, 1300); c.lineTo(420, 1300); c.closePath(); c.globalAlpha = .75 + .1 * Math.sin(lt * 2); c.fill(); c.globalAlpha = 1;
+  // estante con frascos
+  lin([[600, 760], [900, 760]], NG, 6);
+  rr(620, 660, 70, 100, 12, BL, NG, 4); rr(712, 640, 80, 120, 12, BL, NG, 4); for (let i = 0; i < 9; i++) elip(728 + (i % 3) * 24, 700 + Math.floor(i / 3) * 22, 9, 6, CAFE, null, 0, .5);
+  circ(850, 718, 36, OL, NG, 4); lin([[850, 682], [842, 650]], NG, 4); elip(830, 650, 18, 9, OC, NG, 3, -.4);
+  // mesada
+  c.fillStyle = BL; c.fillRect(-200, 1300, 1500, 70); lin([[-200, 1300], [1300, 1300]], NG, 5);
+  c.fillStyle = G2; c.fillRect(-200, 1370, 1500, 800); lin([[-200, 1370], [1300, 1370]], NG, 5);
+  for (let i = 0; i < 4; i++) lin([[i * 300 + 120, 1370], [i * 300 + 120, 1920]], G3, 4);
+  // frasco de granos
+  rr(700, 1150, 150, 150, 22, "rgba(255,255,255,.6)", NG, 5); rr(690, 1128, 170, 30, 10, OL, NG, 4);
+  for (let i = 0; i < 18; i++) elip(722 + (i % 5) * 26, 1280 - Math.floor(i / 5) * 24, 11, 8, CAFE, null, 0, (i % 3) * .6);
+  // taza humeando (entra con un rebote)
+  const k = rebote(tramo(lt, .1, .6));
+  c.save(); c.translate(470, 1300); c.scale(.6 + .4 * k, .6 + .4 * k);
+  elip(0, -4, 170, 22, BL, NG, 5);
+  c.beginPath(); c.moveTo(-120, -190); c.lineTo(120, -190); c.quadraticCurveTo(118, -10, 0, -10); c.quadraticCurveTo(-118, -10, -120, -190); c.closePath(); c.fillStyle = BL; c.fill(); c.strokeStyle = NG; c.lineWidth = 6; c.stroke();
+  c.fillStyle = OL; c.fillRect(-114, -140, 228, 26);
+  c.beginPath(); c.arc(138, -120, 42, -Math.PI / 2.2, Math.PI / 2.2); c.strokeStyle = NG; c.lineWidth = 22; c.stroke(); c.strokeStyle = BL; c.lineWidth = 12; c.stroke();
+  elip(0, -190, 120, 18, CAFE, NG, 5); elip(-20, -192, 40, 6, "#a07a58", null);
+  for (let i = 0; i < 3; i++) {
+    c.beginPath(); for (let s = 0; s <= 14; s++) { const px = -50 + i * 50 + Math.sin(s * .6 + lt * 3.2 + i * 2) * 14, py = -215 - s * 13; s ? c.lineTo(px, py) : c.moveTo(px, py); }
+    c.globalAlpha = .9 * clamp(tramo(lt, .4, .9)); c.strokeStyle = G4; c.lineWidth = 6; c.lineCap = "round"; c.stroke(); c.globalAlpha = 1;
+  }
+  c.restore();
+  c.setTransform(1, 0, 0, 1, 0, 0);
+  const cz = (x, y) => [540 + (x - 540) * z, 1200 + (y - 1200) * z];
+  const [a0, b0] = cz(470 - 180, 1300 - 420), [a1, b1] = cz(470 + 190, 1310); caja("taza", a0, b0, a1 - a0, b1 - b0);
+  const [f0, g0] = cz(690, 1128), [f1, g1] = cz(860, 1300); caja("frasco", f0, g0, f1 - f0, g1 - g0);
+}
+
+// ---------- Rubén de cerca: se saca los lentes (10 a 12 s)
+function escenaCierre(t) {
+  const lt = t - 10;
+  c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = GR; c.fillRect(0, 0, 1080, 1920);
+  circ(540, 1060, 330, BL, null); circ(540, 1060, 330, null, G2, 6);
+  const sor = clamp(tramo(lt, .45, .7)), len = suave(tramo(lt, .1, .6));
+  const y = 1040 + 20 * (1 - salida(tramo(lt, 0, .4)));
+  ruben(540, y, { s: 1.55, sorpresa: sor, lentes: len, boca: sor, mira: 0 });
+  if (sor > 0) {   // rayitas de sorpresa
+    c.globalAlpha = sor;
+    [[-1, 0], [-1, 1], [1, 0], [1, 1]].forEach(([sx, i]) => { const bx = 540 + sx * (210 + i * 30), by = y - 210 + i * 60; lin([[bx, by], [bx + sx * 40, by - 34 + i * 20]], OL, 8); });
+    c.globalAlpha = 1;
+  }
+  caja("Rubén", 540 - 190 * 1.55, y - 126 * 1.55, 380 * 1.55, 1570 - (y - 126 * 1.55));
+}
+
+// ---------- barrido entre escenas
+function barrido(t) {
+  cb.clearRect(0, 0, 1080, 1920);
+  [[7, BL], [10, OL]].forEach(([corte, col]) => {
+    const k = tramo(t, corte - .25, corte + .25); if (k <= 0 || k >= 1) return;
+    const crece = suave(clamp(k * 2)), achica = suave(clamp(k * 2 - 1));
+    cb.fillStyle = col; cb.beginPath(); cb.arc(540, 1920 - 1920 * achica, 2300 * crece * (1 - achica) + 1, 0, Math.PI * 2); cb.fill();
+  });
+}
+
+// ---------- textos
+function partir(id) {
+  const el = $(id), out = [];
+  const recorrer = (nodo, destino, clase) => [...nodo.childNodes].forEach((n) => {
+    if (n.nodeType === 3) n.textContent.split(/(\s+)/).filter(Boolean).forEach((w) => {
+      if (/^\s+$/.test(w)) { destino.append(" "); return; }
+      const s = document.createElement("span"); s.textContent = w; if (clase) s.className = clase; destino.append(s); out.push(s);
+    });
+    else if (n.tagName === "BR") destino.append(document.createElement("br"));
+    else recorrer(n, destino, n.className);
+  });
+  const copia = el.cloneNode(true); el.innerHTML = ""; recorrer(copia, el, "");
+  return out;
+}
+const PAL = { t1: partir("t1"), t6: partir("t6") };
+function palabras(id, t, a, paso = .07) { PAL[id].forEach((s, i) => { const k = salida(tramo(t, a + i * paso, a + i * paso + .3)); s.style.opacity = k; s.style.transform = `translateY(${(1 - k) * 30}px)`; }); }
+function ver(id, t, a, b, fueraD = .2) {
+  const el = $(id), on = t >= a && t < b + fueraD;
+  el.style.display = on ? (id === "logo" ? "flex" : "block") : "none";
+  if (!on) return null;
+  el.style.opacity = 1 - tramo(t, b, b + fueraD);
+  return el;
+}
+
+window.cuadro = (f) => {
+  const t = f / FPS;
+  CAJAS = [];
+  if (t < 7) escenaBar(t); else if (t < 10) escenaCocina(t); else escenaCierre(t);
+  barrido(t);
+
+  const ep = ver("ep", t, 0, 4.25); if (ep) ep.style.opacity *= salida(tramo(t, 0, .2));
+  if (ver("t1", t, 0, .95, .12)) palabras("t1", t, -.3, .03);
+  const t2 = ver("t2", t, 1.05, 4.3);
+  if (t2) {
+    const k = salida(tramo(t, 1.05, 1.35)); t2.style.transform = `scale(${.85 + .15 * k})`; t2.style.opacity *= k;
+    $("n365").textContent = t < 3.9 ? String(Math.max(1, Math.round(365 * Math.pow(tramo(t, 1.2, 3.9), 1.6)))) : "365";
+  }
+  const t3 = ver("t3", t, 4.42, 6.8);
+  if (t3) { const k = rebote(tramo(t, 4.42, 4.8), 1.1); t3.style.transform = `scale(${.5 + .5 * k})`; t3.style.opacity *= clamp(tramo(t, 4.42, 4.5)); }
+  const t4 = ver("t4", t, 7.1, 9.75);
+  if (t4) [...t4.children].forEach((h, i) => { const k = salida(tramo(t, 7.1 + i * .22, 7.45 + i * .22)); h.style.opacity = k; h.style.transform = `translateY(${(1 - k) * 34}px)`; });
+  const t5 = ver("t5", t, 10.15, 13); if (t5) t5.style.opacity = salida(tramo(t, 10.15, 10.45));
+  if (ver("t6", t, 10.85, 13)) palabras("t6", t, 10.85, .06);
+  const lg = ver("logo", t, 11.25, 13); if (lg) lg.style.opacity = salida(tramo(t, 11.25, 11.55));
+
+  ["ep", "t1", "t2", "t3", "t4", "t5", "t6", "logo"].forEach((id) => {
+    const el = $(id); if (el.style.display === "none") return;
+    const r = el.getBoundingClientRect();
+    // el ancho real del texto (no el del bloque de 780 px)
+    let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+    const rango = document.createRange(); rango.selectNodeContents(el);
+    [...rango.getClientRects()].forEach((q) => { if (q.width < 1) return; x0 = Math.min(x0, q.left); x1 = Math.max(x1, q.right); y0 = Math.min(y0, q.top); y1 = Math.max(y1, q.bottom); });
+    if (id === "t3" || id === "t5") { x0 = r.left; x1 = r.right; y0 = r.top; y1 = r.bottom; }
+    CAJAS.push({ nombre: "texto " + id, x: x0, y: y0, w: x1 - x0, h: y1 - y0, texto: true });
+  });
+  window.CAJAS = CAJAS;
+};
+window.listo = document.fonts.ready;
+</script>
+</body>
+</html>
