@@ -57,16 +57,16 @@ mensaje de WhatsApp precargado distinto para Instagram ("Hola, vengo de Instagra
 
 ---
 
-## 3. La semana
+## 3. La semana: tres mesas
 
-| Cuándo | Quién | Qué |
-|---|---|---|
-| **Lunes 8:47** | Gerente + Analista | Mide la semana, da veredicto de experimentos, elige el foco y arma el plan. |
-| Lunes (misma corrida) | Creativo, Crecimiento, Comunidad, Ventas | Cada uno entrega su parte para el foco elegido. |
-| Lunes (misma corrida) | Productor | Hace y programa lo aprobado por el Gerente dentro de los créditos. |
-| Lunes, al cerrar | Gerente | Un solo mail a Lucas: "Plan de marketing · semana del dd/mm". |
-| **Todos los días** | Lucas (15 min, con la rutina de Comunidad) | Comentar en 10 cuentas, contestar comentarios y DMs, una historia con pregunta. |
-| Jueves 18:00 (opcional) | Gerente | Chequeo de mitad de semana: si un reel explotó, se empuja (historia, colaborador, pauta). |
+| Cuándo | Mesa | Qué pasa | Mail a Lucas |
+|---|---|---|---|
+| **Lunes 8:47** | Completa | Analista mide la semana; propuestas, crítica cruzada y decisión; el productor programa la semana. | "Plan de marketing · semana del dd/mm" (2 minutos) |
+| **Miércoles 18:07** | Seguimiento | Cómo van las piezas del lunes y el martes; cada agente propone hasta 2 ajustes y critica los de los otros; se corrige lo programado. | "Seguimiento de marketing · mié" (30 segundos) |
+| **Viernes 13:07** | Cierre | Semana hasta hoy; historias del finde listas; qué empujar; ideas para el lunes. El productor adelanta lo ya decidido. | "Seguimiento de marketing · vie" (con las historias del finde) |
+| Lunes a viernes | Lucas | 15 minutos con la lista de tareas (lo que no se puede automatizar). | — |
+
+En las tres mesas trabajan los siete agentes; el productor ejecuta al final lo que decidió el gerente.
 
 ---
 
@@ -137,8 +137,7 @@ Cada lunes, antes de decidir, los agentes discuten en tres rondas. El acta queda
 3. **Decisión.** El gerente decide y deja escrito qué se eligió, qué se descartó y quién no estuvo de
    acuerdo. Lo que necesita a Lucas sube como decisión con 2-3 opciones y una recomendada.
 
-**Jueves 18:00:** chequeo corto. Si un reel pasa 3× la mediana, el equipo propone cómo empujarlo; si nada
-pasa, no hay mail.
+**Miércoles y viernes** se repite la mesa en versión corta (ver §3).
 
 ---
 
