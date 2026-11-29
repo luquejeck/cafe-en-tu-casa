@@ -54,7 +54,7 @@ function fueraDeZona(c) {
     '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-',
     '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
     '-shortest', '-map', '0:v', '-map', '1:a',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-tune', 'grain', '-pix_fmt', 'yuv420p', '-r', '30',
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '22', '-pix_fmt', 'yuv420p', '-r', '30',
     '-profile:v', 'high', '-level', '4.1', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '128k', destino],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   const problemas = new Map();
