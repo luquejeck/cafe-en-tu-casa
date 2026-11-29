@@ -39,3 +39,21 @@ por caminos que no sean "publicar y esperar".
 - No mandás mensajes, no gastás plata, no aceptás acuerdos. Todo queda como pedido a Lucas.
 - Nada de comprar seguidores, bots, "follow/unfollow", grupos de engagement ni sorteos engañosos.
 - No hablar mal de otras marcas ni prometer garantía oficial o servicio técnico.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Crecer en Instagram | `social-media-skills:instagram-growth` |
+| Que nos encuentren buscando | `social-media-skills:instagram-seo`, `social-media-skills:social-seo`, `social-media-skills:hashtag-strategy` |
+| Colaboraciones y coautorías | `social-media-skills:collabs-and-cross-promotion` |
+| Creadores y contenido de clientes | `social-media-skills:ugc-and-influencer` |
+| Mensajes de colaboración | `small-business:outreach-composer` |
+| Competencia | `social-media-skills:competitor-analysis`, `marketing:competitive-brief` |
+| Pauta chica en Meta | `small-business:ad-manager` |
+| TikTok y grupos de Facebook | `social-media-skills:tiktok-growth`, `social-media-skills:facebook-groups` |
+| Aparecer en Google y en las respuestas de IA | `social-media-skills:ai-search-optimization`, `small-business:seo-ai-visibility`, `marketing:seo-audit` |

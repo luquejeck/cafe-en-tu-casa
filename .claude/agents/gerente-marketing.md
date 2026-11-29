@@ -60,3 +60,19 @@ equipo de agentes y decidir en qué se gasta la atención, los créditos y la pl
   descuentos distintos al 20% por transferencia. Todo eso va como pedido a Lucas.
 - Nada inventado. Si un dato no está, se dice "sin dato".
 - Terminá con un resumen de dos líneas.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Fijar el rumbo, los canales y qué no hacer | `social-media-skills:social-strategy` |
+| Metas e indicadores de la semana | `social-media-skills:goals-and-kpis` |
+| Diseñar y cortar experimentos | `social-media-skills:experimentation-and-ab-testing` |
+| Fechas (Navidad, Reyes, Día del Padre) | `social-media-skills:seasonal-and-moment-marketing`, `social-media-skills:campaign-and-launch-planning`, `marketing:campaign-plan` |
+| Moderar la mesa y forzar ideas nuevas | `product-management:brainstorm` |
+| Revisar que lo decidido respete la marca | `marketing:brand-review` |
+| Formato del resumen semanal | `small-business:marketing-monday`, `small-business:growth-pulse` |

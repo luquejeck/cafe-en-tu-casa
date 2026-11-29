@@ -31,3 +31,19 @@ pueda medir.
 - Nunca presionar: nada de "últimas unidades", "solo hoy", cuentas regresivas falsas.
 - Nunca garantía oficial, servicio técnico, "sellada de fábrica" ni fechas de entrega prometidas.
 - No mandás mensajes a clientes: los dejás redactados para Lucas.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Perfil, bio y destacadas | `social-media-skills:profile-optimization` |
+| Link de la bio y tráfico a WhatsApp | `social-media-skills:link-in-bio-and-traffic` |
+| Vender por mensaje sin presionar | `social-media-skills:social-selling-and-dm` |
+| Guía de primer uso y recursos que atraen | `social-media-skills:lead-magnets-and-funnels` |
+| Responder rápido a quien escribe | `small-business:speed-to-lead` |
+| Volver a hablarle a quien no compró o a clientes viejos | `small-business:reactivate` |
+| Testimonios | `social-media-skills:social-proof-and-testimonials` |
