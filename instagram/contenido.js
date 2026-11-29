@@ -703,7 +703,7 @@ const PIEZAS = [
         texto('Faltan 10 días para Navidad. 🎄', `Si la querés para regalar, escribinos por WhatsApp y te confirmamos la fecha de entrega antes de comprar.`,
           DISP, 'Mandáselo a quien está armando los regalos.', '¿Ya tenés los regalos o vas a último momento?', '#navidad #regalodenavidad #cafeencasa #delonghi'),
         [tarjeta('magnifica-desayuno', 'Faltan 10 días', 'Regalá café<br><em>de cafetería.</em>', { pildora: 'Consultá la fecha de entrega por WhatsApp' }),
-         foto('magnifica-latte-art'), ...DISP.map(placaPrecio), cierre('¿Para vos o para regalar?')]),
+         foto('magnifica-latte-art'), ...DISP.map(placaPrecio), cierreE('Mandáselo a quien', 'está armando los regalos.', '¿Para vos o para regalar?')]),
       pieza('f1218-post-magnifica-sillon', 'post', 'Magnifica S, sillón (foto sola)',
         texto('Regalátela. ☕', `Después de un año largo, el café de cafetería en tu casa. La ${P.nombre(M)} lo hace con un botón.`,
           [M], 'Guardalo para comparar.', '¿Con leche o sin leche?', '#delonghi #magnificas #cafeencasa #regalo'),
@@ -818,16 +818,16 @@ const PIEZAS = [
       'Las 4 dudas antes de comprar, respondidas. 👇\n\n' +
       '¿Llega para Navidad? Escribinos antes de comprar y te confirmamos la fecha de entrega.\n' +
       '¿Puedo pagar la mitad en cuotas? No: el 20% OFF es por transferencia o efectivo y las cuotas sin interés son en Mercado Libre. No se combinan.\n' +
-      '¿Es original? Sí: De\'Longhi nueva, en su caja.\n' +
-      '¿Y si llega mal? Te cubre la política de Mercado Libre. Escribinos apenas la recibís.\n\n' +
+      '¿Qué modelos tienen? De\'Longhi Magnifica S y Dedica EC685. Escribinos y te contamos todo antes de comprar.\n' +
+      '¿Y si llega mal? Escribinos apenas la recibís. Si la compraste por Mercado Libre, además tenés Compra Protegida.\n\n' +
       'Mandáselo a quien está por comprar el regalo.\n\n' +
       '¿Cuál de las cuatro era tu duda?\n\n#cafeencasa #cafetera #delonghi #navidad',
     placas: [
       { t: 'portada', ep: 'Antes de comprar', h: 'Las 4 dudas de siempre.', sub: 'Respondidas en cuatro placas.' },
       { t: 'texto', tono: 'gris', ep: '¿Llega para Navidad?', h: 'Te confirmamos la fecha.', p: 'Escribinos por WhatsApp antes de comprar y te decimos cuándo llega a tu ciudad.' },
       { t: 'texto', ep: '¿Puedo pagar la mitad en cuotas?', h: 'No: se elige una.', p: '20% OFF por transferencia o efectivo, o cuotas sin interés en Mercado Libre. No se combinan.' },
-      { t: 'texto', tono: 'gris', ep: '¿Es original?', h: 'Sí, De\'Longhi original.', p: 'Nueva, en su caja. Y cada compra tiene la protección de Mercado Libre.' },
-      { t: 'texto', ep: '¿Y si llega mal?', h: 'Te cubre Mercado Libre.', p: 'Según su política de devoluciones. Escribinos apenas la recibís y lo resolvemos.' },
+      { t: 'texto', tono: 'gris', ep: '¿Qué modelos tienen?', h: 'Magnifica S y Dedica.', p: 'De\'Longhi las dos. Escribinos y te contamos todo antes de comprar.' },
+      { t: 'texto', ep: '¿Y si llega mal?', h: 'Escribinos apenas llega.', p: 'Te acompañamos hasta resolverlo. Si la compraste por Mercado Libre, además tenés Compra Protegida.' },
       { t: 'cta', tono: 'oscuro', ep: '¿Otra duda?', h: 'Escribinos.', sub: 'Contestamos en el día.', boton: 'WhatsApp · link en la bio' }
     ]
   }
