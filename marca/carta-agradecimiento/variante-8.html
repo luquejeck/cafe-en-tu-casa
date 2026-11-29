@@ -1,0 +1,39 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><title>Carta · variante 8 (corta)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+:root{--serif:'Instrument Serif',Georgia,serif}
+body{font-family:Inter,Helvetica,Arial,sans-serif;color:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hoja{width:210mm;height:297mm;padding:18mm 20mm 0;display:flex;flex-direction:column;overflow:hidden}
+.marca{display:flex;align-items:center;gap:2.6mm;font-size:5.4mm;font-weight:600;letter-spacing:-.02em}.marca i{width:2.6mm;height:2.6mm;border-radius:50%;background:#000}
+.g{font-family:var(--serif);font-style:italic;font-size:52mm;line-height:.82;margin-top:16mm}
+.s{font-family:var(--serif);font-size:11mm;line-height:1.08;margin-top:8mm}
+.firma{font-size:3.6mm;color:#333;margin-top:5mm}.firma b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:7mm;color:#000}
+.pide{margin-top:auto;margin-bottom:14mm;display:grid;grid-template-columns:1fr 46mm;gap:10mm;align-items:center;border-top:.3mm solid #000;padding-top:9mm}
+.pide h2{font-size:8.4mm;font-weight:600;letter-spacing:-.03em;line-height:1.08}
+.pide p{font-size:4mm;color:#333;margin-top:3mm;line-height:1.4}
+.qr{border:.35mm solid #000;border-radius:3.5mm;padding:3mm}.qr img{width:100%;display:block}
+.corte{margin:0 -20mm;border-top:.3mm dashed #777;position:relative}.corte span{position:absolute;right:20mm;top:-2.2mm;background:#fff;padding:0 2.5mm;font-size:2.8mm;letter-spacing:.14em;text-transform:uppercase;color:#555}
+.talon{padding:9mm 0 12mm}.talon h3{font-family:var(--serif);font-size:8mm;font-weight:400;margin-bottom:4mm}
+.talon ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6mm}
+.talon li{font-size:3.5mm;line-height:1.4;color:#222}.talon li b{display:block;font-size:3.8mm;color:#000;margin-bottom:1mm}
+.pie{font-size:3mm;color:#555;margin-top:6mm}
+</style></head><body><section class="hoja" id="h"></section>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'A';
+const marca=`<div class="marca"><i></i> Café en tu Casa</div>`;
+const pide=(t,p)=>`<div class="pide"><div><h2>${t}</h2><p>${p}</p></div><div class="qr"><img src="qr-opinar.svg" alt=""></div></div>`;
+const corte=`<div class="corte"><span>✂ Guardala junto a la cafetera</span></div>`;
+const V={
+A:`${marca}<p class="g">Gracias.</p><p class="s">Que la disfrutes,<br>taza a taza.</p>
+ ${pide('¿Ya la probaste?','Escaneá y contanos en Mercado Libre.<br>Con una línea alcanza.')}
+ ${corte}<div class="talon"><h3>Para que dure años</h3><ol>
+ <li><b>Cada semana</b>Enjuagá la unidad de infusión.</li><li><b>Después de espumar</b>Vapor un segundo y un trapo húmedo.</li><li><b>Luz de sarro</b>Usá descalcificador.</li></ol></div>`,
+B:`${marca}<p class="g">Gracias.</p><p class="s">Desde hoy, el mejor café<br>del día lo hacés vos.</p><p class="firma"><b>Lucas</b> · Café en tu Casa</p>
+ ${pide('¿Ya la probaste?','Escaneá y contanos en Mercado Libre.<br>Con una línea alcanza.')}<p class="pie" style="margin-bottom:14mm">El lujo de todos los días.</p>`,
+C:`${marca}<p class="g">Gracias.</p><p class="s">Desde hoy, el mejor café<br>del día lo hacés vos.</p><p class="firma"><b>Lucas</b></p>
+ ${pide('¿Ya la probaste?','Escaneá y contanos en Mercado Libre.')}
+ ${corte}<div class="talon"><h3>Tu Magnifica S en 2 claves</h3><ol style="grid-template-columns:1fr 1fr">
+ <li><b>Los primeros 4 o 5</b>Salen más suaves: se está acomodando.</li><li><b>Cada semana</b>Enjuagá la unidad de infusión.</li></ol><p class="pie">El lujo de todos los días.</p></div>`};
+document.getElementById('h').innerHTML=V[v];
+</script></body></html>
