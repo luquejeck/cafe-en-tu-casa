@@ -1,0 +1,28 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;color:#101012;position:relative;background:radial-gradient(ellipse at 20% 12%,#FBF6EC,transparent 55%),radial-gradient(ellipse at 50% 115%,#E6DBCB,transparent 60%),#F3EEE6}
+.marca{position:absolute;top:290px;left:0;right:0;text-align:center;font-weight:600;font-size:30px;letter-spacing:.02em}
+.marca::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:#5b6e32;margin-right:12px;vertical-align:middle}
+.c{position:absolute;left:150px;right:150px;top:50%;transform:translateY(-50%);text-align:center;display:flex;flex-direction:column;gap:34px;align-items:center}
+.ep{font-weight:600;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#5b6e32}
+h1{font-weight:600;font-size:92px;letter-spacing:-.035em;line-height:1.04}
+.big{font-weight:700;font-size:230px;letter-spacing:-.05em;line-height:.9}
+.stars{font-size:64px;color:#5b6e32;letter-spacing:10px}
+.q{font-weight:500;font-size:74px;letter-spacing:-.025em;line-height:1.15}
+.q::before{content:"“";display:block;font-size:200px;line-height:.6;color:#A3C26A;font-weight:600}
+.src{font-size:32px;color:#5f625a}
+.p{font-size:38px;color:#5f625a;line-height:1.35}
+.pill{background:#101012;color:#F5F5F7;border-radius:999px;padding:26px 48px;font-weight:600;font-size:38px}
+.dark{background:#101012 !important;color:#F5F5F7}.dark .p{color:#bdbdb6}.dark .marca{color:#F5F5F7}.dark .pill{background:#F5F5F7;color:#101012}
+.n{position:absolute;bottom:420px;left:0;right:0;text-align:center;font-size:26px;color:#8a8c84;letter-spacing:.1em}
+</style></head><body><div id="r"></div>
+<script>
+const Q=[["La amo, es una excelente compra. No se van a arrepentir.","Hace 4 meses"],["Muy conforme con la cafetera, funciona muy bien fácil de manejar.","Hace 4 semanas"],["Excelente calidad, buenísimos cafés.","Hace 5 meses"]];
+const n=+new URLSearchParams(location.search).get('n')||0;let h='';
+if(n===0)h=`<div class="marca">Café en tu Casa</div><div class="c"><div class="ep">Lo que nos dicen</div><div class="big">5,0</div><div class="stars">★★★★★</div><h1>3 opiniones.<br>Las 3, de 5 estrellas.</h1><div class="src">Compradores reales · Mercado Libre</div></div>`;
+else if(n<=3){const[q,f]=Q[n-1];h=`<div class="marca">Café en tu Casa</div><div class="c"><div class="stars">★★★★★</div><div class="q">${q}</div><div class="src">Opinión en Mercado Libre · ${f}</div></div><div class="n">${n} / 3</div>`}
+else{document.body.classList.add('dark');h=`<div class="marca">Café en tu Casa</div><div class="c"><h1>¿Querés la tuya?</h1><div class="p">Te ayudamos a elegir según cómo tomás el café.</div><div class="pill">Escribinos por WhatsApp</div></div>`}
+document.getElementById('r').innerHTML=h;
+</script></body></html>
