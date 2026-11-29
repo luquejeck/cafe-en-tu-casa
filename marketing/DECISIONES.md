@@ -22,6 +22,55 @@
 
 ## Actas
 
+### 29/11/2026 · PRUEBA de la mesa del lunes (semana del 30/11 al 6/12)
+> Corrida de prueba: no se tocó Metricool. La mesa real del lunes 30/11 parte de esta acta.
+
+**Datos (analista):** 23-27/11, 547 vistas, 811 seguidores, 0 netos, 0 guardados y compartidos (cuarta semana).
+Las 3 piezas llevaban precio y quedaron debajo de su mediana (reel BF 64 vistas, 0,38×). Programado: cero
+reels, 10 piezas de diciembre con el precio viejo de la Magnifica S, 6 créditos libres.
+
+**Ronda 1, propuestas:**
+- Creativo: 3 Trial Reels (Rubén ep.1, "Desde que mi viejo tiene cafetera", Los del PH ep.1), carrusel con
+  música "Cómo toma el café cada uno en tu familia", cancelar la foto Dedica del 4/12.
+- Crecimiento: 5 DMs, 2 Trial Reels por Metricool, TikTok a mano, 3 hashtags de nicho, sin pauta.
+- Comunidad: 5 historias con sticker, rutina de 15 min, canal "El primer café" el viernes.
+- Ventas: corregir precios y textos riesgosos, perfil y etiquetas el lunes, destacadas, primera pantalla.
+
+**Ronda 2, críticas:**
+- Ventas: el orden importa: el perfil tiene que estar cambiado antes del primer reel. Si se cancela la foto
+  Dedica, que la Dedica siga presente en destacadas e historias.
+- Creativo: cede "Mi viejo" a la semana del 7/12 y su encuesta del lunes; pide cero hashtags.
+- Crecimiento: la carga de Lucas es demasiada; baja a 2 reels, 3 DMs, 3 historias; TikTok y destacadas al 7/12.
+- Comunidad: si todos los reels son Trial, los 810 seguidores no ven ninguno: al menos uno normal. Una
+  historia por día y el quiz del kilo refuerza a Rubén en vez de competir.
+- Analista: las expectativas están infladas (la cuenta hizo 547 vistas en toda la semana; lo realista es
+  0 a +2 seguidores). Metricool no mide no seguidores, stickers ni Trial Reels: hay que anotarlos a mano.
+
+**Decisión del gerente:**
+| Día | Pieza | Cómo | Créditos |
+|---|---|---|---|
+| Lun 30/11 18:00 | Reel "La cuenta de Rubén" ep.1 (normal, al feed) | Metricool | 1 |
+| Mar 1/12 10:00 | Foto Magnifica S con el precio corregido (única pieza con precio) | Metricool, editar | 0 |
+| Mié 2/12 10:00 | Carrusel "Las 4 dudas" con textos seguros (sin "en su caja"; Compra Protegida solo para ML) | Metricool, editar | 0 |
+| Mié 2/12 18:00 | Reel "Los del PH" ep.1 como Trial Reel | Metricool si lo permite; si no, Lucas desde la app | 0-1 |
+| Vie 4/12 10:00 | Carrusel "Cómo toma el café cada uno en tu familia" (reemplaza a la foto Dedica, que pasa a borrador) | Metricool, sin música | 1 |
+| Todo diciembre | Precio de la Magnifica corregido en las 10 piezas ($1.199.494; 9 cuotas de $166.596) | Metricool, editar | 0 |
+
+- Historias (Lucas, app): lun deslizador "¿Cuántos cafés tomás por día?", mar encuesta cortado o latte,
+  mié embalaje "¿De dónde nos escribís?", jue quiz del kilo de Rubén, vie respuesta "130 cafés" + el reel de
+  Rubén. Canal "El primer café" el viernes.
+- DMs: 3 (casitanordica.c adelantada por Navidad, dcocinas.arg, almadelnorte.tostadores si se aprueba el grano).
+- Hashtags: cero hasta el 27/12, para no mezclar la prueba.
+- Al 7/12: "Desde que mi viejo tiene cafetera", TikTok, destacadas, DMs a cuk_it y motofeca.
+- Ventas prepara el PR de la primera pantalla ("Desde $632.000" y botón de WhatsApp), con captura del antes y
+  el después, para que Lucas lo apruebe.
+- Metas de la semana (las del analista): 700 a 1.000 vistas en toda la cuenta, un reel por encima de 336
+  (candidato a pauta), 0 a +2 seguidores, al menos 1 guardado o compartido.
+- Créditos: 6 libres + 1 de la foto Dedica − 2 o 3 = quedan 4 o 5.
+
+**Disidencias:** crecimiento prefería 3 hashtags de nicho (se decidió cero para no mezclar la prueba).
+Creativo prefería el carrusel con música subido a mano (se decidió Metricool para no sumarle trabajo a Lucas).
+
 ### 28/11/2026 · Estudio para revivir Instagram
 - **Propuestas:** las cinco del estudio (`marketing/estudio/`).
 - **Decisión:** plan de 90 días (`marketing/PLAN-90-DIAS.md`).
