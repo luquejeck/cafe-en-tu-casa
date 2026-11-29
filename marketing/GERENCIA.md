@@ -12,12 +12,17 @@
 
 **Que Instagram traiga conversaciones de venta, no solo vistas.**
 
-| Nivel | Métrica | Hoy (nov 2026) | Meta a 90 días (fin de febrero 2027) |
+| Nivel | Métrica | Hoy (nov 2026) | Meta a 90 días (28/2/2027) |
 |---|---|---|---|
-| **Norte** | Conversaciones de WhatsApp que vienen de Instagram, por semana | sin medir | 5 por semana |
-| Alcance nuevo | Cuentas alcanzadas que **no** nos siguen, por semana | ~300 | 3.000 |
-| Señal de calidad | Guardados + compartidos, por semana | 0 | 40 |
-| Comunidad | Seguidores netos ganados, por mes | -3 | +150 |
+| **Norte** | WhatsApp que llegan con "Hola, vengo de Instagram", por semana | sin medir | se fija a fin de diciembre, tras 4 semanas de medición |
+| Seguidores | Seguidores totales | 810 (−3 a −5 por mes) | 880 |
+| Alcance | Mediana de vistas por reel | 112 | 400 (y 1 reel de 1.000+ por mes) |
+| Señal de calidad | Guardados + compartidos, por semana | 0 | 10 |
+| Audiencia prestada | Reels en coautoría | 0 | 6 |
+
+Metas ajustadas el 28/11 con el estudio del analista; el plan completo está en `marketing/PLAN-90-DIAS.md`
+(página: https://claude.ai/artifact/7xiAaG9DoFNqf721uQPhZe). Metricool no da alcance de no seguidores ni
+clics en el link: no se usan.
 
 Regla del Gerente: **cada semana se elige UNA de estas métricas como foco** y todos los agentes trabajan
 para moverla. Las otras se miran, pero no se optimizan esa semana.
@@ -52,16 +57,16 @@ mensaje de WhatsApp precargado distinto para Instagram ("Hola, vengo de Instagra
 
 ---
 
-## 3. La semana
+## 3. La semana: tres mesas
 
-| Cuándo | Quién | Qué |
-|---|---|---|
-| **Lunes 8:47** | Gerente + Analista | Mide la semana, da veredicto de experimentos, elige el foco y arma el plan. |
-| Lunes (misma corrida) | Creativo, Crecimiento, Comunidad, Ventas | Cada uno entrega su parte para el foco elegido. |
-| Lunes (misma corrida) | Productor | Hace y programa lo aprobado por el Gerente dentro de los créditos. |
-| Lunes, al cerrar | Gerente | Un solo mail a Lucas: "Plan de marketing · semana del dd/mm". |
-| **Todos los días** | Lucas (15 min, con la rutina de Comunidad) | Comentar en 10 cuentas, contestar comentarios y DMs, una historia con pregunta. |
-| Jueves 18:00 (opcional) | Gerente | Chequeo de mitad de semana: si un reel explotó, se empuja (historia, colaborador, pauta). |
+| Cuándo | Mesa | Qué pasa | Mail a Lucas |
+|---|---|---|---|
+| **Lunes 8:47** | Completa | Analista mide la semana; propuestas, crítica cruzada y decisión; el productor programa la semana. | "Plan de marketing · semana del dd/mm" (2 minutos) |
+| **Miércoles 18:07** | Seguimiento | Cómo van las piezas del lunes y el martes; cada agente propone hasta 2 ajustes y critica los de los otros; se corrige lo programado. | "Seguimiento de marketing · mié" (30 segundos) |
+| **Viernes 13:07** | Cierre | Semana hasta hoy; historias del finde listas; qué empujar; ideas para el lunes. El productor adelanta lo ya decidido. | "Seguimiento de marketing · vie" (con las historias del finde) |
+| Lunes a viernes | Lucas | 15 minutos con la lista de tareas (lo que no se puede automatizar). | — |
+
+En las tres mesas trabajan los siete agentes; el productor ejecuta al final lo que decidió el gerente.
 
 ---
 
@@ -103,15 +108,36 @@ porque Metricool no maneja el "Invitar colaborador".
 
 ---
 
-## 6. Qué decide el equipo solo y qué pide a Lucas
+## 6. Qué decide el equipo solo y qué decide Lucas
 
-| El equipo hace solo | Le pide a Lucas (en el mail, con todo listo para decir sí o no) |
+Desde el 29/11 Lucas delega lo operativo: el equipo propone, debate y ejecuta lo de todos los días, y a
+Lucas le llegan solo las decisiones estratégicas, cada una con opciones y una recomendada.
+
+| El equipo hace solo | Decide Lucas (máximo 3 por semana, con opción recomendada) |
 |---|---|
-| Crear, cambiar y programar piezas en Metricool dentro de los créditos. | Cualquier gasto: pauta, creadores pagos, herramientas. Con monto máximo y qué se espera. |
-| Actualizar `TABLERO.md`, `APRENDIZAJES.md` y el contenido del repo. | Mensajes a otras cuentas o creadores: se dejan redactados, los manda Lucas. |
-| Proponer cambios de bio y del sitio en una rama. | Publicar cambios del sitio en producción (merge a main). |
-| Preparar respuestas a comentarios y DMs. | Filmar: lista de tomas concreta (qué, dónde, cuánto dura, con el celular). |
-| Dar veredicto de experimentos. | Regalar o prestar una cafetera, descuentos distintos al 20% por transferencia. |
+| Crear, cambiar, pasar a borrador y programar piezas en Metricool, dentro de los créditos. | Cualquier gasto (pauta, grano, kits, creadores). |
+| Actualizar tablero, aprendizajes, guiones, contenido y registros del repo. | Publicar cambios del sitio: el equipo los deja probados en un PR y Lucas los aprueba. |
+| Cerrar o lanzar experimentos y cambiar el foco de la semana. | Precios, condiciones de pago, descuentos o promesas. |
+| Corregir errores (precios viejos, modelos sin stock, textos que rompen reglas). | Prestar o regalar una cafetera; cerrar una colaboración. |
+| Preparar respuestas, mensajes y guiones. | Cambiar concepto de marca, público o producto foco. |
+
+Si Lucas no contesta una decisión, queda pendiente y se vuelve a plantear la semana siguiente.
+
+**Lo que el equipo no puede hacer por límites de las herramientas** (no hay conector): cambiar la bio o las
+destacadas de Instagram, mandar DMs, comentar en otras cuentas, etiquetar en WhatsApp Business, filmar.
+Para eso Lucas recibe una lista de tareas de 15 minutos por día con todo escrito para copiar y pegar.
+
+## 6 bis. La mesa: cómo debaten los agentes
+
+Cada lunes, antes de decidir, los agentes discuten en tres rondas. El acta queda en `marketing/DECISIONES.md`.
+
+1. **Propuestas.** Creativo, crecimiento, comunidad y ventas proponen con números y qué esperan que pase.
+2. **Crítica cruzada.** Cada agente lee las propuestas de los otros y responde: de acuerdo con qué, en
+   desacuerdo con qué y por qué, qué cambiaría. El analista marca lo que los datos no respaldan.
+3. **Decisión.** El gerente decide y deja escrito qué se eligió, qué se descartó y quién no estuvo de
+   acuerdo. Lo que necesita a Lucas sube como decisión con 2-3 opciones y una recomendada.
+
+**Miércoles y viernes** se repite la mesa en versión corta (ver §3).
 
 ---
 

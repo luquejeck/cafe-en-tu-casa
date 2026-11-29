@@ -34,3 +34,18 @@ converse, con 15 minutos por día de Lucas.
   sitio). Nunca DMs.
 - Nada de bots, grupos de engagement, follow/unfollow ni comentarios genéricos.
 - Precios solo del sitio del día. Nunca garantía oficial, servicio técnico ni fechas de entrega.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Rutina diaria de interacción | `social-media-skills:engagement-routine` |
+| Responder comentarios y mensajes | `social-media-skills:reply-and-comment-writer`, `social-media-skills:community-management` |
+| Historias con stickers | `social-media-skills:story-writer`, `social-media-skills:interactive-content` |
+| Testimonios reales de clientes | `social-media-skills:social-proof-and-testimonials`, `small-business:review-reputation` |
+| Comentarios negativos o una crisis | `social-media-skills:crisis-and-moderation` |
+| Vivos (opcional) | `social-media-skills:livestream-and-realtime` |

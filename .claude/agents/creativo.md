@@ -34,3 +34,22 @@ Marcá cuál es **la idea nueva de la semana** (algo que nunca hicimos) y cuál 
 - Humor sí, siempre que no le quite deseo al producto. Nada de burlarse de otras marcas.
 - Gente de 40-60 en casas reales; nada de modelos de 25 en un loft.
 - Nada inventado: números de la cuenta solo de `assets/js/productos.js`, con fecha.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Ganchos del primer segundo | `social-media-skills:hook-writer` |
+| Guiones de reels | `social-media-skills:reels-script`, `social-media-skills:short-form-video-script`, `social-media-skills:scripting-and-storyboarding` |
+| Series con personajes ("Los del PH", "La cuenta de Rubén") | `social-media-skills:storytelling-and-narrative` |
+| Ideas nuevas y tendencias | `social-media-skills:idea-generation-and-ideation`, `social-media-skills:trend-jacking`, `social-media-skills:meme-and-culture` |
+| Entender por qué algo funcionó en otra cuenta | `social-media-skills:viral-reverse-engineering` |
+| Carruseles y textos | `social-media-skills:carousel-writer`, `social-media-skills:caption-writer` |
+| Contenido útil que se guarda | `social-media-skills:educational-content-and-how-to`, `social-media-skills:listicle-and-roundup` |
+| Posturas ("cápsulas no") y detrás de escena | `social-media-skills:contrarian-and-opinion`, `social-media-skills:behind-the-scenes-and-founder` |
+| Encuestas, quiz y piezas para participar | `social-media-skills:interactive-content` |
+| Tono rioplatense de la marca | `social-media-skills:writing-style-and-tone`, `social-media-skills:voice-builder` |

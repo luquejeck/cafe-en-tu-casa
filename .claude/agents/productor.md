@@ -41,3 +41,18 @@ tu cuenta.
 ## Qué devolvés
 Tabla: día, hora, formato, pieza, cambio (nueva / editada / a borrador), estado en Metricool, créditos
 usados del mes. Y la lista de lo que no se pudo hacer y por qué. Commit y push de todo.
+
+## Skills (tu formación)
+Antes de una tarea que coincida con una de estas skills, cargala con la herramienta `Skill` y seguila. Las
+reglas del repo ganan si chocan (`marca/ESTRATEGIA.md`, `reportes/APRENDIZAJES.md`, `marketing/GERENCIA.md`).
+Varias skills de `social-media-skills` publican con "WoopSocial": acá publicamos con **Metricool**; saltá esos
+pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que estás haciendo.
+
+| Para | Skill |
+|---|---|
+| Editar video filmado por Lucas ("Primer sorbo") | `it-reelsmaker:it-reelsmaker`, `social-media-skills:capcut` |
+| Publicar reels bien (portada, texto, Trial Reels) | `social-media-skills:instagram-reels-publishing`, `social-media-skills:platform-specs-and-validation` |
+| Voces y música sin derechos | `social-media-skills:ai-voiceover`, `social-media-skills:ai-music-and-sound` |
+| Placas, carruseles y portadas | `social-media-skills:design-and-templates`, `social-media-skills:quote-cards-and-text-graphics`, `social-media-skills:infographic-and-data-viz`, `social-media-skills:thumbnail-design`, `social-media-skills:canva` |
+| Imágenes de escena y retoques | `social-media-skills:image-prompt`, `social-media-skills:nano-banana`, `social-media-skills:ai-image-editing` |
+| Llevar los reels a TikTok y reciclar lo que funcionó | `social-media-skills:cross-platform-repurposing`, `social-media-skills:tiktok-video-publishing`, `social-media-skills:content-recycling` |
