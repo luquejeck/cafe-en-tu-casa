@@ -45,3 +45,12 @@ elegancia; el momento en que da ganas (la crema que cae, la primera taza) es una
 
 ## 7. Lo que se mantiene
 Zona segura (APRENDIZAJES.md), sin precio de la máquina, cierre "Mandáselo a…", y la duración del guion.
+
+## 8. Qué cuentan los reels (Lucas, 29/11/2026)
+- **Problemas de la vida real de la gente, resueltos con la cafetera.** Nunca problemas de la máquina
+  (ruido, limpieza, que se rompe, que cuesta usarla). El reel de "Los del PH" ep. 1 (el ruido del molinillo)
+  se pasó a borrador por esto.
+- Le hablan al público de 40-60: el que se da el gusto, el que siempre piensa último en sí mismo, las mañanas
+  a las apuradas, la casa que cambió, el momento propio del día.
+- **Mínimo dos reels por mes con relato en off** hecho con ElevenLabs (voz rioplatense, cálida, adulta) y
+  **siempre con música** de fondo (lo-fi de `instagram/musica.py`, bajo la voz).
