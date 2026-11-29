@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Los del PH · Ep. 1 · Las 7 de la mañana (v2)</title>
+<style>
+/* "Los del PH", episodio 1: "Las 7 de la mañana", VERSIÓN 2.
+   Mismo guion, tiempos (16 s) y diálogos que ph-ep1.html, con la dirección de arte "editorial cálida"
+   de marca/direccion-de-arte-reels.md: el humor en ilustración (trazo fino, dos tonos, personajes
+   adultos sin cachetes rosados), el deseo en fotografía real (4,15 a 8,05 s: manana-manos-taza.jpg
+   con zoom lento 100 a 108 %, vapor animado y el globo de Graciela). Fondo crema y travertino, madera
+   de roble, negro #101012 y un solo acento oliva. Movimiento con ease in-out, sin rebotes ni sacudones.
+   Grano y viñeta sutiles en todo el reel. 1080x1920, 30 fps.
+   Sin voz (ElevenLabs sin créditos al 29/11): el diálogo va en globos, que hacen de subtítulos.
+   Todo texto queda dentro de la zona segura de APRENDIZAJES.md (y 250 a 1570, x 150 a 930, nada a la
+   derecha de 940 desde y = 1000); ph-ep1-v2-filmar.js lo controla cuadro por cuadro.
+   Sonido: ph-ep1-v2-sonido.py (ambiente de mañana, molinillo y crema en primer plano, lo-fi bajo). */
+:root { --disp: 'Inter', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --crema: #F3EEE6; --trav: #E8DFD2; --roble: #D9C3A0; --tinta: #101012; --oliva: #5b6e32; --oliva2: #A3C26A; --gris: #6f675d; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: var(--crema); color: var(--tinta); font-family: var(--disp); -webkit-font-smoothing: antialiased; }
+canvas { position: absolute; left: 0; top: 0; }
+#gancho { position: absolute; left: 150px; width: 780px; top: 286px; text-align: center; }
+#gancho::before { content: ""; position: absolute; inset: -70px -60px; z-index: -1;
+  background: radial-gradient(closest-side, rgba(243,238,230,.95), rgba(243,238,230,.82) 62%, rgba(243,238,230,0)); }
+#gancho .ep, #cab .ep, #fin .ep2 { font-size: 26px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--oliva); }
+#gancho .ep { margin-bottom: 18px; }
+#gancho .t { font-size: 88px; font-weight: 600; letter-spacing: -.03em; line-height: 1.04; }
+#gancho .t span { display: inline-block; white-space: pre; }
+.subr { background: linear-gradient(transparent 66%, rgba(91,110,50,.22) 66%, rgba(91,110,50,.22) 92%, transparent 92%); }
+#cab { position: absolute; left: 50%; transform: translateX(-50%); top: 262px; text-align: center; white-space: nowrap; }
+#cab .ti { font-size: 44px; font-weight: 600; letter-spacing: -.03em; margin-top: 6px; }
+.globo { position: absolute; display: none; padding: 22px 34px 26px; max-width: 660px; }
+.globo .q { font-size: 27px; font-weight: 600; letter-spacing: .08em; color: var(--oliva); font-variant-caps: all-small-caps; font-feature-settings: "c2sc", "smcp"; }
+.globo .q small { font-size: 22px; letter-spacing: .02em; font-weight: 500; color: var(--gris); font-variant-caps: normal; font-feature-settings: normal; }
+.globo .x { font-size: 54px; font-weight: 600; letter-spacing: -.03em; line-height: 1.1; margin-top: 2px; white-space: nowrap; }
+#fin { position: absolute; inset: 0; background: var(--crema); display: none; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+#fin::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, rgba(255,240,205,.55), rgba(243,238,230,0) 55%), linear-gradient(transparent 70%, rgba(232,223,210,.9)); }
+#fin .logo { display: flex; align-items: center; gap: 16px; font-size: 40px; font-weight: 600; letter-spacing: -.03em; }
+#fin .logo i { width: 18px; height: 18px; border-radius: 50%; background: var(--oliva); }
+#fin .grande { margin-top: 84px; font-size: 96px; font-weight: 600; letter-spacing: -.03em; line-height: 1.04; }
+#fin .sigue { margin-top: 72px; background: var(--oliva); color: var(--crema); font-size: 38px; font-weight: 600; letter-spacing: -.01em; padding: 24px 50px; border-radius: 999px; }
+#fin .ep2 { margin-top: 26px; color: var(--gris); }
+#g { z-index: 20; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<canvas id="o" width="1080" height="1920"></canvas>
+<div id="cab"><div class="ep">Los del PH · Episodio 1</div><div class="ti">Las 7 de la mañana</div></div>
+<div id="gancho"><div class="ep">Los del PH · Ep. 1</div><div class="t" id="gt">Mi vecino me<br>denunció por el<br><span class="subr">ruido del café.</span></div></div>
+<div class="globo" id="g1"><div class="q">Héctor</div><div class="x">¡Graciela,<br>son las siete!</div></div>
+<div class="globo" id="g2"><div class="q">Graciela</div><div class="x">Por eso, Héctor.<br>A las siete se muele.</div></div>
+<div class="globo" id="g3"><div class="q">Héctor</div><div class="x">¿Y eso es café<br>de verdad?</div></div>
+<div class="globo" id="g4"><div class="q">Graciela</div><div class="x">¿Corto o con leche?</div></div>
+<div class="globo" id="g5"><div class="q">Héctor <small>(bajito)</small></div><div class="x">Corto. Pero no<br>le digas a nadie.</div></div>
+<div id="fin">
+  <div class="logo"><i></i>Café en tu Casa</div>
+  <div class="grande">Mandáselo<br>a tu <span class="subr">vecino.</span></div>
+  <div class="sigue">Seguinos para el episodio 2</div>
+  <div class="ep2">Los del PH</div>
+</div>
+<canvas id="g" width="1080" height="1920"></canvas>
+<script>
+const FPS = 30, DUR = 16;
+window.TOTAL = DUR * FPS;
+const $ = (id) => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const tramo = (t, a, b) => clamp((t - a) / (b - a));
+const suave = (x) => { x = clamp(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };   // ease in-out
+const lerp = (a, b, k) => a + (b - a) * k;
+
+// Momentos (segundos): los mismos de la v1. La foto entra con un fundido de 9 cuadros y sale igual.
+const T = { muele: [0, 3.4], plano: 1.1, g1: [1.1, 4.0], zoom: [3.75, 4.45], foto: [4.15, 4.45, 7.75, 8.05], cae: [4.5, 7.4],
+  g2: [4.35, 8.0], aroma: 8.3, sienta: 9.1, g3: [9.45, 11.85], corte: [11.8, 12.15], g4: [12.35, 15.0], g5: [13.45, 15.0], fin: 14.95 };
+window.EVENTOS = [
+  { t: 0.0, tipo: "molinillo", dur: 3.4 },
+  { t: 1.1, tipo: "tic" }, { t: 3.75, tipo: "aire", dur: .8 },
+  { t: 4.15, tipo: "molinillo_cerca", dur: 1.35 }, { t: 4.35, tipo: "tic" },
+  { t: 4.9, tipo: "bomba", dur: 2.9 }, { t: 4.95, tipo: "crema", dur: 2.85 }, { t: 7.85, tipo: "platito" },
+  { t: 8.3, tipo: "aire", dur: 1.4 }, { t: 9.1, tipo: "olfato" }, { t: 9.45, tipo: "tic" },
+  { t: 11.8, tipo: "whoosh" }, { t: 12.05, tipo: "toc" }, { t: 12.35, tipo: "tic" }, { t: 13.45, tipo: "tic" },
+  { t: 14.95, tipo: "acorde" }];
+
+// ---------------------------------------------------------------- paleta (marca/direccion-de-arte-reels.md)
+const TINTA = "#101012", LINEA = "rgba(16,16,18,.5)", OLIVA = "#5b6e32", OLIVA_S = "#4b5b29", OLIVA2 = "#A3C26A";
+const CREMA = "#F3EEE6", CREMA2 = "#f8f4ee", TRAV = "#E8DFD2", TRAV2 = "#ddd1bf", TRAV3 = "#cdbda6";
+const ROBLE = "#D9C3A0", ROBLE_S = "#c7ad86", ROBLE3 = "#b39670";
+const PIEL = "#e8cdb2", PIEL_S = "#d6b597", PIEL_L = "#b48d70", CANA = "#dcd8d1", CANA_S = "#bdb7ad", CEJA = "#8d857a";
+const LINO = "#efe8dc", LINO_S = "#dcd2c2", BEIGE = "#cdb798", BEIGE_S = "#b8a07f", CAFE = "#5b3a24", CREMA_CAFE = "#c79a68";
+
+const c = $("c").getContext("2d"), o = $("o").getContext("2d");
+let CAM = { x: 540, y: 960, z: 1 }, OFF = 0;
+function camara(x, y, z) { CAM = { x, y, z }; c.setTransform(z, 0, 0, z, 540 - x * z + OFF, 960 - y * z); }
+const pant = (x, y) => [(x - CAM.x) * CAM.z + 540 + OFF, (y - CAM.y) * CAM.z + 960];
+
+// ---------------------------------------------------------------- dibujo: formas planas en dos tonos, trazo fino (2,2 px en pantalla)
+const esc = () => { const m = c.getTransform(); return Math.hypot(m.a, m.b); };
+function trazo(px = 2.2, col = LINEA) { c.lineWidth = px / esc(); c.strokeStyle = col; c.lineJoin = "round"; c.lineCap = "round"; c.stroke(); }
+/** Rectángulo redondeado: tono base + sombra del lado derecho (la luz entra por la izquierda). */
+function RR(x, y, w, h, r, base, sombra = null, linea = true, corte = .64) {
+  c.beginPath(); c.roundRect(x, y, w, h, r);
+  if (base) { c.fillStyle = base; c.fill(); }
+  if (sombra) { c.save(); c.clip(); c.fillStyle = sombra; c.fillRect(x + w * corte, y - 2, w * (1 - corte) + 4, h + 4); c.restore(); }
+  if (linea) { c.beginPath(); c.roundRect(x, y, w, h, r); trazo(); }
+}
+function EE(x, y, rx, ry, base, sombra = null, linea = true) {
+  c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fillStyle = base; c.fill();
+  if (sombra) { c.save(); c.clip(); c.fillStyle = sombra; c.beginPath(); c.ellipse(x + rx * .78, y + ry * .12, rx * .72, ry * 1.2, 0, 0, 7); c.fill(); c.restore(); }
+  if (linea) { c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); trazo(); }
+}
+function P(pts, base, sombra = null, linea = true) {
+  const camino = () => { c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.closePath(); };
+  camino(); if (base) { c.fillStyle = base; c.fill(); }
+  if (sombra) { const xs = pts.map((p) => p[0]), x0 = Math.min(...xs), x1 = Math.max(...xs), ys = pts.map((p) => p[1]);
+    c.save(); c.clip(); c.fillStyle = sombra; c.fillRect(x0 + (x1 - x0) * .64, Math.min(...ys) - 2, (x1 - x0), Math.max(...ys) - Math.min(...ys) + 4); c.restore(); }
+  if (linea) { camino(); trazo(); }
+}
+function L(x0, y0, x1, y1, col = LINEA, px = 2.2) { c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); trazo(px, col); }
+function arco(x, y, r, a0, a1, col = LINEA, px = 2) { c.beginPath(); c.arc(x, y, r, a0, a1); trazo(px, col); }
+/** Brazo: dos tonos (sombra abajo, luz arriba), sin contorno negro. */
+function brazo(x0, y0, x1, y1, base, sombra, g = 17) {
+  c.lineCap = "round"; c.strokeStyle = sombra; c.lineWidth = g; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke();
+  c.strokeStyle = base; c.lineWidth = g - 6; c.beginPath(); c.moveTo(x0 - 2, y0 - 1); c.lineTo(x1 - 2, y1 - 1); c.stroke();
+}
+const mano = (x, y) => EE(x, y, 8, 9, PIEL, PIEL_S, false);
+/** Sombra larga y difusa en el piso, hacia la derecha. */
+function sombraPiso(x, y, ancho, largo = 2.4) {
+  c.save(); c.filter = `blur(${Math.max(2, 9 * esc())}px)`; c.fillStyle = "rgba(90,70,45,.16)";
+  c.beginPath(); c.ellipse(x + ancho * largo * .45, y + 2, ancho * largo * .6, ancho * .12, 0, 0, 7); c.fill(); c.restore();
+}
+
+// ---------------------------------------------------------------- personajes
+/** Graciela, unos 58: pelo plateado recogido, lentes finos, sweater de lana oliva y pantalón de lino. */
+function graciela(x, y, s, { mira = 1, brazo: br = "abajo", feliz = 0, t = 0 } = {}) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  sombraPiso(0, 0, 60);
+  RR(-31, -12, 29, 12, 5, "#4a3d33", null, false); RR(3, -12, 29, 12, 5, "#4a3d33", null, false);           // mocasines
+  RR(-27, -152, 25, 142, 7, LINO, LINO_S); RR(2, -152, 25, 142, 7, LINO, LINO_S);                         // pantalón de lino
+  brazo(-mira * 36, -266, -mira * 46, -168, OLIVA, OLIVA_S); mano(-mira * 46, -164);
+  RR(-45, -294, 90, 156, 30, OLIVA, OLIVA_S);                                                              // sweater
+  for (let k = -3; k <= 3; k++) L(k * 11, -150, k * 11, -140, "rgba(30,36,14,.28)", 1.4);                   // puño del tejido
+  P([[-15, -294], [0, -268], [15, -294]], CREMA2, null, true);                                             // cuello de la camisa
+  let hx = mira * 46, hy = -168;
+  if (br === "boton") { hx = mira * 124; hy = -214; }
+  if (br === "taza") { hx = mira * 44; hy = -214; }
+  brazo(mira * 36, -266, hx, hy, OLIVA, OLIVA_S); mano(hx, hy);
+  if (br === "taza") taza(hx + mira * 6, hy + 4, .9, mira, t);
+  RR(-8, -310, 16, 20, 4, PIEL, PIEL_S, false);                                                           // cuello
+  EE(0, -336, 28, 33, PIEL, PIEL_S);
+  // pelo plateado: casquete, caída de atrás y rodete bajo
+  c.beginPath(); c.ellipse(-mira * 3, -342, 31, 30, 0, Math.PI * .98, Math.PI * 2.02); c.closePath(); c.fillStyle = CANA; c.fill(); trazo(1.8);
+  EE(-mira * 22, -330, 12, 21, CANA, CANA_S, false);
+  EE(-mira * 30, -318, 13, 12, CANA, CANA_S); arco(-mira * 30, -318, 6, 0, 5, CANA_S, 1.4);
+  L(-mira * 18, -366, mira * 14, -360, CANA_S, 1.4); L(-mira * 24, -360, mira * 4, -352, CANA_S, 1.2);
+  const fx = mira * 8;
+  // ojos (simples, adultos), lentes finos, nariz y boca de una línea
+  if (feliz > .5) [-11, 11].forEach((ox) => arco(fx + ox, -330, 4.2, Math.PI * 1.15, Math.PI * 1.85, TINTA, 1.8));
+  else [-11, 11].forEach((ox) => { c.beginPath(); c.ellipse(fx + ox + mira * 1.5, -333, 2.6, 1.9, 0, 0, 7); c.fillStyle = TINTA; c.fill(); });
+  [-11, 11].forEach((ox) => arco(fx + ox, -333, 8.5, 0, 7, "rgba(16,16,18,.75)", 1.5));
+  L(fx - 2.5, -334, fx + 2.5, -334, "rgba(16,16,18,.75)", 1.4); L(fx - mira * 19.5, -334, fx - mira * 25, -332, "rgba(16,16,18,.6)", 1.3);
+  L(fx - 17, -346, fx - 6, -347, CEJA, 2); L(fx + 6, -347, fx + 17, -346, CEJA, 2);
+  c.beginPath(); c.moveTo(fx + mira * 2, -330); c.lineTo(fx + mira * 5, -320); c.lineTo(fx + mira * 1, -318); trazo(1.5, PIEL_L);
+  arco(fx + mira * 2, -314, 6, Math.PI * (feliz > .5 ? .12 : .25), Math.PI * (feliz > .5 ? .88 : .75), "#7d5646", 1.8);
+  c.restore();
+}
+/** Héctor, unos 62: canoso con entradas, barba corta gris, piyama de lino a rayas finas; cárdigan beige afuera. */
+function hector(x, y, s, { mira = -1, taza: conTaza = false, susurro = 0, ceja = 0, olfatea = 0, t = 0, piernas = true, saco = false } = {}) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  const rayas = (x0, y0, w, h, paso = 12) => { c.save(); c.beginPath(); c.roundRect(x0, y0, w, h, 8); c.clip(); for (let k = x0 + 6; k < x0 + w; k += paso) L(k, y0, k, y0 + h, "rgba(120,104,84,.28)", 1.1); c.restore(); };
+  if (piernas) {
+    sombraPiso(0, 0, 64);
+    [-42, 6].forEach((px) => { EE(px + 18, -8, 25, 9, "#b39d80", "#9d8768", false); });                    // pantuflas de gamuza
+    [-30, 4].forEach((px) => { RR(px, -152, 26, 138, 7, LINO, LINO_S); rayas(px, -152, 26, 138, 9); });
+  }
+  const BR = saco ? BEIGE : LINO, BR_S = saco ? BEIGE_S : LINO_S;
+  brazo(-mira * 40, -270, -mira * 52, -172, BR, BR_S); mano(-mira * 52, -168);
+  RR(-50, -298, 100, 160, 32, LINO, LINO_S); rayas(-50, -298, 100, 160);
+  P([[-18, -298], [0, -280], [18, -298]], LINO_S, null, true);
+  if (saco) {   // cárdigan abierto
+    P([[-50, -270], [-20, -298], [-8, -298], [-14, -140], [-50, -140]], BEIGE, null, true);
+    P([[50, -270], [20, -298], [8, -298], [14, -140], [50, -140]], BEIGE_S, null, true);
+    [-236, -206, -176].forEach((by) => { c.beginPath(); c.arc(-15, by, 2.6, 0, 7); c.fillStyle = "#8b7558"; c.fill(); });
+  } else [-250, -218, -186].forEach((by) => { c.beginPath(); c.arc(0, by, 2.4, 0, 7); c.fillStyle = "#b5a58c"; c.fill(); });
+  if (conTaza && !susurro) { brazo(mira * 40, -270, mira * 50, -208, BR, BR_S); mano(mira * 50, -206); taza(mira * 56, -202, .9, mira, t); }
+  else if (susurro) { brazo(mira * 40, -270, mira * 28, -318, BR, BR_S); mano(mira * 28, -320); }
+  else { brazo(mira * 40, -270, mira * 52, -172, BR, BR_S); mano(mira * 52, -168); }
+  if (conTaza && susurro) { brazo(-mira * 40, -270, -mira * 30, -204, BR, BR_S); mano(-mira * 30, -202); taza(-mira * 26, -198, .9, mira, t); }
+  RR(-9, -316, 18, 20, 4, PIEL, PIEL_S, false);
+  EE(0, -344, 30, 35, PIEL, PIEL_S);
+  // pelo: costados y nuca canosos, entradas arriba
+  EE(-mira * 16, -360, 20, 16, CANA, CANA_S, false);
+  EE(-30, -346, 7, 15, CANA, null, false); EE(30, -346, 7, 15, CANA, null, false);
+  EE(-mira * 29, -340, 6, 9, PIEL, PIEL_S);                                                                // oreja
+  const fx = mira * 8;
+  L(fx - 19, -358 - ceja * 7, fx - 6, -356 - ceja * 3, CEJA, 2.8); L(fx + 6, -356, fx + 19, -357 + ceja * 2, CEJA, 2.8);
+  if (olfatea > .5) [-12, 12].forEach((ox) => arco(fx + ox, -347, 4, Math.PI * .15, Math.PI * .85, TINTA, 1.8));
+  else [-12, 12].forEach((ox) => { c.beginPath(); c.ellipse(fx + ox + mira * 1.5, -345, 2.6, 2, 0, 0, 7); c.fillStyle = TINTA; c.fill(); });
+  c.beginPath(); c.moveTo(fx + mira * 2, -342); c.lineTo(fx + mira * 6, -331); c.lineTo(fx + mira * 1, -329); trazo(1.5, PIEL_L);
+  // barba corta y bigote, gris
+  c.beginPath(); c.moveTo(-26, -334); c.quadraticCurveTo(-24, -306, 0, -302); c.quadraticCurveTo(24, -306, 26, -334);
+  c.quadraticCurveTo(14, -318, fx, -320); c.quadraticCurveTo(-14, -318, -26, -334); c.fillStyle = CANA; c.fill(); trazo(1.4, "rgba(16,16,18,.3)");
+  EE(fx + mira * 2, -322, 13, 4.2, CANA_S, null, false);
+  if (olfatea > .5) for (let k = 0; k < 2; k++) arco(fx + mira * 24, -334 - k * 10, 6 + k * 4, mira > 0 ? -1 : 2.2, mira > 0 ? .9 : 4.1, "rgba(16,16,18,.4)", 1.6);
+  c.restore();
+}
+/** Taza de cerámica crema con la base beige (la misma de la foto). */
+function taza(x, y, s, mira, t, vapor = true) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  RR(-15, -26, 30, 28, 6, CREMA2, LINO_S); RR(-15, -11, 30, 13, 5, "#dccbb0", "#c9b593", false);
+  arco(mira * 17, -12, 6, -Math.PI / 2, Math.PI / 2, "rgba(16,16,18,.55)", 2.2);
+  if (vapor) humo(0, -30, t, 1);
+  c.restore();
+}
+function humo(x, y, t, k) {
+  c.save(); c.globalAlpha = .55 * k; c.filter = `blur(${1.2 * esc()}px)`;
+  for (let i = 0; i < 2; i++) { c.beginPath(); for (let j = 0; j <= 12; j++) { const px = x + (i - .5) * 9 + Math.sin(j * .55 + t * 2.4 + i * 2) * 4, py = y - j * 4; j ? c.lineTo(px, py) : c.moveTo(px, py); } trazo(2.2, "#bdb3a5"); }
+  c.restore();
+}
+
+// ---------------------------------------------------------------- la Magnifica S, de frente (sin nombrarla)
+const MQ = { x: 360, yb: 1112, w: 100, h: 150 };
+function magnifica(t) {
+  const { w, h } = MQ, x = MQ.x, yb = MQ.yb, y = yb - h, muele = t < T.muele[1] ? 1 - tramo(t, T.muele[1] - .3, T.muele[1]) : 0;
+  L(x - 5, yb - h * .66, x - 5, yb - h * .2, "#b8b4ad", 3);                                                // espumador
+  RR(x, y, w, h, 7, TINTA, "#060607", false);
+  c.save(); c.globalAlpha = .5; RR(x + 4, y + 6, 6, h - 30, 3, "#3a3a3e", null, false); c.restore();      // reflejo de la ventana
+  RR(x + w * .08, y - 7, w * .84, 9, 3, "#232326", null, false);                                         // tapa de la tolva
+  RR(x + w * .06, yb - h * .79, w * .88, h * .24, 3, "#1c1c1f", null, false);                            // panel
+  c.beginPath(); c.arc(x + w / 2, yb - h * .67, w * .1, 0, 7); c.fillStyle = "#c9c6c0"; c.fill();
+  c.beginPath(); c.arc(x + w / 2, yb - h * .67, w * .045, 0, 7); c.fillStyle = "#8c8984"; c.fill();
+  const prende = t >= 3.9;
+  [[.17, .74], [.17, .67], [.17, .6], [.83, .74], [.83, .67], [.83, .6]].forEach(([bx, bz], i) => RR(x + w * bx - 3, yb - h * bz - 2, 6, 4, 1, (i === 0 && muele > 0) || (i === 3 && prende) ? OLIVA2 : "#d8d4cd", null, false));
+  RR(x + w * .16, yb - h * .46, w * .68, h * .36, 2, "#08080a", null, false);                             // hueco de la taza
+  RR(x + w * .38, yb - h * .46, w * .24, h * .09, 2, "#bdb9b2", null, false);                            // doble pico
+  // una taza de cerámica (la de la foto): cae el café, arriba la crema
+  const llena = tramo(t, T.cae[0] + .25, T.cae[1]), tw = w * .3, th = h * .22, tx = x + w * .5 - tw / 2, ty = yb - h * .1 - th;
+  if (t > T.cae[0] - .6 && t < T.cae[1]) [-.06, .06].forEach((d) => L(x + w * (.5 + d), yb - h * .37, x + w * (.5 + d * .6), ty + 2, CREMA_CAFE, 1.6));
+  RR(tx, ty, tw, th, 4, CREMA2, LINO_S, false); RR(tx, ty + th * .5, tw, th * .5, 3, "#dccbb0", null, false);
+  RR(x - 2, yb - h * .1, w + 4, h * .1, 2, "#18181a", null, false);                                      // bandeja
+  for (let i = 1; i < 10; i++) L(x + i * w / 10, yb - h * .08, x + i * w / 10, yb - h * .03, "rgba(200,196,190,.35)", 1);
+  if (t > T.cae[1] - .3) humo(tx + tw / 2, ty - 3, t, tramo(t, T.cae[1] - .3, T.cae[1] + .4) * .8);
+  if (muele > 0) {   // el molinillo: ondas finas, sin sacudir el cuadro
+    c.save();
+    for (let k = 0; k < 3; k++) { const r = 16 + k * 13 + ((t * 26) % 13); c.globalAlpha = muele * (1 - k / 3) * .55; arco(x + w / 2, y - 6, r, Math.PI * 1.2, Math.PI * 1.8, TINTA, 1.8); }
+    c.globalAlpha = muele * .7; c.fillStyle = TINTA; c.font = "italic 500 26px Inter"; c.textAlign = "center"; c.textBaseline = "middle";
+    c.fillText("rrrrrr…", x + w / 2, y - 66); c.restore();
+  }
+}
+
+// ---------------------------------------------------------------- escena 1: corte del PH por la medianera
+function cielo() {
+  const g = c.createLinearGradient(-600, 0, 1700, 0); g.addColorStop(0, "#f8efe0"); g.addColorStop(.6, CREMA); g.addColorStop(1, "#efe8dd");
+  c.fillStyle = g; c.fillRect(-1200, -1200, 3500, 1800);
+}
+function fondoCiudad() {
+  cielo();
+  [[-300, 300], [-120, 380], [60, 330], [250, 420], [430, 300], [640, 390], [820, 340], [1000, 410], [1180, 320]].forEach(([x, h], i) => {
+    const w = 150 + (i % 2) * 30; RR(x, 560 - h, w, h + 4, 0, i % 2 ? "#ebe3d7" : "#e6ddd0", "#ddd2c2", false, .7);
+    c.fillStyle = "rgba(205,189,166,.35)"; for (let yy = 590 - h; yy < 520; yy += 46) for (let xx = x + 22; xx < x + w - 24; xx += 38) c.fillRect(xx, yy, 14, 22);
+  });
+  // terraza del PH: tender con ropa de lino y macetas
+  RR(-200, 556, 1500, 36, 0, TRAV2, null, true);
+  L(160, 470, 420, 470, "#9a8f80", 1.6); L(160, 470, 160, 556, "#9a8f80", 2.2); L(420, 470, 420, 556, "#9a8f80", 2.2);
+  [[190, 40, CREMA2], [250, 34, BEIGE], [310, 46, OLIVA], [370, 30, LINO]].forEach(([x, hh, col]) => RR(x, 470, 40, hh, 3, col, null, true));
+  [[640, 1], [700, .8], [760, 1.1], [880, .9]].forEach(([x, k]) => { RR(x - 17, 528, 34, 28, 4, TRAV, TRAV3, true); EE(x, 508 - 6 * k, 21 * k, 21 * k, "#7f8a5c", "#6c774b", false); EE(x - 9, 500 - 8 * k, 11 * k, 11 * k, "#96a172", null, false); });
+}
+function cocina(t) {
+  c.fillStyle = CREMA; c.fillRect(-600, 592, 1120, 730);
+  // ventana a la izquierda: la luz de la mañana cae en diagonal sobre la mesada y la máquina
+  RR(96, 668, 176, 196, 3, "#f7e9cc", null, true); L(184, 668, 184, 864, "rgba(16,16,18,.35)", 1.8); L(96, 762, 272, 762, "rgba(16,16,18,.35)", 1.8);
+  RR(88, 862, 192, 10, 2, TRAV2, null, true);
+  c.save(); const g = c.createLinearGradient(96, 680, 470, 1112); g.addColorStop(0, "rgba(255,226,170,.42)"); g.addColorStop(1, "rgba(255,226,170,0)");
+  c.fillStyle = g; c.beginPath(); c.moveTo(96, 872); c.lineTo(272, 872); c.lineTo(520, 1112); c.lineTo(250, 1112); c.closePath(); c.fill(); c.restore();
+  RR(300, 646, 200, 150, 3, ROBLE, ROBLE_S, true); L(400, 646, 400, 796, "rgba(16,16,18,.3)", 1.6); L(388, 770, 388, 786, TINTA, 2); L(412, 770, 412, 786, TINTA, 2);
+  // revestimiento de travertino detrás de la mesada
+  RR(60, 950, 465, 162, 0, TRAV, null, false);
+  c.save(); c.globalAlpha = .5; for (let k = 0; k < 6; k++) { c.beginPath(); c.moveTo(60, 968 + k * 26); c.bezierCurveTo(200, 960 + k * 26, 330, 980 + k * 26, 525, 966 + k * 26); trazo(1, "#d3c4ae"); } c.restore();
+  [215, 370].forEach((xx) => L(xx, 950, xx, 1112, "rgba(16,16,18,.12)", 1.2)); L(60, 950, 525, 950, "rgba(16,16,18,.18)", 1.2);
+  // frasco de café en grano y azucarera de cerámica
+  RR(110, 1040, 52, 72, 8, "rgba(236,232,224,.7)", null, true); RR(106, 1030, 60, 13, 4, ROBLE_S, null, true);
+  for (let k = 0; k < 14; k++) { c.beginPath(); c.ellipse(118 + (k * 13) % 38, 1100 - Math.floor(k / 3.5) * 12, 5.5, 3.6, .3, 0, 7); c.fillStyle = CAFE; c.fill(); }
+  RR(180, 1076, 40, 36, 8, CREMA2, LINO_S, true);
+  // mesada de travertino y muebles de roble
+  RR(52, 1110, 478, 22, 2, TRAV2, TRAV3, true, .8);
+  RR(66, 1132, 452, 190, 0, ROBLE, ROBLE_S, true, .85);
+  [66, 216, 366].forEach((xx) => { L(xx + 150, 1136, xx + 150, 1318, "rgba(16,16,18,.25)", 1.4); L(xx + 50, 1150, xx + 100, 1150, TINTA, 2.2); });
+  magnifica(t);
+}
+function dormitorio(t, sentado) {
+  c.fillStyle = "#efe8dd"; c.fillRect(560, 592, 1100, 730);
+  // ventana con la persiana a medio bajar
+  RR(790, 680, 130, 170, 3, "#f6e8cc", null, true); RR(790, 680, 130, 110, 3, TRAV, null, true);
+  for (let yy = 692; yy < 790; yy += 12) L(794, yy, 916, yy, "rgba(16,16,18,.14)", 1.1);
+  // reloj: las 7 en punto
+  c.save(); c.translate(705, 760);
+  EE(0, 0, 44, 44, CREMA2, null, true); for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; L(Math.sin(a) * 36, -Math.cos(a) * 36, Math.sin(a) * 40, -Math.cos(a) * 40, TINTA, 1.6); }
+  L(0, 0, 0, -32, TINTA, 2); const a7 = 7 * Math.PI / 6; L(0, 0, Math.sin(a7) * 22, -Math.cos(a7) * 22, TINTA, 3); c.beginPath(); c.arc(0, 0, 3.5, 0, 7); c.fillStyle = OLIVA; c.fill();
+  c.restore();
+  c.save(); c.translate(612, 872); c.rotate(.04); RR(-24, -30, 48, 60, 2, ROBLE, null, true); RR(-17, -23, 34, 46, 0, "#d7d9c6", null, false); c.restore();
+  if (!sentado) [[760, 0], [800, 8]].forEach(([px, dy]) => EE(px, 1310 + dy * .2, 24, 9, "#b39d80", "#9d8768", false));
+  // cama de roble contra la medianera, sábanas de lino
+  RR(572, 1000, 26, 322, 6, ROBLE, ROBLE_S, true);
+  RR(596, 1150, 334, 92, 10, CREMA2, LINO_S, true, .8);
+  RR(610, 1240, 14, 80, 3, ROBLE_S, null, true); RR(900, 1240, 14, 80, 3, ROBLE_S, null, true);
+  if (sentado) {
+    RR(604, 1118, 66, 36, 16, CREMA2, LINO_S, true);
+    const k = suave(tramo(t, T.sienta, T.sienta + .5));
+    const ol = t > T.sienta + .2 && t < T.g3[1] ? 1 : 0;
+    c.save(); c.translate(705, 1300 + (1 - k) * 40); hector(0, 0, 1, { mira: -1, piernas: false, olfatea: ol, ceja: t > 9.8 ? 1 : 0, t }); c.restore();
+    c.beginPath(); c.moveTo(640, 1252); c.lineTo(640, 1158); c.quadraticCurveTo(780, 1132, 932, 1150); c.lineTo(932, 1252); c.closePath();
+    c.fillStyle = BEIGE; c.fill(); trazo(); L(640, 1178, 932, 1172, OLIVA, 3);
+  } else {
+    // acostado, con la almohada apretada sobre la cabeza
+    const grita = Math.sin(Math.PI * tramo(t, T.g1[0] - .1, T.g1[0] + .9)), sube = 12 * suave(grita);
+    EE(650, 1130, 29, 29, PIEL, PIEL_S); EE(628, 1132, 7, 13, CANA, null, false);
+    c.beginPath(); c.moveTo(660, 1258); c.lineTo(660, 1160); c.bezierCurveTo(720, 1110, 800, 1112, 840, 1140); c.quadraticCurveTo(890, 1152, 932, 1150); c.lineTo(932, 1258); c.closePath();
+    c.fillStyle = BEIGE; c.fill(); trazo(); L(668, 1178, 932, 1172, OLIVA, 3);
+    c.save(); c.translate(652, 1100 - sube); c.rotate(-.08 + .04 * grita);
+    RR(-58, -24, 116, 46, 20, CREMA2, LINO_S, true); L(-40, -2, 40, -6, "rgba(16,16,18,.12)", 1.4);
+    c.restore();
+    brazo(712, 1152, 700, 1104 - sube, LINO, LINO_S); mano(700, 1100 - sube);
+  }
+}
+/** El piso llena el cuadro: travertino en la cocina, roble en el dormitorio, en perspectiva suave. */
+const FUGA = [540, 620];
+function haciaAbajo(x, y0, y1) { return FUGA[0] + (x - FUGA[0]) * (y1 - FUGA[1]) / (y0 - FUGA[1]); }
+function pisos(t) {
+  const Y0 = 1322, Y1 = 2400;
+  // cocina: losas de travertino
+  P([[-700, Y0], [518, Y0], [haciaAbajo(518, Y0, Y1), Y1], [-2400, Y1]], TRAV, null, false);
+  c.save(); c.beginPath(); c.rect(-2400, Y0, 2918 + 22, Y1 - Y0); c.clip();
+  for (let x = -600; x <= 518; x += 120) L(x, Y0, haciaAbajo(x, Y0, Y1), Y1, "rgba(150,128,98,.22)", 1.2);
+  for (let k = 1; k < 9; k++) { const y = Y0 + 34 * k * k * .9; L(-2400, y, haciaAbajo(518, Y0, y), y, "rgba(150,128,98,.22)", 1.2); }
+  c.globalAlpha = .45; for (let k = 0; k < 5; k++) { c.beginPath(); c.moveTo(-500, Y0 + 60 + k * 120); c.bezierCurveTo(-100, Y0 + 40 + k * 130, 200, Y0 + 90 + k * 125, 500, Y0 + 70 + k * 140); trazo(1, "#d6c7b0"); }
+  c.restore();
+  // dormitorio: tablas de roble
+  P([[562, Y0], [1700, Y0], [3600, Y1], [haciaAbajo(562, Y0, Y1), Y1]], ROBLE, null, false);
+  c.save(); c.beginPath(); c.moveTo(562, Y0); c.lineTo(1700, Y0); c.lineTo(3600, Y1); c.lineTo(haciaAbajo(562, Y0, Y1), Y1); c.closePath(); c.clip();
+  const gr = c.createLinearGradient(0, Y0, 0, Y0 + 500); gr.addColorStop(0, "rgba(140,105,65,.18)"); gr.addColorStop(1, "rgba(140,105,65,0)"); c.fillStyle = gr; c.fillRect(500, Y0, 3200, 600);
+  for (let x = 562; x <= 1700; x += 44) L(x, Y0, haciaAbajo(x, Y0, Y1), Y1, "rgba(120,88,52,.28)", 1.1);
+  for (let k = 0; k < 26; k++) { const x = 580 + (k * 97) % 1100, y = Y0 + 40 + ((k * 53) % 9) * 60; const x2 = haciaAbajo(x, Y0, y); L(x2 - 4, y, x2 + 40 * (y - FUGA[1]) / (Y0 - FUGA[1]), y, "rgba(120,88,52,.2)", 1.1); }
+  c.restore();
+  // la medianera sigue en el piso como una franja de travertino
+  P([[518, Y0], [562, Y0], [haciaAbajo(562, Y0, Y1), Y1], [haciaAbajo(518, Y0, Y1), Y1]], TRAV2, null, false);
+  L(518, Y0, haciaAbajo(518, Y0, Y1), Y1, "rgba(16,16,18,.25)", 1.4); L(562, Y0, haciaAbajo(562, Y0, Y1), Y1, "rgba(16,16,18,.25)", 1.4);
+  L(-700, Y0, 1700, Y0, "rgba(16,16,18,.4)", 1.8);
+}
+function medianera(t) {
+  RR(518, 592, 44, 730, 0, TRAV2, null, true);
+  c.save(); c.globalAlpha = .55;
+  for (let yy = 610, f = 0; yy < 1320; yy += 22, f++) { L(518, yy, 562, yy, "rgba(16,16,18,.18)", 1); const xx = f % 2 ? 540 : 529; L(xx, yy - 22, xx, yy, "rgba(16,16,18,.18)", 1); }
+  c.restore();
+  const brillo = tramo(t, T.aroma, T.aroma + .5) * (1 - tramo(t, 11.6, 11.9));
+  P([[518, 900], [532, 893], [540, 906], [550, 898], [562, 905], [562, 912], [550, 905], [540, 914], [532, 901], [518, 908]], "#4a3d33", null, false);
+  if (brillo > 0) { c.save(); c.globalAlpha = brillo * .45; c.filter = `blur(${10 * esc()}px)`; EE(540, 904, 34, 34, "rgba(199,154,104,.6)", null, false); c.restore(); }
+}
+/** El aroma que sale de la taza, pasa por la rendija y llega a la nariz de Héctor. */
+const AROMA = [[410, 1030], [430, 930], [500, 895], [540, 904], [590, 912], [640, 950], [668, 975]];
+function punto(k) {
+  const n = AROMA.length - 1, f = clamp(k) * n, i = Math.min(n - 1, Math.floor(f)), u = f - i;
+  const p0 = AROMA[Math.max(0, i - 1)], p1 = AROMA[i], p2 = AROMA[i + 1], p3 = AROMA[Math.min(n, i + 2)];
+  const cr = (a, b, cc, d) => .5 * ((2 * b) + (-a + cc) * u + (2 * a - 5 * b + 4 * cc - d) * u * u + (-a + 3 * b - 3 * cc + d) * u * u * u);
+  return [cr(p0[0], p1[0], p2[0], p3[0]), cr(p0[1], p1[1], p2[1], p3[1])];
+}
+function aroma(t) {
+  if (t < T.aroma || t > T.corte[1]) return;
+  const avance = suave(tramo(t, T.aroma, T.aroma + 1.3)), fuera = tramo(t, 11.5, 11.9);
+  c.save(); c.filter = `blur(${1.4 * esc()}px)`; c.globalAlpha = 1 - fuera;
+  for (let i = 0; i < 3; i++) {
+    c.beginPath();
+    for (let s = 0; s <= 60; s++) {
+      const k = s / 60 * avance; const [px, py] = punto(k);
+      const dx = Math.sin(k * 14 - t * 3 + i * 2.1) * 8 * Math.sin(Math.PI * k), dy = (i - 1) * 11 * Math.sin(Math.PI * k);
+      s ? c.lineTo(px + dx, py + dy) : c.moveTo(px + dx, py + dy);
+    }
+    trazo(i === 1 ? 3.2 : 2.6, i === 1 ? "rgba(91,110,50,.45)" : "rgba(176,128,84,.45)");
+  }
+  c.restore();
+}
+
+// ---------------------------------------------------------------- escena 2: el pasillo del PH, la puerta de Graciela
+function pasillo(t) {
+  cielo();
+  [[-100, 260], [120, 340], [360, 280], [600, 360], [860, 300]].forEach(([x, h], i) => RR(x, 640 - h, 200, h + 4, 0, i % 2 ? "#ebe3d7" : "#e6ddd0", "#ddd2c2", false, .7));
+  RR(-200, 640, 1500, 820, 0, "#efe7dc", null, true);
+  const gl = c.createLinearGradient(-200, 0, 1300, 0); gl.addColorStop(0, "rgba(255,230,180,.28)"); gl.addColorStop(.5, "rgba(255,230,180,0)"); c.fillStyle = gl; c.fillRect(-200, 640, 1500, 820);
+  RR(-200, 628, 1500, 22, 0, TRAV2, null, true);
+  for (let x = -180; x < 1300; x += 46) { EE(x, 650 + (x % 3) * 6, 17, 17, "#7f8a5c", "#6c774b", false); EE(x + 15, 664, 11, 11, "#96a172", null, false); }   // enredadera
+  RR(-200, 1380, 1500, 80, 0, TRAV, null, true);                                                            // zócalo de travertino
+  // baldosas de travertino y crema
+  for (let yy = 1460, f = 0; yy < 2100; yy += 64, f++) for (let xx = -200, k = 0; xx < 1300; xx += 64, k++) RR(xx, yy, 64, 64, 0, (f + k) % 2 ? TRAV : CREMA2, null, false);
+  c.save(); c.globalAlpha = .6; for (let yy = 1460; yy < 2100; yy += 64) L(-200, yy, 1300, yy, "rgba(150,128,98,.3)", 1); for (let xx = -200; xx < 1300; xx += 64) L(xx, 1460, xx, 2100, "rgba(150,128,98,.3)", 1); c.restore();
+  // puerta de Graciela, abierta, con luz cálida adentro
+  RR(262, 846, 256, 618, 6, ROBLE, ROBLE_S, true);
+  RR(286, 870, 208, 594, 2, "#6a5644", null, true);
+  c.save(); const gp = c.createLinearGradient(300, 880, 480, 1464); gp.addColorStop(0, "rgba(250,222,160,.75)"); gp.addColorStop(1, "rgba(250,222,160,.35)"); c.fillStyle = gp; c.fillRect(300, 880, 180, 584); c.restore();
+  P([[494, 870], [540, 850], [540, 1488], [494, 1464]], OLIVA, OLIVA_S, true);
+  RR(352, 800, 76, 34, 6, CREMA2, null, true);
+  c.fillStyle = TINTA; c.font = "600 21px Inter"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("PH 2", 390, 818);
+  RR(300, 1462, 180, 16, 4, BEIGE, null, true);                                                            // felpudo
+  // planta en maceta de cerámica
+  RR(150, 1360, 70, 62, 8, TRAV, TRAV3, true); RR(144, 1352, 82, 13, 4, TRAV2, null, true);
+  [[170, 1310], [196, 1300], [184, 1280], [160, 1290], [206, 1326]].forEach(([x, y]) => EE(x, y, 21, 21, "#7f8a5c", "#6c774b", false));
+  // puerta de Héctor (al fondo, a la derecha, entornada)
+  RR(880, 900, 220, 560, 4, TRAV, null, true); RR(900, 920, 180, 540, 2, TRAV2, null, true);
+  graciela(395, 1458, 1.3, { mira: 1, brazo: "taza", feliz: t > 12.6 && t < 13.4 ? 1 : 0, t });
+  hector(700, 1460, 1.3, { mira: -1, taza: true, susurro: t > T.g5[0] - .1 ? 1 : 0, ceja: t > T.g5[0] ? 1 : 0, t, saco: true });
+}
+
+// ---------------------------------------------------------------- la foto real: el momento de deseo
+const FOTO = new Image(); FOTO.src = "../fotos/manana-manos-taza.jpg";
+// Recorte 9:16 del original (1792x2400): x 442 a 1792, todo el alto. En el cuadro, la taza queda en
+// x 542-770, y 1140-1380 y las salidas en y 940-1000: dentro de la zona segura.
+const RECORTE = [442, 0, 1350, 2400], ANCLA = [656, 1150];
+function fotoAlfa(t) { const [a0, a1, b0, b1] = T.foto; return t < a0 || t > b1 ? 0 : Math.min(suave(tramo(t, a0, a1)), 1 - suave(tramo(t, b0, b1))); }
+function foto(t, alfa) {
+  const k = 1 + .08 * suave(tramo(t, T.foto[0], T.foto[0] + 3.4));                                        // zoom lento 100 → 108 %
+  c.save(); c.setTransform(k, 0, 0, k, ANCLA[0] * (1 - k), ANCLA[1] * (1 - k)); c.globalAlpha = alfa;
+  c.drawImage(FOTO, ...RECORTE, 0, 0, 1080, 1920);
+  // la crema que cae: un brillo que baja por los dos hilos
+  [[618, 1000, 1150], [708, 1010, 1160]].forEach(([x, y0, y1], i) => {
+    const p = ((t * 1.6 + i * .37) % 1), y = y0 + (y1 - y0) * p;
+    const g = c.createLinearGradient(0, y - 26, 0, y + 26); g.addColorStop(0, "rgba(255,226,170,0)"); g.addColorStop(.5, "rgba(255,226,170,.45)"); g.addColorStop(1, "rgba(255,226,170,0)");
+    c.fillStyle = g; c.fillRect(x - 3, y - 26, 6, 52);
+  });
+  // vapor suave que sube de la taza
+  c.filter = "blur(9px)"; c.lineCap = "round";
+  for (let i = 0; i < 3; i++) {
+    const fase = ((t - T.foto[0]) * .35 + i / 3) % 1;
+    c.globalAlpha = alfa * .2 * Math.sin(Math.PI * fase);
+    c.beginPath();
+    for (let j = 0; j <= 16; j++) { const u = j / 16, px = 640 + (i - 1) * 26 + Math.sin(u * 5 + t * 1.4 + i * 2) * 22 * u, py = 1130 - u * (240 + 120 * fase) - fase * 60; j ? c.lineTo(px, py) : c.moveTo(px, py); }
+    c.strokeStyle = "#fffaf0"; c.lineWidth = 26 - 12 * fase; c.stroke();
+  }
+  c.restore();
+  // velo oscuro arriba, para el encabezado sobre la foto
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = alfa;
+  const v = c.createLinearGradient(0, 0, 0, 620); v.addColorStop(0, "rgba(16,16,18,.55)"); v.addColorStop(1, "rgba(16,16,18,0)"); c.fillStyle = v; c.fillRect(0, 0, 1080, 620);
+  c.restore();
+}
+
+// ---------------------------------------------------------------- globos: blancos, sombra suave, colita fina
+const GLOBOS = [
+  { id: "g1", a: T.g1[0], b: T.g1[1], izq: null, der: 914, top: 404, quien: () => pant(655, 1086) },
+  { id: "g2", a: T.g2[0], b: T.g2[1], izq: 166, der: null, top: 404, quien: (t) => fotoAlfa(t) > .5 ? [150, 900] : pant(236, 960) },
+  { id: "g3", a: T.g3[0], b: T.g3[1], izq: null, der: 914, top: 404, quien: () => pant(690, 930) },
+  { id: "g4", a: T.g4[0], b: T.g4[1], izq: 166, der: null, top: 396, quien: () => pant(400, 980) },
+  { id: "g5", a: T.g5[0], b: T.g5[1], izq: null, der: 914, top: 612, quien: () => pant(690, 975) }];
+function globos(t) {
+  o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, 1080, 1920);
+  GLOBOS.forEach((g) => {
+    const el = $(g.id), on = t >= g.a && t < g.b + .25;
+    el.style.display = on ? "block" : "none"; if (!on) return;
+    const w = el.offsetWidth, h = el.offsetHeight, left = g.izq !== null ? g.izq : g.der - w;
+    const entra = suave(tramo(t, g.a, g.a + .3)), alfa = entra * (1 - suave(tramo(t, g.b, g.b + .25))), top = g.top + (1 - entra) * 16;
+    el.style.left = left + "px"; el.style.top = top + "px"; el.style.opacity = alfa;
+    const [qx, qy] = g.quien(t);
+    const bx = clamp(qx, left + 80, left + w - 80), by = top + h - 6;
+    const dx = qx - bx, dy = qy - by, d = Math.hypot(dx, dy) || 1, largo = Math.min(150, Math.max(36, d - 60));
+    const tip = [bx + dx / d * largo, by + dy / d * largo], nx = -dy / d, ny = dx / d;
+    o.save(); o.globalAlpha = alfa;
+    const forma = () => { o.beginPath(); o.roundRect(left, top, w, h, 30);
+      o.moveTo(bx - nx * 11, by - ny * 11); o.quadraticCurveTo(bx + dx / d * largo * .55, by + dy / d * largo * .55, tip[0], tip[1]); o.lineTo(bx + nx * 11, by + ny * 11); o.closePath(); };
+    o.shadowColor = "rgba(60,45,30,.20)"; o.shadowBlur = 44; o.shadowOffsetY = 16; forma(); o.fillStyle = "#fffdf9"; o.fill();
+    o.shadowColor = "transparent"; o.fill();
+    o.restore();
+  });
+}
+
+// ---------------------------------------------------------------- grano de película y viñeta, en todo el reel
+const gctx = $("g").getContext("2d"), GRANO = [];
+(function prepararGrano() {
+  for (let n = 0; n < 4; n++) {
+    const cv = document.createElement("canvas"); cv.width = 540; cv.height = 960;
+    const x = cv.getContext("2d"), im = x.createImageData(540, 960);
+    for (let i = 0; i < im.data.length; i += 4) { const v = Math.random() < .5 ? 0 : 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = Math.random() * 11; }
+    x.putImageData(im, 0, 0); GRANO.push(cv);
+  }
+})();
+function granoYVineta(f) {
+  gctx.setTransform(1, 0, 0, 1, 0, 0); gctx.clearRect(0, 0, 1080, 1920);
+  gctx.imageSmoothingEnabled = false; gctx.drawImage(GRANO[f % 4], 0, 0, 1080, 1920);
+  const v = gctx.createRadialGradient(540, 900, 560, 540, 960, 1260); v.addColorStop(0, "rgba(40,28,16,0)"); v.addColorStop(1, "rgba(40,28,16,.24)");
+  gctx.fillStyle = v; gctx.fillRect(0, 0, 1080, 1920);
+}
+/** Luz de ventana sobre la ilustración: un degradé crema muy bajo desde la izquierda. */
+function luz() {
+  c.save(); c.setTransform(1, 0, 0, 1, 0, 0);
+  const g = c.createLinearGradient(0, 0, 1080, 300); g.addColorStop(0, "rgba(255,236,196,.22)"); g.addColorStop(.6, "rgba(255,236,196,0)");
+  c.fillStyle = g; c.fillRect(0, 0, 1080, 1920); c.restore();
+}
+
+// ---------------------------------------------------------------- cámara y cuadro
+// Plano 1 (0 a 1,1 s): Graciela y la máquina de cerca, con el gancho. Corte al plano general del PH.
+// Después se acerca despacio a la taza dibujada hasta que coincide con la taza de la foto (match cut).
+const TOMAS = [[T.plano, 540, 880, 1.0], [T.zoom[0], 540, 872, 1.03], [T.zoom[1], 362, 974, 2.4], [T.foto[2], 362, 974, 2.4], [T.foto[2] + .01, 540, 884, 1.0], [12, 548, 876, 1.03]];
+function camEscena1(t) {
+  if (t < T.plano) { const k = suave(tramo(t, 0, T.plano)); camara(300 + 10 * k, 1000 - 6 * k, 1.6 + .05 * k); return; }
+  let i = TOMAS.findIndex((k) => k[0] > t); if (i < 0) i = TOMAS.length - 1; if (i === 0) i = 1;
+  const a = TOMAS[i - 1], b = TOMAS[i], k = suave(tramo(t, a[0], b[0]));
+  camara(lerp(a[1], b[1], k), lerp(a[2], b[2], k), a[3] * Math.pow(b[3] / a[3], k));
+}
+const PALABRAS = (() => { const el = $("gt"), out = []; const rec = (n, dest, cls) => [...n.childNodes].forEach((ch) => {
+  if (ch.nodeType === 3) ch.textContent.split(/(\s+)/).filter(Boolean).forEach((w) => { if (/^\s+$/.test(w)) { dest.append(" "); return; } const s = document.createElement("span"); s.textContent = w; if (cls) s.className = cls; dest.append(s); out.push(s); });
+  else if (ch.tagName === "BR") dest.append(document.createElement("br")); else rec(ch, dest, ch.className); });
+  const copia = el.cloneNode(true); el.innerHTML = ""; rec(copia, el, ""); return out; })();
+
+function escena1(t) {
+  camEscena1(t);
+  fondoCiudad(); cocina(t); dormitorio(t, t >= T.sienta);
+  pisos(t);
+  graciela(232, 1322, 1, { mira: 1, brazo: t < 3.6 ? "boton" : "abajo", feliz: t > 7.3 && t < 8.6 ? 1 : 0, t });
+  medianera(t);
+  aroma(t);
+}
+const camEscena2 = (t) => camara(540, 960 + 10 * tramo(t, 12, 15), 1 + .04 * suave(tramo(t, 12, 15)));
+function escena2(t) { camEscena2(t); pasillo(t); }
+
+window.cuadro = (f) => {
+  const t = f / FPS, aF = fotoAlfa(t);
+  c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, 1080, 1920);
+  // corte 1 → 2: la cámara se desliza al pasillo (ease in-out)
+  const kc = suave(tramo(t, T.corte[0], T.corte[1]));
+  if (t < T.corte[1] && aF < 1) { OFF = -1080 * kc; escena1(t); }
+  if (t >= T.corte[0]) { OFF = 1080 * (1 - kc); escena2(t); }
+  OFF = 0; luz();
+  if (aF > 0) foto(t, aF);
+  // para que los globos sepan dónde está cada uno
+  if (t >= T.corte[1]) camEscena2(t); else camEscena1(t);
+  globos(t);
+  // gancho (0 a 1,3 s) y después el encabezado del episodio
+  const g = $("gancho"), gon = t < 1.4;
+  g.style.display = gon ? "block" : "none";
+  if (gon) { PALABRAS.forEach((s, i) => { const k = suave(tramo(t, i * .035, i * .035 + .3)); s.style.opacity = t < .02 ? 1 : k; s.style.transform = `translateY(${(t < .02 ? 0 : 1 - k) * 18}px)`; }); g.style.opacity = 1 - suave(tramo(t, 1.05, 1.35)); }
+  const cab = $("cab"); cab.style.opacity = suave(tramo(t, 1.2, 1.6)) * (1 - tramo(t, T.fin - .1, T.fin + .1));
+  const tinta = (k) => `rgb(${Math.round(lerp(16, 243, k))},${Math.round(lerp(16, 238, k))},${Math.round(lerp(18, 230, k))})`;
+  cab.querySelector(".ti").style.color = tinta(aF); cab.querySelector(".ep").style.color = aF > .5 ? OLIVA2 : OLIVA;
+  // placa final, crema
+  const fin = $("fin"), kf = suave(tramo(t, T.fin, T.fin + .35));
+  fin.style.display = t >= T.fin ? "flex" : "none"; fin.style.opacity = kf;
+  [...fin.children].forEach((ch, i) => { const k = suave(tramo(t, T.fin + .05 + i * .08, T.fin + .45 + i * .08)); ch.style.opacity = k; ch.style.transform = `translateY(${(1 - k) * 22}px)`; });
+  granoYVineta(f);
+};
+window.listo = Promise.all([document.fonts.ready, FOTO.decode()]);
+/** Cajas de todo lo que es texto o dato, en pantalla, para el control de zona segura. */
+window.CAJAS = () => {
+  const out = [];
+  const visible = (el) => { for (let n = el; n && n !== document.body; n = n.parentElement) { const cs = getComputedStyle(n); if (cs.display === "none" || +cs.opacity < .05) return false; } return true; };
+  // la caja del elemento más la del texto tal como se dibuja (por si algo se sale de su caja)
+  const caja = (el, nombre) => { if (!visible(el)) return; const r = el.getBoundingClientRect(), rg = document.createRange(); rg.selectNodeContents(el); const q = rg.getBoundingClientRect();
+    const x0 = Math.min(r.left, q.left), y0 = Math.min(r.top, q.top), x1 = Math.max(r.right, q.right), y1 = Math.max(r.bottom, q.bottom); out.push({ nombre, x: x0, y: y0, w: x1 - x0, h: y1 - y0 }); };
+  [...$("gancho").children].forEach((ch, i) => caja(ch, "gancho" + i));   // el texto, no el velo difuso que lo rodea
+  [...$("cab").children].forEach((ch, i) => caja(ch, "encabezado" + i));
+  GLOBOS.forEach((g) => caja($(g.id), g.id));
+  [...$("fin").children].forEach((ch, i) => caja(ch, "fin" + i));
+  return out;
+};
+</script>
+</body>
+</html>
