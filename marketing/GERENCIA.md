@@ -108,15 +108,37 @@ porque Metricool no maneja el "Invitar colaborador".
 
 ---
 
-## 6. Qué decide el equipo solo y qué pide a Lucas
+## 6. Qué decide el equipo solo y qué decide Lucas
 
-| El equipo hace solo | Le pide a Lucas (en el mail, con todo listo para decir sí o no) |
+Desde el 29/11 Lucas delega lo operativo: el equipo propone, debate y ejecuta lo de todos los días, y a
+Lucas le llegan solo las decisiones estratégicas, cada una con opciones y una recomendada.
+
+| El equipo hace solo | Decide Lucas (máximo 3 por semana, con opción recomendada) |
 |---|---|
-| Crear, cambiar y programar piezas en Metricool dentro de los créditos. | Cualquier gasto: pauta, creadores pagos, herramientas. Con monto máximo y qué se espera. |
-| Actualizar `TABLERO.md`, `APRENDIZAJES.md` y el contenido del repo. | Mensajes a otras cuentas o creadores: se dejan redactados, los manda Lucas. |
-| Proponer cambios de bio y del sitio en una rama. | Publicar cambios del sitio en producción (merge a main). |
-| Preparar respuestas a comentarios y DMs. | Filmar: lista de tomas concreta (qué, dónde, cuánto dura, con el celular). |
-| Dar veredicto de experimentos. | Regalar o prestar una cafetera, descuentos distintos al 20% por transferencia. |
+| Crear, cambiar, pasar a borrador y programar piezas en Metricool, dentro de los créditos. | Cualquier gasto (pauta, grano, kits, creadores). |
+| Actualizar tablero, aprendizajes, guiones, contenido y registros del repo. | Publicar cambios del sitio: el equipo los deja probados en un PR y Lucas los aprueba. |
+| Cerrar o lanzar experimentos y cambiar el foco de la semana. | Precios, condiciones de pago, descuentos o promesas. |
+| Corregir errores (precios viejos, modelos sin stock, textos que rompen reglas). | Prestar o regalar una cafetera; cerrar una colaboración. |
+| Preparar respuestas, mensajes y guiones. | Cambiar concepto de marca, público o producto foco. |
+
+Si Lucas no contesta una decisión, queda pendiente y se vuelve a plantear la semana siguiente.
+
+**Lo que el equipo no puede hacer por límites de las herramientas** (no hay conector): cambiar la bio o las
+destacadas de Instagram, mandar DMs, comentar en otras cuentas, etiquetar en WhatsApp Business, filmar.
+Para eso Lucas recibe una lista de tareas de 15 minutos por día con todo escrito para copiar y pegar.
+
+## 6 bis. La mesa: cómo debaten los agentes
+
+Cada lunes, antes de decidir, los agentes discuten en tres rondas. El acta queda en `marketing/DECISIONES.md`.
+
+1. **Propuestas.** Creativo, crecimiento, comunidad y ventas proponen con números y qué esperan que pase.
+2. **Crítica cruzada.** Cada agente lee las propuestas de los otros y responde: de acuerdo con qué, en
+   desacuerdo con qué y por qué, qué cambiaría. El analista marca lo que los datos no respaldan.
+3. **Decisión.** El gerente decide y deja escrito qué se eligió, qué se descartó y quién no estuvo de
+   acuerdo. Lo que necesita a Lucas sube como decisión con 2-3 opciones y una recomendada.
+
+**Jueves 18:00:** chequeo corto. Si un reel pasa 3× la mediana, el equipo propone cómo empujarlo; si nada
+pasa, no hay mail.
 
 ---
 
