@@ -1,0 +1,73 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><title>Carta · variante 10</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Variante 10: papelería fina. Composición centrada y simétrica, tres niveles de texto
+   (título serif, mensaje serif, instrucciones sans), dibujo fiel de la Magnifica S, un solo marco fino,
+   QR sin caja pesada. A4 blanco y negro. Sin WhatsApp ni web (reglas de Mercado Libre). */
+@page{size:A4;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+:root{--serif:'Instrument Serif',Georgia,serif;--sans:Inter,Helvetica,Arial,sans-serif;--ink:#000;--soft:#3a3a3a;--hair:#9a9a9a}
+body{font-family:var(--sans);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hoja{width:210mm;height:297mm;padding:9mm}
+.marco{height:100%;border:.3mm solid var(--ink);border-radius:5mm;display:flex;flex-direction:column;align-items:center;text-align:center;padding:12mm 18mm 0}
+.marca{display:flex;align-items:center;gap:2.2mm;font-size:4.2mm;font-weight:600;letter-spacing:-.01em}.marca i{width:2.2mm;height:2.2mm;border-radius:50%;background:var(--ink)}
+.ep{font-size:2.8mm;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:2.5mm}
+.ilu{width:62mm;margin-top:9mm}
+h1{font-family:var(--serif);font-weight:400;font-size:15.5mm;line-height:.98;letter-spacing:-.01em;margin-top:7mm;text-wrap:balance}
+h1 em{font-style:italic}
+.msg{font-family:var(--serif);font-size:5.8mm;line-height:1.32;margin-top:6mm;max-width:120mm;text-wrap:balance}
+.firma{font-family:var(--serif);font-style:italic;font-size:9.5mm;line-height:1;margin-top:6mm}
+.firma small{display:block;font-family:var(--sans);font-style:normal;font-size:3mm;color:var(--soft);margin-top:1.6mm;letter-spacing:.02em}
+.sep{width:14mm;height:.3mm;background:var(--ink);margin:9mm auto 0}
+.op{margin-top:auto;margin-bottom:9mm;width:100%;display:grid;grid-template-columns:1fr 34mm;gap:8mm;align-items:center;text-align:left;border-top:.25mm solid var(--hair);padding-top:7mm}
+.op h2{font-family:var(--serif);font-weight:400;font-size:8.6mm;line-height:1}
+.op p{font-size:3.7mm;line-height:1.5;color:var(--soft);margin-top:2.4mm;max-width:100mm}
+.op img{width:100%;display:block}
+.corte{width:calc(100% + 36mm);border-top:.3mm dashed #888;position:relative}
+.corte span{position:absolute;left:50%;transform:translateX(-50%);top:-2.1mm;background:#fff;padding:0 3mm;font-size:2.6mm;letter-spacing:.18em;text-transform:uppercase;color:#555;white-space:nowrap}
+.talon{width:100%;padding:7mm 0 9mm;text-align:left}
+.talon h3{font-family:var(--serif);font-weight:400;font-size:6.6mm;line-height:1;text-align:center}
+.talon h3 em{font-style:italic}
+.claves{display:grid;grid-template-columns:1fr 1fr;gap:10mm;margin-top:5mm}
+.clave{display:grid;grid-template-columns:8mm 1fr;gap:3mm;font-size:3.4mm;line-height:1.45;color:var(--soft)}
+.clave b{display:block;color:var(--ink);font-weight:600;font-size:3.5mm;margin-bottom:.6mm}
+.clave svg{width:8mm;height:8mm}
+</style></head><body><section class="hoja"><div class="marco" id="m"></div></section>
+<script>
+/* Magnifica S de frente: cuerpo ancho, tolva arriba, panel con dial al centro y 3 botones por lado,
+   vaporizador a la izquierda, bloque de salidas con dos picos, bandeja con rejilla. */
+const maq=`<svg class="ilu" viewBox="0 0 240 220" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M62 14 h116 a6 6 0 0 1 6 6 v8 H56 v-8 a6 6 0 0 1 6-6z"/>
+ <path d="M48 28 h144 a10 10 0 0 1 10 10 v136 H38 V38 a10 10 0 0 1 10-10z"/>
+ <path d="M54 40 h132 a4 4 0 0 1 4 4 v40 a4 4 0 0 1-4 4 H54 a4 4 0 0 1-4-4 V44 a4 4 0 0 1 4-4z"/>
+ <circle cx="120" cy="64" r="15"/><circle cx="120" cy="64" r="7"/><path d="M117 61 q3 3 6 0" stroke-width="1.4"/>
+ ${[52,64,76].map(y=>`<rect x="66" y="${y-4}" width="14" height="8" rx="2"/><rect x="160" y="${y-4}" width="14" height="8" rx="2"/>`).join('')}
+ <path d="M104 96 h32 v12 a4 4 0 0 1-4 4 h-24 a4 4 0 0 1-4-4z"/><path d="M112 112 v10 M128 112 v10"/>
+ <path d="M50 92 q-10 0-10 10 v34" stroke-width="2.4"/><path d="M36 136 h8 v10 h-8z"/>
+ <path d="M101 150 h38 v16 a12 12 0 0 1-12 12 h-14 a12 12 0 0 1-12-12z"/><path d="M139 154 c9 0 9 13 0 13"/>
+ <path d="M112 124 v18 M128 124 v18" stroke-width="1.5" stroke-dasharray="2.5 3.5"/>
+ <path d="M152 140 c-5-7 5-11 0-18 s5-11 0-18" stroke-width="1.5"/><path d="M162 146 c-5-7 5-11 0-18" stroke-width="1.5"/>
+ <path d="M34 174 h172 v12 a6 6 0 0 1-6 6 H40 a6 6 0 0 1-6-6z"/>
+ ${Array.from({length:13},(_,i)=>`<path d="M${58+i*10} 180 v6" stroke-width="1.3"/>`).join('')}
+ <path d="M14 204 h212" stroke-width="1.2"/>
+</svg>`;
+const ico={
+ taza:`<svg viewBox="0 0 36 36" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"><path d="M7 14h18v8a7 7 0 0 1-7 7h-4a7 7 0 0 1-7-7z"/><path d="M25 16c5 0 5 7 0 7"/><path d="M13 9c-2-2 2-3 0-5M19 9c-2-2 2-3 0-5"/></svg>`,
+ agua:`<svg viewBox="0 0 36 36" fill="none" stroke="#000" stroke-width="1.7" stroke-linecap="round"><path d="M18 5c5 7 9 11 9 16a9 9 0 0 1-18 0c0-5 4-9 9-16z"/><path d="M14 22a4 4 0 0 0 4 4"/></svg>`};
+const C={
+ A:{ep:'Para vos, que te diste el gusto',h:'Que empiecen las<br><em>buenas mañanas.</em>',m:'Gracias por elegirnos. Ojalá cada café te salga como te gusta, y que este sea el primero de muchos.'},
+ B:{ep:'Tu Magnifica S ya está en casa',h:'Mañana a las 7,<br><em>te espera un café.</em>',m:'Gracias por tu confianza. Grano recién molido, un botón, y tu mejor momento del día. Que lo disfrutes mucho.'}};
+const t=C[new URLSearchParams(location.search).get('v')||'A'];
+document.getElementById('m').innerHTML=`
+ <div class="marca"><i></i> Café en tu Casa</div><div class="ep">${t.ep}</div>
+ ${maq}
+ <h1>${t.h}</h1>
+ <p class="msg">${t.m}</p>
+ <p class="firma">Lucas<small>y todo el equipo de Café en tu Casa</small></p>
+ <div class="op"><div><h2>¿Ya la probaste?</h2><p>Nos encantaría saber qué te pareció. Escaneá el código y dejanos tu opinión en Mercado Libre: nos ayuda muchísimo.</p></div><img src="qr-opinar.svg" alt="Código QR para opinar en Mercado Libre"></div>
+ <div class="corte"><span>✂ Guardala junto a la cafetera</span></div>
+ <div class="talon"><h3>Tu Magnifica S, <em>siempre como el primer día</em></h3>
+  <div class="claves">
+   <div class="clave">${ico.taza}<div><b>Los primeros 4 o 5 cafés</b>Salen más suaves: la máquina se está acomodando.</div></div>
+   <div class="clave">${ico.agua}<div><b>Una vez por semana</b>Enjuagá la unidad de infusión con agua. Se saca por el costado.</div></div>
+  </div></div>`;
+</script></body></html>
