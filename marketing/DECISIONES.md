@@ -49,7 +49,7 @@ reels, 10 piezas de diciembre con el precio viejo de la Magnifica S, 6 créditos
 **Decisión del gerente:**
 | Día | Pieza | Cómo | Créditos |
 |---|---|---|---|
-| Lun 30/11 18:00 | Reel "La cuenta de Rubén" ep.1 (normal, al feed) | Metricool | 1 |
+| Jue 3/12 18:00 | Reel "La cuenta de Rubén" ep.1 (normal, al feed). Se movió del lunes 30: noviembre ya usó sus 20 créditos | Metricool | 1 |
 | Mar 1/12 10:00 | Foto Magnifica S con el precio corregido (única pieza con precio) | Metricool, editar | 0 |
 | Mié 2/12 10:00 | Carrusel "Las 4 dudas" con textos seguros (sin "en su caja"; Compra Protegida solo para ML) | Metricool, editar | 0 |
 | Mié 2/12 18:00 | Reel "Los del PH" ep.1 como Trial Reel | Metricool si lo permite; si no, Lucas desde la app | 0-1 |
