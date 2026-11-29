@@ -20,7 +20,7 @@
 | 28/11 | Analytics del sitio | No: se mide con los WhatsApp de Instagram |
 | 29/11 | El equipo hace lo operativo, debate y a Lucas le llegan solo decisiones estratégicas | Sí |
 | 29/11 | Créditos de Metricool | 20 por mes sí o sí; no se compran créditos |
-| 29/11 | Aplicar en Metricool los cambios de diciembre | Sí: aplicado el 29/11 (13 activas + 2 borradores; quedan 7 lugares para las 6 piezas nuevas) |
+| 29/11 | Aplicar en Metricool los cambios de diciembre | Sí: aplicado. Programadas además: reel PH ep. 1 (2/12, Trial), reel Rubén ep. 1 (3/12), carrusel familia (4/12). Diciembre: 16 de 20 |
 
 ## Actas
 
