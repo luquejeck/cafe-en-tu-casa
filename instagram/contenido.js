@@ -818,7 +818,7 @@ const PIEZAS = [
       'Las 4 dudas antes de comprar, respondidas. 👇\n\n' +
       '¿Llega para Navidad? Escribinos antes de comprar y te confirmamos la fecha de entrega.\n' +
       '¿Puedo pagar la mitad en cuotas? No: el 20% OFF es por transferencia o efectivo y las cuotas sin interés son en Mercado Libre. No se combinan.\n' +
-      '¿Qué modelos tienen? De\'Longhi Magnifica S y Dedica EC685. Escribinos y te contamos todo antes de comprar.\n' +
+      '¿Qué modelos tienen? Hoy, la De\'Longhi Magnifica S: muele el grano en el momento y te sirve el café con un botón. Escribinos y te contamos qué hay disponible.\n' +
       '¿Y si llega mal? Escribinos apenas la recibís. Si la compraste por Mercado Libre, además tenés Compra Protegida.\n\n' +
       'Mandáselo a quien está por comprar el regalo.\n\n' +
       '¿Cuál de las cuatro era tu duda?\n\n#cafeencasa #cafetera #delonghi #navidad',
@@ -826,7 +826,7 @@ const PIEZAS = [
       { t: 'portada', ep: 'Antes de comprar', h: 'Las 4 dudas de siempre.', sub: 'Respondidas en cuatro placas.' },
       { t: 'texto', tono: 'gris', ep: '¿Llega para Navidad?', h: 'Te confirmamos la fecha.', p: 'Escribinos por WhatsApp antes de comprar y te decimos cuándo llega a tu ciudad.' },
       { t: 'texto', ep: '¿Puedo pagar la mitad en cuotas?', h: 'No: se elige una.', p: '20% OFF por transferencia o efectivo, o cuotas sin interés en Mercado Libre. No se combinan.' },
-      { t: 'texto', tono: 'gris', ep: '¿Qué modelos tienen?', h: 'Magnifica S y Dedica.', p: 'De\'Longhi las dos. Escribinos y te contamos todo antes de comprar.' },
+      { t: 'texto', tono: 'gris', ep: '¿Qué modelos tienen?', h: 'Hoy, la Magnifica S.', p: 'De\'Longhi, superautomática. Escribinos y te contamos qué hay disponible.' },
       { t: 'texto', ep: '¿Y si llega mal?', h: 'Escribinos apenas llega.', p: 'Te acompañamos hasta resolverlo. Si la compraste por Mercado Libre, además tenés Compra Protegida.' },
       { t: 'cta', tono: 'oscuro', ep: '¿Otra duda?', h: 'Escribinos.', sub: 'Contestamos en el día.', boton: 'WhatsApp · link en la bio' }
     ]
@@ -906,10 +906,9 @@ const PIEZAS = [
       `5° B gasta ${fmt(ANIO_AFUERA)} por año en café. ¿Y 3° A? 🏢☕\n\n` +
       'Mismo edificio, mismos 2 cafés por día. Uno baja al bar; el otro baja en pantuflas… a su cocina.\n\n' +
       'Adiviná antes de deslizar: ¿A, B o C? La respuesta está en la placa 4.\n\n' +
-      `Con la diferencia, la Magnifica S se paga en unos ${mesesAmort} meses y la Dedica en unos ${MESES_DEDICA}.\n` +
+      `Con la diferencia, la Magnifica S se paga en unos ${mesesAmort} meses.\n` +
       'Valores aproximados, con precios de café relevados el 26/10. En el sitio tenés la calculadora para hacer tu cuenta.\n\n' +
       `Magnifica S: ${fmt(P.transferencia(M))} por transferencia (${OFF}% OFF) o ${M.cuotas} cuotas sin interés de ${fmt(P.cuota(M))} en Mercado Libre.\n` +
-      `Dedica EC685: ${fmt(P.transferencia(D))} por transferencia (${OFF}% OFF) o ${D.cuotas} cuotas sin interés de ${fmt(P.cuota(D))} en Mercado Libre.\n` +
       'No se combinan. Envío gratis a todo el país.\n\n' +
       '¿Sos 5° B o 3° A? Escribinos por WhatsApp y te hacemos la cuenta con tus números 👇\n\n#cafeencasa #ahorro #delonghi #magnificas',
     placas: [
@@ -928,7 +927,7 @@ const PIEZAS = [
         lineas: [[`${CAFES_DIA * 365} cafés × ${fmt(TIENDA.precioCafeAfuera)}`, fmt(ANIO_AFUERA)], ['Medialunas "solo por hoy"', 'sin contar'], ['Paraguas olvidados', 'varios']],
         total: ['TOTAL', fmt(ANIO_AFUERA)], sigue: 'Plot twist' },
       { t: 'texto', ep: 'Plot twist', h: 'La Magnifica S <mark>se paga sola</mark>', graf: 'amortizacion',
-        chica: `Magnifica S a ${fmt(P.transferencia(M))} por transferencia. La Dedica (${fmt(P.transferencia(D))}) se paga en unos ${MESES_DEDICA} meses. Valores aproximados (precios al 26/10).`,
+        chica: `Magnifica S a ${fmt(P.transferencia(M))} por transferencia. Valores aproximados (precios al 26/10).`,
         sigue: 'Última pregunta' },
       { t: 'cta', tono: 'oscuro', ep: 'Sin juzgar (bueno, un poco)', h: '¿Sos 5° B o 3° A?',
         sub: 'Escribinos y te hacemos la cuenta con tus números.', boton: 'Escribinos por WhatsApp' }
@@ -954,7 +953,7 @@ const PIEZAS = [
       { t: 'error', icono: 'bar', n: 2, de: 5, h: 'Mirar solo el precio de la máquina.',
         p: 'Lo caro es lo que gastás en café todos los meses.', graf: 'mes', sigue: 'Para los de cortado' },
       { t: 'error', tono: 'gris', icono: 'leche', n: 3, de: 5, h: 'Olvidarte de la leche.', p: 'Si sos de cortado, cappuccino o latte, el espumador no es un detalle.',
-        evitar: 'Fijate que tenga vaporizador. La Magnifica S y la Dedica lo traen.', img: F + 'pedido-bar-tazas.jpg', sigue: 'El 4 está en tu alacena' },
+        evitar: 'Fijate que tenga vaporizador. La Magnifica S lo trae.', img: F + 'pedido-bar-tazas.jpg', sigue: 'El 4 está en tu alacena' },
       { t: 'error', icono: 'frasco', n: 4, de: 5, h: 'Comprar molido en paquetes gigantes.', p: 'El café pierde aroma apenas se muele. El kilo abierto en marzo… ya sabés.',
         evitar: 'Comprá de a poco, o en grano y molelo en el momento.', sigue: 'El último' },
       { t: 'error', tono: 'oscuro', icono: 'calendario', n: 5, de: 5, h: 'No preguntar cuándo llega.', p: 'Sobre todo en diciembre.',
@@ -965,7 +964,7 @@ const PIEZAS = [
         sigue: 'Una pregunta' },
       { t: 'cta', tono: 'oscuro', ep: 'El 4 no cuenta: lo hicimos todos', h: '¿Cuál casi te pasa?',
         sub: 'Escribinos antes de comprar: te ayudamos a medir y elegir.', boton: 'Escribinos por WhatsApp',
-        chica: `Magnifica S ${fmt(P.transferencia(M))} · Dedica ${fmt(P.transferencia(D))} por transferencia (${OFF}% OFF), o cuotas sin interés en Mercado Libre. No se combinan.` }
+        chica: `Magnifica S ${fmt(P.transferencia(M))} por transferencia (${OFF}% OFF), o cuotas sin interés en Mercado Libre. No se combinan.` }
     ]
   },
   {
