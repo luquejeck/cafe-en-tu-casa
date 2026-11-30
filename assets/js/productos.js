@@ -7,6 +7,7 @@
      · cambiar el % transferencia -> TIENDA.descuentoTransferencia
      · cambiar links de ML        -> linkML
      · marcar sin stock           -> stock: false
+     · aviso de disponibilidad    -> disponibilidad: 'texto' (opcional)
    Todo lo demás (valor de cuota, precio con descuento, ahorro,
    porcentaje OFF) se calcula solo.
    ============================================================ */
@@ -67,6 +68,7 @@ const PRODUCTOS = [
     precioML:    1499367,
     cuotas: 9,
     stock: true,
+    disponibilidad: 'Unidad en camino · Despacho apenas llega',   // texto opcional junto al stock; borralo cuando haya en depósito
     color: 'Negro',
     medidas: { ancho: 24, profundidad: 44, alto: 36 },
     linkML: 'https://www.mercadolibre.com.ar/cafetera-delonghi-ecam11112b-magnifica-s-super-auto/up/MLAU3558782080?pdp_filters=item_id:MLA2561979252',
@@ -151,7 +153,7 @@ const PRODUCTOS = [
     precioLista: 790000,
     precioML:    790000,
     cuotas: 9,
-    stock: true,
+    stock: false,
     color: '',                          // no se indica el color
     medidas: { ancho: 14.9, profundidad: 33, alto: 30.4 },
     linkML: 'https://articulo.mercadolibre.com.ar/MLA-1785846595-cafetera-portatil-delonghi-dedica-ec685-automatica-blanca-expreso-blanco-_JM',
