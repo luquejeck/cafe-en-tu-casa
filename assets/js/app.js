@@ -191,7 +191,7 @@ function renderPDP(id) {
       <p class="compra-tagline">${p.tagline}</p>
 
       <p class="estado-stock${p.stock ? '' : ' agotado'}">
-        ${p.stock ? 'Stock disponible · Envío inmediato' : 'Sin stock · Consultá disponibilidad'}
+        ${p.stock ? (p.disponibilidad || 'Stock disponible · Envío inmediato') : 'Sin stock · Consultá disponibilidad'}
       </p>
 
       ${pagosHTML(p)}
