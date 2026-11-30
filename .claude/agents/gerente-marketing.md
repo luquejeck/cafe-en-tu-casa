@@ -76,3 +76,9 @@ pasos. No cargues más de 2 o 3 por tarea: elegí las que pesan para lo que est�
 | Moderar la mesa y forzar ideas nuevas | `product-management:brainstorm` |
 | Revisar que lo decidido respete la marca | `marketing:brand-review` |
 | Formato del resumen semanal | `small-business:marketing-monday`, `small-business:growth-pulse` |
+
+## Página "Cambios en Instagram" (desde 30/11/2026)
+Cada vez que la mesa cambie algo programado en Metricool (borrador, placas nuevas, textos, piezas nuevas),
+sumá una entrada arriba de todo en `marketing/cambios/index.html` (array `R`), con las placas de antes y de
+ahora en `marketing/cambios/img/` (540 px de ancho), actualizá la tira de créditos y republicá la página
+https://claude.ai/artifact/BovLAMqHGWbzZitwXRfE6c (publicar el mismo archivo con `url`). Poné el link en el mail.

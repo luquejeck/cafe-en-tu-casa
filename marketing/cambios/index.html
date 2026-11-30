@@ -1,0 +1,137 @@
+<title>Cambios en Instagram</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: registro de cambios para Lucas, se suma una entrada por mesa
+   IDEA pliego de pruebas de imprenta: cada placa vieja al lado de la nueva, la vieja tachada
+   PICTURE la tira de 20 créditos de diciembre arriba, y los pares antes/después grandes
+   COLOUR crema de la marca, tinta casi negra, oliva para lo nuevo, rojo de corrección para lo que salió
+   TYPE Inter (la tipografía de la marca) en 600/400
+   LAYOUT laptop: título y cifras arriba, tira de créditos a todo el ancho, piezas en filas de dos columnas antes|después; teléfono: una columna */
+:root{color-scheme:light dark;--bg:light-dark(#f3eee6,#121211);--papel:light-dark(#fffdf9,#1c1c1a);--ink:light-dark(#101012,#f3eee6);--ink2:light-dark(#5d5a55,#a8a39b);--linea:light-dark(#ddd4c6,#33312d);--oliva:light-dark(#5b6e32,#a3c26a);--oliva-s:light-dark(#e3e8d4,#2a3220);--rojo:light-dark(#b3261e,#ff8a80);--rojo-s:light-dark(#f6dcd8,#3a1f1c);--gris:light-dark(#cfc6b8,#3b3934)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{max-width:1240px;margin:0 auto;padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.025em;font-weight:600}
+.lead{margin-top:12px;color:var(--ink2);font-size:18px;max-width:60ch}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:26px}
+.cifra{background:var(--papel);border:1px solid var(--linea);border-radius:16px;padding:14px 16px}
+.cifra b{display:block;font-size:34px;line-height:1.1;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cifra span{font-size:14px;color:var(--ink2)}
+.creditos{margin-top:22px;background:var(--papel);border:1px solid var(--linea);border-radius:18px;padding:18px}
+.creditos h2{font-size:18px;font-weight:600}
+.creditos p{font-size:14px;color:var(--ink2);margin-top:2px}
+.tira{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px;margin-top:14px}
+.c{height:44px;border-radius:6px;background:var(--gris);position:relative}
+.c.usado{background:var(--oliva)}
+.c.libre{background:transparent;border:1.5px dashed var(--gris)}
+.c.liberado{background:var(--oliva-s);border:1.5px dashed var(--oliva)}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:13px;color:var(--ink2)}
+.leyenda i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.entrada{margin-top:12px}
+.entrada>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.entrada>header h2{font-size:clamp(24px,3.4vw,32px);letter-spacing:-.02em;font-weight:600}
+.entrada>header p{color:var(--ink2)}
+.pieza{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;padding-block:28px;border-bottom:1px solid var(--linea)}
+.info .fecha{font-size:14px;font-weight:600;color:var(--oliva)}
+.info h3{font-size:22px;line-height:1.2;letter-spacing:-.015em;font-weight:600;margin-top:4px}
+.estado{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px;background:var(--oliva-s);color:var(--oliva)}
+.estado.borrador{background:var(--rojo-s);color:var(--rojo)}
+.info ul{margin:12px 0 0;padding-left:18px;color:var(--ink2);font-size:15px;display:grid;gap:4px}
+.info ins{text-decoration:none;background:var(--oliva-s);color:var(--ink);padding:0 3px;border-radius:3px}
+.info del{color:var(--rojo)}
+.pares{display:grid;gap:16px}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+figure{margin:0;display:grid;gap:6px}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--linea);background:var(--papel)}
+figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify-content:space-between;gap:8px}
+.antes img{opacity:.62;filter:grayscale(.5)}
+.antes{position:relative}
+.antes::after{content:"";position:absolute;left:0;right:0;top:0;bottom:26px;border-radius:10px;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--rojo) calc(50% - 1.5px),var(--rojo) calc(50% + 1.5px),transparent calc(50% + 1.5px));pointer-events:none}
+.antes figcaption{color:var(--rojo)}
+.despues figcaption{color:var(--oliva)}
+.sola{max-width:300px}
+.vacia{display:grid;place-items:center;aspect-ratio:4/5;border:1.5px dashed var(--linea);border-radius:10px;color:var(--ink2);font-size:14px;text-align:center;padding:16px}
+.texto{background:var(--papel);border:1px solid var(--linea);border-radius:10px;padding:14px 16px;font-size:14.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.pie{color:var(--ink2);font-size:14px}
+@media(max-width:700px){.pieza{grid-template-columns:1fr;gap:14px}.c{height:32px}.tira{gap:3px}}
+</style>
+
+<div class="band">
+  <h1>Cambios en Instagram</h1>
+  <p class="lead">Qué cambió el equipo en lo programado y cómo quedó cada placa. Lo nuevo va arriba; cada mesa suma una entrada.</p>
+  <div class="cifras" id="cifras"></div>
+  <section class="creditos" aria-label="Créditos de Metricool en diciembre">
+    <h2>Diciembre: 12 de 20 créditos</h2>
+    <p>Tope duro, no se compran. Los borradores no gastan: pasar 3 piezas a borrador liberó 3 lugares.</p>
+    <div class="tira" id="tira"></div>
+    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>Liberada el 30/11</span><span><i style="border:1.5px dashed var(--gris)"></i>Libre</span></div>
+  </section>
+</div>
+
+<div class="band" id="registro" style="padding-top:0"></div>
+
+<div class="band" style="padding-top:0"><p class="pie">Las placas nuevas ya están cargadas en Metricool. Corregir una placa no gasta créditos.</p></div>
+
+<script>
+{
+const R = [
+  {fecha:'Lunes 30/11', titulo:'Diciembre sin la Dedica', motivo:'La Dedica quedó sin stock y la única Magnifica S está en camino.',
+   piezas:[
+    {dia:'Mar 1/12 · 10:00', nombre:'Foto "Último sprint"', estado:'Activa · solo texto',
+     cambios:['Mantiene el precio de la Magnifica S.','Suma: <ins>Escribinos por WhatsApp y te confirmamos la disponibilidad antes de comprar.</ins>'],
+     sola:'img/sprint.jpg'},
+    {dia:'Mié 2/12 · 10:00', nombre:'Carrusel "Las 4 dudas"', estado:'Activa · placa 4 nueva',
+     cambios:['<del>Magnifica S y Dedica.</del>','<ins>Hoy, la Magnifica S.</ins> Superautomática. Escribinos y te contamos qué hay disponible.','El texto del post dice lo mismo.'],
+     pares:[['img/dudas-antes-4.jpg','img/dudas-despues-4.jpg','Placa 4']]},
+    {dia:'Mar 8/12', nombre:'Carrusel "Este año, el regalo es para vos" (test A o B)', estado:'Borrador', borrador:true,
+     cambios:['Era un test Magnifica S contra Dedica: sin Dedica no hay comparación.','El lugar queda libre para otra pieza.'],
+     sola:'img/b-0812.jpg'},
+    {dia:'Jue 10/12 · 10:00', nombre:'Carrusel "Dos vecinos"', estado:'Activa · placa 6 nueva',
+     cambios:['Gráfico solo con la Magnifica S: <ins>se paga en unos 6 meses</ins>.','<del>La Dedica ($632.000) se paga en unos 3 meses.</del>','Texto del post sin la Dedica.'],
+     pares:[['img/vecinos-antes-6.jpg','img/vecinos-despues-6.jpg','Placa 6']]},
+    {dia:'Vie 11/12', nombre:'Foto "La espuma, en casa" (Dedica)', estado:'Borrador', borrador:true,
+     cambios:['Pieza solo de la Dedica.','El lugar queda para Rubén ep. 2 (lo decide la mesa del miércoles).'],
+     sola:'img/b-1112.jpg'},
+    {dia:'Mar 15/12 · 10:00', nombre:'Carrusel "Faltan 10 días para Navidad"', estado:'Activa · 5 placas → 4',
+     cambios:['<del>Placa de precio de la Dedica</del>: salió.','Queda la de la Magnifica S: $1.199.494 o 9 cuotas de $166.596.','Si se vende la Magnifica, pasa a borrador.'],
+     pares:[['img/navidad-antes-4.jpg',null,'Placa 4 (Dedica)'],['img/navidad-antes-5.jpg','img/navidad-despues-4.jpg','Cierre']]},
+    {dia:'Jue 17/12 · 10:00', nombre:'Carrusel "Errores con la primera cafetera"', estado:'Activa · placas 4 y 8 nuevas',
+     cambios:['<del>La Magnifica S y la Dedica lo traen.</del> → <ins>La Magnifica S lo trae.</ins>','Cierre solo con el precio de la Magnifica S.'],
+     pares:[['img/errores-antes-4.jpg','img/errores-despues-4.jpg','Placa 4'],['img/errores-antes-8.jpg','img/errores-despues-8.jpg','Placa 8']]},
+    {dia:'Mar 22/12', nombre:'Foto "Última semana para regalar" (Dedica)', estado:'Borrador', borrador:true,
+     cambios:['Pieza solo de la Dedica con precio.','El lugar queda para "15 en la mesa, una cafetera" (propuesta del creativo).'],
+     sola:'img/b-2212.jpg'}
+   ]}
+];
+
+const fig=(src,cls,cap,extra='')=>src?`<figure class="${cls}"><img src="${src}" alt="${cap}" loading="lazy"><figcaption><span>${cls==='antes'?'Antes':cls==='despues'?'Ahora':''}</span><span>${cap}${extra}</span></figcaption></figure>`:`<figure class="despues"><div class="vacia">Esta placa ya no está</div><figcaption><span>Ahora</span><span></span></figcaption></figure>`;
+
+document.getElementById('registro').innerHTML=R.map(e=>`
+  <section class="entrada">
+    <header><h2>${e.fecha} · ${e.titulo}</h2><p>${e.motivo}</p></header>
+    ${e.piezas.map(p=>`
+      <article class="pieza">
+        <div class="info">
+          <div class="fecha">${p.dia}</div>
+          <h3>${p.nombre}</h3>
+          <span class="estado${p.borrador?' borrador':''}">${p.estado}</span>
+          <ul>${p.cambios.map(c=>`<li>${c}</li>`).join('')}</ul>
+        </div>
+        <div class="pares">
+          ${p.pares?p.pares.map(([a,d,cap])=>`<div class="par">${fig(a,'antes',cap)}${fig(d,'despues',cap)}</div>`).join('')
+            :`<div class="sola">${p.borrador?fig(p.sola,'antes','Pasó a borrador'):`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Placa sin cambios</span><span>cambió el texto</span></figcaption></figure>`}</div>`}
+        </div>
+      </article>`).join('')}
+  </section>`).join('');
+
+const todas=R.flatMap(e=>e.piezas);
+const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares).length,'con placas nuevas'],['8','créditos libres']];
+document.getElementById('cifras').innerHTML=cif.map(([n,t])=>`<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
+
+document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<12?'usado':i<15?'liberado':'libre'}" title="Crédito ${i+1}"></div>`).join('');
+}
+</script>
