@@ -11,9 +11,31 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 ## Semana actual
 
 **Semana del 30/11 al 6/12/2026**
-**Foco:** alcance nuevo (cuentas que no nos siguen). Meta de la semana: 1.000 cuentas no seguidoras alcanzadas.
-**Por qué:** la cuenta llega a 22-60 personas por pieza; sin gente nueva no hay nada que convertir. El
-único formato que salió de la burbuja fue el reel de humor o historia sin precio (579 a 1.300 vistas).
+**Foco:** alcance nuevo sin prometer lo que no hay. Metas (analista, realistas): un reel con 300 vistas o más,
+3 guardados + compartidos en la semana, +3 seguidores netos.
+**Por qué:** las 3 piezas de la semana pasada llevaban precio y quedaron entre 0,38× y 0,57× de su mediana, con
+0 guardados. Además la Dedica quedó sin stock y la única Magnifica S está en camino: sacamos la Dedica de
+diciembre y bajamos el precio a pocas piezas.
+
+**Stock (desde 30/11):** Dedica sin stock → fuera de todas las piezas. Magnifica S: una unidad en camino. Si se
+vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya salió; quedan 15/12 y 29/12).
+
+**Diciembre en Metricool:** 12 activas de 20 (8 libres, se usan en la mesa del miércoles/viernes).
+| Fecha | Pieza | Estado |
+|---|---|---|
+| Mar 1/12 10:00 | Foto "Último sprint" Magnifica S (precio + "te confirmamos la disponibilidad") | activa |
+| Mié 2/12 10:00 | Carrusel 4 dudas (modelos: "Hoy, la Magnifica S") | activa, placas nuevas |
+| Jue 3/12 18:00 | Reel Rubén ep.1 | activa |
+| Vie 4/12 10:00 | Carrusel familia | activa |
+| Lun 7/12 | "Mi viejo" Trial Reel | solo si Lucas lo filma antes del jue 3/12 |
+| Mar 8/12 | Test A/B Magnifica vs Dedica | borrador (sin Dedica no hay test) |
+| 9/12, 16/12 | Relatos 1 y 2 (voz ElevenLabs + música) | esperan créditos de voz |
+| 10/12 | Dos vecinos (sin Dedica) | activa, placas nuevas |
+| 11/12 | Dedica espuma → lugar para Rubén ep.2 | borrador |
+| 15/12 | Antes de Navidad (solo Magnifica) | activa, placas nuevas |
+| 17/12 | Errores primera cafetera (sin Dedica) | activa, placas nuevas |
+| 22/12 | Dedica regalo → lugar para "15 en la mesa, una cafetera" | borrador |
+| 9, 18, 21, 28, 29/12 | sin cambios | activas |
 
 ## Experimentos activos
 
@@ -51,3 +73,4 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Semana | Seguidores | Ganados netos | Vistas | Alcance | No seguidores alcanzados | Guardados + compartidos | WhatsApp de IG | Foco |
 |---|---|---|---|---|---|---|---|---|
 | 20-26/11 | 810 | 0 | ~340 | ~200 (suma diaria) | sin dato | 0 | sin medir | (sistema anterior) |
+| 23-29/11 | 811 | 0 (+1/−1) | 593 (sin el 29) | 357 (suma diaria) | sin dato | 0 | sin dato | Black Friday |

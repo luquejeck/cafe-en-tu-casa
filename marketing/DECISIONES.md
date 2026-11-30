@@ -9,8 +9,9 @@
 |---|---|---|
 | 28/11 | Grano para el tostador socio | Sí, hasta $60.000 por mes |
 | 28/11 | Pauta solo sobre reels que pasen 3× la mediana | Sí, hasta $112.000 por mes y $56.000 por empuje, avisando antes de cada uno |
-| 28/11 | Publicar el cambio del WhatsApp "Hola, vengo de Instagram" en el sitio | Sí (probado, PR listo) |
-| 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | A definir |
+| 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
+| 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
+| 30/11 | Créditos de ElevenLabs (plan Starter, unos US$5) y reconectar el conector | Sí, antes del 7/12, para los 2 relatos |
 
 ## Decisiones de Lucas
 
@@ -24,6 +25,30 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 30/11/2026 · Mesa del lunes (semana del 30/11 al 6/12)
+**Datos (analista):** 23-28/11, 593 vistas, 357 de alcance, 811 seguidores (0 netos), 0 guardados y
+compartidos. Reel BF 64 vistas (0,38×), foto Dedica 57 (0,57×), carrusel BF 90 (0,49×): todo con precio, todo
+abajo. Metricool no da no seguidores ni historias: hace falta una captura de Estadísticas de Lucas.
+
+**Novedad:** la Dedica quedó sin stock y la única Magnifica S está en camino (PR #10 de Lucas).
+
+**Ronda 1 y crítica (en una vuelta sobre la propuesta del gerente):**
+- Ventas: no publicar el precio todas las semanas con una sola unidad; el test A/B del 8/12 no tiene sentido
+  sin Dedica (cerrarlo, no rehacerlo); dejar la Dedica como "consultá" rompe la regla "solo modelos con stock".
+- Creativo: usar los créditos libres en piezas que no dependan del stock (Mi viejo 7/12, Rubén ep.2 11/12,
+  "15 en la mesa, una cafetera" 22/12, "El año que te pasó por encima" 29/12), 2 de reserva. Relatos: esperar la
+  voz de ElevenLabs; si no hay antes del 14/12, diciembre cierra con 0 de 2 y se dice así.
+- Crecimiento: no prestar la única Magnifica; 3 DMs sin máquina física y sin decir "probamos su grano".
+- Comunidad: sacar la destacada de la Dedica antes del martes; respuestas honestas sin fechas.
+- Analista: también limpiar 2/12 y 10/12, rehacer placas (no solo texto); bajar metas.
+
+**Decisión del gerente:**
+- Borrador: 8/12 (test A/B), 11/12 (Dedica espuma), 22/12 (Dedica regalo).
+- Placas y textos nuevos sin Dedica: 2/12 dudas, 10/12 dos vecinos, 15/12 antes de Navidad, 17/12 errores.
+- 1/12 mantiene el precio y suma "te confirmamos la disponibilidad antes de comprar".
+- Diciembre: 12 de 20. Los créditos libres se asignan el miércoles con lo que esté producido.
+- Disidencia: el analista proponía reactivar "Los del PH" como Trial Reel; no, Lucas lo descartó por concepto.
 
 ### 29/11/2026 · PRUEBA de la mesa del lunes (semana del 30/11 al 6/12)
 > Corrida de prueba: no se tocó Metricool. La mesa real del lunes 30/11 parte de esta acta.
