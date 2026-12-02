@@ -1,31 +1,26 @@
-# Voz en off: reel 2 "Ficha técnica" (26,5 s)
+# Voz en off: reel 2 "Ficha técnica" (26,5 s) — versión fluida
 
-Tono: cálido, seguro, sin apuro, como recomendándoselo a un amigo. Hablá con voseo natural.
-Cada frase tiene que entrar en su ventana de tiempo; si sobra, mejor dejar un silencio.
+Tono: cálido, seguro, sin apuro, como contándoselo a un amigo. Leelo de corrido, respirando en cada salto de línea.
+Son unas 65 palabras: entran justo en 26 segundos a ritmo tranquilo.
 
-| Seg. | En pantalla | Voz |
-|---|---|---|
-| 0 – 3 | 15 bares de presión | Quince bares de presión. Eso es un espresso de verdad. |
-| 3 – 6 | Simple · Doble · Vapor | Tres botones: simple, doble o vapor. Nada más. |
-| 6 – 9 | 15 cm de ancho | Mide quince centímetros. Entra en cualquier mesada. |
-| 9 – 12,5 | Gira al perfil · 1,1 litros | El depósito de agua se saca para llenarlo fácil. |
-| 12,5 – 15,5 | 0:40 → Lista. | En unos cuarenta segundos, está lista. |
-| 15,5 – 19 | Cortado · Cappuccino · Latte | Con el vapor hacés cortado, cappuccino o latte. Como a vos te gusta. |
-| 19 – 23,5 | Tu café de cafetería, en casa | Dejá de pagar por un café que ni te gusta. Tu café de cafetería, en casa. |
-| 23,5 – 26,5 | Dedica EC685 + WhatsApp | De'Longhi Dedica. Escribinos por WhatsApp. |
+## Texto para leer
 
-## Texto corrido (para leer de una)
-
-Quince bares de presión. Eso es un espresso de verdad.
-Tres botones: simple, doble o vapor. Nada más.
-Mide quince centímetros. Entra en cualquier mesada.
-El depósito de agua se saca para llenarlo fácil.
-En unos cuarenta segundos, está lista.
-Con el vapor hacés cortado, cappuccino o latte. Como a vos te gusta.
-Dejá de pagar por un café que ni te gusta. Tu café de cafetería, en casa.
+Quince bares de presión: un espresso de verdad, con crema.
+Con solo tres botones elegís simple, doble o vapor…
+y mide quince centímetros, así que entra en cualquier mesada.
+En unos cuarenta segundos ya está lista,
+y con el vapor te hacés un cortado, un cappuccino o un latte, como a vos te gusta.
+Tu café de cafetería, todos los días, en tu casa.
 De'Longhi Dedica. Escribinos por WhatsApp.
 
-## Cómo grabarlo
-- Con el celular (notas de voz o grabadora), a un palmo de la boca, en una habitación con ropa o cortinas (no en la cocina ni el baño: hacen eco).
-- Grabá cada línea por separado, 2 o 3 tomas de cada una, dejando 1 segundo de silencio antes y después.
-- Mandame los audios y los ubico en su lugar, bajo la música cuando hablás y limpio el ruido.
+## Dónde cae cada frase (referencia, no hace falta clavarlo)
+
+| Seg. | En pantalla | Frase |
+|---|---|---|
+| 0 – 3 | 15 bares | Quince bares de presión: un espresso de verdad, con crema. |
+| 3 – 6 | Simple · Doble · Vapor | Con solo tres botones elegís simple, doble o vapor… |
+| 6 – 12,5 | 15 cm · depósito | …y mide quince centímetros, así que entra en cualquier mesada. |
+| 12,5 – 15,5 | 0:40 → Lista. | En unos cuarenta segundos ya está lista, |
+| 15,5 – 19 | Cortado · Cappuccino · Latte | y con el vapor te hacés un cortado, un cappuccino o un latte, como a vos te gusta. |
+| 19 – 23,5 | Tu café de cafetería, en casa | Tu café de cafetería, todos los días, en tu casa. |
+| 23,5 – 26,5 | Dedica + WhatsApp | De'Longhi Dedica. Escribinos por WhatsApp. |
