@@ -11,7 +11,8 @@
 | 28/11 | Pauta solo sobre reels que pasen 3× la mediana | Sí, hasta $112.000 por mes y $56.000 por empuje, avisando antes de cada uno |
 | 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
-| 30/11 | Créditos de ElevenLabs (plan Starter, unos US$5) y reconectar el conector | Sí, antes del 7/12, para los 2 relatos |
+| 30/11 | Créditos de ElevenLabs (plan Starter, unos US$5) y reconectar el conector | Sí, antes del 12/12: los 2 relatos (13 y 16/12) ya salen con texto y música; la voz se suma editando el post |
+| 02/12 | Fotos de Flow para las fiestas (`instagram/fotos/PROMPTS-fiestas.md`, 6 prompts) | Opcional: las piezas ya salen con fotos que tenemos; si llegan, se cambian gratis |
 
 ## Decisiones de Lucas
 
@@ -25,6 +26,22 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 02/12/2026 · Pedido de Lucas: "programá todo diciembre, nada de fotos sueltas"
+**Qué se hizo (productor, con las reglas del equipo):** se usaron los 8 créditos libres (20 de 20) y se
+cambiaron las 3 fotos sueltas por carruseles editando los posts (0 créditos).
+- Fotos sueltas → carruseles: 9/12 "5 reuniones que podían ser un mail", 18/12 "5 señales de que te merecés el
+  regalo", 29/12 "Propósitos 2027" (se le sacó el precio: con una sola Magnifica, el precio queda solo el 15/12).
+- Nuevos: reels 8/12 "¿Alguien hace café?", 13/12 relato 1, 16/12 relato 2 (Trial Reel), 24/12 "La mañana del
+  25", 31/12 "Tu 2026 en cafés"; carruseles 11/12 grano en el súper, 14/12 amigo invisible, 22/12 "15 en la
+  mesa, una cafetera". Los borradores viejos de la Dedica del 8, 11 y 22/12 se reusaron para estas piezas.
+- 28/12 iced latte: placas rehechas sin la Dedica (tenía foto, consejo y precio de la Dedica).
+- Criterio de Instagram: reels con gancho en el primer cuadro, cambio de foto cada 2-3 s, se entienden sin
+  sonido, cierre "Mandáselo a…"; carruseles con quiz o lista y cierre para guardar o mandar; palabra clave en la
+  primera línea; marca de IA; cero hashtags.
+- Cambios a la mesa del 2/12: Rubén ep.2 no entra en diciembre (el 8/12 lo ocupa el reel de las fiestas; si el
+  ep.1 anda, ep.2 va a enero). Los relatos salen sin voz hasta que vuelva ElevenLabs.
+- Sin reserva de créditos: los cambios de diciembre se hacen editando (gratis), no creando.
 
 ### 02/12/2026 · Mesa del miércoles (seguimiento)
 **Datos (analista):** foto "Último sprint" (1/12, con precio) 49 vistas, 23 de alcance, 0 guardados (0,5× la

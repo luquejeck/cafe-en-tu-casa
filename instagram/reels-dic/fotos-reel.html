@@ -56,7 +56,12 @@ function palabras(html) {
   html.split(/(<mark>|<\/mark>|<br>)/).forEach(seg => {
     if (seg === '<mark>') m = 1; else if (seg === '</mark>') m = 0;
     else if (seg === '<br>') out.push({ br: 1 });
-    else seg.split(/(\s+)/).filter(Boolean).forEach(w => out.push(/^\s+$/.test(w) ? { sp: 1 } : { w, m }));
+    else seg.split(/(\s+)/).filter(Boolean).forEach((w, k) => {
+      if (/^\s+$/.test(w)) out.push({ sp: 1 });
+      // puntuación pegada a la palabra anterior (".", ",", "?"): no se separa en otra línea
+      else if (k === 0 && /^[.,;:?!…]/.test(w) && out.length && out[out.length - 1].w) out[out.length - 1].w += w;
+      else out.push({ w, m });
+    });
   });
   return out;
 }
@@ -104,8 +109,8 @@ window.cuadro = f => {
     o.d.style.opacity = op; o.d.style.zIndex = i;
     const k = (f - o.a) / dur;
     if (o.img) o.img.style.transform = `scale(${1 + .08 * Math.max(0, Math.min(1.15, k))})`;
-    const t0 = i === 0 ? 2 : FUNDIDO - 3;   // la primera escena muestra el texto casi de entrada (gancho)
-    o.words.forEach((w, j) => { const x = suave((f - o.a - t0 - j * 2.2) / 7);
+    const t0 = i === 0 ? 2 : FUNDIDO - 3, paso = o.e.fin ? 1.4 : 2.2;   // la placa final entra más rápido   // la primera escena muestra el texto casi de entrada (gancho)
+    o.words.forEach((w, j) => { const x = suave((f - o.a - t0 - j * paso) / 7);
       w.style.opacity = x; w.style.transform = `translateY(${(1 - x) * 26}px)`; });
   });
   gc.putImageData(ruido, -(f * 37 % 200), -(f * 53 % 300)); gc.putImageData(ruido, 540 - (f * 37 % 200), 960 - (f * 53 % 300));

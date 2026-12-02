@@ -38,7 +38,7 @@ function fueraDeZona(c) {
     const total = await page.evaluate(() => window.TOTAL);
     const destino = path.join(dir, id + '.mp4');
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-',
-      '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
+      '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
       '-r', '30', '-movflags', '+faststart', destino], { stdio: ['pipe', 'inherit', 'inherit'] });
     const problemas = new Map();
     for (let f = 0; f < total; f++) {

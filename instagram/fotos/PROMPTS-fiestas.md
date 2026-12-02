@@ -33,3 +33,8 @@ Máquina, cuando aparece: "a black De'Longhi Magnifica S bean-to-cup espresso ma
 ## 5. `primero-de-enero.jpg` · reel del 31/12 y carrusel del 29/12
 > Morning of January 1st, terrace table with leftover confetti and two empty champagne glasses, a couple in their 60s
 > in linen sharing the first coffee of the year, sun already strong, relaxed smiles, summer. 9:16.
+
+## 6. `iced-latte-magnifica.jpg` · tapa del 28/12 "Iced latte en 3 pasos" (hoy sale con otra foto)
+> Tall glass of iced latte with visible layers of milk and espresso and ice cubes, on a light oak kitchen counter
+> next to a black De'Longhi Magnifica S bean-to-cup machine, hard summer afternoon sunlight with leaf shadows,
+> condensation on the glass, a hand about to pick it up. Vertical 4:5.

@@ -54,6 +54,8 @@ const mesesAmort  = Math.ceil(P.transferencia(M) / (mesAfuera - mesCasa));
 const MESES_DEDICA = Math.ceil(P.transferencia(D) / (mesAfuera - mesCasa));
 const ANIO_AFUERA  = TIENDA.precioCafeAfuera * CAFES_DIA * 365;
 const ANIO_CASA    = costoCasa * CAFES_DIA * 365;
+/* cuando exista instagram/fotos/iced-latte-magnifica.jpg (PROMPTS-fiestas.md, n.º 6) pasar a true */
+const ICED_MAGNIFICA = false;
 const F = 'instagram/fotos/';   // fotos de Google Flow
 
 const PIEZAS = [
@@ -1015,7 +1017,7 @@ const PIEZAS = [
       '¿Iced latte o espresso aunque haga 35°? Escribinos por WhatsApp desde el link de la bio 👇\n\n#icedlatte #cafeencasa #verano #delonghi #dedica',
     placas: [
       { t: 'tapa', ep: 'Se viene el calor', h: 'Tu iced latte, <mark>en casa</mark>, en 3 pasos.',
-        sub: 'Sin fila y sin vasito de plástico.', img: F + 'dedica-iced-latte.jpg', desliza: 'Primero, un quiz' },
+        sub: 'Sin fila y sin vasito de plástico.', img: F + (ICED_MAGNIFICA ? 'iced-latte-magnifica.jpg' : 'pedido-bar-tazas.jpg'), desliza: 'Primero, un quiz' },
       { t: 'quiz', tono: 'gris', ep: 'Adiviná', h: '¿Qué va primero en el vaso?',
         ops: ['El espresso', 'La leche', 'El hielo'], sigue: 'La respuesta' },
       { t: 'revela', ep: 'Respuesta: C', num: 'El hielo', sub: 'Después la leche y, al final, el espresso.', graf: 'iced', sigue: 'Paso 1' },
@@ -1024,14 +1026,9 @@ const PIEZAS = [
       { t: 'error', icono: 'leche', n: 2, de: 3, h: 'Leche fría.', p: 'Unos 150 ml, o la vegetal que uses.',
         titEvitar: 'Tip', evitar: 'Si lo querés dulce, el azúcar va en el espresso caliente: en la leche fría no se disuelve.', sigue: 'Paso 3' },
       { t: 'error', tono: 'gris', icono: 'taza', n: 3, de: 3, h: 'Espresso doble, encima.', p: 'Recién hecho y despacio: vas a ver la mezcla bajando.',
-        titEvitar: 'Tip', evitar: 'Con la Magnifica S o la Dedica, un botón.', img: F + 'dedica-espresso-travertino.jpg', sigue: 'Así queda' },
-      { t: 'foto', ep: 'Resultado', h: 'Así queda.', sub: 'Y el segundo te sale mejor.', img: F + 'dedica-iced-latte-living.jpg', llena: true, sigue: 'Con qué hacerlo' },
-      { t: 'lista', tono: 'gris', ep: 'Con qué hacerlo', h: 'Por transferencia',
-        items: [[`Magnifica S · ${fmt(P.transferencia(M))}`, `o ${M.cuotas} cuotas sin interés de ${fmt(P.cuota(M))} en Mercado Libre.`],
-                [`Dedica EC685 · ${fmt(P.transferencia(D))}`, `o ${D.cuotas} cuotas sin interés de ${fmt(P.cuota(D))} en Mercado Libre.`]],
-        chica: `El ${OFF}% OFF es por transferencia o efectivo; las cuotas, en Mercado Libre. No se combinan. Envío gratis a todo el país.`, sigue: 'Última' },
+        titEvitar: 'Tip', evitar: 'Con la Magnifica S, un botón.', sigue: 'Última' },
       { t: 'cta', tono: 'oscuro', ep: 'Guardalo para el primer día de calor', h: '¿Iced latte o espresso, aunque haga 35°?',
-        sub: 'Contestá en los comentarios. ¿Dudas con tu cafetera? Escribinos.', boton: 'Escribinos por WhatsApp' }
+        sub: 'Contestá en los comentarios. Y mandáselo a quien sufre el calor sin su café.', boton: 'Escribinos por WhatsApp' }
     ]
   }
 ,

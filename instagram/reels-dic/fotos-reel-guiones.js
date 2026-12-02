@@ -13,7 +13,7 @@ const GUIONES = {
     { img: 'pareja-domingo-60-b.jpg', d: 2.0, ep: '3 · Nochebuena', h: 'Con el pan dulce.' },
     { img: 'pareja-domingo-60-c.jpg', d: 2.0, ep: '4 y 5 · Navidad y Año Nuevo', h: 'Después de la sobremesa eterna.' },
     { img: 'manana-manos-taza.jpg', d: 2.4, h: 'Y siempre lo hace <mark>la misma persona</mark>.' },
-    { fin: 1, d: 3.2, ep: 'Café en casa, para todos', h: 'Mandáselo a quien hace el café <mark>en todas las fiestas</mark>.' }
+    { fin: 1, d: 4.2, ep: 'Café en casa, para todos', h: 'Mandáselo a quien hace el café <mark>en todas las fiestas</mark>.' }
   ]},
   // dom 13/12 18:00 · relato 1 "Siempre último en la lista" (versión texto; la voz se suma cuando vuelva ElevenLabs)
   'siempre-ultimo': { musica: 'tarde', portada: 1.6, escenas: [
@@ -22,7 +22,7 @@ const GUIONES = {
     { img: 'manana-manos-taza-b.jpg', d: 1.8, h: '¿Y vos?', grande: 1 },
     { img: 'manana-sin-apuro-55.jpg', d: 2.6, h: '¿Cuándo fue la última vez que <mark>te diste un gusto</mark>?' },
     { img: 'magnifica-latte-cenital.jpg', d: 2.6, h: 'Un café como el de tu cafetería preferida.', p: 'Todas las mañanas. En tu casa.' },
-    { fin: 1, d: 3.4, ep: 'Este año', h: 'El regalo es <mark>para vos</mark>.', p: 'Mandáselo a quien siempre se deja para el final.' }
+    { fin: 1, d: 4.2, ep: 'Este año', h: 'El regalo es <mark>para vos</mark>.', p: 'Mandáselo a quien siempre se deja para el final.' }
   ]},
   // mié 16/12 18:00 · relato 2 "Las mañanas a las apuradas"
   'mananas-apuradas': { musica: 'manana', portada: 1.4, escenas: [
@@ -31,7 +31,7 @@ const GUIONES = {
     { img: 'manana-manos-taza.jpg', d: 2.4, h: '¿Y si la mañana <mark>empezara distinto</mark>?' },
     { img: 'espresso-magnifica.jpg', d: 2.2, h: 'Un botón.', p: 'Grano recién molido.' },
     { img: 'manana-sin-apuro-55.jpg', d: 2.4, h: 'Tu café, como te gusta, <mark>antes de salir</mark>.' },
-    { fin: 1, d: 3.4, ep: 'Café de cafetería, en tu casa', h: 'Los mejores 5 minutos del día <mark>ya son tuyos</mark>.', p: 'Mandáselo a quien vive corriendo a la mañana.' }
+    { fin: 1, d: 4.2, ep: 'Café de cafetería, en tu casa', h: 'Los mejores 5 minutos del día <mark>ya son tuyos</mark>.', p: 'Mandáselo a quien vive corriendo a la mañana.' }
   ]},
   // jue 24/12 11:00 · Nochebuena: la mañana del 25
   'manana-del-25': { musica: 'manana', portada: 1.6, escenas: [
@@ -40,7 +40,7 @@ const GUIONES = {
     { img: 'manana-manos-taza-b.jpg', d: 2.4, h: 'Es el 25 <mark>a la mañana</mark>.' },
     { img: 'manana-sin-apuro-55.jpg', d: 2.6, h: 'Todos duermen.', p: 'La casa en silencio.' },
     { img: 'magnifica-latte-cenital.jpg', d: 2.4, h: 'Y vos, <mark>con tu café</mark>.' },
-    { fin: 1, d: 3.4, ep: '¡Feliz Navidad!', h: 'Mandáselo a quien se levanta <mark>primero el 25</mark>.' }
+    { fin: 1, d: 4.2, ep: '¡Feliz Navidad!', h: 'Mandáselo a quien se levanta <mark>primero el 25</mark>.' }
   ]},
   // jue 31/12 11:00 · fin de año: tu 2026 en cafés
   'anio-en-cafes': { musica: 'sobremesa', portada: 1.6, escenas: [
@@ -50,7 +50,7 @@ const GUIONES = {
     { img: 'pedido-bar-tazas-2.jpg', d: 2.0, h: 'Algunos, en el bar.' },
     { img: 'familia-cafe-mesa.jpg', d: 2.4, h: 'Los mejores, <mark>en casa</mark>.', p: 'Y con alguien.' },
     { img: 'pareja-domingo-60.jpg', d: 2.4, h: '2027: que sean <mark>más de esos</mark>.' },
-    { fin: 1, d: 3.4, ep: '¡Feliz año nuevo!', h: 'Mandáselo a quien compartió <mark>tus cafés</mark> este año.' }
+    { fin: 1, d: 4.2, ep: '¡Feliz año nuevo!', h: 'Mandáselo a quien compartió <mark>tus cafés</mark> este año.' }
   ]}
 };
 if (typeof module !== 'undefined') module.exports = GUIONES;

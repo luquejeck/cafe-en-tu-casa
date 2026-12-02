@@ -65,10 +65,10 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
   <p class="lead">Qué cambió el equipo en lo programado y cómo quedó cada placa. Lo nuevo va arriba; cada mesa suma una entrada.</p>
   <div class="cifras" id="cifras"></div>
   <section class="creditos" aria-label="Créditos de Metricool en diciembre">
-    <h2>Diciembre: 12 de 20 créditos</h2>
-    <p>Tope duro, no se compran. Los borradores no gastan: pasar 3 piezas a borrador liberó 3 lugares.</p>
+    <h2>Diciembre: 20 de 20 créditos</h2>
+    <p>Tope duro, no se compran. Los 8 libres se usaron el 2/12 en 5 reels y 3 carruseles. De acá en adelante, los cambios se hacen editando (no gasta).</p>
     <div class="tira" id="tira"></div>
-    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>Liberada el 30/11</span><span><i style="border:1.5px dashed var(--gris)"></i>Libre</span></div>
+    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>Usada el 2/12</span></div>
   </section>
 </div>
 
@@ -79,6 +79,45 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
 <script>
 {
 const R = [
+  {fecha:'Miércoles 2/12 (noche)', titulo:'Diciembre completo y sin fotos sueltas', motivo:'Pedido de Lucas: programar todo lo que falta de diciembre, con las fiestas, y nada de fotos únicas porque no traccionan.',
+   piezas:[
+    {dia:'Mar 8/12 · 18:00', nombre:'Reel "¿Alguien hace café?"', estado:'Nueva · reel', nueva:true,
+     cambios:['Ocupa el lugar del test A/B (borrador).','Las 5 fiestas de diciembre y la frase que siempre aparece. Cierre: <ins>Mandáselo a quien hace el café en todas las fiestas.</ins>'],
+     sola:'img/r-alguien-hace-cafe.jpg'},
+    {dia:'Mié 9/12 · 10:00', nombre:'"Las 5 reuniones de diciembre que podían ser un mail"', estado:'Activa · foto suelta → carrusel de 8',
+     cambios:['Humor de oficina, quiz por número en los comentarios.','<del>Foto suelta con "Precios y cuotas en la bio".</del>'],
+     pares:[['img/antes-0912.jpg','img/n-0912.jpg','Tapa']]},
+    {dia:'Vie 11/12 · 10:00', nombre:'Carrusel "Cómo elegir café en grano en el súper"', estado:'Nueva · 9 placas', nueva:true,
+     cambios:['Ocupa el borrador de la Dedica.','Guía para guardar: fecha de tostado, torrado, aceite, cómo guardarlo.'],
+     sola:'img/n-1112.jpg'},
+    {dia:'Dom 13/12 · 18:00', nombre:'Reel relato 1 "Siempre último en la lista"', estado:'Nueva · reel', nueva:true,
+     cambios:['Sale con texto y música. Cuando vuelva ElevenLabs se le suma la voz editando el post (gratis).'],
+     sola:'img/r-siempre-ultimo.jpg'},
+    {dia:'Lun 14/12 · 10:00', nombre:'Carrusel "Amigo invisible: 6 regalos para el que ama el café"', estado:'Nueva · 10 placas', nueva:true,
+     cambios:['Regalos chicos de café (no los vendemos): útil y para mandar.','Cierre: <ins>¿Y si el amigo invisible sos vos?</ins>'],
+     sola:'img/n-1412.jpg'},
+    {dia:'Mié 16/12 · 18:00', nombre:'Trial Reel relato 2 "Las mañanas a las apuradas"', estado:'Nueva · trial reel', nueva:true,
+     cambios:['Primero se muestra a no seguidores; si anda, Instagram lo comparte con los seguidores.'],
+     sola:'img/r-mananas-apuradas.jpg'},
+    {dia:'Vie 18/12 · 10:00', nombre:'"Regalátela: 5 señales de que te merecés el regalo"', estado:'Activa · foto suelta → carrusel de 8',
+     cambios:['Mismo mensaje, ahora con 5 señales para contar.'],
+     pares:[['img/antes-1812.jpg','img/n-1812.jpg','Tapa']]},
+    {dia:'Mar 22/12 · 10:00', nombre:'Carrusel "15 en la mesa, una cafetera"', estado:'Nueva · 8 placas', nueva:true,
+     cambios:['Ocupa el borrador de la Dedica.','Cómo servir el café en la sobremesa de Navidad. Para guardar y mandar.'],
+     sola:'img/n-2212.jpg'},
+    {dia:'Jue 24/12 · 11:00', nombre:'Reel "La mañana del 25"', estado:'Nueva · reel', nueva:true,
+     cambios:['Nochebuena: la mejor parte de Navidad es el 25 a la mañana, con tu café.'],
+     sola:'img/r-manana-del-25.jpg'},
+    {dia:'Lun 28/12 · 10:00', nombre:'Carrusel "Iced latte en 3 pasos"', estado:'Activa · sin la Dedica, 9 placas → 7',
+     cambios:['<del>Fotos de la Dedica, consejo y precio de la Dedica.</del>','Tapa con la Magnifica S. Cuando llegue la foto nueva de iced latte, se cambia.'],
+     pares:[['img/antes-2812.jpg','img/n-2812.jpg','Tapa']]},
+    {dia:'Mar 29/12 · 10:00', nombre:'"Propósitos 2027"', estado:'Activa · foto suelta → carrusel de 7',
+     cambios:['<del>Precio de la Magnifica S</del>: con una sola unidad, el precio queda solo el 15/12.','Gráfico de "probabilidad" (dice que es inventado) y cierre para mandar.'],
+     pares:[['img/antes-2912.jpg','img/n-2912.jpg','Tapa']]},
+    {dia:'Jue 31/12 · 11:00', nombre:'Reel "Tu 2026 en cafés"', estado:'Nueva · reel', nueva:true,
+     cambios:['Fin de año: 730 cafés, los mejores en casa. Cierre: <ins>Mandáselo a quien compartió tus cafés este año.</ins>'],
+     sola:'img/r-anio-en-cafes.jpg'}
+   ]},
   {fecha:'Miércoles 2/12', titulo:'Primer comentario en el reel de Rubén', motivo:'Mesa de seguimiento: empujar el reel candidato a 300 vistas sin tocar el video.',
    piezas:[
     {dia:'Jue 3/12 · 18:00', nombre:'Reel "La cuenta de Rubén" ep. 1', estado:'Activa · primer comentario nuevo',
@@ -129,15 +168,15 @@ document.getElementById('registro').innerHTML=R.map(e=>`
         </div>
         <div class="pares">
           ${p.pares?p.pares.map(([a,d,cap])=>`<div class="par">${fig(a,'antes',cap)}${fig(d,'despues',cap)}</div>`).join('')
-            :`<div class="sola">${p.borrador?fig(p.sola,'antes','Pasó a borrador'):`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Sin cambios en la imagen</span><span>cambió el texto</span></figcaption></figure>`}</div>`}
+            :`<div class="sola">${p.nueva?`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Nueva</span><span>tapa</span></figcaption></figure>`:p.borrador?fig(p.sola,'antes','Pasó a borrador'):`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Sin cambios en la imagen</span><span>cambió el texto</span></figcaption></figure>`}</div>`}
         </div>
       </article>`).join('')}
   </section>`).join('');
 
 const todas=R.flatMap(e=>e.piezas);
-const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares).length,'con placas nuevas'],['8','créditos libres']];
+const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['0','créditos libres']];
 document.getElementById('cifras').innerHTML=cif.map(([n,t])=>`<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
 
-document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<12?'usado':i<15?'liberado':'libre'}" title="Crédito ${i+1}"></div>`).join('');
+document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<12?'usado':'liberado'}" title="Crédito ${i+1}"></div>`).join('');
 }
 </script>

@@ -23,22 +23,33 @@ vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya sa
 **Seguimiento mié 2/12:** foto 1/12 con precio 49 vistas (0,5×), 0 guardados, 810 seguidores (−1). Reel de Rubén
 con primer comentario automático. 11/12 carrusel del grano; 8/12 para Rubén ep.2 si el ep.1 pasa 146 vistas.
 
-**Diciembre en Metricool:** 12 activas de 20 (8 libres, se usan en la mesa del miércoles/viernes).
-| Fecha | Pieza | Estado |
-|---|---|---|
-| Mar 1/12 10:00 | Foto "Último sprint" Magnifica S (precio + "te confirmamos la disponibilidad") | activa |
-| Mié 2/12 10:00 | Carrusel 4 dudas (modelos: "Hoy, la Magnifica S") | activa, placas nuevas |
-| Jue 3/12 18:00 | Reel Rubén ep.1 | activa |
-| Vie 4/12 10:00 | Carrusel familia | activa |
-| Lun 7/12 | "Mi viejo" Trial Reel | solo si Lucas lo filma antes del jue 3/12 |
-| Mar 8/12 | Test A/B Magnifica vs Dedica | borrador (sin Dedica no hay test) |
-| 9/12, 16/12 | Relatos 1 y 2 (voz ElevenLabs + música) | esperan créditos de voz |
-| 10/12 | Dos vecinos (sin Dedica) | activa, placas nuevas |
-| 11/12 | Dedica espuma → lugar para Rubén ep.2 | borrador |
-| 15/12 | Antes de Navidad (solo Magnifica) | activa, placas nuevas |
-| 17/12 | Errores primera cafetera (sin Dedica) | activa, placas nuevas |
-| 22/12 | Dedica regalo → lugar para "15 en la mesa, una cafetera" | borrador |
-| 9, 18, 21, 28, 29/12 | sin cambios | activas |
+**Diciembre en Metricool (2/12, noche, pedido de Lucas "todo diciembre, nada de fotos sueltas"):** 20 de 20
+créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica, precio solo en 15/12.
+| Fecha | Pieza | Formato | Estado |
+|---|---|---|---|
+| Jue 3/12 18:00 | Rubén ep.1 "¿Cuánto es por año?" | reel | activa |
+| Vie 4/12 10:00 | Cómo toma el café cada uno en tu familia | carrusel | activa |
+| Mar 8/12 18:00 | "¿Alguien hace café?" (las 5 fiestas) | reel | activa (nueva, ex borrador A/B) |
+| Mié 9/12 10:00 | Home office: 5 reuniones que podían ser un mail | carrusel | activa (era foto suelta) |
+| Jue 10/12 10:00 | Dos vecinos | carrusel | activa |
+| Vie 11/12 10:00 | Cómo elegir café en grano en el súper | carrusel | activa (nueva, ex borrador Dedica) |
+| Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" (texto; voz cuando vuelva ElevenLabs) | reel | activa (nueva) |
+| Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
+| Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |
+| Mié 16/12 18:00 | Relato 2 "Las mañanas a las apuradas" | trial reel | activa (nueva) |
+| Jue 17/12 10:00 | 5 errores con la primera cafetera | carrusel | activa |
+| Vie 18/12 10:00 | Regalátela: 5 señales de que te merecés el regalo | carrusel | activa (era foto suelta) |
+| Lun 21/12 10:00 | Por dentro de la Magnifica S | carrusel | activa |
+| Mar 22/12 10:00 | 15 en la mesa, una cafetera | carrusel | activa (nueva, ex borrador Dedica) |
+| Jue 24/12 11:00 | La mañana del 25 (Nochebuena) | reel | activa (nueva) |
+| Lun 28/12 10:00 | Iced latte en 3 pasos | carrusel | activa |
+| Mar 29/12 10:00 | Propósitos 2027 (sin precio) | carrusel | activa (era foto suelta con precio) |
+| Jue 31/12 11:00 | Tu 2026 en cafés (fin de año) | reel | activa (nueva) |
+| 4/12 | Borrador viejo de la Dedica | — | borrador: Lucas lo borra en la app |
+
+Fotos que mejorarían las piezas (opcional, se cambian gratis): `instagram/fotos/PROMPTS-fiestas.md`.
+Voz de los relatos: cuando ElevenLabs vuelva, se filma con `--voz` y se edita el post (0 créditos).
+Ojo: 28/12 iced latte todavía nombra a la Dedica en el texto y las placas → rehacer antes del 21/12.
 
 ## Experimentos activos
 
