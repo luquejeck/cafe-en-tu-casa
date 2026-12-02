@@ -79,6 +79,12 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
 <script>
 {
 const R = [
+  {fecha:'Miércoles 2/12', titulo:'Primer comentario en el reel de Rubén', motivo:'Mesa de seguimiento: empujar el reel candidato a 300 vistas sin tocar el video.',
+   piezas:[
+    {dia:'Jue 3/12 · 18:00', nombre:'Reel "La cuenta de Rubén" ep. 1', estado:'Activa · primer comentario nuevo',
+     cambios:['Se publica solo con el reel. Lucas lo fija apenas sale.','<ins>La cuenta, con valores aproximados relevados el 26/10 y sin contar la cafetera: el cortado en el bar, $4.000. En casa, con un kilo de grano de $60.000 (unas 130 tazas), unos $462 por taza. Mandáselo al que se toma su cortado de las 11 todos los días.</ins>','Video, texto y horario sin cambios.'],
+     sola:'img/ruben-ep1.jpg'}
+   ]},
   {fecha:'Lunes 30/11', titulo:'Diciembre sin la Dedica', motivo:'La Dedica quedó sin stock y la única Magnifica S está en camino.',
    piezas:[
     {dia:'Mar 1/12 · 10:00', nombre:'Foto "Último sprint"', estado:'Activa · solo texto',
@@ -123,7 +129,7 @@ document.getElementById('registro').innerHTML=R.map(e=>`
         </div>
         <div class="pares">
           ${p.pares?p.pares.map(([a,d,cap])=>`<div class="par">${fig(a,'antes',cap)}${fig(d,'despues',cap)}</div>`).join('')
-            :`<div class="sola">${p.borrador?fig(p.sola,'antes','Pasó a borrador'):`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Placa sin cambios</span><span>cambió el texto</span></figcaption></figure>`}</div>`}
+            :`<div class="sola">${p.borrador?fig(p.sola,'antes','Pasó a borrador'):`<figure><img src="${p.sola}" alt="${p.nombre}" loading="lazy"><figcaption><span>Sin cambios en la imagen</span><span>cambió el texto</span></figcaption></figure>`}</div>`}
         </div>
       </article>`).join('')}
   </section>`).join('');

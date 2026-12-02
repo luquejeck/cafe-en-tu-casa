@@ -20,6 +20,9 @@ diciembre y bajamos el precio a pocas piezas.
 **Stock (desde 30/11):** Dedica sin stock → fuera de todas las piezas. Magnifica S: una unidad en camino. Si se
 vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya salió; quedan 15/12 y 29/12).
 
+**Seguimiento mié 2/12:** foto 1/12 con precio 49 vistas (0,5×), 0 guardados, 810 seguidores (−1). Reel de Rubén
+con primer comentario automático. 11/12 carrusel del grano; 8/12 para Rubén ep.2 si el ep.1 pasa 146 vistas.
+
 **Diciembre en Metricool:** 12 activas de 20 (8 libres, se usan en la mesa del miércoles/viernes).
 | Fecha | Pieza | Estado |
 |---|---|---|

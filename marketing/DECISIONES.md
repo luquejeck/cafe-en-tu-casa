@@ -26,6 +26,32 @@
 
 ## Actas
 
+### 02/12/2026 · Mesa del miércoles (seguimiento)
+**Datos (analista):** foto "Último sprint" (1/12, con precio) 49 vistas, 23 de alcance, 0 guardados (0,5× la
+mediana de fotos). "Las 4 dudas" (2/12) todavía sin métricas. Seguidores 810 (−1). Metas de la semana: reel sin
+dato (sale el 3/12), 0 de 3 guardados+compartidos. Programado 3-6/12 sin problemas; el borrador viejo de la
+Dedica del 4/12 sigue ahí (no sale solo; la API no permite borrarlo).
+
+**Ronda 1:** creativo, reel "¿Cuánto se te va en café afuera?" el 8/12 y carrusel "Cómo elegir el grano en el
+súper" el 11/12. Crecimiento, un solo DM a @dcocinas.arg y abrir el texto del reel con "Cafetera automática en
+casa". Comunidad, primer comentario fijado en el reel y encuesta familia el viernes. Ventas, historias con
+enlace y un seguimiento a quien consultó por la Magnifica.
+
+**Ronda 2 (crítica cruzada):** crecimiento y ventas: nada de UTM al sitio (Lucas no mide el sitio): el enlace va
+directo a WhatsApp con "Hola, vengo de Instagram". Comunidad: el reel del 8/12 repite la cuenta de Rubén, y
+abrir con "Cafetera automática" lo vuelve aviso. Creativo y ventas: una sola historia el viernes (encuesta +
+enlace) y "sin contar la cafetera" en la cuenta. Todos: casi todo depende de Lucas, que no contesta.
+
+**Decisión del gerente:**
+- Reel Rubén ep.1: primer comentario automático desde Metricool con la cuenta ($4.000 vs unos $462 por taza,
+  26/10, sin contar la cafetera). El texto del reel no se toca. 0 créditos.
+- Vie 4/12 10:30: una sola historia con el carrusel familia, encuesta de 4 opciones y enlace a WhatsApp.
+- DM único a @dcocinas.arg el jueves después del reel, sin UTM, y antes comentar 2 de sus publicaciones.
+- Seguimiento a quien consultó por la Magnifica: redactado para Lucas, sin prometer la unidad.
+- 11/12: carrusel del grano (se produce el viernes). 8/12: queda para Rubén ep.2 si el ep.1 pasa 146 vistas a
+  72 h; si no, el reel de la cuenta pasa a la otra semana. "Mi viejo" se cae.
+- Disidencia: crecimiento quería la primera línea "Cafetera automática en casa" (no, por E1).
+
 ### 30/11/2026 · Mesa del lunes (semana del 30/11 al 6/12)
 **Datos (analista):** 23-28/11, 593 vistas, 357 de alcance, 811 seguidores (0 netos), 0 guardados y
 compartidos. Reel BF 64 vistas (0,38×), foto Dedica 57 (0,57×), carrusel BF 90 (0,49×): todo con precio, todo
