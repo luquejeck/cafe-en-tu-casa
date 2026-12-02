@@ -8,13 +8,11 @@ Cada frase tiene que entrar en su ventana de tiempo; si sobra, mejor dejar un si
 | 0 – 3 | 15 bares de presión | Quince bares de presión. Eso es un espresso de verdad. |
 | 3 – 6 | Simple · Doble · Vapor | Tres botones: simple, doble o vapor. Nada más. |
 | 6 – 9 | 15 cm de ancho | Mide quince centímetros. Entra en cualquier mesada. |
-| 9 – 12,5 | Gira al perfil · 1,1 litros | El depósito de un litro y medio… *(ver nota)* |
+| 9 – 12,5 | Gira al perfil · 1,1 litros | El depósito de agua se saca para llenarlo fácil. |
 | 12,5 – 15,5 | 0:40 → Lista. | En unos cuarenta segundos, está lista. |
 | 15,5 – 19 | Cortado · Cappuccino · Latte | Con el vapor hacés cortado, cappuccino o latte. Como a vos te gusta. |
 | 19 – 23,5 | Tu café de cafetería, en casa | Dejá de pagar por un café que ni te gusta. Tu café de cafetería, en casa. |
 | 23,5 – 26,5 | Dedica EC685 + WhatsApp | De'Longhi Dedica. Escribinos por WhatsApp. |
-
-Nota 9 – 12,5: decir **"El depósito de agua se saca para llenarlo fácil."** (es de 1,1 litros; no digas "litro y medio").
 
 ## Texto corrido (para leer de una)
 
