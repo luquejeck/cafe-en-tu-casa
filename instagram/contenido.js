@@ -1036,6 +1036,168 @@ const PIEZAS = [
   }
 ,
 
+  /* ================= DICIEMBRE · tanda del 2/12 (Lucas: "todo diciembre, nada de fotos sueltas") =================
+     Sin Dedica (sin stock) y sin precio en las placas. Cierres para mandar ("Mandáselo a…") y guardar.
+     9/12, 18/12 y 29/12 reemplazan a las fotos sueltas (se editan en Metricool, 0 créditos). */
+  {
+    id: 'dic-mie-carrusel-reuniones', semana: 0, dia: 'Miércoles', tipo: 'carrusel', fecha: '2026-12-09', estilo: 'pop',
+    titulo: 'Home office: las 5 reuniones de diciembre que podían ser un mail',
+    caption:
+      'Home office en diciembre: las 5 reuniones que podían ser un mail. ☕💻\n\n' +
+      '1. La de "cierre de año".\n2. La de "planificación 2027".\n3. El brindis por videollamada.\n4. La de "¿me escuchan?".\n5. La del 23 a las 18.\n\n' +
+      'Lo único que salió bien: el café entre reunión y reunión.\n\n' +
+      'Mandáselo a tu compañero de reuniones.\n\n' +
+      '¿Cuál te tocó este año? Contestá con el número 👇',
+    placas: [
+      { t: 'tapa', ep: 'Home office · diciembre', h: 'Las 5 reuniones de diciembre que <mark>podían ser un mail</mark>.', img: F + 'home-office-magnifica.jpg', desliza: 'Empezá por la 1' },
+      { t: 'error', tono: 'gris', icono: 'calendario', n: 1, de: 5, h: 'La de "cierre de año".', p: 'Una hora para decir que el año fue desafiante.',
+        titEvitar: 'Lo que se decidió', evitar: 'Hacer otra en enero.', sigue: 'La 2' },
+      { t: 'error', icono: 'engranaje', n: 2, de: 5, h: 'La de "planificación 2027".', p: 'Nadie planificó nada.',
+        titEvitar: 'Lo que se decidió', evitar: 'Agendar otra para planificar la planificación.', sigue: 'La 3' },
+      { t: 'error', tono: 'gris', icono: 'vaso', n: 3, de: 5, h: 'El brindis por videollamada.', p: 'Cámaras apagadas. Micrófonos abiertos.',
+        titEvitar: 'Lo bueno', evitar: 'Tu café era mejor que el del brindis.', sigue: 'La 4' },
+      { t: 'error', icono: 'presion', n: 4, de: 5, h: 'La de "¿me escuchan?".', p: 'Quince minutos.',
+        titEvitar: 'Spoiler', evitar: 'Sí, te escuchábamos.', sigue: 'La 5' },
+      { t: 'error', tono: 'gris', icono: 'calendario', n: 5, de: 5, h: 'La del 23 a las 18.', p: 'Para "dejar todo cerrado".',
+        titEvitar: 'Resultado', evitar: 'No cerró nada. Pero ya era Navidad.', sigue: 'Lo que sí salió bien' },
+      { t: 'foto', ep: 'Lo único que salió bien', h: 'El café entre reunión y reunión.', sub: 'Un botón y muele el grano en el momento.',
+        img: F + 'espresso-magnifica.jpg', llena: true, sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: '¿Cuál te tocó?', h: 'Mandáselo a tu compañero de reuniones.', sub: 'Y contestá con el número en los comentarios.', boton: 'Mandáselo 📩' }
+    ]
+  },
+  {
+    id: 'dic-vie-carrusel-grano-super', semana: 0, dia: 'Viernes', tipo: 'carrusel', fecha: '2026-12-11', estilo: 'pop',
+    titulo: 'Cómo elegir café en grano en el súper',
+    caption:
+      'Cómo elegir café en grano en el súper: 5 cosas que mirar en el paquete. ☕🛒\n\n' +
+      '1. La fecha de tostado (no solo el vencimiento).\n' +
+      '2. Que diga "tostado natural", no "torrado": el torrado lleva azúcar.\n' +
+      '3. En grano, no molido.\n' +
+      '4. Que el grano no brille de aceite: los muy oscuros tapan el molinillo de las superautomáticas.\n' +
+      '5. Bien guardado: frasco cerrado, lejos de la luz. En la heladera, no.\n\n' +
+      'Guardalo para la próxima compra. Y mandáselo a quien hace las compras en tu casa.\n\n' +
+      '¿Qué café comprás hoy? Contanos la marca y te decimos qué mirar 👇',
+    placas: [
+      { t: 'tapa', ep: 'Guía rápida', h: 'Cómo elegir café en grano <mark>en el súper</mark>.', sub: '5 cosas que mirar en el paquete.', img: F + 'mitos-frasco.jpg', desliza: 'Primero, un quiz' },
+      { t: 'quiz', tono: 'gris', ep: 'Adiviná', h: '¿Qué dato del paquete importa más?',
+        ops: ['La fecha de vencimiento', 'La fecha de tostado', 'El dibujo del paquete'], sigue: 'La respuesta' },
+      { t: 'revela', ep: 'Respuesta: B', num: 'El tostado', sub: 'Cuanto más cerca de hoy, más aroma.',
+        p: 'El vencimiento dice hasta cuándo se puede tomar, no hasta cuándo está rico.', sigue: 'Las 5' },
+      { t: 'error', tono: 'gris', icono: 'calendario', n: 1, de: 5, h: 'Fecha de tostado.', p: 'Ideal: menos de un mes. Si el paquete no la dice, desconfiá.',
+        titEvitar: 'Ojo', evitar: 'Vencimiento lejano no quiere decir café fresco.', sigue: 'La 2' },
+      { t: 'error', icono: 'grano', n: 2, de: 5, h: '"Tostado natural", no "torrado".', p: 'El torrado se tuesta con azúcar: sale más amargo y ensucia la máquina.',
+        titEvitar: 'En la etiqueta', evitar: 'Buscá "tostado natural" o "100% arábica".', sigue: 'La 3' },
+      { t: 'error', tono: 'gris', icono: 'molinillo', n: 3, de: 5, h: 'En grano, no molido.', p: 'El molido pierde el aroma rápido.',
+        titEvitar: 'Mejor', evitar: 'Molerlo taza por taza, en el momento.', sigue: 'La 4' },
+      { t: 'error', icono: 'gota', n: 4, de: 5, h: 'Que no brille de aceite.', p: 'Los granos muy oscuros y aceitosos tapan el molinillo de las superautomáticas.',
+        titEvitar: 'Mejor', evitar: 'Tueste medio.', sigue: 'La 5' },
+      { t: 'error', tono: 'gris', icono: 'frasco', n: 5, de: 5, h: 'Bien guardado.', p: 'Frasco cerrado, lejos de la luz y del calor.',
+        titEvitar: 'Ojo', evitar: 'La heladera no: toma humedad y olores.', sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: 'Guardalo para la próxima compra', h: '¿Qué café comprás hoy?', sub: 'Contanos la marca y te decimos qué mirar.', boton: 'Escribinos por WhatsApp' }
+    ]
+  },
+  {
+    id: 'dic-lun-carrusel-amigo-invisible', semana: 0, dia: 'Lunes', tipo: 'carrusel', fecha: '2026-12-14', estilo: 'pop',
+    titulo: 'Amigo invisible: 6 regalos para el que ama el café',
+    caption:
+      'Amigo invisible: 6 regalos para el que ama el café (y ninguno es una taza con frase). 🎁☕\n\n' +
+      '1. Un cuarto kilo de café en grano de un tostador de tu zona.\n' +
+      '2. Una jarrita de acero para espumar la leche.\n' +
+      '3. Vasitos de vidrio doble pared para el espresso.\n' +
+      '4. Un molinillo manual.\n' +
+      '5. Una balanza de cocina chica.\n' +
+      '6. Un frasco hermético para el café.\n\n' +
+      'Mandáselo a quien le tocó el cafetero de la oficina.\n\n' +
+      '¿Y si el amigo invisible sos vos? Escribinos por WhatsApp desde el link de la bio 👇',
+    placas: [
+      { t: 'tapa', ep: 'Amigo invisible', h: '6 regalos para el que <mark>ama el café</mark>.', sub: 'Y ninguno es una taza con frase.', img: F + 'relato-regalos-flow.jpg', desliza: 'Primero, un quiz' },
+      { t: 'quiz', tono: 'gris', ep: 'Adiviná', h: '¿Qué regalo de amigo invisible termina en un cajón?',
+        ops: ['La taza con frase', 'El llavero', 'Las medias navideñas', 'Todos'], sigue: 'La respuesta' },
+      { t: 'revela', ep: 'Respuesta: D', num: 'Todos', sub: 'Estos 6, no.', sigue: 'El 1' },
+      { t: 'error', tono: 'gris', icono: 'grano', n: 1, de: 6, h: 'Café en grano de un tostador.', p: 'Un cuarto kilo de un tostador de tu zona.',
+        titEvitar: 'Tip', evitar: 'Que tenga la fecha de tostado en el paquete.', sigue: 'El 2' },
+      { t: 'error', icono: 'leche', n: 2, de: 6, h: 'Una jarrita para espumar.', p: 'De acero, chica. Para el que vive de cortados.', sigue: 'El 3' },
+      { t: 'error', tono: 'gris', icono: 'taza', n: 3, de: 6, h: 'Vasitos de vidrio doble pared.', p: 'Para el espresso: se ve la crema y no queman los dedos.', sigue: 'El 4' },
+      { t: 'error', icono: 'molinillo', n: 4, de: 6, h: 'Un molinillo manual.', p: 'Para el que todavía compra molido. Le cambia el café.', sigue: 'El 5' },
+      { t: 'error', tono: 'gris', icono: 'bandeja', n: 5, de: 6, h: 'Una balanza de cocina chica.', p: 'Los baristas el café lo pesan, no lo calculan a ojo.', sigue: 'El 6' },
+      { t: 'error', icono: 'frasco', n: 6, de: 6, h: 'Un frasco hermético.', p: 'Para que el café dure fresco. Y queda lindo en la mesada.', sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: 'Mandáselo a quien le tocó el cafetero', h: '¿Y si el amigo invisible sos vos?', sub: 'Café de cafetería, en tu casa: escribinos y te contamos.', boton: 'Escribinos por WhatsApp' }
+    ]
+  },
+  {
+    id: 'dic-vie-carrusel-te-lo-mereces', semana: 0, dia: 'Viernes', tipo: 'carrusel', fecha: '2026-12-18', estilo: 'pop',
+    titulo: 'Regalátela: 5 señales de que este año te merecés el regalo',
+    caption:
+      'Regalátela: 5 señales de que este año te merecés el regalo. ☕🎁\n\n' +
+      '1. En enero dijiste "este año sí".\n' +
+      '2. El del bar sabe tu pedido antes que vos.\n' +
+      '3. Tu café de la mañana es "lo que hay".\n' +
+      '4. Le regalaste a todos, hasta al amigo invisible que no conocés.\n' +
+      '5. Llegaste a diciembre. Con eso alcanza.\n\n' +
+      'El café de cafetería, en tu casa, todas las mañanas: la De\'Longhi Magnifica S muele el grano en el momento y lo hace con un botón.\n\n' +
+      'Mandáselo a quien este año se merece un regalo.\n\n' +
+      '¿Cuántas tenés? Contestá con el número 👇',
+    placas: [
+      { t: 'tapa', ep: 'Regalátela', h: '5 señales de que este año <mark>te merecés el regalo</mark>.', img: F + 'regalatela-magnifica.jpg', desliza: 'Contá cuántas tenés' },
+      { t: 'error', tono: 'gris', icono: 'calendario', n: 1, de: 5, h: 'En enero dijiste "este año sí".', p: 'Y en diciembre seguís diciendo "el año que viene".', sigue: 'La 2' },
+      { t: 'error', icono: 'bar', n: 2, de: 5, h: 'El del bar sabe tu pedido.', p: 'Antes que vos.', sigue: 'La 3' },
+      { t: 'error', tono: 'gris', icono: 'taza', n: 3, de: 5, h: 'Tu café de la mañana es "lo que hay".', p: 'Tibio, apurado y parado.', sigue: 'La 4' },
+      { t: 'error', icono: 'casa', n: 4, de: 5, h: 'Le regalaste a todos.', p: 'Hasta al amigo invisible que no conocés.', sigue: 'La 5' },
+      { t: 'error', tono: 'gris', icono: 'vapor', n: 5, de: 5, h: 'Llegaste a diciembre.', p: 'Con eso alcanza.', sigue: 'El regalo' },
+      { t: 'foto', ep: 'El regalo', h: 'Café de cafetería, en tu casa.', sub: 'Un botón: muele el grano en el momento.', img: F + 'magnifica-latte-cenital.jpg', llena: true, sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: '¿Cuántas tenés?', h: 'Mandáselo a quien este año se merece un regalo.', sub: 'Contestá con el número.', boton: 'Escribinos por WhatsApp' }
+    ]
+  },
+  {
+    id: 'dic-mar-carrusel-15-en-la-mesa', semana: 0, dia: 'Martes', tipo: 'carrusel', fecha: '2026-12-22', estilo: 'pop',
+    titulo: '15 en la mesa, una cafetera',
+    caption:
+      'Café para 15 en la sobremesa de Navidad, sin perderte la sobremesa. 🎄☕\n\n' +
+      '1. Pedidos antes del postre: una ronda de "¿quién quiere café?". Casi nunca son 15.\n' +
+      '2. La leche, toda junta: una jarra grande para todos los cortados.\n' +
+      '3. Primero los solos, que salen rápido. Después, los con leche.\n' +
+      '4. Bandeja y a la mesa, de a 4 o 5.\n\n' +
+      'Y al final te sentás vos, con tu café.\n\n' +
+      'Guardalo para el 24. Mandáselo a quien hace el café en las fiestas.\n\n' +
+      '¿Cuántos son en tu mesa? 👇',
+    placas: [
+      { t: 'tapa', ep: 'Sobremesa de Navidad', h: '15 en la mesa. <mark>Una cafetera.</mark>', sub: 'Cómo servir el café sin perderte la sobremesa.', img: F + 'magnifica-sobremesa-noche.jpg', desliza: '¿Te suena?' },
+      { t: 'chat', tono: 'gris', ep: '¿Te suena?', grupo: 'Navidad 🎄 Familia',
+        msjs: [['Tía Marta', '¿Alguien hace café?'], ['Primo Nico', 'Yo cortado'], ['Abuelo', 'Para mí en vaso'], ['Tía Marta', 'Y uno con edulcorante'], ['yo', 'Ya voy 😅']], sigue: 'El plan' },
+      { t: 'error', icono: 'taza', n: 1, de: 4, h: 'Pedidos antes del postre.', p: 'Una ronda de "¿quién quiere café?" mientras se levanta la mesa.',
+        titEvitar: 'Tip', evitar: 'Anotalo en una servilleta. Casi nunca son 15.', sigue: 'Paso 2' },
+      { t: 'error', tono: 'gris', icono: 'leche', n: 2, de: 4, h: 'La leche, toda junta.', p: 'Una jarra grande para todos los cortados y cappuccinos.', sigue: 'Paso 3' },
+      { t: 'error', icono: 'vapor', n: 3, de: 4, h: 'Primero los solos.', p: 'Los espressos salen rápido y se toman al toque. Después, los con leche.', sigue: 'Paso 4' },
+      { t: 'error', tono: 'gris', icono: 'bandeja', n: 4, de: 4, h: 'Bandeja y a la mesa.', p: 'De a 4 o 5 tazas. Nadie se levanta y la sobremesa sigue.', sigue: 'Y al final' },
+      { t: 'foto', ep: 'Y al final', h: 'Te sentás vos.', sub: 'Con tu café, que también cuenta.', img: F + 'familia-cafe-mesa.jpg', llena: true, sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: 'Guardalo para el 24', h: 'Mandáselo a quien hace el café en las fiestas.', sub: '¿Cuántos son en tu mesa?', boton: 'Mandáselo 📩' }
+    ]
+  },
+  {
+    id: 'dic-mar-carrusel-propositos-2027', semana: 0, dia: 'Martes', tipo: 'carrusel', fecha: '2026-12-29', estilo: 'pop',
+    titulo: 'Propósitos 2027, con probabilidad real de cumplirse',
+    caption:
+      'Propósitos 2027, con probabilidad real de cumplirse. ☕🥂\n\n' +
+      'Gimnasio: arrancás el 2 de enero; el 15 ya es "la semana que viene".\n' +
+      'Ahorrar: hasta el primer cortado de $4.000 de la semana.\n' +
+      'Tomar mejor café: este sí. Se cumple solo, todas las mañanas.\n\n' +
+      '(Los porcentajes de las placas son inventados. El del café, no tanto.)\n\n' +
+      'Mandáselo a quien arranca el gimnasio el 2 de enero.\n\n' +
+      '¿Cuál es tu propósito 2027? 👇',
+    placas: [
+      { t: 'tapa', ep: 'Propósitos 2027', h: 'Los propósitos de 2027, <mark>con probabilidad real</mark> de cumplirse.', img: F + 'pareja-domingo-60.jpg', desliza: 'Mirá los números' },
+      { t: 'barras', tono: 'gris', ep: 'Datos 100% inventados', h: 'Probabilidad de cumplirlo',
+        items: [['Ir al gimnasio', '12%', 12, 1], ['Leer un libro por mes', '8%', 8, 1], ['Ahorrar', '15%', 15, 1], ['Soltar el celular en la cama', '3%', 3, 1], ['Tomar mejor café', '98%', 98]],
+        p: 'El último tiene trampa: se cumple solo.', sigue: 'Uno por uno' },
+      { t: 'error', icono: 'calendario', n: 1, de: 3, h: 'Gimnasio.', p: 'Arrancás el 2 de enero.', titEvitar: 'El 15', evitar: 'Ya es "la semana que viene".', sigue: 'El 2' },
+      { t: 'error', tono: 'gris', icono: 'bar', n: 2, de: 3, h: 'Ahorrar.', p: 'Hasta el primer cortado de $4.000 de la semana.', sigue: 'El 3' },
+      { t: 'error', icono: 'taza', n: 3, de: 3, h: 'Tomar mejor café.', p: 'Este sí: se cumple solo, todas las mañanas.', sigue: 'El que no se abandona' },
+      { t: 'foto', tono: 'gris', ep: 'El que no se abandona', h: 'El primer café del día, bien hecho.', sub: 'Los 365 días de 2027.', img: F + 'manana-sin-apuro-55.jpg', llena: true, sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: '¿Cuál es el tuyo?', h: 'Mandáselo a quien arranca el gimnasio el 2 de enero.', sub: 'Y si tu propósito es el café, escribinos.', boton: 'Escribinos por WhatsApp' }
+    ]
+  }
+,
+
   /* ================= ENERO 2027 · 5 carruseles más (17/11) =================
      Misma estrategia y diseño que los de diciembre. Los de referencia (guía,
      mitos, cuidado) cierran pidiendo guardar; los de producto, WhatsApp.
