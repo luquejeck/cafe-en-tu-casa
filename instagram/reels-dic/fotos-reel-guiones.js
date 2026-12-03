@@ -15,22 +15,24 @@ const GUIONES = {
     { img: 'manana-manos-taza.jpg', d: 2.4, h: 'Y siempre lo hace <mark>la misma persona</mark>.' },
     { fin: 1, d: 4.2, ep: 'Café en casa, para todos', h: 'Mandáselo a quien hace el café <mark>en todas las fiestas</mark>.' }
   ]},
-  // dom 13/12 18:00 · relato 1 "Siempre último en la lista" (versión texto; la voz se suma cuando vuelva ElevenLabs)
+  // dom 13/12 18:00 · relato 1 "Siempre último en la lista" · voz: voz/siempre-ultimo-a.mp3 (Andrea, ElevenLabs)
+  // tiempos de escena atados a la voz (entra a los 0,3 s)
   'siempre-ultimo': { musica: 'tarde', portada: 1.6, escenas: [
-    { img: 'relato-regalos-916.jpg', d: 2.8, ep: 'Diciembre', h: 'Este año compraste regalos <mark>para todos</mark>.' },
-    { img: 'familia-cafe-mesa.jpg', d: 2.6, h: 'Tus hijos. Tu pareja.', p: 'Hasta el amigo invisible de la oficina.' },
-    { img: 'manana-manos-taza-b.jpg', d: 1.8, h: '¿Y vos?', grande: 1 },
-    { img: 'manana-sin-apuro-55.jpg', d: 2.6, h: '¿Cuándo fue la última vez que <mark>te diste un gusto</mark>?' },
-    { img: 'magnifica-latte-cenital.jpg', d: 2.6, h: 'Un café como el de tu cafetería preferida.', p: 'Todas las mañanas. En tu casa.' },
+    { img: 'relato-regalos-916.jpg', d: 3.0, ep: 'Diciembre', h: 'Este año compraste regalos <mark>para todos</mark>.' },
+    { img: 'familia-cafe-mesa.jpg', d: 2.7, h: 'Tus hijos. Tu pareja.' },
+    { img: 'amigo-invisible-cafe.jpg', d: 2.6, h: 'Hasta el amigo invisible <mark>de la oficina</mark>.' },
+    { img: 'manana-manos-taza-b.jpg', d: 1.1, h: '¿Y vos?', grande: 1 },
+    { img: 'manana-sin-apuro-55.jpg', d: 2.5, h: '¿Cuándo fue la última vez que <mark>te diste un gusto</mark>?' },
+    { img: 'magnifica-latte-cenital.jpg', d: 4.3, h: 'Un café como el de tu cafetería preferida.', p: 'Todas las mañanas. En tu casa.' },
     { fin: 1, d: 4.2, ep: 'Este año', h: 'El regalo es <mark>para vos</mark>.', p: 'Mandáselo a quien siempre se deja para el final.' }
   ]},
-  // mié 16/12 18:00 · relato 2 "Las mañanas a las apuradas"
+  // mié 16/12 18:00 · relato 2 "Las mañanas a las apuradas" · voz: voz/mananas-apuradas-a.mp3 (Andrea, ElevenLabs)
   'mananas-apuradas': { musica: 'manana', portada: 1.4, escenas: [
-    { img: 'relato-apurado-916.jpg', d: 2.4, ep: '7:40', h: 'Llegás tarde. <mark>Otra vez.</mark>', grande: 1 },
-    { img: 'relato-apurado-flow-916.jpg', d: 2.6, h: 'El café de la estación:', p: 'tibio, caro y tomado caminando.' },
-    { img: 'manana-manos-taza.jpg', d: 2.4, h: '¿Y si la mañana <mark>empezara distinto</mark>?' },
-    { img: 'espresso-magnifica.jpg', d: 2.2, h: 'Un botón.', p: 'Grano recién molido.' },
-    { img: 'manana-sin-apuro-55.jpg', d: 2.4, h: 'Tu café, como te gusta, <mark>antes de salir</mark>.' },
+    { img: 'relato-apurado-916.jpg', d: 2.9, ep: '7:40', h: 'Llegás tarde. <mark>Otra vez.</mark>', grande: 1 },
+    { img: 'relato-apurado-flow-916.jpg', d: 3.9, h: 'El café de la estación:', p: 'tibio, caro y tomado caminando.' },
+    { img: 'manana-manos-taza.jpg', d: 2.3, h: '¿Y si la mañana <mark>empezara distinto</mark>?' },
+    { img: 'espresso-magnifica.jpg', d: 2.3, h: 'Un botón.', p: 'Grano recién molido.' },
+    { img: 'manana-sin-apuro-55.jpg', d: 2.5, h: 'Tu café, como te gusta, <mark>antes de salir</mark>.' },
     { fin: 1, d: 4.2, ep: 'Café de cafetería, en tu casa', h: 'Los mejores 5 minutos del día <mark>ya son tuyos</mark>.', p: 'Mandáselo a quien vive corriendo a la mañana.' }
   ]},
   // jue 24/12 11:00 · Nochebuena: la mañana del 25
