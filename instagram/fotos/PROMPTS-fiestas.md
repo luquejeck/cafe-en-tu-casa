@@ -16,9 +16,11 @@ Máquina, cuando aparece: "a black De'Longhi Magnifica S bean-to-cup espresso ma
 > of different ages mid-laughter at the end of dinner, pan dulce, cider bottles, white tablecloth with crumbs, a tray
 > with small espresso cups being carried by a woman in her 50s, candid moment, warm golden light. Vertical 4:5.
 
-## 2. `brindis-oficina.jpg` · reel del 8/12 (escena "el brindis de la oficina")
-> End-of-year toast in a small bright office in Buenos Aires, five coworkers aged 30-60 raising paper cups and glasses,
-> a sad tray of instant coffee cups on the desk in the foreground, candid and slightly funny, natural daylight. 9:16.
+## 2. `brindis-oficina.jpg` · reel del 8/12 (escena "1 · El brindis de la oficina · Para doce")
+> End-of-year celebration in a warm, bright small office in Buenos Aires, late afternoon, about ten coworkers aged
+> 30-60 gathered around a long wooden table with pan dulce and a few cider glasses, a woman in her 50s arriving with
+> a large wooden tray of twelve freshly made cortados and espressos in small ceramic cups, everyone turning towards
+> her smiling, candid and festive, a simple paper Christmas garland on the wall. Vertical 9:16.
 
 ## 3. `manana-25-arbolito.jpg` · reel del 24/12 "La mañana del 25"
 > Early morning of December 25th, quiet living room with a decorated Christmas tree and torn wrapping paper on the floor,
