@@ -47,7 +47,7 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Jue 31/12 11:00 | Tu 2026 en cafés (fin de año) | reel | activa (nueva) |
 | 4/12 | Borrador viejo de la Dedica | — | borrador: Lucas lo borra en la app |
 
-Fotos que mejorarían las piezas (opcional, se cambian gratis): `instagram/fotos/PROMPTS-fiestas.md`.
+Fotos de las fiestas (Flow, 3/12): ya están en las piezas del 8, 14, 22, 24, 28, 29 y 31/12 (editadas, 0 créditos).
 Voz de los relatos: cuando ElevenLabs vuelva, se filma con `--voz` y se edita el post (0 créditos).
 Ojo: 28/12 iced latte todavía nombra a la Dedica en el texto y las placas → rehacer antes del 21/12.
 

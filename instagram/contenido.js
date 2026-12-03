@@ -55,7 +55,7 @@ const MESES_DEDICA = Math.ceil(P.transferencia(D) / (mesAfuera - mesCasa));
 const ANIO_AFUERA  = TIENDA.precioCafeAfuera * CAFES_DIA * 365;
 const ANIO_CASA    = costoCasa * CAFES_DIA * 365;
 /* cuando exista instagram/fotos/iced-latte-magnifica.jpg (PROMPTS-fiestas.md, n.º 6) pasar a true */
-const ICED_MAGNIFICA = false;
+const ICED_MAGNIFICA = true;
 const F = 'instagram/fotos/';   // fotos de Google Flow
 
 const PIEZAS = [
@@ -1107,7 +1107,7 @@ const PIEZAS = [
       'Mandáselo a quien le tocó el cafetero de la oficina.\n\n' +
       '¿Y si el amigo invisible sos vos? Escribinos por WhatsApp desde el link de la bio 👇',
     placas: [
-      { t: 'tapa', ep: 'Amigo invisible', h: '6 regalos para el que <mark>ama el café</mark>.', sub: 'Y ninguno es una taza con frase.', img: F + 'relato-regalos-flow.jpg', desliza: 'Primero, un quiz' },
+      { t: 'tapa', ep: 'Amigo invisible', h: '6 regalos para el que <mark>ama el café</mark>.', sub: 'Y ninguno es una taza con frase.', img: F + 'amigo-invisible-cafe.jpg', desliza: 'Primero, un quiz' },
       { t: 'quiz', tono: 'gris', ep: 'Adiviná', h: '¿Qué regalo de amigo invisible termina en un cajón?',
         ops: ['La taza con frase', 'El llavero', 'Las medias navideñas', 'Todos'], sigue: 'La respuesta' },
       { t: 'revela', ep: 'Respuesta: D', num: 'Todos', sub: 'Estos 6, no.', sigue: 'El 1' },
@@ -1158,7 +1158,7 @@ const PIEZAS = [
       'Guardalo para el 24. Mandáselo a quien hace el café en las fiestas.\n\n' +
       '¿Cuántos son en tu mesa? 👇',
     placas: [
-      { t: 'tapa', ep: 'Sobremesa de Navidad', h: '15 en la mesa. <mark>Una cafetera.</mark>', sub: 'Cómo servir el café sin perderte la sobremesa.', img: F + 'magnifica-sobremesa-noche.jpg', desliza: '¿Te suena?' },
+      { t: 'tapa', ep: 'Sobremesa de Navidad', h: '15 en la mesa. <mark>Una cafetera.</mark>', sub: 'Cómo servir el café sin perderte la sobremesa.', img: F + 'mesa-navidad-noche.jpg', desliza: '¿Te suena?' },
       { t: 'chat', tono: 'gris', ep: '¿Te suena?', grupo: 'Navidad 🎄 Familia',
         msjs: [['Tía Marta', '¿Alguien hace café?'], ['Primo Nico', 'Yo cortado'], ['Abuelo', 'Para mí en vaso'], ['Tía Marta', 'Y uno con edulcorante'], ['yo', 'Ya voy 😅']], sigue: 'El plan' },
       { t: 'error', icono: 'taza', n: 1, de: 4, h: 'Pedidos antes del postre.', p: 'Una ronda de "¿quién quiere café?" mientras se levanta la mesa.',
@@ -1182,7 +1182,7 @@ const PIEZAS = [
       'Mandáselo a quien arranca el gimnasio el 2 de enero.\n\n' +
       '¿Cuál es tu propósito 2027? 👇',
     placas: [
-      { t: 'tapa', ep: 'Propósitos 2027', h: 'Los propósitos de 2027, <mark>con probabilidad real</mark> de cumplirse.', img: F + 'pareja-domingo-60.jpg', desliza: 'Mirá los números' },
+      { t: 'tapa', ep: 'Propósitos 2027', h: 'Los propósitos de 2027, <mark>con probabilidad real</mark> de cumplirse.', img: F + 'primero-de-enero.jpg', desliza: 'Mirá los números' },
       { t: 'barras', tono: 'gris', ep: 'Datos 100% inventados', h: 'Probabilidad de cumplirlo',
         items: [['Ir al gimnasio', '12%', 12, 1], ['Leer un libro por mes', '8%', 8, 1], ['Ahorrar', '15%', 15, 1], ['Soltar el celular en la cama', '3%', 3, 1], ['Tomar mejor café', '98%', 98]],
         p: 'El último tiene trampa: se cumple solo.', sigue: 'Uno por uno' },

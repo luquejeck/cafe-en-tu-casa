@@ -8,9 +8,9 @@ const GUIONES = {
   'alguien-hace-cafe': { musica: 'sobremesa', portada: 1.6, escenas: [
     { img: 'magnifica-sobremesa-noche.jpg', d: 2.6, ep: 'Diciembre', h: 'Este mes vas a escuchar esta frase <mark>5 veces</mark>.' },
     { img: 'familia-cafe-mesa.jpg', d: 2.4, h: '“¿Alguien<br>hace café?”', grande: 1 },
-    { img: 'pedido-bar-tazas-2.jpg', d: 2.0, ep: '1 · El brindis de la oficina', h: 'Para doce.' },
+    { img: 'brindis-oficina.jpg', d: 2.0, ep: '1 · El brindis de la oficina', h: 'Para doce.' },
     { img: 'pareja-magnifica.jpg', d: 2.0, ep: '2 · La cena con amigos', h: 'A la una de la mañana.' },
-    { img: 'pareja-domingo-60-b.jpg', d: 2.0, ep: '3 · Nochebuena', h: 'Con el pan dulce.' },
+    { img: 'mesa-navidad-noche.jpg', d: 2.0, ep: '3 · Nochebuena', h: 'Con el pan dulce.' },
     { img: 'pareja-domingo-60-c.jpg', d: 2.0, ep: '4 y 5 · Navidad y Año Nuevo', h: 'Después de la sobremesa eterna.' },
     { img: 'manana-manos-taza.jpg', d: 2.4, h: 'Y siempre lo hace <mark>la misma persona</mark>.' },
     { fin: 1, d: 4.2, ep: 'Café en casa, para todos', h: 'Mandáselo a quien hace el café <mark>en todas las fiestas</mark>.' }
@@ -37,7 +37,7 @@ const GUIONES = {
   'manana-del-25': { musica: 'manana', portada: 1.6, escenas: [
     { img: 'magnifica-sobremesa-noche.jpg', d: 2.6, ep: 'Navidad', h: 'La mejor parte <mark>no es la cena</mark>.' },
     { img: 'relato-regalos-flow-916.jpg', d: 2.0, h: 'Ni los regalos.' },
-    { img: 'manana-manos-taza-b.jpg', d: 2.4, h: 'Es el 25 <mark>a la mañana</mark>.' },
+    { img: 'manana-25-arbolito.jpg', d: 2.4, h: 'Es el 25 <mark>a la mañana</mark>.' },
     { img: 'manana-sin-apuro-55.jpg', d: 2.6, h: 'Todos duermen.', p: 'La casa en silencio.' },
     { img: 'magnifica-latte-cenital.jpg', d: 2.4, h: 'Y vos, <mark>con tu café</mark>.' },
     { fin: 1, d: 4.2, ep: '¡Feliz Navidad!', h: 'Mandáselo a quien se levanta <mark>primero el 25</mark>.' }
@@ -49,7 +49,7 @@ const GUIONES = {
     { img: 'relato-apurado-916.jpg', d: 2.0, h: 'Algunos, <mark>apurados</mark>.' },
     { img: 'pedido-bar-tazas-2.jpg', d: 2.0, h: 'Algunos, en el bar.' },
     { img: 'familia-cafe-mesa.jpg', d: 2.4, h: 'Los mejores, <mark>en casa</mark>.', p: 'Y con alguien.' },
-    { img: 'pareja-domingo-60.jpg', d: 2.4, h: '2027: que sean <mark>más de esos</mark>.' },
+    { img: 'primero-de-enero-terraza.jpg', d: 2.4, h: '2027: que sean <mark>más de esos</mark>.' },
     { fin: 1, d: 4.2, ep: '¡Feliz año nuevo!', h: 'Mandáselo a quien compartió <mark>tus cafés</mark> este año.' }
   ]}
 };
