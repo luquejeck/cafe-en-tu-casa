@@ -11,8 +11,8 @@
 | 28/11 | Pauta solo sobre reels que pasen 3× la mediana | Sí, hasta $112.000 por mes y $56.000 por empuje, avisando antes de cada uno |
 | 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
-| 30/11 | Créditos de ElevenLabs (plan Starter, unos US$5) y reconectar el conector | Sí, antes del 12/12: los 2 relatos (13 y 16/12) ya salen con texto y música; la voz se suma editando el post |
-| 02/12 | Fotos de Flow para las fiestas (`instagram/fotos/PROMPTS-fiestas.md`, 6 prompts) | Opcional: las piezas ya salen con fotos que tenemos; si llegan, se cambian gratis |
+| 30/11 | ElevenLabs plan Starter (unos US$5-6 por mes): el conector ya volvió (3/12), pero la cuenta es gratis y no permite uso comercial | Sí, antes del 12/12: las voces de los 2 relatos ya están hechas (`instagram/reels-dic/voz/`); con Starter se cambian los posts del 13 y 16/12 (0 créditos) |
+| 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 
 ## Decisiones de Lucas
 
@@ -26,6 +26,48 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 04/12/2026 · Mesa del viernes (cierre de semana)
+**Datos (analista, Metricool hasta el 4/12 13 h):** medianas de las 4 semanas anteriores (6/11 al 1/12): reels
+71 vistas, carruseles 117, fotos 107.
+- Rubén ep.1 (reel, jue 3/12 18:00): 298 vistas y 205 de alcance en ~19 h = **4,2× la mediana** de reels (2,7×
+  contra la vara vieja de 112). Ya pasó las 146 del umbral de ep.2. 0 guardados, 0 compartidos, 6 s de tiempo
+  medio de visualización.
+- Reels Dedica vs cápsulas (mié 2/12, 21:23 y 21:28, subidos desde la app): 250 vistas / 218 de alcance (3,5×) y
+  110 / 103 (1,5×). El segundo lleva el precio de la Dedica, que no tiene stock.
+- "Las 4 dudas" (carrusel, mié 2/12): 160 vistas, 46 de alcance = 1,4× la mediana de carruseles. 0 guardados.
+- Foto "Último sprint" (1/12, con precio): 53 vistas = 0,5×. Carrusel familia (hoy 10:00): 12 vistas en 3 h, sin
+  veredicto.
+- Cuenta: 810 seguidores (−1 en la semana); vistas diarias 24-66 hasta el 1/12 y 393-406 el 2 y 3/12 (los reels).
+- Metas: reel de 300+ vistas, casi (298 a las 19 h; se cumple el fin de semana). Guardados + compartidos: **1 de
+  3** (1 guardado en el reel de cápsulas). Seguidores: −1 contra +3. "Los del PH" ep.1 no aparece en Metricool.
+- Programado 5-13/12: 8/12 reel fiestas, 9/12 reuniones, 10/12 dos vecinos, 11/12 grano, 13/12 relato 1. Sin
+  problemas. Sigue el borrador viejo de la Dedica del 4/12 (no sale: está como borrador).
+
+**Ronda 1:** creativo, empujar a Rubén en historia y adelantar el guion de Rubén ep.2 para enero. Crecimiento,
+fijar el reel de Rubén en el perfil y mandar el DM a @dcocinas.arg con el reel como muestra. Comunidad, dos
+historias de finde con sticker (quiz el sábado, preguntas el domingo). Ventas, enlace a WhatsApp con "Hola, vengo
+de Instagram" en las dos historias y sacar el precio de la Dedica del reel del 2/12.
+
+**Ronda 2 (crítica cruzada):** analista: ningún dato respalda que los carruseles "útiles" generen guardados (0
+en todas las piezas de 4 semanas salvo 1): E2 va perdiendo; y 6 s de tiempo medio en Rubén dice que el gancho
+anda pero el final no retiene. Creativo: entonces el ep.2 abre con la cuenta en el primer segundo y cierra con
+pregunta. Comunidad contra crecimiento: fijar el reel sí, pero el DM no sale si Lucas no lo manda (lleva 2
+mesas pendiente). Ventas: el reel de cápsulas trae alcance de no seguidores; borrarlo sería tirar lo único que
+anduvo, alcanza con editar el texto.
+
+**Decisión del gerente:**
+- Historias del finde (sáb 5/12 11:00 y dom 6/12 11:00), listas para Lucas en el mail. 0 créditos.
+- Lucas fija el reel de Rubén en el perfil (app, 10 segundos).
+- Rubén ep.2: confirmado para enero (pasó el umbral). El creativo deja el guion antes del lunes 14/12, abriendo
+  con la cuenta en el primer segundo.
+- Reel de la Dedica con precio: decisión para Lucas (editar el texto, recomendado; no se borra).
+- ElevenLabs: voces hechas; falta el plan Starter para poder publicarlas (decisión para Lucas).
+- Metricool: no hay nada que cambiar; diciembre sigue en 20 de 20 créditos.
+- Backlog del lunes: E2 (texto sin precio → guardados) va a veredicto el 14/12 con 0-1 guardados; pensar un
+  formato "guardable" de verdad (receta o tabla para la heladera).
+- Disidencia: crecimiento quería mandar el DM a @dcocinas.arg desde la cuenta sin esperar a Lucas; no, los
+  mensajes a terceros los manda Lucas.
 
 ### 02/12/2026 · Pedido de Lucas: "programá todo diciembre, nada de fotos sueltas"
 **Qué se hizo (productor, con las reglas del equipo):** se usaron los 8 créditos libres (20 de 20) y se

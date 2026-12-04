@@ -23,6 +23,11 @@ vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya sa
 **Seguimiento mié 2/12:** foto 1/12 con precio 49 vistas (0,5×), 0 guardados, 810 seguidores (−1). Reel de Rubén
 con primer comentario automático. 11/12 carrusel del grano; 8/12 para Rubén ep.2 si el ep.1 pasa 146 vistas.
 
+**Cierre vie 4/12:** Rubén ep.1 298 vistas en 19 h (4,2× la mediana de reels de 71) → ep.2 confirmado para enero.
+"Las 4 dudas" 160 (1,4× carruseles). Reels Dedica vs cápsulas del 2/12 (desde la app) 250 y 110; el de 110 lleva
+precio de la Dedica sin stock (decisión de Lucas). Guardados + compartidos: 1 de 3. Seguidores 810 (−1).
+Historias del finde: sáb quiz de Rubén, dom preguntas con "Las 4 dudas", las dos con enlace a WhatsApp.
+
 **Diciembre en Metricool (2/12, noche, pedido de Lucas "todo diciembre, nada de fotos sueltas"):** 20 de 20
 créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica, precio solo en 15/12.
 | Fecha | Pieza | Formato | Estado |
@@ -48,8 +53,8 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | 4/12 | Borrador viejo de la Dedica | — | borrador: Lucas lo borra en la app |
 
 Fotos de las fiestas (Flow, 3/12): ya están en las piezas del 8, 14, 22, 24, 28, 29 y 31/12 (editadas, 0 créditos).
-Voz de los relatos: cuando ElevenLabs vuelva, se filma con `--voz` y se edita el post (0 créditos).
-Ojo: 28/12 iced latte todavía nombra a la Dedica en el texto y las placas → rehacer antes del 21/12.
+Voz de los relatos (3/12): hecha con ElevenLabs (voz Andrea) y filmada; falta el plan Starter para uso comercial.
+Con el sí de Lucas se editan los posts del 13 y 16/12 (0 créditos). El iced latte del 28/12 ya no nombra a la Dedica.
 
 ## Experimentos activos
 
@@ -88,3 +93,4 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 |---|---|---|---|---|---|---|---|---|
 | 20-26/11 | 810 | 0 | ~340 | ~200 (suma diaria) | sin dato | 0 | sin medir | (sistema anterior) |
 | 23-29/11 | 811 | 0 (+1/−1) | 593 (sin el 29) | 357 (suma diaria) | sin dato | 0 | sin dato | Black Friday |
+| 30/11-4/12 (cierre vie) | 810 | −1 | 889 (30/11 al 3/12) | 642 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
