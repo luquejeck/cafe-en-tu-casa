@@ -1,0 +1,78 @@
+# Reels 11 a 15: educativos de ~23 s
+
+Hechos con el método de `hook-writer` (gancho que abre una duda, concreto y cierto) y `reels-script`
+(valor desde el segundo 0, re-gancho a mitad, un cambio de imagen cada 2-4 s, se entiende sin sonido,
+cierre pensado para que lo **manden por mensaje**). Sin quiz. Cada texto queda en pantalla 3 a 4 s.
+
+Producto: solo se nombra la **Magnifica S** (tiene stock), y solo sobre sus propias tomas.
+Las tomas de la Dedica se usan como imágenes de espresso, sin nombrarla.
+
+---
+
+## 11 · La receta 1:2:30 (`11-receta-1-2-30.mp4`)
+
+**Gancho:** "La receta que usan los baristas para un buen espresso: 1 : 2 : 30". Mecanismo: autoridad + número concreto.
+**Quién lo manda:** al que se acaba de comprar una cafetera.
+
+> La receta que usan los baristas para un buen espresso: uno, dos, treinta.
+> El uno es tu dosis de café: por ejemplo, dieciocho gramos molidos en el filtro doble.
+> El dos: el doble en la taza. Dieciocho de café, unos treinta y seis de espresso.
+> Y el treinta: entre veinticinco y treinta segundos de extracción.
+> Si no te da, se arregla con una sola cosa: la molienda. Si sale rápido y aguado, más fina. Si sale lento y amargo, más gruesa.
+> Guardalo, es la receta. Y mandáselo al que se compró una cafetera.
+
+## 12 · Leer la crema (`12-lee-la-crema.mp4`)
+
+**Gancho:** "Tu espresso te dice si salió bien. Mirá la crema." Mecanismo: curiosidad + algo que tenés enfrente todos los días y no mirás.
+**Quién lo manda:** al que dice que el café es todo igual.
+
+> Tu espresso te dice si salió bien. Mirá la crema.
+> La crema es la espuma del espresso: aceites y gas del café recién molido.
+> Si es clara y finita y se va enseguida, le faltó: molienda más fina o café más fresco.
+> Si es oscura y con manchas, se pasó, y sabe amarga: molienda más gruesa o menos tiempo.
+> Y así se ve cuando sale bien: color avellana, espesa, con vetas. Y dura un par de minutos.
+> Mandáselo al que dice que el café es todo igual.
+
+## 13 · Ristretto, espresso y lungo (`13-ristretto-espresso-lungo.mp4`)
+
+**Gancho:** "Ristretto, espresso y lungo son el mismo café. Cambia una sola cosa." Mecanismo: contraintuitivo.
+**Quién lo manda:** al que pide "un café largo".
+
+> Ristretto, espresso y lungo son el mismo café. Cambia una sola cosa: la cantidad de agua.
+> El ristretto, unos quince o veinte mililitros: corto, intenso y más dulce.
+> El espresso, veinticinco a treinta: el clásico de bar.
+> El lungo, cincuenta o más: pasa más agua, y sale más suave pero más amargo.
+> Ojo: un lungo no es un americano. En el lungo, toda el agua pasa por el café. El americano es un espresso con agua caliente agregada después.
+> Mandáselo al que pide un café largo.
+
+## 14 · El café en la heladera (`14-cafe-en-la-heladera.mp4`)
+
+**Gancho:** "Si guardás el café en la heladera, frená." Mecanismo: error común + stakes.
+**Quién lo manda:** al que guarda el café en la heladera (todos conocemos uno).
+
+> Si guardás el café en la heladera, frená.
+> La humedad y los olores de la heladera se le pegan al café.
+> Lo que lo arruina es el aire, la luz, el calor y la humedad.
+> ¿Dónde sí? En un frasco hermético, en la alacena, lejos del sol y de la hornalla.
+> Y el dato que casi nadie mira: en el paquete, buscá la fecha de tueste, no la de vencimiento. Rinde mejor en las semanas después de tostado.
+> Mandáselo al que guarda el café en la heladera.
+
+## 15 · Por qué sale amargo (`15-por-que-sale-amargo.mp4`)
+
+**Gancho:** "Si tu espresso sale amargo, es por una de estas 3 cosas." Mecanismo: problema que el público tiene + promesa con número.
+**Quién lo manda:** al que dice que su café sale amargo.
+
+> Si tu espresso sale amargo, es por una de estas tres cosas.
+> Uno, la molienda: si es muy fina, el agua pasa lento y saca lo amargo. Probá un punto más gruesa.
+> Dos, el tiempo: si tarda más de treinta o treinta y cinco segundos, se pasa.
+> La tercera es la que nadie revisa: la máquina sucia. Los aceites del café se ponen rancios y amargan cada taza. Limpiá el filtro después de usarla.
+> Y un extra: el tostado muy oscuro también suma amargor.
+> Mandáselo al que dice que su café sale amargo.
+
+---
+
+## Cómo publicarlos
+
+- De a uno, con 2 o 3 días entre cada uno, como **reel de prueba** (solo no seguidores) y **sin traducción automática**.
+- Medir a las 72 h: retención a los 3 s y envíos. El que gane define el formato de los próximos.
+- Descripción: la primera línea repite el gancho (es lo que lee el buscador de Instagram) + "Mandáselo a…" + 3 hashtags (#cafeencasa #espresso #cafeengrano).
