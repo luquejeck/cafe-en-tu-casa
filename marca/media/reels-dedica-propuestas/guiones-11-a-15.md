@@ -105,3 +105,13 @@ Las tomas de la Dedica se usan como imágenes de espresso, sin nombrarla.
 **R · Licencias.** Todo es propio: la música lo-fi sale de `instagram/musica.py` (sintetizada, sin derechos de terceros), el tema de la Dedica se generó en Higgsfield (ElevenLabs Music) con plan pago, los SFX están sintetizados y el foley sale de nuestras tomas. No usamos ElevenLabs gratis (el plan gratis no da uso comercial) ni música de tendencia sin licencia. Igual, ninguna fuente es "100 % a prueba de reclamos": guardar los comprobantes de Higgsfield.
 
 **E · Publicar.** El audio ya está dentro del MP4. Al subir: no agregues música de Instagram encima. Marcá "contenido generado con IA" (las tomas son de Flow).
+
+---
+
+## Versión con relato (`*-con-voz.mp4`)
+
+- Voz: **Valeria** (ElevenLabs, modelo multilingual v2), una sola toma por reel. Texto: el guion de arriba, apenas acortado.
+- La voz manda el ritmo: cada toma dura lo que su frase, así el texto en pantalla coincide con lo que se dice. Voz acelerada un 8 % y pausas recortadas. Duraciones: 11 → 32 s, 12 → 30 s, 13 → 34 s, 14 → 26 s, 15 → 33 s.
+- La música baja al 30 % mientras habla la voz y vuelve en los silencios. Se mantienen los pops, whooshes, riser y sello de marca. Mezcla a −14 LUFS.
+- **Licencia: estas voces se generaron con el plan GRATIS de ElevenLabs, que no permite uso comercial y exige atribución.** Son borradores para elegir. Antes de publicar, regenerar las mismas frases con un plan pago (Starter alcanza) y rearmar con `fuente/voz_build.py`.
+- Al publicar, marcar "contenido generado con IA" (tomas de Flow + voz sintética).
