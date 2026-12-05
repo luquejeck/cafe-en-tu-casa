@@ -76,3 +76,32 @@ Las tomas de la Dedica se usan como imágenes de espresso, sin nombrarla.
 - De a uno, con 2 o 3 días entre cada uno, como **reel de prueba** (solo no seguidores) y **sin traducción automática**.
 - Medir a las 72 h: retención a los 3 s y envíos. El que gane define el formato de los próximos.
 - Descripción: la primera línea repite el gancho (es lo que lee el buscador de Instagram) + "Mandáselo a…" + 3 hashtags (#cafeencasa #espresso #cafeengrano).
+
+---
+
+## Sonido v2 (skill `ai-music-and-sound`, marco SCORE)
+
+**S · Brief por video.** Cada reel tiene su propia cama musical (antes era el mismo tema para todos):
+
+| Reel | Música | Por qué |
+|---|---|---|
+| 11 Receta | Tema original de la Dedica, 100 BPM | Ritmo "de taller", acompaña el cronómetro |
+| 12 Crema | Lo-fi "sobremesa", 88 BPM | Calma, para mirar de cerca |
+| 13 Ristretto/lungo | Tema original a 95 BPM | Un poco más lento, explicativo |
+| 14 Heladera | Lo-fi "mañana", 84 BPM | Cocina a la mañana |
+| 15 Amargo | Lo-fi "tarde", 78 BPM | El más pausado: es un "diagnóstico" |
+
+**Curva de energía (igual en los 5):**
+1. **Gancho (0–3 s):** la música arranca filtrada, como "detrás de una puerta", con un golpe grave suave. Se abre en el primer corte: el oído siente que "empieza".
+2. **Antes del re-gancho:** la música baja 1,3 s y sube un *riser* (barrido de aire que crece); en el corte entra un golpe grave y la música vuelve. Es el truco para retener a la mitad.
+3. **Cierre:** sello sonoro de marca (dos notas tipo marimba, siempre las mismas) al aparecer el "Mandáselo…".
+
+**O · Diseño sonoro.**
+- Un "pop" suave y orgánico **exactamente cuando entra cada texto** (detectado del propio video), y uno más agudo y bajito en los epígrafes.
+- *Whoosh* en cada corte, que viaja de un lado al otro en estéreo.
+- Foley real: el sonido del espresso cayendo (de nuestras tomas, filtrado para sacarle el siseo), un "clin" de taza en las tomas de taza, tic-tac en el cronómetro del 11 y un room tone de cocina muy bajo debajo de todo, para que no haya silencio digital.
+- Mezcla a −14 LUFS (lo que usa Instagram), picos a −1,5 dB, música a nivel que deja lugar para una voz si después la grabás.
+
+**R · Licencias.** Todo es propio: la música lo-fi sale de `instagram/musica.py` (sintetizada, sin derechos de terceros), el tema de la Dedica se generó en Higgsfield (ElevenLabs Music) con plan pago, los SFX están sintetizados y el foley sale de nuestras tomas. No usamos ElevenLabs gratis (el plan gratis no da uso comercial) ni música de tendencia sin licencia. Igual, ninguna fuente es "100 % a prueba de reclamos": guardar los comprobantes de Higgsfield.
+
+**E · Publicar.** El audio ya está dentro del MP4. Al subir: no agregues música de Instagram encima. Marcá "contenido generado con IA" (las tomas son de Flow).
