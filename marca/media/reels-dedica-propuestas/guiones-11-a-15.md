@@ -108,10 +108,11 @@ Las tomas de la Dedica se usan como imágenes de espresso, sin nombrarla.
 
 ---
 
-## Versión con relato (`*-con-voz.mp4`)
+## Versión con relato expresivo (`*-voz-expresiva.mp4`)
 
-- Voz: **Valeria** (ElevenLabs, modelo multilingual v2), una sola toma por reel. Texto: el guion de arriba, apenas acortado.
-- La voz manda el ritmo: cada toma dura lo que su frase, así el texto en pantalla coincide con lo que se dice. Voz acelerada un 8 % y pausas recortadas. Duraciones: 11 → 32 s, 12 → 30 s, 13 → 34 s, 14 → 26 s, 15 → 33 s.
-- La música baja al 30 % mientras habla la voz y vuelve en los silencios. Se mantienen los pops, whooshes, riser y sello de marca. Mezcla a −14 LUFS.
-- **Licencia: estas voces se generaron con el plan GRATIS de ElevenLabs, que no permite uso comercial y exige atribución.** Son borradores para elegir. Antes de publicar, regenerar las mismas frases con un plan pago (Starter alcanza) y rearmar con `fuente/voz_build.py`.
+- Voz: **Valeria** (ElevenLabs, modelo **v4** con indicaciones de emoción por frase: curiosa en el gancho, cálida al explicar, sorprendida en el re-gancho, contenta en el cierre con una risita). Una sola toma por reel.
+- La primera versión (modelo multilingual v2, acelerada y comprimida) sonaba robótica y se descartó.
+- La voz va tal cual sale, sin acelerar, con sus pausas naturales. Cada toma dura lo que su frase, así el texto en pantalla coincide con lo que se dice. Duraciones: 11 → 35 s, 12 → 33 s, 13 → 38 s, 14 → 28 s, 15 → 35 s.
+- La música baja al 30 % mientras habla la voz. Se mantienen pops, whooshes, riser y sello de marca. Mezcla a −14 LUFS.
+- **Licencia: generadas con el plan GRATIS de ElevenLabs (sin uso comercial, exige atribución).** Antes de publicar, regenerar los mismos textos (están en el flow de ElevenLabs) con un plan pago y rearmar con `fuente/voz_build4.py`.
 - Al publicar, marcar "contenido generado con IA" (tomas de Flow + voz sintética).
