@@ -8,10 +8,10 @@ const GUIONES = {
   'alguien-hace-cafe': { musica: 'sobremesa', portada: 1.6, escenas: [
     { img: 'magnifica-sobremesa-noche.jpg', d: 2.6, ep: 'Diciembre', h: 'Este mes vas a escuchar esta frase <mark>5 veces</mark>.' },
     { img: 'familia-cafe-mesa.jpg', d: 2.4, h: '“¿Alguien<br>hace café?”', grande: 1 },
-    { img: 'brindis-oficina.jpg', d: 2.0, ep: '1 · El brindis de la oficina', h: 'Para doce.' },
-    { img: 'pareja-magnifica.jpg', d: 2.0, ep: '2 · La cena con amigos', h: 'A la una de la mañana.' },
-    { img: 'mesa-navidad-noche.jpg', d: 2.0, ep: '3 · Nochebuena', h: 'Con el pan dulce.' },
-    { img: 'pareja-domingo-60-c.jpg', d: 2.0, ep: '4 y 5 · Navidad y Año Nuevo', h: 'Después de la sobremesa eterna.' },
+    { img: 'brindis-oficina.jpg', d: 1.5, ep: '1 · El brindis de la oficina', h: 'Para doce.' },
+    { img: 'pareja-magnifica.jpg', d: 1.5, ep: '2 · La cena con amigos', h: 'A la una de la mañana.' },
+    { img: 'mesa-navidad-noche.jpg', d: 1.5, ep: '3 · Nochebuena', h: 'Con el pan dulce.' },
+    { img: 'pareja-domingo-60-c.jpg', d: 1.5, ep: '4 y 5 · Navidad y Año Nuevo', h: 'Después de la sobremesa eterna.' },
     { img: 'manana-manos-taza.jpg', d: 2.4, h: 'Y siempre lo hace <mark>la misma persona</mark>.' },
     { fin: 1, d: 4.2, ep: 'Café en casa, para todos', h: 'Mandáselo a quien hace el café <mark>en todas las fiestas</mark>.' }
   ]},

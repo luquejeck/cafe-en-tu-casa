@@ -931,8 +931,8 @@ const PIEZAS = [
       { t: 'texto', ep: 'Plot twist', h: 'La Magnifica S <mark>se paga sola</mark>', graf: 'amortizacion',
         chica: `Magnifica S a ${fmt(P.transferencia(M))} por transferencia. Valores aproximados (precios al 26/10).`,
         sigue: 'Última pregunta' },
-      { t: 'cta', tono: 'oscuro', ep: 'Sin juzgar (bueno, un poco)', h: '¿Sos 5° B o 3° A?',
-        sub: 'Escribinos y te hacemos la cuenta con tus números.', boton: 'Escribinos por WhatsApp' }
+      { t: 'cta', tono: 'oscuro', ep: 'Sin juzgar (bueno, un poco)', h: 'Mandáselo a <mark>tu 5° B</mark>.',
+        sub: 'El que baja al bar todos los días. Y si querés tu cuenta, escribinos.', boton: 'Mandáselo a tu vecino' }
     ]
   },
   {
@@ -1072,6 +1072,7 @@ const PIEZAS = [
       '3. En grano, no molido.\n' +
       '4. Que el grano no brille de aceite: los muy oscuros tapan el molinillo de las superautomáticas.\n' +
       '5. Bien guardado: frasco cerrado, lejos de la luz. En la heladera, no.\n\n' +
+      'Y el machete para las fiestas: 4 cafés, unos 30 g de grano; 8 cafés, 60 g; 15 cafés, 115 g.\n\n' +
       'Guardalo para la próxima compra. Y mandáselo a quien hace las compras en tu casa.\n\n' +
       '¿Qué café comprás hoy? Contanos la marca y te decimos qué mirar 👇',
     placas: [
@@ -1089,7 +1090,9 @@ const PIEZAS = [
       { t: 'error', icono: 'gota', n: 4, de: 5, h: 'Que no brille de aceite.', p: 'Los granos muy oscuros y aceitosos tapan el molinillo de las superautomáticas.',
         titEvitar: 'Mejor', evitar: 'Tueste medio.', sigue: 'La 5' },
       { t: 'error', tono: 'gris', icono: 'frasco', n: 5, de: 5, h: 'Bien guardado.', p: 'Frasco cerrado, lejos de la luz y del calor.',
-        titEvitar: 'Ojo', evitar: 'La heladera no: toma humedad y olores.', sigue: 'Última' },
+        titEvitar: 'Ojo', evitar: 'La heladera no: toma humedad y olores.', sigue: 'El machete' },
+      { t: 'lista', tono: 'gris', ep: 'Machete para las fiestas', h: '¿Cuánto grano para la sobremesa?',
+        items: [['4 cafés', 'Unos 30 g de grano.'], ['8 cafés', 'Unos 60 g.'], ['15 cafés', 'Unos 115 g: con un paquete de 250 g te sobra.']] },
       { t: 'cta', tono: 'oscuro', ep: 'Guardalo para la próxima compra', h: '¿Qué café comprás hoy?', sub: 'Contanos la marca y te decimos qué mirar.', boton: 'Escribinos por WhatsApp' }
     ]
   },
