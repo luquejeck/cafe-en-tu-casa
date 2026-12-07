@@ -10,12 +10,17 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 
 ## Semana actual
 
-**Semana del 30/11 al 6/12/2026**
-**Foco:** alcance nuevo sin prometer lo que no hay. Metas (analista, realistas): un reel con 300 vistas o más,
-3 guardados + compartidos en la semana, +3 seguidores netos.
-**Por qué:** las 3 piezas de la semana pasada llevaban precio y quedaron entre 0,38× y 0,57× de su mediana, con
-0 guardados. Además la Dedica quedó sin stock y la única Magnifica S está en camino: sacamos la Dedica de
-diciembre y bajamos el precio a pocas piezas.
+**Semana del 7 al 13/12/2026**
+**Foco:** que el alcance de los reels se vuelva seguidores y conversaciones. Metas (analista): +5 seguidores
+netos, 3 guardados + compartidos (el machete del 11/12 y "Mandáselo a tu 5° B" del 10/12), contar los WhatsApp
+por origen (R = Rubén, V = Vecinos, B = bio).
+**Por qué:** semana pasada Rubén ep.1 329 vistas (4,6× la mediana de 71) y cápsulas 313, pero 810 seguidores (−1)
+y 1 guardado en total: llega gente nueva y no se queda.
+**Cambios de esta semana (lunes 7/12, 0 créditos):** reel 8/12 con las 4 fiestas más rápidas (17,6 s) y primer
+comentario; "Dos vecinos" 10/12 cierra con "Mandáselo a tu 5° B"; carrusel del grano 11/12 con placa "Machete
+para las fiestas" (gramos para 4, 8 y 15 cafés) y primer comentario.
+**Pedidos a Lucas:** pauta de $25.000 sobre Rubén ep.1 (mié 9 a dom 13), perfil (nombre, bio, fijar Rubén y "Las
+4 dudas"), DM a @dcocinas.arg (versión Magnifica), ElevenLabs Starter, texto del reel de la Dedica del 2/12.
 
 **Stock (desde 30/11):** Dedica sin stock → fuera de todas las piezas. Magnifica S: una unidad en camino. Si se
 vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya salió; quedan 15/12 y 29/12).
@@ -94,3 +99,4 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | 20-26/11 | 810 | 0 | ~340 | ~200 (suma diaria) | sin dato | 0 | sin medir | (sistema anterior) |
 | 23-29/11 | 811 | 0 (+1/−1) | 593 (sin el 29) | 357 (suma diaria) | sin dato | 0 | sin dato | Black Friday |
 | 30/11-4/12 (cierre vie) | 810 | −1 | 889 (30/11 al 3/12) | 642 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
+| 30/11-6/12 | 810 | −1 | 1.624 (sin el 6/12) | 1.009 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |

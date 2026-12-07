@@ -27,6 +27,42 @@
 
 ## Actas
 
+### 07/12/2026 · Mesa del lunes (semana del 7 al 13/12)
+**Datos (analista, 30/11-6/12):** medianas de 4 semanas: reels 71, carruseles 117, fotos 107. Rubén ep.1 329
+vistas / 223 alcance (4,6×), 0 guardados, 5,9 s de visualización media. Reel cápsulas (2/12, app) 313 (1 guardado);
+reel Dedica con precio 111; reel "Mirá la crema" (5/12, app) 123 (1,7×). "Las 4 dudas" 180 (1,5×), familia 135
+(1,2×), foto con precio 63 (0,6×). Cuenta: 810 (−1), vistas 1.624 y alcance 1.009 (suma diaria sin el 6/12),
+guardados + compartidos 1. Metas: reel de 300+ sí (dos); 3 guardados no (1); +3 seguidores no (−1). Lucas no
+contestó los mails de la semana. Los 3 pendientes de la prueba del 28/11 ya estaban hechos (precio de la Magnifica
+igual al del sitio, $1.199.494; 4 tostadores en `colaboraciones.md`; WhatsApp "Hola, vengo de Instagram").
+
+**Ronda 1:** creativo, acortar el reel del 8/12 a 9 s, cerrar "Dos vecinos" con "Mandáselo a tu 5° B", placa
+"machete" de gramos en el carrusel del grano y guion de Rubén ep.2 (tabla para capturar, 9 s). Crecimiento,
+pauta de $25.000 sobre Rubén con objetivo visitas al perfil, nuevo nombre y bio del perfil, fijar 2 piezas, DM a
+@dcocinas.arg con la Magnifica. Comunidad, una historia por pieza, rutina de 15 min con cuentas concretas y
+primer comentario en 8/12 y 11/12. Ventas, enlaces de WhatsApp por origen (R, V, B) para contar chats, guion para
+"¿llega para Navidad?" sin prometer fecha, historias con enlace en Rubén y Vecinos.
+
+**Ronda 2 (crítica cruzada):** analista: las estimaciones de pauta (6.000-10.000 de alcance, +10 a +25
+seguidores) y de 3-5 guardados no tienen respaldo propio: es la primera pauta y hay 1 guardado en 4 semanas; se
+miden, no se prometen. Comunidad contra ventas: enlace solo en 2 historias, no en todas. Crecimiento contra
+creativo: más piezas no, falta convertir. Gerente contra comunidad: la historia del sábado "Lucas embalando un
+envío" no va (no hay envíos: una sola unidad en camino). Creativo contra el reel de 9 s: se pierden las fotos de
+las fiestas; queda a mitad de camino.
+
+**Decisión del gerente:**
+- Reel 8/12: las 4 fiestas pasan de 2 s a 1,5 s (19,6 → 17,6 s) y primer comentario "¿Y en tu casa quién termina
+  haciendo el café?". No se corta a 9 s: las fotos nuevas son el gancho visual.
+- "Dos vecinos" 10/12: última placa "Mandáselo a tu 5° B"; el WhatsApp queda en el texto.
+- Grano 11/12: placa 9 "Machete para las fiestas" (30, 60 y 115 g; 7,5 g por taza) y primer comentario.
+- Historias de comunidad (mar a dom), sin la del sábado de embalaje: el sábado va "¿Desde dónde nos leés?".
+  Enlace de WhatsApp solo el martes (R) y el jueves (V).
+- Pedidos a Lucas: pauta $25.000 (recomendada, después del perfil), perfil, DM a @dcocinas.arg, ElevenLabs
+  Starter, texto del reel de la Dedica.
+- Backlog: Rubén ep.2 "Una pareja" (guion del creativo, enero, precios a relevar de nuevo); veredicto de E1 y E2 el
+  14/12; formato "tabla para capturar" si el machete da guardados.
+- Disidencia: creativo quería el reel del 8/12 en 9 s; crecimiento quería pauta de $56.000 (se pidió $25.000).
+
 ### 04/12/2026 · Mesa del viernes (cierre de semana)
 **Datos (analista, Metricool hasta el 4/12 13 h):** medianas de las 4 semanas anteriores (6/11 al 1/12): reels
 71 vistas, carruseles 117, fotos 107.
