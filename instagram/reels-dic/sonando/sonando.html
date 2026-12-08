@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Sonando ahora</title>
+<style>
+:root { --txt: #fff; --gris: rgba(255,255,255,.62); --acento: #d9a35b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: #1c120b; color: var(--txt);
+  font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+#fondo { position: absolute; inset: -80px; background: url(../../fotos/espresso-magnifica.jpg) center 62% / cover;
+  filter: blur(60px) saturate(1.3) brightness(.55); }
+#velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(40,24,12,.35), rgba(20,12,6,.75) 70%, rgba(12,8,4,.92)); }
+.capa { position: absolute; left: 0; right: 0; }
+
+/* gancho */
+#gancho { top: 262px; text-align: center; }
+#gancho .chico { font-size: 28px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gris); }
+#gancho .grande { font-size: 58px; font-weight: 700; letter-spacing: -.02em; margin-top: 10px; display: inline-block; }
+
+/* tapa del disco */
+#tapa { top: 410px; left: 190px; width: 700px; height: 700px; border-radius: 18px; overflow: hidden;
+  box-shadow: 0 40px 90px rgba(0,0,0,.55); }
+#tapa .img { position: absolute; left: -255px; top: -700px; width: 1250px; height: 1674px;
+  background: url(../../fotos/espresso-magnifica.jpg) center / cover; transform-origin: 605px 1050px; }
+
+/* título */
+#titulo { top: 1140px; left: 190px; right: 190px; display: flex; align-items: center; gap: 24px; }
+#titulo .txt { flex: 1; min-width: 0; }
+#titulo .nombre { font-size: 50px; font-weight: 700; letter-spacing: -.02em; }
+#titulo .artista { font-size: 32px; color: var(--gris); margin-top: 6px; }
+#eq { display: flex; gap: 6px; align-items: flex-end; height: 44px; }
+#eq i { display: block; width: 8px; background: var(--acento); border-radius: 3px; }
+
+/* barra */
+#barra { top: 1268px; left: 190px; right: 190px; }
+#barra .riel { height: 8px; border-radius: 4px; background: rgba(255,255,255,.25); position: relative; }
+#barra .lleno { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; background: #fff; }
+#barra .bola { position: absolute; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: #fff; }
+#barra .tiempos { display: flex; justify-content: space-between; font-size: 24px; color: var(--gris); margin-top: 12px; font-variant-numeric: tabular-nums; }
+
+/* controles */
+#controles { top: 1330px; left: 190px; right: 190px; display: flex; align-items: center; justify-content: space-between; }
+#controles svg { display: block; }
+#play { width: 112px; height: 112px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+
+/* letra */
+#letra { top: 1468px; left: 150px; right: 150px; height: 102px; border-radius: 20px; background: rgba(217,163,91,.22);
+  padding: 14px 28px; overflow: hidden; }
+#letra .rotulo { font-size: 20px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--acento); }
+#letra .linea { font-size: 40px; font-weight: 700; letter-spacing: -.01em; margin-top: 4px; white-space: nowrap; }
+
+/* cierre */
+#cierre { top: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 160px; opacity: 0; }
+#cierre .h { font-size: 76px; font-weight: 700; letter-spacing: -.03em; line-height: 1.08; }
+#cierre .h b { color: var(--acento); }
+#cierre .sub { font-size: 38px; color: var(--gris); margin-top: 30px; line-height: 1.3; }
+#cierre .marca { margin-top: 70px; font-size: 32px; font-weight: 600; display: flex; align-items: center; gap: 14px; }
+#cierre .marca::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: #7d9a52; }
+#reproductor { position: absolute; inset: 0; }
+</style></head>
+<body>
+<div id="fondo"></div><div id="velo"></div>
+<div id="reproductor">
+  <div class="capa" id="gancho"><div class="chico">Lo más escuchado del año</div><div class="grande">Mi canción del 2026 ☕</div></div>
+  <div class="capa" id="tapa"><div class="img"></div></div>
+  <div class="capa" id="titulo">
+    <div class="txt"><div class="nombre">Primer café</div><div class="artista">Magnifica S · tu cocina</div></div>
+    <div id="eq"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="capa" id="barra"><div class="riel"><div class="lleno"></div><div class="bola"></div></div>
+    <div class="tiempos"><span id="t1">0:00</span><span id="t2">0:18</span></div></div>
+  <div class="capa" id="controles">
+    <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="#fff"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+    <div id="play"><svg id="icono" width="54" height="54" viewBox="0 0 24 24" fill="#1c120b"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></div>
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="#fff"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>
+    <svg id="repetir" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg>
+  </div>
+  <div class="capa" id="letra"><div class="rotulo">Letra</div><div class="linea" id="linea"></div></div>
+</div>
+<div class="capa" id="cierre">
+  <div class="h">La canción que <b>suena todas las mañanas</b> en casa.</div>
+  <div class="sub">Grano recién molido, con un botón.<br>¿La querés en tu cocina? Escribinos.</div>
+  <div class="marca">Café en tu Casa · Magnifica S</div>
+</div>
+<script>
+const FPS = 30, DUR_CANCION = 18, TOTAL = 20 * FPS;
+// letra sincronizada con sonido.py (segundo, línea)
+const LETRA = [
+  [0, '♪'], [0.35, 'bip.'], [0.7, 'Rrrrrrrrrrrrrrr'], [2.2, 'RRRRRRRRRRRR (grano entero)'],
+  [4.15, 'Clac. Clonc.'], [5.0, 'Bzzz…'], [5.7, '(silencio dramático)'], [6.4, 'Brrrrrrrrrr'],
+  [7.4, 'Shhhhhhhhhhhhhh'], [9.6, 'Shhhh (mirá la crema)'], [12.0, 'Shhhhhhhhhhhhhh'],
+  [14.6, '…'], [15.1, 'plic.'], [15.9, 'plic.'], [16.8, 'plic.'], [17.6, 'clinc. ☕']
+];
+window.ENV = window.ENV || new Array(TOTAL).fill(.3);
+window.TOTAL = TOTAL;
+const $ = s => document.querySelector(s);
+const mmss = s => '0:' + String(Math.floor(s)).padStart(2, '0');
+const eq = [...document.querySelectorAll('#eq i')];
+const PAUSA = '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>', PLAY = '<path d="M7 4v16l13-8z"/>';
+const suave = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
+
+window.cuadro = f => {
+  const t = f / FPS, e = window.ENV[Math.min(f, window.ENV.length - 1)] || 0;
+  const s = Math.min(t, DUR_CANCION);
+  // tapa: acercamiento lento al chorro + leve latido con el volumen
+  const z = 1 + .22 * suave(t / 17) + .015 * e;
+  $('#tapa .img').style.transform = `scale(${z})`;
+  // barra y tiempos
+  const p = s / DUR_CANCION;
+  $('#barra .lleno').style.width = (p * 100) + '%';
+  $('#barra .bola').style.left = (p * 100) + '%';
+  $('#t1').textContent = mmss(s);
+  $('#t2').textContent = '-' + mmss(DUR_CANCION - s);
+  // ecualizador
+  eq.forEach((b, i) => { const v = .15 + .85 * e * (.55 + .45 * Math.abs(Math.sin(t * (7 + i * 3.1) + i))); b.style.height = (44 * v) + 'px'; });
+  // letra
+  let l = LETRA[0];
+  for (const x of LETRA) if (t >= x[0]) l = x;
+  $('#linea').textContent = l[1];
+  const desde = t - l[0];
+  $('#linea').style.opacity = Math.min(1, desde * 6);
+  $('#linea').style.transform = `translateY(${(1 - Math.min(1, desde * 6)) * 14}px)`;
+  // botón: pausa mientras suena, play al terminar; repetir se prende
+  $('#icono').innerHTML = t < DUR_CANCION ? PAUSA : PLAY;
+  $('#repetir').setAttribute('stroke', t >= DUR_CANCION ? '#d9a35b' : 'rgba(255,255,255,.7)');
+  // cierre
+  const c = suave((t - 18.1) / .5);
+  $('#reproductor').style.opacity = 1 - c * .92;
+  $('#reproductor').style.filter = `blur(${c * 14}px)`;
+  $('#cierre').style.opacity = c;
+  $('#cierre').style.transform = `translateY(${(1 - c) * 30}px)`;
+  // cajas para controlar la zona segura (solo texto importante)
+  window.CAJAS = ['#gancho .grande', '#titulo', '#letra .linea', '#cierre .h', '#cierre .sub', '#cierre .marca']
+    .filter(sel => sel.startsWith('#cierre') ? c > .5 : c < .5)
+    .map(sel => { const r = $(sel).getBoundingClientRect(); return { nombre: sel, x: r.x, y: r.y, w: r.width, h: r.height }; });
+};
+window.listo = document.fonts.ready.then(() => { window.cuadro(0); return true; });
+</script>
+</body></html>
