@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Sonando ahora (video)</title>
+<style>
+/* "Sonando ahora", versión video: el clip (dedica-chorro.mp4, en loop ida y vuelta) ocupa toda la pantalla
+   y el reproductor va abajo. Esta página es solo la capa del reproductor (fondo transparente);
+   filmar-video.cjs la pone encima del clip con ffmpeg. Sin logos ni nombres de apps. */
+:root { --gris: rgba(255,255,255,.7); --ol: #a3c26a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: transparent; color: #fff; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+#video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; border: 0; transform-origin: 540px 0; }
+#sombra-arriba { position: absolute; left: 0; right: 0; top: 0; height: 520px; background: linear-gradient(180deg, rgba(0,0,0,.6), rgba(0,0,0,0)); }
+#sombra-abajo { position: absolute; left: 0; right: 0; bottom: 0; height: 960px; background: linear-gradient(0deg, #000 0, #000 330px, rgba(0,0,0,.86) 520px, rgba(0,0,0,.5) 720px, rgba(0,0,0,0)); }
+.capa { position: absolute; left: 150px; right: 150px; }
+
+/* barra de arriba */
+#arriba { top: 262px; display: flex; align-items: center; justify-content: space-between; }
+#arriba .medio { text-align: center; }
+#arriba .chico { font-size: 22px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gris); }
+#arriba .lista { font-size: 30px; font-weight: 700; margin-top: 4px; }
+
+/* gancho de los primeros segundos */
+#gancho { top: 420px; text-align: center; font-size: 76px; font-weight: 800; letter-spacing: -.03em; line-height: 1.02; text-shadow: 0 4px 30px rgba(0,0,0,.6); }
+#gancho b { color: var(--ol); }
+
+/* letra, en grande como karaoke */
+#letra { top: 400px; text-align: center; font-size: 58px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; text-shadow: 0 3px 24px rgba(0,0,0,.7); }
+#letra .prox { font-size: 40px; font-weight: 700; color: rgba(255,255,255,.4); margin-top: 10px; }
+
+/* título */
+#titulo { top: 1222px; display: flex; align-items: center; gap: 20px; }
+#titulo .txt { flex: 1; min-width: 0; }
+#titulo .nombre { font-size: 50px; font-weight: 800; letter-spacing: -.02em; }
+#titulo .artista { font-size: 32px; color: var(--gris); margin-top: 4px; }
+#titulo .ok { width: 54px; height: 54px; border-radius: 50%; background: var(--ol); display: grid; place-items: center; }
+
+/* barra de progreso */
+#barra { top: 1352px; }
+#barra .riel { height: 6px; border-radius: 3px; background: rgba(255,255,255,.3); position: relative; }
+#barra .lleno { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: #fff; }
+#barra .bola { position: absolute; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #fff; }
+#barra .tiempos { display: flex; justify-content: space-between; font-size: 22px; color: var(--gris); margin-top: 10px; font-variant-numeric: tabular-nums; }
+
+/* controles */
+#controles { top: 1412px; display: flex; align-items: center; justify-content: space-between; }
+#play { width: 118px; height: 118px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+
+/* fila de abajo */
+#fila { top: 1546px; display: flex; justify-content: space-between; align-items: center; }
+#fila .disp { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 600; color: var(--ol); }
+
+/* cierre */
+#cierre { position: absolute; inset: 0; background: rgba(10,8,6,.72); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 150px; opacity: 0; }
+#cierre .h { font-size: 78px; font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
+#cierre .h b { color: var(--ol); }
+#cierre .sub { font-size: 38px; color: var(--gris); margin-top: 30px; line-height: 1.3; }
+#cierre .marca { margin-top: 60px; font-size: 32px; font-weight: 600; display: flex; align-items: center; gap: 14px; }
+#cierre .marca::before { content: ''; width: 16px; height: 16px; border-radius: 50%; background: var(--ol); }
+#ui { position: absolute; inset: 0; }
+</style></head>
+<body>
+<div id="ui">
+  <div id="sombra-arriba"></div><div id="sombra-abajo"></div>
+  <div class="capa" id="arriba">
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    <div class="medio"><div class="chico">Reproduciendo desde</div><div class="lista">Lo más escuchado de 2026</div></div>
+    <svg width="44" height="44" viewBox="0 0 24 24" fill="#fff"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+  </div>
+  <div class="capa" id="gancho">Mi canción más<br>escuchada <b>del año</b></div>
+  <div class="capa" id="letra"><div id="l1"></div><div class="prox" id="l2"></div></div>
+  <div class="capa" id="titulo">
+    <div class="txt"><div class="nombre">Primer café</div><div class="artista">De'Longhi · tu cocina</div></div>
+    <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0a0a0b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  </div>
+  <div class="capa" id="barra"><div class="riel"><div class="lleno"></div><div class="bola"></div></div>
+    <div class="tiempos"><span id="t1">0:00</span><span id="t2">-0:18</span></div></div>
+  <div class="capa" id="controles">
+    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="var(--ol)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+    <svg width="66" height="66" viewBox="0 0 24 24" fill="#fff"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+    <div id="play"><svg id="icono" width="54" height="54" viewBox="0 0 24 24" fill="#0a0a0b"></svg></div>
+    <svg width="66" height="66" viewBox="0 0 24 24" fill="#fff"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>
+    <svg id="repetir" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg>
+  </div>
+  <div class="capa" id="fila">
+    <div class="disp"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--ol)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="13" height="16" rx="2"/><circle cx="9.5" cy="14" r="2.5"/><path d="M19 8v8M22 6v12"/></svg>Cocina</div>
+    <div style="display:flex;gap:44px">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg>
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 6h13M3 12h13M3 18h9M19 14v7l3-2"/></svg>
+    </div>
+  </div>
+</div>
+<div id="cierre">
+  <div class="h">La canción que <b>suena todas las mañanas</b> en casa.</div>
+  <div class="sub">¿Cuál suena en la tuya?<br>Escribinos y te ayudamos a elegir.</div>
+  <div class="marca">Café en tu Casa</div>
+</div>
+<script>
+const FPS = 30, DUR_CANCION = 18, TOTAL = 20 * FPS;
+// letra sincronizada con sonido.py
+const LETRA = [
+  [0, '♪'], [0.35, 'bip.'], [0.7, 'Rrrrrrrrrrrrr'], [2.2, 'RRRRRR (grano entero)'],
+  [4.15, 'Clac. Clonc.'], [5.0, 'Bzzz…'], [5.7, '(silencio dramático)'], [6.4, 'Brrrrrrrr'],
+  [7.4, 'Shhhhhhhhhhh'], [9.6, 'Shhhh (mirá la crema)'], [12.0, 'Shhhhhhhhhhh'],
+  [14.6, '…'], [15.1, 'plic.'], [15.9, 'plic.'], [16.8, 'plic.'], [17.6, 'clinc. ☕'], [99, '']
+];
+window.ENV = window.ENV || new Array(TOTAL).fill(.3);
+window.TOTAL = TOTAL;
+const $ = s => document.querySelector(s);
+const mmss = s => '0:' + String(Math.floor(s)).padStart(2, '0');
+const PAUSA = '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>', PLAY = '<path d="M7 4v16l13-8z"/>';
+const suave = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
+
+
+window.cuadro = f => {
+  const t = f / FPS, e = window.ENV[Math.min(f, window.ENV.length - 1)] || 0, s = Math.min(t, DUR_CANCION);
+  // gancho: primeros 3 s
+  $('#gancho').style.opacity = 1 - suave((t - 2.8) / .4);
+  // letra
+  let i = 0; while (LETRA[i + 1][0] <= t) i++;
+  const desde = t - LETRA[i][0], k = Math.min(1, desde * 6);
+  $('#l1').textContent = LETRA[i][1]; $('#l2').textContent = LETRA[i + 1][1];
+  $('#l1').style.opacity = k; $('#l1').style.transform = `translateY(${(1 - k) * 16}px)`;
+  $('#letra').style.opacity = suave((t - 2.9) / .4);
+  // barra, tiempos y botón
+  const p = s / DUR_CANCION;
+  $('#barra .lleno').style.width = (p * 100) + '%';
+  $('#barra .bola').style.left = (p * 100) + '%';
+  $('#t1').textContent = mmss(s); $('#t2').textContent = '-' + mmss(DUR_CANCION - s);
+  $('#icono').innerHTML = t < DUR_CANCION ? PAUSA : PLAY;
+  $('#repetir').setAttribute('stroke', t >= DUR_CANCION ? '#a3c26a' : '#fff');
+  // cierre
+  const c = suave((t - 18.1) / .5);
+  $('#ui').style.opacity = 1 - c;
+  $('#cierre').style.opacity = c; $('#cierre').style.transform = `translateY(${(1 - c) * 30}px)`;
+  // cajas para la zona segura
+  window.CAJAS = (c < .5 ? ['#arriba .medio', '#titulo', '#l1', '#fila'].concat(t < 3 ? ['#gancho'] : []) : ['#cierre .h', '#cierre .sub', '#cierre .marca'])
+    .map(sel => { const r = $(sel).getBoundingClientRect(); return { nombre: sel, x: r.x, y: r.y, w: r.width, h: r.height }; });
+};
+window.listo = document.fonts.ready.then(() => { window.cuadro(0); return true; });
+</script>
+</body></html>
