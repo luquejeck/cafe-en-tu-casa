@@ -41,3 +41,10 @@ Archivos: `16-5-preguntas-cartel-1-franja.mp4`, `-2-vidrio.mp4`, `-3-pildora.mp4
 - **Sin cuadros en blanco y negro:** el armado saltea las tomas grises de las preguntas y 4 cuadros de margen a cada lado.
 - **Sin tramo duplicado al inicio:** la grabación arranca con el video ya reiniciado; ese pedacito ("comprar una cafetera") ahora va sobre la Magnifica sirviendo un espresso. En el punto 3 la toma de apoyo pasó a ser la crema.
 - Títulos: Las 5 preguntas de siempre · Grano molido en el momento · Sí: todas espuman leche · Un botón y listo · Elegís intensidad y tamaño · Muy poco: vaciás el cajón · Sí, con pocos cafés por día · Escribime y elegimos juntos · Mandáselo al que quiere una cafetera.
+
+## Versión 4 (final): cartel 2 "vidrio" + cortes prolijos
+- Estilo de cartel elegido: **2 · vidrio esmerilado + cartelito blanco**.
+- Cortes puestos a mano en las pausas reales de la voz (sin silencios agregados): ya no arranca con un "que" suelto, "máquina" entra completa y hay un respiro de 0,3 s antes del punto 5.
+- Sin congelados: las tomas grises del original entran con corte seco, así que se saltean con 1 cuadro de margen (antes eran 4 y la cara quedaba quieta hasta 0,2 s).
+- El punto 4 va con un zoom suave (1,08) para disimular el salto de cara a cara; el zoom está centrado para que la franja de abajo no se corra.
+- Verificado cuadro por cuadro: 0 cuadros en blanco y negro, 0 restos de subtítulos amarillos.
