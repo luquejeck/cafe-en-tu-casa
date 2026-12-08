@@ -33,3 +33,11 @@ Grano, leche, si es fácil, cuánto mantenimiento lleva y si sirve para un negoc
 Mandáselo al que se quiere comprar una cafetera.
 #cafeencasa #cafeteraautomatica #cafeengrano
 ```
+
+## Versión 3: carteles chicos (3 estilos para elegir)
+Archivos: `16-5-preguntas-cartel-1-franja.mp4`, `-2-vidrio.mp4`, `-3-pildora.mp4` (muestrario: `16-carteles-5-opciones.jpg`).
+- Carteles de **una sola línea**, sobre la franja de los subtítulos viejos (la tapan en los 3 estilos; verificado cuadro por cuadro).
+  1. Franja fina blanca con línea oliva. 2. Vidrio esmerilado + cartelito blanco. 3. Vidrio + píldora oliva.
+- **Sin cuadros en blanco y negro:** el armado saltea las tomas grises de las preguntas y 4 cuadros de margen a cada lado.
+- **Sin tramo duplicado al inicio:** la grabación arranca con el video ya reiniciado; ese pedacito ("comprar una cafetera") ahora va sobre la Magnifica sirviendo un espresso. En el punto 3 la toma de apoyo pasó a ser la crema.
+- Títulos: Las 5 preguntas de siempre · Grano molido en el momento · Sí: todas espuman leche · Un botón y listo · Elegís intensidad y tamaño · Muy poco: vaciás el cajón · Sí, con pocos cafés por día · Escribime y elegimos juntos · Mandáselo al que quiere una cafetera.
