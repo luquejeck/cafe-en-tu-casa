@@ -96,12 +96,11 @@ body { width: 1080px; height: 1920px; overflow: hidden; background: transparent;
 </div>
 <script>
 const FPS = 30, DUR_CANCION = 18, TOTAL = 20 * FPS;
-// letra sincronizada con sonido.py
+// letra sobre el sonido original del clip (en loop)
 const LETRA = [
-  [0, '♪'], [0.35, 'bip.'], [0.7, 'Rrrrrrrrrrrrr'], [2.2, 'RRRRRR (grano entero)'],
-  [4.15, 'Clac. Clonc.'], [5.0, 'Bzzz…'], [5.7, '(silencio dramático)'], [6.4, 'Brrrrrrrr'],
-  [7.4, 'Shhhhhhhhhhh'], [9.6, 'Shhhh (mirá la crema)'], [12.0, 'Shhhhhhhhhhh'],
-  [14.6, '…'], [15.1, 'plic.'], [15.9, 'plic.'], [16.8, 'plic.'], [17.6, 'clinc. ☕'], [99, '']
+  [0, '♪'], [0.3, 'Shhhhhhhhhhhh'], [3.0, 'Shhhhhhhhhhhh'], [4.6, 'Brrrrrrrrrr'], [6.4, 'Shhhh (mirá la crema)'],
+  [8.6, 'Shhhhhhhhhhhh'], [10.4, 'Brrrrr (estribillo)'], [12.2, 'Shhhhhhhhhhhh'], [14.4, 'Shhhh (todos juntos)'],
+  [16.4, 'Shhhhhh…'], [17.6, '☕'], [99, '']
 ];
 window.ENV = window.ENV || new Array(TOTAL).fill(.3);
 window.TOTAL = TOTAL;
