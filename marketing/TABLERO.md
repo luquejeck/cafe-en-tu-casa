@@ -28,6 +28,12 @@ vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya sa
 **Seguimiento mié 2/12:** foto 1/12 con precio 49 vistas (0,5×), 0 guardados, 810 seguidores (−1). Reel de Rubén
 con primer comentario automático. 11/12 carrusel del grano; 8/12 para Rubén ep.2 si el ep.1 pasa 146 vistas.
 
+**Seguimiento mié 9/12:** reel 8/12 228 vistas (1,3× la mediana nueva de 180) pero 2,4 s de tiempo medio y 0
+guardados. El reel de Lucas desde la app del 7/12 ("¿Cuál es tu preferido?") 450 vistas, 8 guardados, 2
+compartidos, 13,5 s: el mejor. Seguidores 814 (+4). Cambios: primera línea del 11/12 con búsqueda (id 461498056),
+guion de WhatsApp sin promesa de despacho. Pedidos: pauta $18.000 sobre el reel del 7/12 con condiciones (en vez
+de Rubén), "Sonando ahora" (Dedica) en espera, tanda de Lucas en el reel del 7/12.
+
 **Cierre vie 4/12:** Rubén ep.1 298 vistas en 19 h (4,2× la mediana de reels de 71) → ep.2 confirmado para enero.
 "Las 4 dudas" 160 (1,4× carruseles). Reels Dedica vs cápsulas del 2/12 (desde la app) 250 y 110; el de 110 lleva
 precio de la Dedica sin stock (decisión de Lucas). Guardados + compartidos: 1 de 3. Seguidores 810 (−1).
@@ -42,7 +48,7 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Mar 8/12 18:00 | "¿Alguien hace café?" (las 5 fiestas) | reel | activa (nueva, ex borrador A/B) |
 | Mié 9/12 10:00 | Home office: 5 reuniones que podían ser un mail | carrusel | activa (era foto suelta) |
 | Jue 10/12 10:00 | Dos vecinos | carrusel | activa |
-| Vie 11/12 10:00 | Cómo elegir café en grano en el súper | carrusel | activa (nueva, ex borrador Dedica) |
+| Vie 11/12 10:00 | Cómo elegir café en grano en el súper (primera línea con búsqueda, 9/12) | carrusel | activa (id 461498056) |
 | Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" (texto; voz cuando vuelva ElevenLabs) | reel | activa (nueva) |
 | Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
 | Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |

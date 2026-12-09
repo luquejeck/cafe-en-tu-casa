@@ -13,6 +13,8 @@
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 30/11 | ElevenLabs plan Starter (unos US$5-6 por mes): el conector ya volvió (3/12), pero la cuenta es gratis y no permite uso comercial | Sí, antes del 12/12: las voces de los 2 relatos ya están hechas (`instagram/reels-dic/voz/`); con Starter se cambian los posts del 13 y 16/12 (0 créditos) |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
+| 09/12 | Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
+| 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 
 ## Decisiones de Lucas
 
@@ -26,6 +28,46 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 09/12/2026 · Mesa del miércoles (seguimiento)
+
+**Números (Metricool, 9/12 18 h).** Mediana de 4 semanas: reels 180 vistas (antes 71), carruseles 159.
+- Reel 8/12 "¿Alguien hace café?": 228 vistas (1,3×), alcance 180, 0 guardados, 0 compartidos, tiempo medio
+  2,4 s de 17,6: se van en el primer cuadro.
+- Reel de Lucas desde la app (7/12 23:36) "Cuál es tu preferido? 😉": 450 vistas (2,5×), alcance 365,
+  8 guardados, 2 compartidos, 13,5 s de tiempo medio. El mejor de la semana. Lleva #krups (regla: no Krups).
+- Carrusel 9/12 home office: 86 vistas en 8 h, alcance 20.
+- Seguidores 814 (+4 desde el lunes; meta +5). Guardados + compartidos 10 (meta 3), todos del reel de Lucas.
+- Programado hasta el domingo (10, 11 y 13/12): sin precios viejos ni Dedica. OK.
+
+**Propuestas.** Creativo: el 13/12 sale "Sonando ahora" en vez del relato 1 (recortado sin la Dedica); Lucas
+saca #krups. Crecimiento: no pautar Rubén (1,9×); $18.000 sobre el reel del 7/12 si pasa 540 vistas; primera
+línea con búsqueda en 10 y 11/12 + 3 hashtags. Ventas: sacar "despachamos el mismo día hábil" del guion y
+responder "¿llega para Navidad?" sin fecha; comentario fijado con WhatsApp en el reel del 7/12. Comunidad: una
+ronda de respuestas de Lucas en el reel del 7/12 y que pase cuántos comentarios tuvo; historia del domingo 11 h
+compartiendo ese reel con sticker de pregunta.
+
+**Crítica cruzada.** Todos: antes de empujar el reel del 7/12 hay que ver que no aparezca una Krups ni la
+Dedica. Ventas: pautar solo con el comentario fijado. Comunidad: el jueves no abre con "cafetera automática"
+(suena a aviso; ya se descartó el 2/12) y el comentario fijado tiene que ser una pregunta. Ventas recordó la
+regla de cero hashtags hasta el 27/12. Creativo: muchas tareas para Lucas en un solo reel.
+
+**Decisiones del gerente.**
+1. Hecho (0 créditos): primera línea del 11/12 "Café en grano en el súper: cómo elegirlo para tu cafetera
+   automática." Sin hashtags (regla hasta el 27/12). El 10/12 queda igual. Nuevo id 461498056.
+2. Hecho: `marca/guiones-whatsapp.md` ya no promete despacho en el día; respuesta para "¿llega para Navidad?"
+   sin fecha y para la Dedica.
+3. El 13/12 queda el relato 1. "Sonando ahora" no entra: la Dedica se ve en todo el clip, no hay recorte
+   posible. Va a Lucas como decisión.
+4. Pauta: se retira el pedido de Rubén y se propone $18.000 sobre el reel del 7/12 con condiciones (ver
+   pendientes).
+5. Para Lucas, una sola tanda en el reel del 7/12 (jueves): sacar #krups, fijar el comentario "¿Cuál es el
+   tuyo? 👇 Si no sabés cuál va con cómo tomás el café, escribinos por WhatsApp (link en el perfil)",
+   contestar cada comentario con una pregunta y pasarnos cuántos tuvo. Domingo 11 h: historia compartiendo ese
+   reel con sticker "¿Y el tuyo cuál es?".
+
+**Disidencias.** Creativo prefería "Sonando ahora" el domingo. Crecimiento quería búsqueda y hashtags también
+el jueves.
 
 ### 07/12/2026 · Mesa del lunes (semana del 7 al 13/12)
 **Datos (analista, 30/11-6/12):** medianas de 4 semanas: reels 71, carruseles 117, fotos 107. Rubén ep.1 329
