@@ -1165,6 +1165,30 @@ const PIEZAS = [
     ]
   },
   {
+    /* Aguinaldo (pedido de Lucas 10/12; estudio marketing/estudio/por-que-compran-superautomaticas.md, momento 6).
+       Sin precio de máquina, sin urgencia. Pensado para el vie 18/12 (fecha del aguinaldo). Va con el reel "aguinaldo". */
+    id: 'dic-carrusel-aguinaldo', semana: 0, dia: 'Viernes', tipo: 'carrusel', fecha: '2026-12-18', estilo: 'pop',
+    titulo: 'Cobraste el aguinaldo: ya tiene dueño',
+    caption:
+      'Cobraste el aguinaldo. Ya tiene dueño. 💸\n\n' +
+      'Regalos para todos, el asado del 24 (y el del 31), la vaquita del brindis, la tarjeta de noviembre…\n\n' +
+      'Este año, que una parte sea para algo que uses todas las mañanas. Un café de cafetería, en tu casa, con un botón.\n\n' +
+      'Mandáselo a quien ya gastó el aguinaldo antes de cobrarlo.\n\n' +
+      '¿En qué se te va a vos? Contanos 👇',
+    placas: [
+      { t: 'tapa', ep: 'Aguinaldo', h: 'Cobraste el aguinaldo. <mark>Ya tiene dueño.</mark>', img: F + 'relato-regalos-916.jpg', desliza: 'Mirá adónde va' },
+      { t: 'chat', tono: 'gris', ep: 'El grupo de la familia', grupo: 'Familia 🎄 · hoy, 9:12',
+        msjs: [['Mamá', '¿Quién trae qué el 24?'], ['Tu hermano', 'Yo llevo el asado… cuando cobre el aguinaldo 😅'],
+               ['yo', 'Yo ya lo cobré.'], ['Mamá', 'Entonces traé vos 🙌']], sigue: 'Adónde se va' },
+      { t: 'lista', ep: 'Adónde se va', h: 'Tu aguinaldo, en 4 pasos',
+        items: [['Regalos para todos', 'Hasta el amigo invisible que no conocés.'], ['El asado del 24', 'Y el del 31.'],
+                ['La vaquita del brindis', 'Para doce, en la oficina.'], ['La tarjeta', 'La que venía de noviembre.']], sigue: '¿Y para vos?' },
+      { t: 'foto', ep: '¿Y para vos?', h: 'Algo que te dure <mark>365 mañanas</mark>.', img: F + 'manana-sin-apuro-55.jpg', llena: true, sigue: 'La idea' },
+      { t: 'foto', tono: 'gris', ep: 'La idea', h: 'Café de cafetería, en tu casa.', sub: 'Un botón: muele el grano en el momento.', img: F + 'magnifica-latte-cenital.jpg', llena: true, sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: '¿Y el tuyo?', h: 'Mandáselo a quien ya lo gastó <mark>antes de cobrarlo</mark>.', sub: 'Y si estás pensando en una cafetera, escribinos: te ayudamos a elegir.', boton: 'Escribinos por WhatsApp' }
+    ]
+  },
+  {
     id: 'dic-mar-carrusel-15-en-la-mesa', semana: 0, dia: 'Martes', tipo: 'carrusel', fecha: '2026-12-22', estilo: 'pop',
     titulo: '15 en la mesa, una cafetera',
     caption:

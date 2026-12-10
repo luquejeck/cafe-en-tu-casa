@@ -35,12 +35,20 @@ body { width: 1080px; height: 1920px; overflow: hidden; background: var(--crema)
 .fin .m { background: linear-gradient(transparent 62%, rgba(163,194,106,.5) 62%, rgba(163,194,106,.5) 90%, transparent 90%); }
 .logo { position: absolute; left: 0; right: 0; top: 1120px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 40px; font-weight: 600; letter-spacing: -.03em; color: var(--negro); }
 .logo i { width: 16px; height: 16px; border-radius: 50%; background: var(--oliva); }
+/* barra opcional "lo que queda" (guion con saldo: escenas con s = 0..100) */
+#saldo { position: absolute; left: 150px; width: 780px; top: 1330px; z-index: 4; padding: 26px 34px 30px; border-radius: 28px;
+         background: rgba(16,16,18,.62); backdrop-filter: blur(8px); color: #fff; display: none; }
+#saldo .fila { display: flex; justify-content: space-between; align-items: baseline; font-size: 30px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+#saldo .fila b { font-size: 52px; letter-spacing: -.02em; font-weight: 700; }
+#saldo .pista { margin-top: 18px; height: 26px; border-radius: 13px; background: rgba(255,255,255,.18); overflow: hidden; }
+#saldo .lleno { height: 100%; border-radius: 13px; background: var(--olivaCl); }
 #vin { position: absolute; inset: 0; z-index: 5; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 60%, rgba(0,0,0,.22) 100%); pointer-events: none; }
 #grano { position: absolute; inset: 0; z-index: 6; mix-blend-mode: overlay; opacity: .08; pointer-events: none; }
 </style>
 </head>
 <body>
 <div id="escenas"></div>
+<div id="saldo"><div class="fila"><span id="saldoTxt"></span><b id="saldoN"></b></div><div class="pista"><div class="lleno" id="saldoL"></div></div></div>
 <div id="vin"></div>
 <canvas id="grano" width="540" height="960" style="width:1080px;height:1920px"></canvas>
 <script src="fotos-reel-guiones.js"></script>
@@ -114,8 +122,20 @@ window.cuadro = f => {
       w.style.opacity = x; w.style.transform = `translateY(${(1 - x) * 26}px)`; });
   });
   gc.putImageData(ruido, -(f * 37 % 200), -(f * 53 % 300)); gc.putImageData(ruido, 540 - (f * 37 % 200), 960 - (f * 53 % 300));
+  if (G.saldo) {
+    const el = document.getElementById('saldo'); el.style.display = 'block';
+    document.getElementById('saldoTxt').textContent = G.saldo;
+    let i = ESC.findIndex(o => f >= o.a && f < o.b); if (i < 0) i = ESC.length - 1;
+    const o = ESC[i], prev = i > 0 && ESC[i - 1].e.s != null ? ESC[i - 1].e.s : o.e.s;
+    const vis = o.e.s != null;
+    const v = vis ? prev + (o.e.s - prev) * suave((f - o.a - 6) / 14) : 0;
+    el.style.opacity = vis ? 1 : Math.max(0, 1 - (f - o.a) / 6);
+    document.getElementById('saldoN').textContent = Math.round(v) + ' %';
+    const l = document.getElementById('saldoL'); l.style.width = v + '%';
+    l.style.background = v < 25 ? '#e0894a' : 'var(--olivaCl)';
+  }
   const activa = ESC.filter(o => f >= o.a && f < o.b + FUNDIDO).pop() || ESC[ESC.length - 1];
-  window.CAJAS = [...activa.t.children, ...activa.d.querySelectorAll('.logo')].map(el => { const r = el.getBoundingClientRect();
+  window.CAJAS = [...activa.t.children, ...activa.d.querySelectorAll('.logo'), ...(G.saldo && activa.e.s != null ? [document.getElementById('saldo')] : [])].map(el => { const r = el.getBoundingClientRect();
     return { nombre: el.className + ' "' + el.textContent.slice(0, 24) + '"', x: r.x, y: r.y, w: r.width, h: r.height }; });
 };
 window.listo = Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })))
