@@ -55,7 +55,7 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Mié 16/12 18:00 | Relato 2 "Las mañanas a las apuradas" | trial reel | activa (nueva) |
 | Jue 17/12 10:00 | 5 errores con la primera cafetera | carrusel | activa |
 | Vie 18/12 10:00 | Regalátela: 5 señales de que te merecés el regalo | carrusel | activa (era foto suelta) |
-| Lun 21/12 10:00 | Por dentro de la Magnifica S | carrusel | activa |
+| Lun 21/12 10:00 | Traductor del café ("Lo que digo / Lo que significa", pedido de Lucas 10/12) | carrusel | activa (id 462645512; reemplaza a "Por dentro", que pasa a enero) |
 | Mar 22/12 10:00 | 15 en la mesa, una cafetera | carrusel | activa (nueva, ex borrador Dedica) |
 | Jue 24/12 11:00 | La mañana del 25 (Nochebuena) | reel | activa (nueva) |
 | Lun 28/12 10:00 | Iced latte en 3 pasos | carrusel | activa |
@@ -94,6 +94,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | "Cosas que hacen los que tienen cafetera en casa" (humor de identidad) | Reel 8-12 s | Experiencias | Identidad + humor, se manda a un amigo. |
 | "El café de la oficina vs. el de casa" | Reel | Comparación | Conflicto cotidiano, se comparte. |
 | "Lo que pasa adentro en 30 segundos" (versión nueva del "por dentro") | Reel | Educativo | El "por dentro" ya hizo 1.310. |
+| Carrusel "Por dentro de la Magnifica S" (salió del 21/12 el 10/12; está en contenido.js) | Carrusel | Educativo | Listo para enero. |
 | "Le preparé un café a mi viejo con la máquina nueva" (reacción real) | Reel filmado | Experiencias | Emoción + público 40-60. Requiere filmar. |
 | "¿Cuánto gastás en café por año?" con la calculadora del sitio | Carrusel o reel | Comparación | La cuenta de plata es el gancho probado. |
 | Guía "cómo elegir el grano en el súper" | Carrusel | Educativo | Útil, se guarda, no vende nada. |
