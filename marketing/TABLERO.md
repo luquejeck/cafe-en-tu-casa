@@ -52,9 +52,9 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" (texto; voz cuando vuelva ElevenLabs) | reel | activa (nueva) |
 | Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
 | Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |
-| Mié 16/12 18:00 | Relato 2 "Las mañanas a las apuradas" | trial reel | activa (nueva) |
+| Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493). Necesita ElevenLabs Starter; si el 16/12 al mediodía sigue gratis, se cambia por la versión sin voz (`aguinaldo.mp4`). "Las mañanas a las apuradas" pasa a enero. |
 | Jue 17/12 10:00 | 5 errores con la primera cafetera | carrusel | activa |
-| Vie 18/12 10:00 | Regalátela: 5 señales de que te merecés el regalo | carrusel | activa (era foto suelta) |
+| Vie 18/12 10:00 | Aguinaldo: "Cobraste el aguinaldo. Ya tiene dueño." (6 placas) | carrusel | activa (id 463196580). "Regalátela: 5 señales" pasa a enero. |
 | Lun 21/12 10:00 | Traductor del café ("Lo que digo / Lo que significa", pedido de Lucas 10/12) | carrusel | activa (id 462645512; reemplaza a "Por dentro", que pasa a enero) |
 | Mar 22/12 10:00 | 15 en la mesa, una cafetera | carrusel | activa (nueva, ex borrador Dedica) |
 | Jue 24/12 11:00 | La mañana del 25 (Nochebuena) | reel | activa (nueva) |
@@ -94,6 +94,8 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | "Cosas que hacen los que tienen cafetera en casa" (humor de identidad) | Reel 8-12 s | Experiencias | Identidad + humor, se manda a un amigo. |
 | "El café de la oficina vs. el de casa" | Reel | Comparación | Conflicto cotidiano, se comparte. |
 | "Lo que pasa adentro en 30 segundos" (versión nueva del "por dentro") | Reel | Educativo | El "por dentro" ya hizo 1.310. |
+| Reel "Las mañanas a las apuradas" (salió del 16/12 el 10/12 por el del aguinaldo; voz hecha) | Reel | Relato | Para enero (vuelta a la rutina). Necesita Starter. |
+| Carrusel "Regalátela: 5 señales…" (salió del 18/12 el 10/12 por el del aguinaldo) | Carrusel | Regalo | Para enero: cambiar "Llegaste a diciembre" por algo de enero, o guardarlo para junio (aguinaldo + Día del Padre). |
 | Carrusel "Por dentro de la Magnifica S" (salió del 21/12 el 10/12; está en contenido.js) | Carrusel | Educativo | Listo para enero. |
 | "Le preparé un café a mi viejo con la máquina nueva" (reacción real) | Reel filmado | Experiencias | Emoción + público 40-60. Requiere filmar. |
 | "¿Cuánto gastás en café por año?" con la calculadora del sitio | Carrusel o reel | Comparación | La cuenta de plata es el gancho probado. |
