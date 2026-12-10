@@ -52,7 +52,7 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" (texto; voz cuando vuelva ElevenLabs) | reel | activa (nueva) |
 | Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
 | Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |
-| Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493). Necesita ElevenLabs Starter; si el 16/12 al mediodía sigue gratis, se cambia por la versión sin voz (`aguinaldo.mp4`). "Las mañanas a las apuradas" pasa a enero. |
+| Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493), sale con voz (Lucas 10/12: "subirlas igual", sin esperar Starter). "Las mañanas a las apuradas" pasa a enero. |
 | Jue 17/12 10:00 | 5 errores con la primera cafetera | carrusel | activa |
 | Vie 18/12 10:00 | Aguinaldo: "Cobraste el aguinaldo. Ya tiene dueño." (6 placas) | carrusel | activa (id 463196580). "Regalátela: 5 señales" pasa a enero. |
 | Lun 21/12 10:00 | Traductor del café ("Lo que digo / Lo que significa", pedido de Lucas 10/12) | carrusel | activa (id 462645512; reemplaza a "Por dentro", que pasa a enero) |
