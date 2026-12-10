@@ -35,6 +35,10 @@ const CUERPO = {
              `<div class="${s.ok === i ? 'ok' : ''}"><i>${'ABCD'[i]}</i>${o}</div>`).join('')}</div>${par(s.p)}`,
   revela:  s => `${ep(s.ep)}${s.tachado ? `<p class="tachado">${s.tachado}</p>` : ''}<p class="revela">${s.num}</p>${sub(s.sub)}${par(s.p)}${typeof grafico === 'function' ? grafico(s) : ''}`,
   error:   s => `${s.icono ? `<div class="cabeza">${icono(s.icono)}<p class="gigante">${s.n}<small>/${s.de}</small></p></div>` : `<p class="gigante">${s.n}<small>/${s.de}</small></p>`}<h2>${s.h}</h2>${par(s.p)}${s.evitar ? `<div class="evitar"><b>${s.titEvitar || 'Cómo evitarlo'}</b>${s.evitar}</div>` : ''}${s.img ? `<div class="foto mini">${img(s.img)}</div>` : ''}${typeof grafico === 'function' ? grafico(s) : ''}`,
+  // "Lo que digo / Lo que significa": dos tarjetas con las flechas del traductor en el medio
+  traduce: s => `${ep(s.ep)}<div class="traduce"><div class="dice"><b>Lo que digo</b>${s.dice}</div>` +
+             `<div class="cambio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l-3-3M17 20V4l3 3"/></svg></div>` +
+             `<div class="significa"><b>Lo que significa</b>${s.significa}</div></div>${s.img ? `<div class="foto mini alta"><img src="../${s.img}" alt="" style="object-position:${s.pos || '50% 50%'}"></div>` : ''}`,
   mito:    s => `${s.icono ? `<div class="icono-solo">${icono(s.icono)}</div>` : ''}<p class="veredicto ${s.ok ? 'verdadero' : 'falso'}">${s.ok ? 'Verdadero' : 'Falso'}</p><p class="mito">“${s.mito}”</p><h2>${s.h}</h2>${par(s.p)}${s.img ? `<div class="foto mini">${img(s.img)}</div>` : ''}${typeof grafico === 'function' ? grafico(s) : ''}`,
   receta:  s => `${ep(s.ep)}<h2>${s.h}</h2><div class="taza">${s.capas.map(c => `<div class="capa ${c[0]}" style="flex:${c[1]}">${c[2] || ''}</div>`).join('')}</div><p class="receta-pie">${s.p}</p>`,
   chat:    s => `${ep(s.ep)}${s.h ? `<h2>${s.h}</h2>` : ''}<div class="chat">${s.grupo ? `<p class="grupo">${s.grupo}</p>` : ''}${s.msjs.map(m =>

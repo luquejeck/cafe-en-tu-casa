@@ -1037,6 +1037,24 @@ const PIEZAS = [
      Sin Dedica (sin stock) y sin precio en las placas. Cierres para mandar ("Mandáselo a…") y guardar.
      9/12, 18/12 y 29/12 reemplazan a las fotos sueltas (se editan en Metricool, 0 créditos). */
   {
+    id: 'dic-carrusel-traductor', semana: 0, dia: 'A definir', tipo: 'carrusel', fecha: '2026-12-16', estilo: 'pop',
+    titulo: 'Traductor del café: lo que digo y lo que significa',
+    caption:
+      'Distintas formas de decir lo mismo: necesito un café. ☕\n\n' +
+      'Lo digas como lo digas, en casa se entiende igual.\n\n' +
+      'Mandáselo a quien no es persona hasta el primer café.\n\n' +
+      '¿Cuál decís vos? ¿Y cuál nos faltó? 👇',
+    placas: [
+      { t: 'tapa', ep: 'Traductor del café', h: 'Lo que decís <mark>y lo que en realidad significa</mark>.', img: F + 'manana-manos-taza.jpg', desliza: 'Traducí la 1' },
+      { t: 'traduce', tono: 'gris', ep: 'Traductor · 1/5', dice: '“Buen día.”', significa: 'Hablame después del café.', img: F + 'espresso-magnifica.jpg', pos: '50% 66%', sigue: 'La 2' },
+      { t: 'traduce', ep: 'Traductor · 2/5', dice: '“Ahora me conecto.”', significa: 'Dame un minuto, está saliendo el café.', img: F + 'home-office-magnifica.jpg', pos: '50% 48%', sigue: 'La 3' },
+      { t: 'traduce', tono: 'gris', ep: 'Traductor · 3/5', dice: '“¿Hacemos un café?”', significa: 'Quedate un rato más.', img: F + 'pareja-domingo-60.jpg', sigue: 'La 4' },
+      { t: 'traduce', ep: 'Traductor · 4/5', dice: '“No, gracias, ya comí.”', significa: 'Si hay café, me quedo.', img: F + 'magnifica-sobremesa-noche.jpg', pos: '50% 78%', sigue: 'La 5' },
+      { t: 'traduce', tono: 'gris', ep: 'Traductor · 5/5', dice: '“Ya salgo.”', significa: 'Ya salgo… después del café.', img: F + 'relato-apurado-916.jpg', pos: '50% 24%', sigue: 'Última' },
+      { t: 'cta', tono: 'oscuro', ep: 'En resumen', h: 'Distintas formas de decir lo mismo: <mark>necesito un café</mark>.', sub: '¿Cuál decís vos? ¿Y cuál nos faltó?', boton: 'Mandáselo 📩' }
+    ]
+  },
+  {
     id: 'dic-mie-carrusel-reuniones', semana: 0, dia: 'Miércoles', tipo: 'carrusel', fecha: '2026-12-09', estilo: 'pop',
     titulo: 'Home office: las 5 reuniones de diciembre que podían ser un mail',
     caption:

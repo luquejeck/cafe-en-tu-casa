@@ -314,3 +314,16 @@ h2 { font-size: 72px; font-weight: 600; line-height: 1.07; letter-spacing: -.03e
 .compa td { padding: 20px 14px; font-weight: 600; border-top: 1px solid var(--linea); line-height: 1.25; }
 .compa tbody th { border-top: 1px solid var(--linea); }
 .compa td:nth-child(2) { color: var(--brand); }
+
+/* traductor: "Lo que digo" (tarjeta) y "Lo que significa" (oliva) */
+.traduce { width: 100%; display: flex; flex-direction: column; align-items: center; text-align: left; }
+.traduce > div:not(.cambio) { width: 100%; border-radius: 30px; padding: 30px 38px 34px; }
+.traduce b { display: block; font-size: 22px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 10px; }
+.traduce .dice { background: var(--tarjeta); font-size: 44px; font-weight: 500; letter-spacing: -.02em; line-height: 1.15; color: var(--ink-2); }
+.traduce .dice b { color: var(--ink-3); }
+.traduce .significa { background: var(--suave); font-size: 58px; font-weight: 600; letter-spacing: -.03em; line-height: 1.08; color: var(--ink); }
+.traduce .significa b { color: var(--brand); }
+.traduce .cambio { width: 74px; height: 74px; margin: -14px 0; z-index: 1; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; box-shadow: 0 0 0 8px var(--bg); }
+.gris .traduce .cambio { box-shadow: 0 0 0 8px var(--bg-2); }
+.traduce .cambio svg { width: 38px; height: 38px; }
+.pop .foto.mini.alta { height: 470px; }
