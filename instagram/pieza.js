@@ -38,7 +38,7 @@ const CUERPO = {
   // "Lo que digo / Lo que significa": dos tarjetas con las flechas del traductor en el medio
   traduce: s => `${ep(s.ep)}<div class="traduce"><div class="dice"><b>Lo que digo</b>${s.dice}</div>` +
              `<div class="cambio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l-3-3M17 20V4l3 3"/></svg></div>` +
-             `<div class="significa"><b>Lo que significa</b>${s.significa}</div></div>${s.img ? `<div class="foto mini alta"><img src="../${s.img}" alt="" style="object-position:${s.pos || '50% 50%'}"></div>` : ''}`,
+             `<div class="significa"><b>Lo que significa</b>${s.significa}</div></div>`,
   mito:    s => `${s.icono ? `<div class="icono-solo">${icono(s.icono)}</div>` : ''}<p class="veredicto ${s.ok ? 'verdadero' : 'falso'}">${s.ok ? 'Verdadero' : 'Falso'}</p><p class="mito">“${s.mito}”</p><h2>${s.h}</h2>${par(s.p)}${s.img ? `<div class="foto mini">${img(s.img)}</div>` : ''}${typeof grafico === 'function' ? grafico(s) : ''}`,
   receta:  s => `${ep(s.ep)}<h2>${s.h}</h2><div class="taza">${s.capas.map(c => `<div class="capa ${c[0]}" style="flex:${c[1]}">${c[2] || ''}</div>`).join('')}</div><p class="receta-pie">${s.p}</p>`,
   chat:    s => `${ep(s.ep)}${s.h ? `<h2>${s.h}</h2>` : ''}<div class="chat">${s.grupo ? `<p class="grupo">${s.grupo}</p>` : ''}${s.msjs.map(m =>
@@ -57,6 +57,15 @@ function placaHTML(pieza, n) {
   if (pieza.estilo === 'pop') {
     const total = pieza.placas.length;
     const barra = `<div class="progreso-fondo"></div><div class="progreso" style="width:${(n + 1) / total * 100}%"></div>`;
+    if (s.t === 'traduce') {
+      const fin = n === 0 ? `<p class="desliza">${s.sigue} →</p>` : '';
+      const pie = n === 0 ? '' : `<div class="pie"><div class="puntos">${pieza.placas.map((_, i) => `<b class="${i === n ? 'on' : ''}"></b>`).join('')}</div>${
+        s.sigue ? `<span class="sigue">${s.sigue} →</span>` : ''}</div>`;
+      return `<div class="lienzo pop tapa trad ${s.lado || 'abajo'}">
+    <img class="fondo" src="../${s.img}" alt="" style="object-position:${s.pos || '50% 50%'}"><div class="velo-arriba"></div><div class="velo"></div>${barra}
+    <div class="marca"><i></i> Café en tu Casa</div><p class="contador">${n + 1}/${total}</p>
+    <main>${CUERPO.traduce(s)}${fin}</main>${pie}</div>`;
+    }
     if (s.t === 'tapa') {
       return `<div class="lienzo pop tapa">
     <img class="fondo" src="../${s.img}" alt="" onerror="this.closest('.lienzo').classList.add('sinfoto')"><div class="velo-arriba"></div><div class="velo"></div>${barra}

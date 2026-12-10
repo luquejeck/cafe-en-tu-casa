@@ -1045,12 +1045,11 @@ const PIEZAS = [
       'Mandáselo a quien no es persona hasta el primer café.\n\n' +
       '¿Cuál decís vos? ¿Y cuál nos faltó? 👇',
     placas: [
-      { t: 'tapa', ep: 'Traductor del café', h: 'Lo que decís <mark>y lo que en realidad significa</mark>.', img: F + 'manana-manos-taza.jpg', desliza: 'Traducí la 1' },
-      { t: 'traduce', tono: 'gris', ep: 'Traductor · 1/5', dice: '“Buen día.”', significa: 'Hablame después del café.', img: F + 'espresso-magnifica.jpg', pos: '50% 66%', sigue: 'La 2' },
-      { t: 'traduce', ep: 'Traductor · 2/5', dice: '“Ahora me conecto.”', significa: 'Dame un minuto, está saliendo el café.', img: F + 'home-office-magnifica.jpg', pos: '50% 48%', sigue: 'La 3' },
-      { t: 'traduce', tono: 'gris', ep: 'Traductor · 3/5', dice: '“¿Hacemos un café?”', significa: 'Quedate un rato más.', img: F + 'pareja-domingo-60.jpg', sigue: 'La 4' },
-      { t: 'traduce', ep: 'Traductor · 4/5', dice: '“No, gracias, ya comí.”', significa: 'Si hay café, me quedo.', img: F + 'magnifica-sobremesa-noche.jpg', pos: '50% 78%', sigue: 'La 5' },
-      { t: 'traduce', tono: 'gris', ep: 'Traductor · 5/5', dice: '“Ya salgo.”', significa: 'Ya salgo… después del café.', img: F + 'relato-apurado-916.jpg', pos: '50% 24%', sigue: 'Última' },
+      { t: 'traduce', ep: 'Traductor del café · 1/5', dice: '“Buen día.”', significa: 'Hablame después del café.', img: F + 'manana-manos-taza.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'Traducí la 2' },
+      { t: 'traduce', ep: 'Traductor del café · 2/5', dice: '“Ahora me conecto.”', significa: 'Dame un minuto, está saliendo el café.', img: F + 'home-office-magnifica.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'La 3' },
+      { t: 'traduce', ep: 'Traductor del café · 3/5', dice: '“¿Hacemos un café?”', significa: 'Quedate un rato más.', img: F + 'pareja-domingo-60.jpg', pos: '50% 50%', lado: 'abajo', sigue: 'La 4' },
+      { t: 'traduce', ep: 'Traductor del café · 4/5', dice: '“No, gracias, ya comí.”', significa: 'Si hay café, me quedo.', img: F + 'magnifica-sobremesa-noche.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'La 5' },
+      { t: 'traduce', ep: 'Traductor del café · 5/5', dice: '“Ya salgo.”', significa: 'Ya salgo… después del café.', img: F + 'relato-apurado-916.jpg', pos: '50% 30%', lado: 'abajo', sigue: 'Última' },
       { t: 'cta', tono: 'oscuro', ep: 'En resumen', h: 'Distintas formas de decir lo mismo: <mark>necesito un café</mark>.', sub: '¿Cuál decís vos? ¿Y cuál nos faltó?', boton: 'Mandáselo 📩' }
     ]
   },
