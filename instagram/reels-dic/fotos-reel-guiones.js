@@ -56,6 +56,18 @@ const GUIONES = {
     { img: 'magnifica-latte-cenital.jpg', d: 2.4, h: 'Café de cafetería, en tu casa.', p: 'Un botón: muele el grano en el momento.' },
     { fin: 1, d: 4.2, ep: 'Aguinaldo', h: 'Mandáselo a quien ya lo gastó <mark>antes de cobrarlo</mark>.' }
   ]},
+  // misma idea con voz (Andrea, ElevenLabs, voz/aguinaldo-a.mp3 · entra a los 0,3 s); tiempos atados a la voz
+  'aguinaldo-voz': { musica: 'sobremesa', portada: 1.4, saldo: 'Tu aguinaldo', escenas: [
+    { img: 'relato-regalos-916.jpg', d: 2.9, ep: 'Diciembre', h: 'Cobraste el aguinaldo. <mark>Mirá cuánto dura.</mark>', grande: 1, s: 100 },
+    { img: 'amigo-invisible-cafe.jpg', d: 3.3, h: 'Regalos para todos.', p: 'Hasta el amigo invisible.', s: 72 },
+    { img: 'mesa-navidad-noche.jpg', d: 3.0, h: 'El asado del 24.', p: 'Y el del 31.', s: 48 },
+    { img: 'brindis-oficina.jpg', d: 1.45, h: 'La vaquita del brindis.', s: 34 },
+    { img: 'relato-apurado-flow-916.jpg', d: 2.3, h: 'La tarjeta', p: 'que venía de noviembre.', s: 9 },
+    { img: 'manana-manos-taza-b.jpg', d: 1.35, h: '¿Y para vos?', grande: 1, s: 9 },
+    { img: 'manana-sin-apuro-55.jpg', d: 4.3, h: 'Este año, algo que te dure <mark>365 mañanas</mark>.' },
+    { img: 'magnifica-latte-cenital.jpg', d: 3.3, h: 'Café de cafetería, en tu casa.', p: 'Un botón: muele el grano en el momento.' },
+    { fin: 1, d: 4.2, ep: 'Aguinaldo', h: 'Mandáselo a quien ya lo gastó <mark>antes de cobrarlo</mark>.' }
+  ]},
   // jue 31/12 11:00 · fin de año: tu 2026 en cafés
   'anio-en-cafes': { musica: 'sobremesa', portada: 1.6, escenas: [
     { img: 'pedido-bar-tazas.jpg', d: 2.6, ep: 'Fin de año', h: 'Tu 2026, <mark>en cafés</mark>.', grande: 1 },
