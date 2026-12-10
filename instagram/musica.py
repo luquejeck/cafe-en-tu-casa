@@ -267,7 +267,12 @@ def musicalizar(video, tema=None, golpes=()):
     tema = tema or tema_para(os.path.basename(video))
     with tempfile.TemporaryDirectory() as tmp:
         wav, mp4 = os.path.join(tmp, "m.wav"), os.path.join(tmp, "v.mp4")
-        guardar(componer_fiesta(dur, golpes) if tema == "fiesta" else componer(tema, dur), wav)
+        if tema in ("ukelele", "funk", "swing"):  # reels-dic/musica-opciones/opciones.py
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "reels-dic", "musica-opciones"))
+            import opciones
+            guardar(opciones.componer(tema, dur), wav)
+        else:
+            guardar(componer_fiesta(dur, golpes) if tema == "fiesta" else componer(tema, dur), wav)
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", video, "-i", wav, "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-2.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", mp4], check=True)
         os.replace(mp4, video)

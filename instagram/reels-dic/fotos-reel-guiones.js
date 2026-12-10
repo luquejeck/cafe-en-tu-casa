@@ -57,8 +57,8 @@ const GUIONES = {
     { fin: 1, d: 4.2, ep: 'Aguinaldo', h: 'Mandáselo a quien ya lo gastó <mark>antes de cobrarlo</mark>.' }
   ]},
   // misma idea con voz (Andrea, ElevenLabs, voz/aguinaldo-a.mp3 · entra a los 0,3 s); tiempos atados a la voz
-  // música "fiesta" (cumbia-pop) y una caja registradora cada vez que baja la barra
-  'aguinaldo-voz': { musica: 'fiesta', musicaVol: 0.42, golpes: [2.95, 6.25, 9.25, 10.7], portada: 1.4, saldo: 'Tu aguinaldo', escenas: [
+  // música "funk" (elegida por Lucas 10/12; la cumbia "fiesta" no gustó y quedó alta), bien por debajo de la voz
+  'aguinaldo-voz': { musica: 'funk', musicaVol: 0.16, portada: 1.4, saldo: 'Tu aguinaldo', escenas: [
     { img: 'relato-regalos-916.jpg', d: 2.9, ep: 'Diciembre', h: 'Cobraste el aguinaldo. <mark>Mirá cuánto dura.</mark>', grande: 1, s: 100 },
     { img: 'amigo-invisible-cafe.jpg', d: 3.3, h: 'Regalos para todos.', p: 'Hasta el amigo invisible.', s: 72 },
     { img: 'mesa-navidad-noche.jpg', d: 3.0, h: 'El asado del 24.', p: 'Y el del 31.', s: 48 },
