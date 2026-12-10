@@ -53,12 +53,14 @@ function fueraDeZona(c) {
     await page.screenshot({ path: destino.replace('.mp4', '-portada.jpg'), type: 'jpeg', quality: 92 });
     await page.close();
     // música (y voz, si hay)
-    let r = spawnSync('python3', [path.join(raiz, 'instagram', 'musica.py'), '--video', destino, GUIONES[id].musica], { stdio: 'inherit' });
+    const G = GUIONES[id];
+    let r = spawnSync('python3', [path.join(raiz, 'instagram', 'musica.py'), '--video', destino, G.musica,
+      ...(G.golpes ? ['--golpes', G.golpes.join(',')] : [])], { stdio: 'inherit' });
     if (r.status) throw new Error('musica.py falló');
     if (voz) {
       const tmp = destino.replace('.mp4', '-v.mp4');
       r = spawnSync('ffmpeg', ['-y', '-v', 'error', '-i', destino, '-i', voz, '-filter_complex',
-        '[0:a]volume=0.35[m];[1:a]adelay=300|300[v];[m][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2[a]',
+        '[0:a]volume=' + (GUIONES[id].musicaVol || 0.35) + '[m];[1:a]adelay=300|300[v];[m][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2[a]',
         '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmp], { stdio: 'inherit' });
       if (r.status) throw new Error('mezcla de voz falló');
       fs.renameSync(tmp, destino);
