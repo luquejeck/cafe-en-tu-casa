@@ -99,10 +99,28 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | "¿Cuánto gastás en café por año?" con la calculadora del sitio | Carrusel o reel | Comparación | La cuenta de plata es el gancho probado. |
 | Guía "cómo elegir el grano en el súper" | Carrusel | Educativo | Útil, se guarda, no vende nada. |
 
+## Mediciones de ventas (desde la mesa del vie 11/12)
+
+Pedido de Lucas (10/12). Van cada semana en el historial de abajo, al lado de las vistas.
+
+| # | Qué | De dónde sale | Quién |
+|---|---|---|---|
+| 1 | Ventas por canal: Mercado Libre y WhatsApp/transferencia | ML: mails "¡Vendiste!" en Gmail (fecha de cada una). WhatsApp/transferencia: no llegan por mail, **las informa Lucas** (pedirlo como decisión en el mail de la mesa). | Analista |
+| 2 | Consultas de WhatsApp: total y cuántas dicen venir de Instagram | Lucas cuenta los chats por origen (R/V/B, guion de WhatsApp). | Lucas → Analista |
+| 3 | Visitas a la publicación de ML, para ver si suben después de un reel fuerte | Panel de ML (Métricas de la publicación). Sin conector: lo pasa Lucas o una captura. | Lucas → Analista |
+| 4 | Clics en el link de la bio: a ML y al sitio | Metricool (clics en el link / perfil). El reparto ML vs sitio sale de los UTM o de un link por destino. | Analista |
+
+Contexto (análisis del 10/12): de las 3 ventas de ML desde el 7/10, dos cayeron en fechas comerciales (17/10, víspera
+del Día de la Madre; 28/11, día después del Black Friday) y ninguna siguió a las piezas más vistas. Con tres ventas es
+una pista, no una conclusión: se mira junto con 1-4 semana a semana.
+
 ## Historial de métricas (una fila por semana)
 
 | Semana | Seguidores | Ganados netos | Vistas | Alcance | No seguidores alcanzados | Guardados + compartidos | WhatsApp de IG | Foco |
 |---|---|---|---|---|---|---|---|---|
+
+Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Consultas WA (total / de IG) · Visitas pub. ML · Clics bio (ML / sitio)**. Lo que no haya, "sin dato".
+
 | 20-26/11 | 810 | 0 | ~340 | ~200 (suma diaria) | sin dato | 0 | sin medir | (sistema anterior) |
 | 23-29/11 | 811 | 0 (+1/−1) | 593 (sin el 29) | 357 (suma diaria) | sin dato | 0 | sin dato | Black Friday |
 | 30/11-4/12 (cierre vie) | 810 | −1 | 889 (30/11 al 3/12) | 642 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
