@@ -1037,7 +1037,7 @@ const PIEZAS = [
      Sin Dedica (sin stock) y sin precio en las placas. Cierres para mandar ("Mandáselo a…") y guardar.
      9/12, 18/12 y 29/12 reemplazan a las fotos sueltas (se editan en Metricool, 0 créditos). */
   {
-    id: 'dic-carrusel-traductor', semana: 0, dia: 'A definir', tipo: 'carrusel', fecha: '2026-12-16', estilo: 'pop',
+    id: 'dic-carrusel-traductor', semana: 0, dia: 'Lunes', tipo: 'carrusel', fecha: '2026-12-21', estilo: 'pop',
     titulo: 'Traductor del café: lo que digo y lo que significa',
     caption:
       'Distintas formas de decir lo mismo: necesito un café. ☕\n\n' +
@@ -1045,11 +1045,10 @@ const PIEZAS = [
       'Mandáselo a quien no es persona hasta el primer café.\n\n' +
       '¿Cuál decís vos? ¿Y cuál nos faltó? 👇',
     placas: [
-      { t: 'traduce', ep: 'Traductor del café · 1/5', dice: '“Buen día.”', significa: 'Hablame después del café.', img: F + 'manana-manos-taza.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'Traducí la 2' },
-      { t: 'traduce', ep: 'Traductor del café · 2/5', dice: '“Ahora me conecto.”', significa: 'Dame un minuto, está saliendo el café.', img: F + 'home-office-magnifica.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'La 3' },
-      { t: 'traduce', ep: 'Traductor del café · 3/5', dice: '“¿Hacemos un café?”', significa: 'Quedate un rato más.', img: F + 'pareja-domingo-60.jpg', pos: '50% 50%', lado: 'abajo', sigue: 'La 4' },
-      { t: 'traduce', ep: 'Traductor del café · 4/5', dice: '“No, gracias, ya comí.”', significa: 'Si hay café, me quedo.', img: F + 'magnifica-sobremesa-noche.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'La 5' },
-      { t: 'traduce', ep: 'Traductor del café · 5/5', dice: '“Ya salgo.”', significa: 'Ya salgo… después del café.', img: F + 'relato-apurado-916.jpg', pos: '50% 30%', lado: 'abajo', sigue: 'Última' },
+      { t: 'traduce', ep: 'Traductor del café · 1/4', dice: '“Buen día.”', significa: 'Hablame después del café.', img: F + 'manana-manos-taza.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'Traducí la 2' },
+      { t: 'traduce', ep: 'Traductor del café · 2/4', dice: '“¿Hacemos un café?”', significa: 'Quedate un rato más.', img: F + 'pareja-domingo-60.jpg', pos: '50% 50%', lado: 'abajo', sigue: 'La 3' },
+      { t: 'traduce', ep: 'Traductor del café · 3/4', dice: '“No, gracias, ya comí.”', significa: 'Si hay café, me quedo.', img: F + 'magnifica-sobremesa-noche.jpg', pos: '50% 50%', lado: 'arriba', sigue: 'La 4' },
+      { t: 'traduce', ep: 'Traductor del café · 4/4', dice: '“Ya salgo.”', significa: 'Ya salgo… después del café.', img: F + 'relato-apurado-916.jpg', pos: '50% 30%', lado: 'abajo', sigue: 'Última' },
       { t: 'cta', tono: 'oscuro', ep: 'En resumen', h: 'Distintas formas de decir lo mismo: <mark>necesito un café</mark>.', sub: '¿Cuál decís vos? ¿Y cuál nos faltó?', boton: 'Mandáselo 📩' }
     ]
   },
