@@ -127,3 +127,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 23-29/11 | 811 | 0 (+1/−1) | 593 (sin el 29) | 357 (suma diaria) | sin dato | 0 | sin dato | Black Friday |
 | 30/11-4/12 (cierre vie) | 810 | −1 | 889 (30/11 al 3/12) | 642 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
 | 30/11-6/12 | 810 | −1 | 1.624 (sin el 6/12) | 1.009 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
+| 7-11/12 (cierre vie) | 814 | +4 | ~1.040 (reels 7 y 8/12 + carruseles 9 y 10/12) | sin dato 10-11/12 | sin dato | 14 (12 del reel de Lucas) | sin dato | ventas ML 0 · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato |

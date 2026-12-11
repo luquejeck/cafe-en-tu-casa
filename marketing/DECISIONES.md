@@ -13,7 +13,10 @@
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 30/11 | ElevenLabs plan Starter (unos US$5-6 por mes): el conector ya volvió (3/12), pero la cuenta es gratis y no permite uso comercial | Sí, antes del 12/12: las voces de los 2 relatos ya están hechas (`instagram/reels-dic/voz/`); con Starter se cambian los posts del 13 y 16/12 (0 créditos) |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
-| 09/12 | Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
+| 11/12 | Voz en el relato 1 del 13/12 (ya hecha, misma situación de licencia que el aguinaldo) | Sí, si ya aceptaste el riesgo en el aguinaldo; si no, mejor sacar Starter y ponerla en los dos |
+| 11/12 | Otro reel tuyo desde la app como el del 7/12 (sin Krups ni Dedica, sin hashtags) | Sí, uno para la semana del 14/12 |
+| 11/12 | Pasar cada viernes: ventas por WhatsApp/transferencia, consultas de WhatsApp (total y de IG), visitas a la publicación de ML | Sí: 3 números en un mensaje |
+| 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 
 ## Decisiones de Lucas
@@ -28,6 +31,47 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 11/12/2026 · Mesa del viernes (cierre)
+
+**Números (Metricool, 11/12 13 h; las cifras de la cuenta del 10 y 11/12 todavía no cargaron).** Medianas: reels 180,
+carruseles 159.
+- Reel de Lucas del 7/12 "¿Cuál es tu preferido?": 455 vistas (2,5×), 8 guardados, 2 compartidos, 13,4 s. **No llegó a
+  540 vistas → la pauta de $18.000 no se hace** (regla del 9/12: si no llega, no se gasta).
+- Reel 8/12 "¿Alguien hace café?": 264 (1,5×), 0 guardados, 2,4 s de tiempo medio.
+- Carrusel 9/12 home office: 128 (0,8×), 0 guardados. Carrusel 10/12 "Dos vecinos": 192 en 1 día (1,2×), 1 guardado.
+- Carrusel 11/12 del grano: salió a las 10 h, sin datos todavía. Seguidores 814 (+4 en la semana; meta +5).
+- **Ventas (medición nueva):** 0 mails "¡Vendiste!" de Mercado Libre desde el 5/12. WhatsApp/transferencia, consultas de
+  WhatsApp, visitas a la publicación de ML y clics de la bio: sin dato (se le piden a Lucas).
+- Programado de la semana que viene (13 al 18/12) revisado: sin Dedica, sin Krups, precio solo el 15/12. Aguinaldo
+  cargado el 16 (reel con voz) y el 18 (carrusel). OK.
+
+**Propuestas.** Creativo: historias del finde con el aguinaldo (encuesta) y el quiz de "Dos vecinos"; pedirle a Lucas
+otro reel desde la app como el del 7/12 (lo que mejor anduvo: persona real, sin guion). Crecimiento: no pautar esta
+semana; guardar los $18.000 para el reel del aguinaldo si pasa 3× la mediana (540) a las 48 h. Comunidad: historia del
+domingo compartiendo el relato 1 con sticker de pregunta; responder todos los comentarios del 11/12 (pide la marca de
+café). Ventas: ya que Lucas aceptó la voz sin Starter en el aguinaldo, poner la voz también al relato 1 del 13/12.
+
+**Crítica cruzada.** Analista: el reel de Lucas anda por la persona y el tiempo de visualización, no por el tema; no
+alcanza un caso para cambiar el plan. Comunidad a ventas: la voz del 13/12 es decisión de Lucas (licencia), no del
+equipo. Crecimiento a creativo: el quiz de "Dos vecinos" ya tiene la respuesta en la placa 4; en la historia, link al
+post sin decir la respuesta. Ventas: con 0 ventas y sin datos de WhatsApp no se puede saber si Instagram vende; las 4
+mediciones nuevas son prioridad.
+
+**Decisiones del gerente.**
+1. Pauta del 7/12: no se hace (455 < 540). Queda la regla para el reel del aguinaldo (16/12): $18.000 solo si pasa 540
+   vistas a las 48 h, sin Krups ni Dedica, con comentario fijado. Se le pide a Lucas el sí previo.
+2. Historias del finde (abajo, para copiar) desde la app.
+3. Decisiones para Lucas: voz en el relato 1 del 13/12; otro reel suyo desde la app; los 4 datos de ventas.
+4. Sin cambios en Metricool (0 créditos usados; diciembre sigue 20/20).
+
+**Historias del finde.**
+- Sáb 12, 11 h · Encuesta. Fondo: `relato-regalos-916.jpg`. Texto: "El aguinaldo… ¿ya tiene dueño?" Sticker encuesta:
+  "Ya lo gasté 😅" / "Todavía no lo cobré".
+- Sáb 12, 19 h · Quiz. Compartir el carrusel "Dos vecinos" (10/12). Texto: "¿Cuánto gasta por año 5° B en café?" Quiz:
+  "$730.000" / "$2.920.000" (correcta) / "$5.000.000". Abajo: "La cuenta completa, en el post 👆".
+- Dom 13, 19 h · Pregunta. Compartir el reel del relato 1 (sale 18 h). Texto: "¿Cuándo fue la última vez que te diste
+  un gusto?" Sticker pregunta: "Contame 👇".
 
 ### 09/12/2026 · Mesa del miércoles (seguimiento)
 
