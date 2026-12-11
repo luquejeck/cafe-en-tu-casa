@@ -49,7 +49,7 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Mié 9/12 10:00 | Home office: 5 reuniones que podían ser un mail | carrusel | activa (era foto suelta) |
 | Jue 10/12 10:00 | Dos vecinos | carrusel | activa |
 | Vie 11/12 10:00 | Cómo elegir café en grano en el súper (primera línea con búsqueda, 9/12) | carrusel | activa (id 461498056) |
-| Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" (texto; voz cuando vuelva ElevenLabs) | reel | activa (nueva) |
+| Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" con voz (Andrea) | reel | activa (id 464307155; voz puesta el 11/12, decisión de Lucas) |
 | Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
 | Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |
 | Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493), sale con voz (Lucas 10/12: "subirlas igual", sin esperar Starter). "Las mañanas a las apuradas" pasa a enero. |
@@ -94,7 +94,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | "Cosas que hacen los que tienen cafetera en casa" (humor de identidad) | Reel 8-12 s | Experiencias | Identidad + humor, se manda a un amigo. |
 | "El café de la oficina vs. el de casa" | Reel | Comparación | Conflicto cotidiano, se comparte. |
 | "Lo que pasa adentro en 30 segundos" (versión nueva del "por dentro") | Reel | Educativo | El "por dentro" ya hizo 1.310. |
-| Reel "Las mañanas a las apuradas" (salió del 16/12 el 10/12 por el del aguinaldo; voz hecha) | Reel | Relato | Para enero (vuelta a la rutina). Necesita Starter. |
+| Reel "Las mañanas a las apuradas" (salió del 16/12 el 10/12 por el del aguinaldo; voz hecha) | Reel | Relato | Para enero (vuelta a la rutina). Voz lista (Lucas 11/12: se usa sin Starter). |
 | Carrusel "Regalátela: 5 señales…" (salió del 18/12 el 10/12 por el del aguinaldo) | Carrusel | Regalo | Para enero: cambiar "Llegaste a diciembre" por algo de enero, o guardarlo para junio (aguinaldo + Día del Padre). |
 | Carrusel "Por dentro de la Magnifica S" (salió del 21/12 el 10/12; está en contenido.js) | Carrusel | Educativo | Listo para enero. |
 | "Le preparé un café a mi viejo con la máquina nueva" (reacción real) | Reel filmado | Experiencias | Emoción + público 40-60. Requiere filmar. |
