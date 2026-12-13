@@ -107,9 +107,9 @@ Pedido de Lucas (10/12). Van cada semana en el historial de abajo, al lado de la
 
 | # | Qué | De dónde sale | Quién |
 |---|---|---|---|
-| 1 | Ventas por canal: Mercado Libre y WhatsApp/transferencia | ML: mails "¡Vendiste!" en Gmail (fecha de cada una). WhatsApp/transferencia: no llegan por mail, **las informa Lucas** (pedirlo como decisión en el mail de la mesa). | Analista |
-| 2 | Consultas de WhatsApp: total y cuántas dicen venir de Instagram | Lucas cuenta los chats por origen (R/V/B, guion de WhatsApp). | Lucas → Analista |
-| 3 | Visitas a la publicación de ML, para ver si suben después de un reel fuerte | Panel de ML (Métricas de la publicación). Sin conector: lo pasa Lucas o una captura. | Lucas → Analista |
+| 1 | Ventas por canal: Mercado Libre y WhatsApp/transferencia | ML: mails "¡Vendiste!" en Gmail (fecha de cada una). WhatsApp/transferencia: no llegan por mail, **las informa Lucas cada viernes** (sí del 13/12). | Analista |
+| 2 | Consultas de WhatsApp: total y cuántas dicen venir de Instagram | Lucas cuenta los chats por origen (R/V/B, guion de WhatsApp) y lo pasa cada viernes (sí del 13/12). | Lucas → Analista |
+| 3 | Visitas a la publicación de ML, para ver si suben después de un reel fuerte | Panel de ML (Métricas de la publicación). Sin conector: lo pasa Lucas cada viernes (sí del 13/12). | Lucas → Analista |
 | 4 | Clics en el link de la bio: a ML y al sitio | Metricool (clics en el link / perfil). El reparto ML vs sitio sale de los UTM o de un link por destino. | Analista |
 
 Contexto (análisis del 10/12): de las 3 ventas de ML desde el 7/10, dos cayeron en fechas comerciales (17/10, víspera

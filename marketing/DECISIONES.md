@@ -12,8 +12,6 @@
 | 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
-| 11/12 | Otro reel tuyo desde la app como el del 7/12 (sin Krups ni Dedica, sin hashtags) | Sí, uno para la semana del 14/12 |
-| 11/12 | Pasar cada viernes: ventas por WhatsApp/transferencia, consultas de WhatsApp (total y de IG), visitas a la publicación de ML | Sí: 3 números en un mensaje |
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 
@@ -27,6 +25,8 @@
 | 29/11 | Créditos de Metricool | 20 por mes sí o sí; no se compran créditos |
 | 29/11 | Aplicar en Metricool los cambios de diciembre | Sí: aplicado. Programadas además: reel PH ep. 1 (2/12, Trial), reel Rubén ep. 1 (3/12), carrusel familia (4/12). Diciembre: 16 de 20 |
 | 11/12 | Voz de ElevenLabs sin plan Starter | Usar las voces ya hechas: "todo lo generado con ElevenLabs se puede usar". Relato 1 (13/12) cargado con voz (id 464307155); aguinaldo (16/12) con voz. |
+| 13/12 | Otro reel de Lucas desde la app para la semana del 14/12 | Sí: como el del 7/12, sin Krups ni Dedica, sin hashtags. Lo sube Lucas desde la app (no usa créditos). |
+| 13/12 | Tres números cada viernes | Sí: Lucas pasa cada viernes las ventas por WhatsApp/transferencia, las consultas de WhatsApp (total y de IG) y las visitas a la publicación de ML. Van a la fila semanal del tablero. |
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
