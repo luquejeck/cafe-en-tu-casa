@@ -12,3 +12,19 @@ python3 sonido.py /tmp/mudo.mp4 ../../assets/img/ig/reels-dic/la-cuenta-remotion
 - Se renderiza con chrome-headless-shell (remotion.config.ts): con el Chromium completo salían cuadros en mosaico.
 - Las fuentes son locales (`fotos/fuentes`), porque ese navegador no sale a internet.
 - `sonido.py` mezcla la música funk sintetizada con los efectos (whoosh, sellos, ka-ching, avión). Si cambian los tiempos en `src/LaCuenta.tsx`, actualizá `EFECTOS`.
+
+## Tres reels más (14/12): Cafeteros, Cajon, Mananas
+
+| Composición | Tema | Música (`musica2.py`) |
+|---|---|---|
+| `Cafeteros` | ¿Qué tipo de cafetero sos? (5 tipos, "comentá tu número") | `cafeteros` |
+| `Cajon` | Regalos que terminan en el cajón | `cajon` (house + Jingle Bells, dominio público) |
+| `Mananas` | Tu mañana SIN café vs CON café (comentá A o B) | `mananas` |
+
+```bash
+npx remotion render src/index.ts Cajon /tmp/mudo.mp4 --crf=18 --concurrency=3
+python3 musica2.py cajon /tmp/mudo.mp4 ../../assets/img/ig/reels-dic/cajon.mp4
+```
+
+- Piezas comunes en `src/kit2.tsx` (stickers, números gigantes, barridos, confeti, barra de progreso).
+- La música es sintetizada (sin derechos). Si cambian los tiempos de un reel, actualizá `CUES` en `musica2.py`.
