@@ -102,7 +102,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Reel "El café de mi viejo" desde la app + comentario fijado con pregunta y link a WhatsApp. | Que los compartidos no dependan de una sola pieza. | 14/12 |
 | DMs a @almadelnorte.tostadores y @dcocinas.arg el mié 17 (antes, 1-2 comentarios reales). | Colaboración: historias ahora, reel en enero (E4). | 14/12 |
 | Sí o no a la pauta de $18.000 con umbral de 333 a las 48 h (sin respuesta). | Empujar el reel que ya funciona. | 14/12 |
-| ¿Prototipo del reel "La cuenta de…" con tipografía cinética? (sin respuesta) | Serie de enero. | 14/12 |
+| Ver el prototipo "La cuenta del bar" (`assets/img/ig/reels-dic/la-cuenta-bar.mp4`): subirlo desde la app o guardarlo para enero. | Serie de enero con texto cinético. | 14/12 |
 | Confirmar que el carrusel del 14/12 (amigo invisible) salió: a la mañana seguía PENDING en Metricool. | Control. | 14/12 |
 
 ## Backlog de ideas (el Creativo suma, el Gerente prioriza)

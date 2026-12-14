@@ -29,6 +29,7 @@
 | 13/12 | Otro reel de Lucas desde la app para la semana del 14/12 | Sí: como el del 7/12, sin Krups ni Dedica, sin hashtags. Lo sube Lucas desde la app (no usa créditos). |
 | 13/12 | Tres números cada viernes | Sí: Lucas pasa cada viernes las ventas por WhatsApp/transferencia, las consultas de WhatsApp (total y de IG) y las visitas a la publicación de ML. Van a la fila semanal del tablero. |
 | 14/12 | Cuotas "sin interés" en ML (decisión 2 de la mesa del 14/12) | Sí: la publicación tiene de 3 a 9 cuotas sin interés. Las respuestas dicen "9 cuotas sin interés". |
+| 14/12 | Prototipo "La cuenta de…" con texto cinético (decisión 3 de la mesa del 14/12) | Sí, sin voz. Hecho: `assets/img/ig/reels-dic/la-cuenta-bar.mp4` (17,7 s, música funk, plantilla `instagram/reels-dic/cinetica.html`). Cuenta real $1.460.000 (el guion decía "dos millones"). Lo sube Lucas desde la app o reemplaza uno de enero. |
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
