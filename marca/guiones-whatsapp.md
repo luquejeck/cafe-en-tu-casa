@@ -21,6 +21,14 @@ Cuando pregunta por un modelo puntual:
 
 *(La pregunta del final abre la conversación y te dice qué mensaje usar después.)*
 
+Cuando ya contestó (para vos o para regalar), una sola pregunta más, como charla y no como encuesta:
+
+> ¿Y qué te hizo buscar una justo ahora? (Así te recomiendo mejor.)
+
+*(Si dice "se me rompió la de cápsulas", "me mudé", "cobré el aguinaldo", "es para Navidad", anotá esas
+palabras tal cual en la nota del chat de WhatsApp Business. El viernes se pasan junto con los 3 números.
+Si no quiere contestar, se sigue sin insistir. Estudio del 10/12, punto 5.)*
+
 Si el mensaje **no** empieza con "Hola, vengo de Instagram." (vino por el botón del perfil o tenía el
 número agendado), sumá al final: "¿Cómo nos conociste?". Si fue por Instagram, etiqueta **Instagram** en
 WhatsApp Business; si compra, también **Vendido**. Se cuentan los lunes.
@@ -44,6 +52,15 @@ prometas despacho ni fechas. Si pregunta "¿llega para Navidad?":
 > que sale.
 
 Si pregunta por la Dedica: "Hoy no tenemos. Si vuelve, te aviso."
+
+Si ya se vendió la única Magnifica S y alguien la pide:
+
+> Te soy sincero: la última que teníamos ya se vendió. Estoy viendo cuándo entra otra y no te quiero
+> prometer una fecha. Si querés, te anoto y te escribo yo apenas sepa algo, sin compromiso. Mientras
+> tanto, si me contás cómo tomás el café, te digo qué más te puede servir.
+
+*(Etiqueta **Espera** en WhatsApp Business. Un solo aviso cuando haya novedad, nada más. Sin "últimas
+unidades" ni "se agotan".)*
 
 Si la más barata le sirve más, decíselo:
 
