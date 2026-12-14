@@ -13,6 +13,7 @@
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
+| 14/12 | Pauta de $18.000 sobre el primer reel que pase 333 vistas a las 48 h (3× la mediana de reels del 9/11 al 6/12, sin contar la semana del propio reel), entre el 17 y el 24/12 | Sí, si se cumple: sin Krups ni Dedica, el comentario fijado puesto y tus respuestas de la primera hora hechas. $6.000 por día, 3 días, objetivo visitas al perfil. Si no llega, no se gasta. El trial reel del 16/12 solo entra si la app deja promocionarlo (lo mirás el jue 17) |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 
 ## Decisiones de Lucas
@@ -30,6 +31,61 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 14/12/2026 · Mesa del lunes (semana del 14 al 20/12)
+
+**Datos (analista):**
+- Mediana de reels 111 (base del 9/11 al 6/12) y mediana móvil 272. Carruseles 168.
+- Reel de Lucas del 7/12: 466 vistas (4,2×), 8 guardados y 2 compartidos, 13,1 s de tiempo medio. "Dos vecinos" 437 (2,6×). Reel del 8/12 272. Home office 157 y grano 153 (0,9×, 0 guardados).
+- Cuenta: 813 seguidores (+3), 2.511 vistas (+49 %), 12 guardados + compartidos (10 son del reel de Lucas). Cuentas que interactuaron: 45 (del 7 al 12/12).
+- Ventas ML 0 (la última fue el 28/11). WhatsApp sin dato: es lo esperado, porque el primer viernes de números es el 18/12.
+- E1 ganó (3,1×). E2 ganó en total, pero el resultado es frágil. E3 va perdiendo (+13 % contra el 2× buscado); cierra el 21/12.
+
+**Propuestas:**
+- Creativo: reel de Lucas "El café de mi viejo"; rehacer el 17/12 como historia de Marta con quiz y sin precio; rehacer el 29/12 como cuenta de plata; serie de enero "La cuenta de…" con tipografía cinética y voz.
+- Crecimiento: umbral de pauta de 816 a las 48 h y $18.000; DM de intercambio de historias a @almadelnorte.tostadores; DM a @dcocinas.arg para filmar en enero; nombre del perfil "Cafeteras automáticas".
+- Ventas: plantilla para los números del viernes; sacar "te confirmamos la fecha" del 15/12; pregunta "¿qué te hizo buscar una ahora?" en el guion de WhatsApp (hecho, f0d731e); protocolo si se vende la Magnifica.
+- Comunidad: rutina de 10 min de lunes a viernes, con historias con sticker y "Mandáselo a…"; reel de Lucas "¿Cuántos cafés tomás por día?" el dom 20/12; meta de 1 guardado o compartido en 3 piezas; plantillas de respuesta; E3 con control de cumplimiento.
+
+**Crítica cruzada:**
+- Creativo, comunidad y crecimiento: fusionar los dos reels de Lucas. Queda el tema y el cierre de "El café de mi viejo", y la pregunta va al comentario fijado. Creativo y crecimiento lo quieren jue 17 o vie 18 (regla de finde = historias); comunidad, dom 20 como el 7/12.
+- Analista: "El café de mi viejo" no está probado; el 7/12 funcionó por simple y por la persona. El 816 no se alcanzó nunca (el máximo es 580): con ese umbral la pauta no se hace. Cambiar la métrica de E3 a mitad de camino es correr el arco. Las 450 vistas y los +5 a +8 seguidores no tienen respaldo.
+- Ventas: la plantilla de "originales" con "fotos de la caja" no va (no hay unidad en mano y suena a "sellada"). "Cuotas sin interés" en ML lo confirma Lucas. La cuenta del 29/12 tiene que ser la diferencia ($3.538 × 365 ≈ $1.290.000) y no lo gastado en el bar. El nombre del perfil queda el acordado.
+- Crecimiento: comentar 1 o 2 veces en las cuentas antes del DM, no 5 por día ni el mismo día del DM.
+
+**Decisión del gerente:**
+| Qué | Cómo | Créditos |
+|---|---|---|
+| 15/12 "Faltan 10 días": sale "te confirmamos la fecha", entra "Tenemos una Magnifica S en camino… fecha no te podemos prometer". Primer comentario | Productor, editar | 0 |
+| 17/12 "5 errores": tapa nueva "Marta, 56… ¿Qué se olvidó? A/B/C", respuesta en la placa del error 1, sin precio, primer comentario | Productor, re-render mínimo + editar | 0 |
+| Reel de Lucas "El café de mi viejo": tema y cierre "Mandáselo a tu viejo", sin guion fijo (como el 7/12). Comentario fijado: "¿Cómo tomaba el café tu viejo? ¿Y vos?" con link a WhatsApp "Hola, vengo de Instagram". Jue 17 o vie 18 a las 18 h; si solo puede filmar el finde, dom 20 | Lucas, app | 0 |
+| Rutina de 10 min de lunes a viernes (comunidad), con las plantillas corregidas por ventas | Lucas, app | 0 |
+| Comentar en @almadelnorte.tostadores (lun) y @dcocinas.arg (mar); DMs el mié 17/12 | Lucas | 0 |
+| Pauta: umbral de 333 a las 48 h y $18.000 (pedido a Lucas) | Lucas | $18.000 si se cumple |
+| 29/12 "Propósitos 2027" como cuenta de plata honesta | Mesa del 21/12 | 0 |
+| Serie de enero "La cuenta de…" con tipografía cinética y voz | Backlog de enero (4 créditos) | — |
+
+- Metas (con la vara del analista): al menos 1 guardado o compartido en 3 piezas (amigo invisible 14/12, 5 errores 17/12, aguinaldo 18/12); 0 a +3 seguidores; cuentas que interactuaron por encima de 45; el reel de Lucas por encima de 272 (mediana móvil).
+- E3 cierra el 21/12 con la métrica original (alcance medio de carruseles). Se anotan los días que Lucas hizo la rutina, como contexto; si fueron menos de 3, el veredicto dice "no concluyente por ejecución". En enero, la rutina de 10 min vuelve como E5, con base de 45 cuentas que interactuaron.
+- Nombre del perfil: sin cambios (queda el acordado en `ventas.md`).
+
+**Textos de la semana (para copiar):**
+- DM a @almadelnorte.tostadores (mié 17/12): "Hola, ¿cómo andan? Soy Lucas, de Café en tu Casa: vendemos cafeteras De'Longhi de café en grano para la casa. Vimos su Blend Café con Leche y nos parece ideal para una máquina de grano como la Magnifica S. Les propongo algo simple para estas fiestas: un intercambio de historias. Nosotros contamos qué grano recomendamos para una máquina de casa y los nombramos; ustedes cuentan qué máquina usar si alguien quiere café de grano sin portafiltro. Y más adelante, si les cierra, les compramos un kilo y filmamos un reel en coautoría con su café. ¿Les copa?" (El gerente cambió "Probamos su Blend… y queda muy bien" porque no hay registro de que se haya probado.)
+- DM a @dcocinas.arg (mié 17/12): "Hola, ¿qué tal? Soy Lucas, de Café en tu Casa: vendemos cafeteras De'Longhi para la casa. Me encantan sus cocinas. Una pregunta que nos hacen mucho es "¿dónde pongo la cafetera?". Les propongo un reel corto en coautoría para después de las fiestas, cuando arranca la temporada de obras: ustedes muestran dónde va en una cocina bien pensada (enchufe, altura, espacio) y nosotros ponemos la máquina y las medidas reales. A su público le sirve y al nuestro también. ¿Les interesa? Lo charlamos por acá o por WhatsApp."
+- Números del viernes (el primero, vie 18/12):
+  1. ventas por WhatsApp/transferencia;
+  2. chats nuevos de WhatsApp en total y cuántos dicen "vengo de Instagram";
+  3. visitas a la publicación de ML (últimos 7 días);
+  4. días con historia (de 7);
+  5. captura de "Tu actividad > Comentarios";
+  6. palabras textuales de "¿Qué te hizo buscar una ahora?".
+- Plantilla de precio: "¡Hola! La Magnifica S sale $1.199.494 por transferencia (20% OFF) o en 9 cuotas por Mercado Libre. ¿La querés para vos o es para regalar?" ("sin interés" solo si así figura en la publicación de ML.)
+- Plantilla de originales: "¡Hola! Sí, es De'Longhi, una marca con muchos años en esto. Si la comprás por Mercado Libre tenés Compra Protegida y las políticas de devolución de la publicación. ¿Querés que te cuente cómo se usa?"
+
+**Disidencias:**
+- Analista prefería "¿Cuántos cafés tomás por día?" (más parecido a lo que funcionó) y dejar "El café de mi viejo" para enero. Se eligió el del viejo porque pide compartir; la pregunta va igual en el comentario fijado.
+- Crecimiento quería el umbral de 816. Se bajó a 333 porque con 816 nunca se pautaría.
+- Comunidad quería medir E3 con cuentas que interactuaron. Queda para E5.
 
 ### 11/12/2026 · Mesa del viernes (cierre)
 

@@ -10,34 +10,47 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 
 ## Semana actual
 
-**Semana del 7 al 13/12/2026**
-**Foco:** que el alcance de los reels se vuelva seguidores y conversaciones. Metas (analista): +5 seguidores
-netos, 3 guardados + compartidos (el machete del 11/12 y "Mandáselo a tu 5° B" del 10/12), contar los WhatsApp
-por origen (R = Rubén, V = Vecinos, B = bio).
-**Por qué:** semana pasada Rubén ep.1 329 vistas (4,6× la mediana de 71) y cápsulas 313, pero 810 seguidores (−1)
-y 1 guardado en total: llega gente nueva y no se queda.
-**Cambios de esta semana (lunes 7/12, 0 créditos):** reel 8/12 con las 4 fiestas más rápidas (17,6 s) y primer
-comentario; "Dos vecinos" 10/12 cierra con "Mandáselo a tu 5° B"; carrusel del grano 11/12 con placa "Machete
-para las fiestas" (gramos para 4, 8 y 15 cafés) y primer comentario.
-**Pedidos a Lucas:** pauta de $25.000 sobre Rubén ep.1 (mié 9 a dom 13), perfil (nombre, bio, fijar Rubén y "Las
-4 dudas"), DM a @dcocinas.arg (versión Magnifica), ElevenLabs Starter, texto del reel de la Dedica del 2/12.
+**Semana del 14 al 20/12/2026**
+**Foco:** que los guardados y compartidos no dependan de una sola pieza. Lucas pone la cara (reel desde la app) y
+hace la rutina de 10 min.
+**Metas (analista):**
+- al menos 1 guardado o compartido en 3 piezas (amigo invisible 14/12, 5 errores 17/12, aguinaldo 18/12);
+- 0 a +3 seguidores;
+- cuentas que interactuaron por encima de 45;
+- el reel de Lucas por encima de 272 (mediana móvil).
+**Por qué:** la semana pasada hubo 2.511 vistas (+49 %), pero 10 de los 12 guardados + compartidos vinieron del
+reel de Lucas (466, 4,2×). Los carruseles "útiles" dieron 0,9× y 0 guardados.
+**Cambios (lunes 14/12, 0 créditos, productor):**
+- 15/12: sin la promesa "te confirmamos la fecha" y con primer comentario.
+- 17/12: "5 errores" pasa a ser la historia de Marta con quiz A/B/C, sin precio y con primer comentario.
+**Lucas:**
+- reel "El café de mi viejo" desde la app (jue 17 o vie 18 a las 18 h; si no, dom 20);
+- rutina de 10 min de lunes a viernes;
+- comentar en @almadelnorte.tostadores (lun) y en @dcocinas.arg (mar), y mandarles los DMs el mié 17;
+- números del viernes 18/12;
+- confirmar que el carrusel del 14/12 se publicó.
+Textos en `marketing/DECISIONES.md`, acta del 14/12.
+**Pauta:** $18.000 para el primer reel que pase 333 vistas a las 48 h, entre el 17 y el 24/12. Necesita el sí de
+Lucas.
 
-**Stock (desde 30/11):** Dedica sin stock → fuera de todas las piezas. Magnifica S: una unidad en camino. Si se
-vende, Lucas avisa ese día y pasan a borrador las piezas con precio (1/12 ya salió; quedan 15/12 y 29/12).
+**Rutina de 10 min (comunidad):** 3 min para contestar, 4 min para comentar en 5 cuentas y 3 min para una historia
+con sticker.
+- Lun: amigo invisible, encuesta.
+- Mar: quiz "¿cuántos cafés salen de un kilo?" (130).
+- Mié 10 h: foto del café de la mañana, "¿cortado o latte?".
+- Jue: quiz de Marta con link al post.
+- Vie: aguinaldo, encuesta "¿gusto o cuentas?", y pregunta "¿Cuál fue tu error con tu primera cafetera?".
+Todas las historias llevan "Mandáselo a…". Respuestas con las plantillas del acta: nada de fechas, ni Dedica, ni
+Krups, ni "fotos de la caja".
 
-**Seguimiento mié 2/12:** foto 1/12 con precio 49 vistas (0,5×), 0 guardados, 810 seguidores (−1). Reel de Rubén
-con primer comentario automático. 11/12 carrusel del grano; 8/12 para Rubén ep.2 si el ep.1 pasa 146 vistas.
+**Stock:** Dedica sin stock, fuera de todas las piezas. Magnifica S: una unidad en camino. Si se vende, Lucas
+avisa ese día y pasan a borrador las piezas con precio (15/12 y 29/12). Ventas tiene listo el protocolo (borrador
+y `stock:false` en `productos.js`).
 
-**Seguimiento mié 9/12:** reel 8/12 228 vistas (1,3× la mediana nueva de 180) pero 2,4 s de tiempo medio y 0
-guardados. El reel de Lucas desde la app del 7/12 ("¿Cuál es tu preferido?") 450 vistas, 8 guardados, 2
-compartidos, 13,5 s: el mejor. Seguidores 814 (+4). Cambios: primera línea del 11/12 con búsqueda (id 461498056),
-guion de WhatsApp sin promesa de despacho. Pedidos: pauta $18.000 sobre el reel del 7/12 con condiciones (en vez
-de Rubén), "Sonando ahora" (Dedica) en espera, tanda de Lucas en el reel del 7/12.
-
-**Cierre vie 4/12:** Rubén ep.1 298 vistas en 19 h (4,2× la mediana de reels de 71) → ep.2 confirmado para enero.
-"Las 4 dudas" 160 (1,4× carruseles). Reels Dedica vs cápsulas del 2/12 (desde la app) 250 y 110; el de 110 lleva
-precio de la Dedica sin stock (decisión de Lucas). Guardados + compartidos: 1 de 3. Seguidores 810 (−1).
-Historias del finde: sáb quiz de Rubén, dom preguntas con "Las 4 dudas", las dos con enlace a WhatsApp.
+**Pendiente para la mesa del 21/12:**
+- rehacer el 29/12 "Propósitos 2027" como la cuenta honesta ($3.538 × 365 ≈ $1.290.000 si tomás uno por día
+  afuera, valores aproximados);
+- veredicto de E3.
 
 **Diciembre en Metricool (2/12, noche, pedido de Lucas "todo diciembre, nada de fotos sueltas"):** 20 de 20
 créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica, precio solo en 15/12.
@@ -51,15 +64,15 @@ créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica,
 | Vie 11/12 10:00 | Cómo elegir café en grano en el súper (primera línea con búsqueda, 9/12) | carrusel | activa (id 461498056) |
 | Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" con voz (Andrea) | reel | activa (id 464307155; voz puesta el 11/12, decisión de Lucas) |
 | Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
-| Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio) | carrusel | activa |
+| Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio; sin promesa de fecha desde el 14/12) | carrusel | activa (editada 14/12) |
 | Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493), sale con voz (Lucas 10/12: "subirlas igual", sin esperar Starter). "Las mañanas a las apuradas" pasa a enero. |
-| Jue 17/12 10:00 | 5 errores con la primera cafetera | carrusel | activa |
+| Jue 17/12 10:00 | 5 errores: "Marta, 56… ¿Qué se olvidó?" quiz A/B/C, sin precio | carrusel | activa (editada 14/12) |
 | Vie 18/12 10:00 | Aguinaldo: "Cobraste el aguinaldo. Ya tiene dueño." (6 placas) | carrusel | activa (id 463196580). "Regalátela: 5 señales" pasa a enero. |
 | Lun 21/12 10:00 | Traductor del café ("Lo que digo / Lo que significa", pedido de Lucas 10/12) | carrusel | activa (id 462645512; reemplaza a "Por dentro", que pasa a enero) |
 | Mar 22/12 10:00 | 15 en la mesa, una cafetera | carrusel | activa (nueva, ex borrador Dedica) |
 | Jue 24/12 11:00 | La mañana del 25 (Nochebuena) | reel | activa (nueva) |
 | Lun 28/12 10:00 | Iced latte en 3 pasos | carrusel | activa |
-| Mar 29/12 10:00 | Propósitos 2027 (sin precio) | carrusel | activa (era foto suelta con precio) |
+| Mar 29/12 10:00 | Propósitos 2027 (sin precio) → rehacer como cuenta de plata honesta (mesa del 21/12) | carrusel | activa (era foto suelta con precio) |
 | Jue 31/12 11:00 | Tu 2026 en cafés (fin de año) | reel | activa (nueva) |
 | 4/12 | Borrador viejo de la Dedica | — | borrador: Lucas lo borra en la app |
 
@@ -71,11 +84,11 @@ Con el sí de Lucas se editan los posts del 13 y 16/12 (0 créditos). El iced la
 
 | # | Experimento | Hipótesis | Cómo se mide | Empieza | Veredicto el |
 |---|---|---|---|---|---|
-| E1 | Reels de entretenimiento sin precio (humor, historia, "por dentro") en vez de reels de producto. | Alcanzan 3× la mediana de reels (112 vistas). | Vistas y alcance a 72 h, % de no seguidores. | 30/11 | 14/12 |
-| E2 | Textos sin bloque de precio en 4 de cada 5 piezas. | Suben guardados y compartidos desde 0. | Guardados + compartidos por pieza. | 30/11 | 14/12 |
-| E3 | Rutina diaria de comunidad (15 min de Lucas). | Sube el alcance de las piezas propias entre seguidores. | Alcance medio de fotos y carruseles. | 30/11 | 21/12 |
+| E3 | Rutina diaria de comunidad (15 min de Lucas). | Sube el alcance de las piezas propias entre seguidores. | Alcance medio de fotos y carruseles (sin cambiar la métrica). Se anotan los días cumplidos: con menos de 3, "no concluyente por ejecución". | 30/11 | 21/12 (va perdiendo: +13 %) |
+| E5 | Rutina de 10 min de lunes a viernes, con historia con sticker y "Mandáselo a…". | Las cuentas que interactuaron suben sobre la base de 45 por semana. | Cuentas que interactuaron + días cumplidos (historias y captura del viernes). | 4/1 | 15/1 |
 | E4 | Primer reel en colaboración con una cuenta de café o cocina. | Una colaboración trae más seguidores que un mes de piezas. | Seguidores ganados la semana del reel. | a definir | — |
 
+Cerrados el 14/12 (ver `reportes/APRENDIZAJES.md`): **E1 ganó** (reels sin precio a 3,1× la mediana) y **E2 ganó en total**, pero el resultado es frágil (10 de los 12 guardados + compartidos son de una sola pieza).
 Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): test de horario 10:00 vs
 18:00, duración de reels 9 vs 20 s.
 
@@ -84,8 +97,12 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Pedido | Para qué | Desde |
 |---|---|---|
 | Pasar estos archivos a main (aprobar el PR de la rama claude/funny-rubin-8e9bnn) cuando le guste. Mientras tanto el Gerente lee la rama. | Que todo quede en un solo lugar. | 28/11 |
-| Anotar cada lunes cuántos WhatsApp llegaron "de Instagram" (o contestar el mail con el número). | Medir la métrica norte. | 28/11 |
-| Hacer la rutina de comunidad 15 min por día (viene en el mail). | E3. | 30/11 |
+| Números del viernes (el primero, el 18/12), con la plantilla del acta del 14/12. | Ventas por canal, consultas, visitas ML, días con historia. | 13/12 |
+| Rutina de 10 min de lunes a viernes (viene en el mail). | E3 (cierra el 21/12) y E5. | 30/11 (ajustada 14/12) |
+| Reel "El café de mi viejo" desde la app + comentario fijado con pregunta y link a WhatsApp. | Que los compartidos no dependan de una sola pieza. | 14/12 |
+| DMs a @almadelnorte.tostadores y @dcocinas.arg el mié 17 (antes, 1-2 comentarios reales). | Colaboración: historias ahora, reel en enero (E4). | 14/12 |
+| Sí o no a la pauta de $18.000 con umbral de 333 a las 48 h. | Empujar el reel que ya funciona. | 14/12 |
+| Confirmar que el carrusel del 14/12 (amigo invisible) salió: a la mañana seguía PENDING en Metricool. | Control. | 14/12 |
 
 ## Backlog de ideas (el Creativo suma, el Gerente prioriza)
 
@@ -97,9 +114,10 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Reel "Las mañanas a las apuradas" (salió del 16/12 el 10/12 por el del aguinaldo; voz hecha) | Reel | Relato | Para enero (vuelta a la rutina). Voz lista (Lucas 11/12: se usa sin Starter). |
 | Carrusel "Regalátela: 5 señales…" (salió del 18/12 el 10/12 por el del aguinaldo) | Carrusel | Regalo | Para enero: cambiar "Llegaste a diciembre" por algo de enero, o guardarlo para junio (aguinaldo + Día del Padre). |
 | Carrusel "Por dentro de la Magnifica S" (salió del 21/12 el 10/12; está en contenido.js) | Carrusel | Educativo | Listo para enero. |
-| "Le preparé un café a mi viejo con la máquina nueva" (reacción real) | Reel filmado | Experiencias | Emoción + público 40-60. Requiere filmar. |
 | "¿Cuánto gastás en café por año?" con la calculadora del sitio | Carrusel o reel | Comparación | La cuenta de plata es el gancho probado. |
 | Guía "cómo elegir el grano en el súper" | Carrusel | Educativo | Útil, se guarda, no vende nada. |
+| Serie "La cuenta de…" con tipografía cinética y voz (creativo 14/12) | Reel | Comparación | La cuenta de plata es el gancho probado. 4 créditos de enero. Puede ser el prototipo del estilo que pidió Lucas el 14/12. |
+| "¿Cuántos cafés tomás por día?", Lucas a cámara (comunidad 14/12) | Reel desde la app | Experiencias | Lo más parecido al reel del 7/12 (pregunta fácil, sin guion). Va si el del viejo no funciona. |
 
 ## Mediciones de ventas (desde la mesa del vie 11/12)
 
@@ -128,3 +146,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 30/11-4/12 (cierre vie) | 810 | −1 | 889 (30/11 al 3/12) | 642 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
 | 30/11-6/12 | 810 | −1 | 1.624 (sin el 6/12) | 1.009 (suma diaria) | sin dato | 1 | sin dato | alcance nuevo sin precio |
 | 7-11/12 (cierre vie) | 814 | +4 | ~1.040 (reels 7 y 8/12 + carruseles 9 y 10/12) | sin dato 10-11/12 | sin dato | 14 (12 del reel de Lucas) | sin dato | ventas ML 0 · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato |
+| 7-13/12 | 813 | +3 | 2.511 (+49 %) | sin dato | sin dato | 12 (10 del reel de Lucas) | sin dato (primer viernes: 18/12) | ventas ML 0 · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato |
