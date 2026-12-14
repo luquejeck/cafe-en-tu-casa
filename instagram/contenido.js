@@ -941,7 +941,7 @@ const PIEZAS = [
     /* Mesa del 14/12: quiz en la tapa (respuesta A en la placa 2), sin precio y sin hashtags.
        Sin Dedica en el dibujo de medidas y sin fecha de entrega prometida. */
     caption:
-      'Marta, 56, se compró su primera cafetera y no entraba. ☕😬 ¿Qué se olvidó? A, B o C: respondé antes de deslizar.\n\n' +
+      'Marta, 56, se compró su primera cafetera. Llegó a casa y empezaron los problemas. ☕😬 ¿Qué se olvidó? A, B o C: respondé antes de deslizar.\n\n' +
       '5 errores con la primera cafetera (y cómo no cometerlos):\n\n' +
       '1. No medir la mesada… ni la altura bajo la alacena.\n' +
       '2. Mirar solo el precio de la máquina y no lo que gastás en el bar.\n' +

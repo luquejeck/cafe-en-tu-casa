@@ -57,7 +57,7 @@
 | Qué | Cómo | Créditos |
 |---|---|---|
 | 15/12 "Faltan 10 días": sale "te confirmamos la fecha", entra "Tenemos una Magnifica S en camino… fecha no te podemos prometer". Primer comentario | Productor, editar | 0 |
-| 17/12 "5 errores": tapa nueva "Marta, 56… ¿Qué se olvidó? A/B/C", respuesta en la placa del error 1, sin precio, primer comentario | Productor, re-render mínimo + editar | 0 |
+| 17/12 "5 errores": tapa nueva "Marta, 56… ¿Qué se olvidó? A/B/C", respuesta en la placa del error 1, sin precio, primer comentario. Hecho: id 467551665 (el gerente sacó "y no entraba" del texto, porque adelantaba la respuesta). Placa 2 sin la Dedica; placa 6 sin "te confirmamos la fecha". 15/12: id 467550721; la pastilla de la placa 1 pasó a "Escribinos por WhatsApp antes de comprar" | Productor, re-render mínimo + editar (commit 478c8dc) | 0 |
 | Reel de Lucas "El café de mi viejo": tema y cierre "Mandáselo a tu viejo", sin guion fijo (como el 7/12). Comentario fijado: "¿Cómo tomaba el café tu viejo? ¿Y vos?" con link a WhatsApp "Hola, vengo de Instagram". Jue 17 o vie 18 a las 18 h; si solo puede filmar el finde, dom 20 | Lucas, app | 0 |
 | Rutina de 10 min de lunes a viernes (comunidad), con las plantillas corregidas por ventas | Lucas, app | 0 |
 | Comentar en @almadelnorte.tostadores (lun) y @dcocinas.arg (mar); DMs el mié 17/12 | Lucas | 0 |
