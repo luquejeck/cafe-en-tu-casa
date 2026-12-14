@@ -13,13 +13,13 @@
 | 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
-| 14/12 | Pauta de $18.000 sobre el primer reel que pase 333 vistas a las 48 h (3× la mediana de reels del 9/11 al 6/12, sin contar la semana del propio reel), entre el 17 y el 24/12 | Sí, si se cumple: sin Krups ni Dedica, el comentario fijado puesto y tus respuestas de la primera hora hechas. $6.000 por día, 3 días, objetivo visitas al perfil. Si no llega, no se gasta. El trial reel del 16/12 solo entra si la app deja promocionarlo (lo mirás el jue 17) |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 
 ## Decisiones de Lucas
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 14/12 | Pauta de $18.000 (umbral 333 a las 48 h, 17 al 24/12) | No: sin pauta publicitaria en diciembre |
 | 28/11 | El Gerente semanal reemplaza al reporte y al aplicador | Sí |
 | 28/11 | Analytics del sitio | No: se mide con los WhatsApp de Instagram |
 | 29/11 | El equipo hace lo operativo, debate y a Lucas le llegan solo decisiones estratégicas | Sí |

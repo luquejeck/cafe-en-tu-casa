@@ -30,8 +30,7 @@ reel de Lucas (466, 4,2×). Los carruseles "útiles" dieron 0,9× y 0 guardados.
 - números del viernes 18/12;
 - confirmar que el carrusel del 14/12 se publicó.
 Textos en `marketing/DECISIONES.md`, acta del 14/12.
-**Pauta:** $18.000 para el primer reel que pase 333 vistas a las 48 h, entre el 17 y el 24/12. Necesita el sí de
-Lucas.
+**Pauta:** no hay pauta en diciembre (Lucas, 14/12). Se vuelve a plantear en enero.
 
 **Rutina de 10 min (comunidad):** 3 min para contestar, 4 min para comentar en 5 cuentas y 3 min para una historia
 con sticker.
@@ -101,7 +100,6 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Rutina de 10 min de lunes a viernes (viene en el mail). | E3 (cierra el 21/12) y E5. | 30/11 (ajustada 14/12) |
 | Reel "El café de mi viejo" desde la app + comentario fijado con pregunta y link a WhatsApp. | Que los compartidos no dependan de una sola pieza. | 14/12 |
 | DMs a @almadelnorte.tostadores y @dcocinas.arg el mié 17 (antes, 1-2 comentarios reales). | Colaboración: historias ahora, reel en enero (E4). | 14/12 |
-| Sí o no a la pauta de $18.000 con umbral de 333 a las 48 h (sin respuesta). | Empujar el reel que ya funciona. | 14/12 |
 | Ver el prototipo "La cuenta del bar" (`assets/img/ig/reels-dic/la-cuenta-bar.mp4`): subirlo desde la app o guardarlo para enero. | Serie de enero con texto cinético. | 14/12 |
 | Confirmar que el carrusel del 14/12 (amigo invisible) salió: a la mañana seguía PENDING en Metricool. | Control. | 14/12 |
 
