@@ -339,3 +339,17 @@ h2 { font-size: 72px; font-weight: 600; line-height: 1.07; letter-spacing: -.03e
 .trad.arriba .velo { top: 0; bottom: auto; height: 50%; background: linear-gradient(rgba(16,16,18,.55), rgba(16,16,18,0)); }
 .trad.arriba .velo-arriba { display: none; }
 .trad .desliza { align-self: center; }
+
+/* Tapa con quiz (mesa 14/12): opciones A/B/C sobre la foto */
+.tapa .quiz { margin-top: 30px; gap: 14px; }
+.tapa .quiz div { background: rgba(16,16,18,.55); border-color: rgba(255,255,255,.28); color: #fff; padding: 20px 26px; font-size: 34px; }
+.tapa .quiz i { background: rgba(197,221,150,.2); color: #c5dd96; width: 54px; height: 54px; font-size: 26px; }
+.tapa .desliza { margin-top: 30px; }
+
+.lienzo.tapa:has(.quiz) .velo { height: 78%; background: linear-gradient(rgba(16,16,18,0), rgba(16,16,18,.72) 28%, rgba(16,16,18,.92)); }
+.lienzo.tapa:has(.quiz) h1 { font-size: 84px; }
+.pop .chica .resp { display: inline-block; color: var(--ink); font-size: 32px; font-weight: 500; background: var(--suave); border-radius: 980px; padding: 14px 30px; }
+.pop .chica .resp b { color: var(--brand); font-weight: 700; }
+.pop .chica:has(.resp) { max-width: none; margin-top: 18px; }
+.pop .chica .resp { white-space: nowrap; font-size: 30px; }
+.pop main:has(.resp) .graf { width: 78%; margin-left: auto; margin-right: auto; }

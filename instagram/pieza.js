@@ -34,7 +34,7 @@ const CUERPO = {
   quiz:    s => `${ep(s.ep)}<h2>${s.h}</h2><div class="quiz">${s.ops.map((o, i) =>
              `<div class="${s.ok === i ? 'ok' : ''}"><i>${'ABCD'[i]}</i>${o}</div>`).join('')}</div>${par(s.p)}`,
   revela:  s => `${ep(s.ep)}${s.tachado ? `<p class="tachado">${s.tachado}</p>` : ''}<p class="revela">${s.num}</p>${sub(s.sub)}${par(s.p)}${typeof grafico === 'function' ? grafico(s) : ''}`,
-  error:   s => `${s.icono ? `<div class="cabeza">${icono(s.icono)}<p class="gigante">${s.n}<small>/${s.de}</small></p></div>` : `<p class="gigante">${s.n}<small>/${s.de}</small></p>`}<h2>${s.h}</h2>${par(s.p)}${s.evitar ? `<div class="evitar"><b>${s.titEvitar || 'Cómo evitarlo'}</b>${s.evitar}</div>` : ''}${s.img ? `<div class="foto mini">${img(s.img)}</div>` : ''}${typeof grafico === 'function' ? grafico(s) : ''}`,
+  error:   s => `${s.icono ? `<div class="cabeza">${icono(s.icono)}<p class="gigante">${s.n}<small>/${s.de}</small></p></div>` : `<p class="gigante">${s.n}<small>/${s.de}</small></p>`}<h2>${s.h}</h2>${par(s.p)}${s.evitar ? `<div class="evitar"><b>${s.titEvitar || 'Cómo evitarlo'}</b>${s.evitar}</div>` : ''}${s.img ? `<div class="foto mini">${img(s.img)}</div>` : ''}${typeof grafico === 'function' ? grafico(s) : ''}${chica(s.chica)}`,
   // "Lo que digo / Lo que significa": dos tarjetas con las flechas del traductor en el medio
   traduce: s => `${ep(s.ep)}<div class="traduce"><div class="dice"><b>Lo que digo</b>${s.dice}</div>` +
              `<div class="cambio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16l-3-3M17 20V4l3 3"/></svg></div>` +
@@ -70,7 +70,7 @@ function placaHTML(pieza, n) {
       return `<div class="lienzo pop tapa">
     <img class="fondo" src="../${s.img}" alt="" onerror="this.closest('.lienzo').classList.add('sinfoto')"><div class="velo-arriba"></div><div class="velo"></div>${barra}
     <div class="marca"><i></i> Café en tu Casa</div><p class="contador">${n + 1}/${total}</p>
-    <main>${ep(s.ep)}<h1>${s.h}</h1>${sub(s.sub)}<p class="desliza">${s.desliza || 'Deslizá'} →</p></main></div>`;
+    <main>${ep(s.ep)}<h1>${s.h}</h1>${sub(s.sub)}${s.ops ? `<div class="quiz">${s.ops.map((o, i) => `<div><i>${'ABCD'[i]}</i>${o}</div>`).join('')}</div>` : ''}<p class="desliza">${s.desliza || 'Deslizá'} →</p></main></div>`;
     }
     const pie = `<div class="pie"><div class="puntos">${pieza.placas.map((_, i) => `<b class="${i === n ? 'on' : ''}"></b>`).join('')}</div>${
       s.sigue ? `<span class="sigue">${s.sigue} →</span>` : ''}</div>`;

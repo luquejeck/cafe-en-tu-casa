@@ -71,10 +71,11 @@ const GRAFICOS = {
   },
 
   /* Las dos máquinas dibujadas a escala (1 cm = 13 px) */
-  medidas: () => {
+  /* s.solo: solo la Magnifica (la Dedica está sin stock) */
+  medidas: (s = {}) => {
     const k = 13, base = 520;
     const m = { w: M.medidas.ancho * k, h: M.medidas.alto * k }, d = { w: D.medidas.ancho * k, h: D.medidas.alto * k };
-    const mx = 130, dx = mx + m.w + 150;
+    const mx = s.solo ? 450 - m.w / 2 + 40 : 130, dx = mx + m.w + 150;
     const cm = n => String(n).replace('.', ',') + ' cm';
     const mag = `<g class="g-maq"><rect x="${mx}" y="${base - m.h}" width="${m.w}" height="${m.h}" rx="16"/>
       <rect x="${mx + 40}" y="${base - m.h + 40}" width="${m.w - 80}" height="70" rx="8"/><circle cx="${mx + m.w / 2}" cy="${base - m.h + 75}" r="18"/>
@@ -84,6 +85,10 @@ const GRAFICOS = {
       <path d="M${dx + d.w / 2 - 30} ${base - d.h + d.h * .5}h60M${dx + d.w / 2 + 30} ${base - d.h + d.h * .5}h55"/></g>`;
     const cota = (x, w, t) => `<path class="g-cota" d="M${x} ${base + 30}v20M${x + w} ${base + 30}v20M${x} ${base + 40}h${w}"/><text class="g-cotat" x="${x + w / 2}" y="${base + 82}" text-anchor="middle">${t}</text>`;
     const alto = (x, h, t) => `<path class="g-cota" d="M${x} ${base}h-20M${x} ${base - h}h-20M${x - 10} ${base}v-${h}"/><text class="g-cotas" x="${x - 22}" y="${base - h / 2 + 8}" text-anchor="end">${t}</text>`;
+    if (s.solo) return `<svg class="grafico" viewBox="0 0 900 620" fill="none" aria-hidden="true">${mag}
+      ${cota(mx, m.w, cm(M.medidas.ancho))}${alto(mx, m.h, cm(M.medidas.alto))}
+      <text class="g-nom" x="${mx + m.w / 2}" y="${base - m.h - 22}" text-anchor="middle">Magnifica S</text>
+      <line class="g-piso" x1="40" x2="860" y1="${base}" y2="${base}"/></svg>`;
     return `<svg class="grafico" viewBox="0 0 900 620" fill="none" aria-hidden="true">${mag}${ded}
       ${cota(mx, m.w, cm(M.medidas.ancho))}${cota(dx, d.w, cm(D.medidas.ancho))}${alto(mx, m.h, cm(M.medidas.alto))}${alto(dx, d.h, cm(D.medidas.alto))}
       <text class="g-nom" x="${mx + m.w / 2}" y="${base - m.h - 22}" text-anchor="middle">Magnifica S</text><text class="g-nom" x="${dx + d.w / 2}" y="${base - d.h - 22}" text-anchor="middle">Dedica</text>
@@ -152,4 +157,4 @@ const GRAFICOS = {
       <text class="g-nota" x="600" y="210">3 · Espresso doble</text><text class="g-nota" x="600" y="380">2 · Leche fría</text><text class="g-nota" x="300" y="120" text-anchor="end">1 · Hielo</text>
       <path class="g-cota" d="M575 205h20M562 375h33M325 115h-20"/></svg>`
 };
-const grafico = s => s.graf && GRAFICOS[s.graf] ? `<div class="graf">${GRAFICOS[s.graf]()}</div>` : '';
+const grafico = s => s.graf && GRAFICOS[s.graf] ? `<div class="graf">${GRAFICOS[s.graf](s)}</div>` : '';

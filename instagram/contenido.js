@@ -702,9 +702,9 @@ const PIEZAS = [
           [D], 'Guardalo para comparar.', '¿Cortado o latte?', '#delonghi #dedica #cappuccino #cafeencasa'),
         [foto('dedica-blanca-espumando')]),
       pieza('f1215-carrusel-antes-de-navidad', 'carrusel', 'Antes de Navidad',
-        texto('Faltan 10 días para Navidad. 🎄', `Si la querés para regalar, escribinos por WhatsApp y te confirmamos la fecha de entrega antes de comprar.`,
+        texto('Faltan 10 días para Navidad. 🎄', `Tenemos una Magnifica S en camino y la despachamos apenas llega, con seguimiento. Fecha no te podemos prometer: si es para regalar, escribinos por WhatsApp y te contamos cómo viene antes de que compres.`,
           DISP, 'Mandáselo a quien está armando los regalos.', '¿Ya tenés los regalos o vas a último momento?', '#navidad #regalodenavidad #cafeencasa #delonghi'),
-        [tarjeta('magnifica-desayuno', 'Faltan 10 días', 'Regalá café<br><em>de cafetería.</em>', { pildora: 'Consultá la fecha de entrega por WhatsApp' }),
+        [tarjeta('magnifica-desayuno', 'Faltan 10 días', 'Regalá café<br><em>de cafetería.</em>', { pildora: 'Escribinos por WhatsApp antes de comprar' }),
          foto('magnifica-latte-art'), ...DISP.map(placaPrecio), cierreE('Mandáselo a quien', 'está armando los regalos.', '¿Para vos o para regalar?')]),
       pieza('f1218-post-magnifica-sillon', 'post', 'Magnifica S, sillón (foto sola)',
         texto('Regalátela. ☕', `Después de un año largo, el café de cafetería en tu casa. La ${P.nombre(M)} lo hace con un botón.`,
@@ -937,9 +937,11 @@ const PIEZAS = [
   },
   {
     id: 'dic-jue-carrusel-errores-primera-cafetera', semana: 0, dia: 'Jueves', tipo: 'carrusel', fecha: '2026-12-17', estilo: 'pop',
-    titulo: 'Llegó la cafetera. No entraba.',
+    titulo: 'Marta, 56, se compró su primera cafetera. ¿Qué se olvidó?',
+    /* Mesa del 14/12: quiz en la tapa (respuesta A en la placa 2), sin precio y sin hashtags.
+       Sin Dedica en el dibujo de medidas y sin fecha de entrega prometida. */
     caption:
-      'Llegó la cafetera. No entraba. 😬\n\n' +
+      'Marta, 56, se compró su primera cafetera y no entraba. ☕😬 ¿Qué se olvidó? A, B o C: respondé antes de deslizar.\n\n' +
       '5 errores con la primera cafetera (y cómo no cometerlos):\n\n' +
       '1. No medir la mesada… ni la altura bajo la alacena.\n' +
       '2. Mirar solo el precio de la máquina y no lo que gastás en el bar.\n' +
@@ -947,11 +949,14 @@ const PIEZAS = [
       '4. Comprar molido en paquetes gigantes.\n' +
       '5. No preguntar cuándo llega.\n\n' +
       'Al final está la checklist: guardala para el día que compres.\n\n' +
-      '¿Cuál casi te pasa? Escribinos por WhatsApp antes de comprar y te ayudamos a medir y elegir 👇\n\n#cafeencasa #cafetera #espresso #delonghi',
+      '¿Cuál casi te pasa? Escribinos por WhatsApp antes de comprar y te ayudamos a medir y elegir 👇',
+    primerComentario: 'Arranco yo: yo digo B, la leche. ¿Vos? 👇',
     placas: [
-      { t: 'tapa', ep: 'Antes de comprar', h: 'Llegó la cafetera. <mark>No entraba.</mark>',
-        sub: '5 errores con la primera cafetera, y cómo no cometerlos.', img: F + 'no-entraba-magnifica.jpg', desliza: 'Ver los 5' },
-      { t: 'error', tono: 'gris', icono: 'regla', n: 1, de: 5, h: 'No medir la mesada.', p: 'Ni la altura bajo la alacena. Así son, a escala:', graf: 'medidas', sigue: 'El 2 duele' },
+      { t: 'tapa', h: 'Marta, 56, se compró su primera cafetera. <mark>¿Qué se olvidó?</mark>',
+        ops: ['Medir bajo la alacena', 'La leche para el cortado', 'Preguntar cuándo llega'],
+        img: F + 'limpieza-magnifica.jpg', desliza: 'La respuesta, en la 2' },
+      { t: 'error', tono: 'gris', icono: 'regla', n: 1, de: 5, h: 'No medir la mesada.', p: 'Ni la altura bajo la alacena. Así es, a escala:', graf: 'medidas', solo: true,
+        chica: '<span class="resp"><b>Respuesta: A.</b> No entraba bajo la alacena.</span>', sigue: 'El 2 duele' },
       { t: 'error', icono: 'bar', n: 2, de: 5, h: 'Mirar solo el precio de la máquina.',
         p: 'Lo caro es lo que gastás en café todos los meses.', graf: 'mes', sigue: 'Para los de cortado' },
       { t: 'error', tono: 'gris', icono: 'leche', n: 3, de: 5, h: 'Olvidarte de la leche.', p: 'Si sos de cortado, cappuccino o latte, el espumador no es un detalle.',
@@ -959,14 +964,13 @@ const PIEZAS = [
       { t: 'error', icono: 'frasco', n: 4, de: 5, h: 'Comprar molido en paquetes gigantes.', p: 'El café pierde aroma apenas se muele. El kilo abierto en marzo… ya sabés.',
         evitar: 'Comprá de a poco, o en grano y molelo en el momento.', sigue: 'El último' },
       { t: 'error', tono: 'oscuro', icono: 'calendario', n: 5, de: 5, h: 'No preguntar cuándo llega.', p: 'Sobre todo en diciembre.',
-        evitar: 'Escribinos por WhatsApp antes de comprar y te confirmamos la fecha de entrega.', sigue: 'La checklist' },
+        evitar: 'Escribinos por WhatsApp antes de comprar y te contamos cómo viene.', sigue: 'La checklist' },
       { t: 'lista', tono: 'gris', ep: 'Guardala para el día que compres', h: 'La checklist',
         items: [['Medí ancho y alto', 'Bajo la alacena también.'], ['Hacé la cuenta del bar', `${CAFES_DIA} cafés por día suman.`],
                 ['¿Con leche? Que tenga espumador', ''], ['Café fresco, de a poco', ''], ['Fecha de entrega', 'Preguntá antes de comprar.']],
         sigue: 'Una pregunta' },
       { t: 'cta', tono: 'oscuro', ep: 'El 4 no cuenta: lo hicimos todos', h: '¿Cuál casi te pasa?',
-        sub: 'Escribinos antes de comprar: te ayudamos a medir y elegir.', boton: 'Escribinos por WhatsApp',
-        chica: `Magnifica S ${fmt(P.transferencia(M))} por transferencia (${OFF}% OFF), o cuotas sin interés en Mercado Libre. No se combinan.` }
+        sub: 'Escribinos por WhatsApp antes de comprar: te ayudamos a medir y elegir.', boton: 'Escribinos por WhatsApp' }
     ]
   },
   {
