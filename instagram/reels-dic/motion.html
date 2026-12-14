@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel motion</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@1,600;1,800&display=block">
+<style>
+/* Reels "motion" (pedido de Lucas 14/12: que se parezca a la grabación de pantalla de referencia).
+   Hoja crema a pantalla completa; arriba una frase chica que entra palabra por palabra; abajo la PALABRA grande
+   en serif itálica verde que se escribe letra por letra; debajo un recorte (foto sin fondo, en blanco y negro
+   impreso sobre el papel) que aparece desenfocado y flota. Entre escenas la cámara "entra" en la imagen
+   (zoom con desenfoque). Grano, textura de papel, arcos punteados y destellos.
+   Escena: { d, pre, big, contar, nota, obj:'recortes/x.png', ow:600, oy:0, color:1, camina:1, lluvia:'recortes/y.png', fin:1 }
+   Se filma con: node instagram/reels-dic/fotos-reel-filmar.cjs <guion> */
+:root { --papel: #EEE7D6; --tinta: #2B2A26; --gris: #7C776C; --verde: #3F6B2C; --verdeCl: #8DB255;
+        --serif: 'Playfair Display', Georgia, serif; --sans: 'Inter', -apple-system, Helvetica, Arial, sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: var(--papel); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+#cam { position: absolute; inset: 0; transform-origin: 50% 45%; }
+#papel { position: absolute; inset: -40px; width: 1160px; height: 2000px; }
+.esc { position: absolute; inset: 0; transform-origin: 50% 52%; will-change: transform, filter, opacity; }
+.pre { position: absolute; left: 150px; right: 150px; top: 330px; text-align: center; font-size: 48px; font-weight: 400;
+       color: var(--gris); letter-spacing: -.01em; line-height: 1.2; }
+.pre .w { display: inline-block; }
+.big { position: absolute; left: 0; right: 0; top: 404px; text-align: center; font-family: var(--serif); font-style: italic;
+       font-weight: 800; color: var(--verde); line-height: .98; letter-spacing: -.01em; white-space: nowrap; width: fit-content; margin: 0 auto; }
+.big .l { display: inline-block; }
+.pre, .big, .nota, .logo { z-index: 3; }
+.obj { z-index: 2; }
+.gota { z-index: 1; }
+.nota { position: absolute; left: 150px; right: 150px; text-align: center; font-size: 30px; color: var(--gris); }
+.obj { position: absolute; left: 50%; bottom: 330px; transform-origin: 50% 100%; }
+.obj img { display: block; width: 100%; }
+.obj.gris img { filter: grayscale(1) sepia(.22) contrast(1.18) brightness(1.04); mix-blend-mode: multiply; }
+.obj.color img { filter: drop-shadow(0 30px 40px rgba(60,45,25,.28)) saturate(.95); }
+.gota { position: absolute; left: 0; top: 0; width: 260px; }
+.gota img { width: 100%; filter: grayscale(1) sepia(.22) contrast(1.15); mix-blend-mode: multiply; }
+.deco { position: absolute; inset: 0; pointer-events: none; }
+.chispa { position: absolute; font-size: 34px; color: var(--tinta); opacity: .55; }
+#fin .pre { top: 400px; font-size: 52px; color: var(--tinta); font-weight: 500; }
+#fin .big { top: 470px; }
+.logo { position: absolute; left: 0; right: 0; width: fit-content; margin: 0 auto; top: 1500px; text-align: center; font-size: 40px; font-weight: 700; color: var(--tinta); }
+.logo i { display: inline-block; width: 22px; height: 22px; border-radius: 50%; background: var(--verde); margin-right: 12px; vertical-align: 2px; }
+#grano { position: absolute; inset: 0; width: 1080px; height: 1920px; opacity: .13; mix-blend-mode: overlay; pointer-events: none; }
+#vin { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 50% 48%, rgba(0,0,0,0) 55%, rgba(70,50,25,.28) 100%); pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="cam">
+  <canvas id="papel" width="580" height="1000"></canvas>
+  <svg class="deco" viewBox="0 0 1080 1920"><g id="arcos" fill="none" stroke="#2B2A26" stroke-opacity=".22" stroke-width="2.2" stroke-dasharray="2 12" stroke-linecap="round">
+    <circle cx="540" cy="1050" r="470"/><circle cx="540" cy="1050" r="560" stroke-opacity=".12"/></g></svg>
+  <div id="escenas"></div>
+</div>
+<canvas id="grano" width="540" height="960"></canvas>
+<div id="vin"></div>
+<script src="fotos-reel-guiones.js"></script>
+<script>
+const FPS = 30;
+const G = GUIONES[new URLSearchParams(location.search).get('id')];
+const clamp = x => x <= 0 ? 0 : x >= 1 ? 1 : x;
+const sale = x => 1 - Math.pow(1 - clamp(x), 3);
+const suave = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const entra = x => { x = clamp(x); return x * x * x; };
+const pesos = n => '$' + Math.round(n).toLocaleString('es-AR');
+let semilla = 11; const rnd = () => (semilla = (semilla * 16807) % 2147483647) / 2147483647;
+
+// papel: base cálida, manchas y fibras
+(() => { const c = document.getElementById('papel').getContext('2d'), W = 580, H = 1000;
+  c.fillStyle = '#EEE7D6'; c.fillRect(0, 0, W, H);
+  const im = c.getImageData(0, 0, W, H);
+  for (let i = 0; i < im.data.length; i += 4) { const n = (rnd() - .5) * 14; im.data[i] += n; im.data[i + 1] += n; im.data[i + 2] += n * .9; }
+  c.putImageData(im, 0, 0);
+  for (let i = 0; i < 22; i++) { const x = rnd() * W, y = rnd() * H, g = c.createRadialGradient(x, y, 0, x, y, 60 + rnd() * 170);
+    g.addColorStop(0, 'rgba(160,130,85,.07)'); g.addColorStop(1, 'rgba(160,130,85,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); }
+  c.strokeStyle = 'rgba(120,95,60,.10)'; c.lineWidth = .6;
+  for (let i = 0; i < 700; i++) { const x = rnd() * W, y = rnd() * H, a = rnd() * 6.28, l = 3 + rnd() * 12;
+    c.beginPath(); c.moveTo(x, y); c.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); c.stroke(); }
+})();
+
+const cont = document.getElementById('escenas');
+function el(tag, cls, html) { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+function letras(txt) { // separa en letras respetando <br>
+  const b = el('div', 'big'); txt.split('<br>').forEach((lin, k) => { if (k) b.appendChild(el('br'));
+    [...lin].forEach(ch => b.appendChild(el('span', 'l', ch === ' ' ? '&nbsp;' : ch))); }); return b; }
+
+let ini = 0;
+const ESC = G.escenas.map((e, i) => {
+  const o = { e, a: ini, b: ini + Math.round(e.d * FPS) }; ini = o.b;
+  const s = el('div', 'esc'); if (e.fin) s.id = 'fin'; cont.appendChild(s); o.s = s;
+  if (e.pre) { const p = el('div', 'pre'); e.pre.split(' ').forEach((w, j) => { if (j) p.appendChild(document.createTextNode(' ')); p.appendChild(el('span', 'w', w)); });
+    s.appendChild(p); o.pre = p; o.words = [...p.children]; } else o.words = [];
+  if (e.big) { o.big = letras(e.big); s.appendChild(o.big); }
+  if (e.contar) { o.big = el('div', 'big', pesos(e.contar)); s.appendChild(o.big); }
+  if (e.nota) { o.nota = el('div', 'nota', e.nota); s.appendChild(o.nota); }
+  if (e.lluvia) { o.gotas = []; for (let k = 0; k < 7; k++) { const g = el('div', 'gota', `<img src="../fotos/${e.lluvia}">`);
+      s.insertBefore(g, s.firstChild); o.gotas.push({ g, x: 80 + rnd() * 820, r0: (rnd() - .5) * 80, vr: (rnd() - .5) * 6, d: k * 6 + rnd() * 4, sc: .55 + rnd() * .5 }); } }
+  if (e.obj) { const ob = el('div', 'obj ' + (e.color ? 'color' : 'gris'), `<img src="../fotos/${e.obj}">`);
+    ob.style.width = (e.ow || 620) + 'px'; ob.style.marginLeft = -(e.ow || 620) / 2 + 'px'; if (e.oy) ob.style.bottom = (330 - e.oy) + 'px';
+    s.appendChild(ob); o.obj = ob; }
+  if (e.fin) { s.appendChild(el('div', 'logo', '<i></i>Café en tu Casa')); o.logo = s.lastChild; }
+  // destellos
+  o.chispas = [0, 1].map(k => { const c = el('div', 'chispa', '✦'); c.style.left = (k ? 860 : 175) + rnd() * 40 + 'px'; c.style.top = (k ? 1180 : 860) + rnd() * 120 + 'px'; s.appendChild(c); return c; });
+  return o;
+});
+window.TOTAL = ini;
+
+function ajustar() { ESC.forEach(o => { if (!o.big) return; o.s.style.display = 'block';
+  const ancho = fs => { const tmp = el('span'); tmp.style.cssText = `font:italic 800 ${fs}px 'Playfair Display';white-space:nowrap;position:absolute;visibility:hidden;letter-spacing:-.01em`;
+    document.body.appendChild(tmp); let m = 0; (o.e.big || pesos(o.e.contar)).split('<br>').forEach(l => { tmp.textContent = l; m = Math.max(m, tmp.getBoundingClientRect().width); }); tmp.remove(); return m; };
+  let fs = o.e.fin ? 150 : 250; while (ancho(fs) > 780 && fs > 60) fs -= 4;
+  o.big.style.fontSize = fs + 'px';
+  if (o.nota) o.nota.style.top = (404 + o.big.getBoundingClientRect().height + 14) + 'px';
+  o.s.style.display = 'none'; }); }
+
+const gc = document.getElementById('grano').getContext('2d');
+const ruido = gc.createImageData(540, 960);
+for (let i = 0; i < ruido.data.length; i += 4) { const v = rnd() * 255; ruido.data[i] = ruido.data[i + 1] = ruido.data[i + 2] = v; ruido.data[i + 3] = 255; }
+
+const SALIDA = 8; // cuadros de la transición (zoom hacia adentro)
+function pinta(o, t, sal) {
+  const e = o.e, s = o.s; s.style.display = 'block';
+  if (o === ESC[0]) t += 7; // el primer cuadro ya muestra algo (gancho)
+  // entrada: llega desde un poco más grande y desenfocada; salida: la cámara se mete (zoom + blur)
+  const xin = sale(t / 9), xout = sal == null ? 0 : entra(sal / SALIDA);
+  const sc = (1.22 - .22 * xin) * (1 + (e.fin ? 0 : .03) * clamp(t / 120)) * (1 + 1.6 * xout);
+  s.style.transform = `scale(${sc})`;
+  s.style.filter = `blur(${(1 - xin) * 10 + xout * 16}px)`;
+  s.style.opacity = Math.min(xin * 1.4, 1) * (1 - xout);
+  // frase chica palabra por palabra
+  o.words.forEach((w, j) => { const x = suave((t - 3 - j * 2.2) / 5); w.style.opacity = x; w.style.filter = `blur(${(1 - x) * 6}px)`; w.style.transform = `translateY(${(1 - x) * 14}px)`; });
+  const tb = 4 + o.words.length * 2.2 + (e.fin ? 6 : 3);
+  if (o.big && !e.contar) [...o.big.querySelectorAll('.l')].forEach((l, j) => { const x = suave((t - tb - j * 1.5) / 4);
+      l.style.opacity = x; l.style.filter = `blur(${(1 - x) * 9}px)`; l.style.transform = `translateY(${(1 - x) * 34}px) scale(${1.25 - .25 * x})`; });
+  if (e.contar) { const x = (t - tb) / 34; o.big.style.opacity = clamp((t - tb) / 3);
+    o.big.textContent = pesos(Math.round(e.contar * sale(x) / 1000) * 1000); o.big.style.filter = `blur(${x < 1 && x > 0 ? 1.2 : 0}px)`;
+    o.big.style.transform = `scale(${x >= 1 && x < 1.25 ? 1 + .06 * Math.sin((x - 1) * 12.5) : 1})`; }
+  if (o.nota) o.nota.style.opacity = suave((t - tb - 36) / 8);
+  if (o.obj) { const to = t - (e.fin ? 0 : 5), x = sale(to / 12);
+    const walk = e.camina ? (1 - sale(t / 40)) * -260 + Math.sin(t * .5) * 3 : 0;
+    o.obj.style.opacity = clamp(to / 6);
+    o.obj.style.filter = `blur(${(1 - x) * 12}px)`;
+    o.obj.style.transform = `translate(${walk}px, ${Math.sin(t / 14) * 8 + (1 - x) * 40}px) scale(${(.86 + .14 * x) * (1 + .035 * clamp(t / 110))}) rotate(${Math.sin(t / 22) * .8}deg)`; }
+  if (o.gotas) o.gotas.forEach(g => { const tt = t - 10 - g.d; g.g.style.display = tt < 0 ? 'none' : 'block';
+      const y = -320 + tt * 26, x = g.x + Math.sin(tt / 8 + g.r0) * 50;
+      g.g.style.transform = `translate(${x - 130}px, ${y}px) rotate(${g.r0 + tt * g.vr}deg) scale(${g.sc})`; g.g.style.opacity = .92; });
+  if (o.logo) o.logo.style.opacity = suave((t - tb - 40) / 8);
+  o.chispas.forEach((c, k) => { const x = (t + k * 17) % 50 / 50; c.style.opacity = .55 * Math.sin(x * Math.PI); c.style.transform = `scale(${.6 + .6 * Math.sin(x * Math.PI)}) rotate(${x * 90}deg)`; });
+}
+
+window.cuadro = f => {
+  const k = Math.max(0, ESC.findIndex(o => f >= o.a && f < o.b)), ci = f >= window.TOTAL ? ESC.length - 1 : k;
+  const cur = ESC[ci], t = f - cur.a;
+  ESC.forEach(o => o.s.style.display = 'none');
+  // la escena que termina sigue SALIDA cuadros más mientras la cámara se mete en ella
+  const nxt = ESC[ci + 1], rest = cur.b - f;
+  if (nxt && rest <= SALIDA) pinta(cur, t, SALIDA - rest); else pinta(cur, t);
+  if (nxt && rest <= SALIDA) { /* la próxima aparece detrás mientras tanto */ }
+  if (ci > 0 && t < 3) { /* nada: entrada ya cubre */ }
+  document.getElementById('arcos').setAttribute('transform', `rotate(${f * .25} 540 1050)`);
+  document.getElementById('cam').style.transform = `translate(${Math.sin(f / 23) * 6}px, ${Math.cos(f / 29) * 5}px) rotate(${Math.sin(f / 40) * .5}deg)`;
+  gc.putImageData(ruido, -(f * 37 % 200), -(f * 53 % 300)); gc.putImageData(ruido, 540 - (f * 37 % 200), 960 - (f * 53 % 300));
+  window.CAJAS = [cur.pre, cur.big, cur.nota, cur.logo].filter(Boolean).filter(e => cur.s.style.opacity > .9).map(e => { const r = e.getBoundingClientRect();
+    return { nombre: e.className + ' "' + e.textContent.slice(0, 24) + '"', x: r.x, y: r.y, w: r.width, h: r.height }; });
+};
+window.listo = Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })))
+  .then(() => document.fonts.ready).then(() => { ajustar(); window.cuadro(0); return true; });
+</script>
+</body>
+</html>

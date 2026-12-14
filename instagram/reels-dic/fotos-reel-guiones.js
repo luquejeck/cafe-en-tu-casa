@@ -81,6 +81,14 @@ const GUIONES = {
   ]},
   // Versión COLLAGE (Lucas 14/12: "más realista, con texturas, fotos reales"). Plantilla collage.html.
   // Fotos del ticket, el café frío y los billetes: generadas con Canva (IA), en instagram/fotos/cuenta-*.jpg
+  'la-cuenta-motion': { pagina: 'motion.html', musica: 'funk', portada: 2.4, escenas: [
+    { d: 2.7, pre: 'Todas las mañanas pagás', big: '$4.000', obj: 'recortes/cuenta-ticket.png', ow: 860 },
+    { d: 2.4, pre: 'por un café', big: 'tibio', obj: 'recortes/cuenta-tibio.png', ow: 540 },
+    { d: 2.5, pre: 'tomado', big: 'caminando', obj: 'recortes/relato-apurado-916.png', ow: 700, oy: 20, camina: 1 },
+    { d: 3.6, pre: 'Al año son', contar: 1460000, nota: '$4.000 × 365 días · valores aprox.', obj: 'recortes/cuenta-billetes.png', ow: 760, lluvia: 'recortes/cuenta-billetes.png' },
+    { d: 3.6, pre: '¿Y si el mejor café del día', big: 'estuviera<br>en tu cocina?', obj: 'recortes/espresso-magnifica.png', ow: 860, oy: 10, color: 1 },
+    { fin: 1, d: 4.0, pre: 'Mandáselo a quien baja al bar', big: 'todos los días.', obj: 'recortes/espresso-magnifica.png', ow: 580, oy: -130, color: 1 }
+  ]},
   'la-cuenta-collage': { pagina: 'collage.html', musica: 'funk', portada: 2.2, escenas: [
     { d: 2.6, img: 'cuenta-ticket.jpg', pre: 'Todas las mañanas pagás', big: '$4.000', rot: -4 },
     { d: 2.3, img: 'cuenta-tibio.jpg', pre: 'por un café', big: 'tibio', rot: 5 },
