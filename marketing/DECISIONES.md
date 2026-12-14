@@ -28,6 +28,7 @@
 | 11/12 | Voz de ElevenLabs sin plan Starter | Usar las voces ya hechas: "todo lo generado con ElevenLabs se puede usar". Relato 1 (13/12) cargado con voz (id 464307155); aguinaldo (16/12) con voz. |
 | 13/12 | Otro reel de Lucas desde la app para la semana del 14/12 | Sí: como el del 7/12, sin Krups ni Dedica, sin hashtags. Lo sube Lucas desde la app (no usa créditos). |
 | 13/12 | Tres números cada viernes | Sí: Lucas pasa cada viernes las ventas por WhatsApp/transferencia, las consultas de WhatsApp (total y de IG) y las visitas a la publicación de ML. Van a la fila semanal del tablero. |
+| 14/12 | Cuotas "sin interés" en ML (decisión 2 de la mesa del 14/12) | Sí: la publicación tiene de 3 a 9 cuotas sin interés. Las respuestas dicen "9 cuotas sin interés". |
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
@@ -79,7 +80,7 @@
   4. días con historia (de 7);
   5. captura de "Tu actividad > Comentarios";
   6. palabras textuales de "¿Qué te hizo buscar una ahora?".
-- Plantilla de precio: "¡Hola! La Magnifica S sale $1.199.494 por transferencia (20% OFF) o en 9 cuotas por Mercado Libre. ¿La querés para vos o es para regalar?" ("sin interés" solo si así figura en la publicación de ML.)
+- Plantilla de precio: "¡Hola! La Magnifica S sale $1.199.494 por transferencia (20% OFF) o en 9 cuotas sin interés por Mercado Libre. ¿La querés para vos o es para regalar?" (Confirmado por Lucas el 14/12: la publicación tiene de 3 a 9 cuotas sin interés.)
 - Plantilla de originales: "¡Hola! Sí, es De'Longhi, una marca con muchos años en esto. Si la comprás por Mercado Libre tenés Compra Protegida y las políticas de devolución de la publicación. ¿Querés que te cuente cómo se usa?"
 
 **Disidencias:**
