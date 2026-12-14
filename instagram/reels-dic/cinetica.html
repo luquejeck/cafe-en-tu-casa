@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel de texto cinético</title>
+<style>
+/* Reels de "texto cinético": una palabra enorme por golpe, cortes secos y objetos dibujados (ticket, taza,
+   billetes) o fotos propias de fondo. Sirve sin sonido: el texto cuenta todo. 1080x1920, 30 fps.
+   Guion en fotos-reel-guiones.js con pagina:'cinetica.html'. Cada escena:
+     { d, fondo:'negro'|'crema'|'oliva', img (foto de fondo, opcional), pre:'texto chico', big:'PALABRA',
+       obj:'ticket'|'taza'|'billetes', contar:1460000 (cuenta hasta ese número), nota:'al pie', fin:1 }
+   Se filma con: node instagram/reels-dic/fotos-reel-filmar.cjs <guion> */
+:root { --crema: #F3EEE6; --negro: #101012; --oliva: #455426; --olivaCl: #A3C26A; --gris2: #6f675d;
+        --disp: 'Inter', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: var(--negro); font-family: var(--disp); -webkit-font-smoothing: antialiased; }
+.esc { position: absolute; inset: 0; overflow: hidden; display: none; }
+.esc.negro { background: var(--negro); color: #fff; }
+.esc.crema { background: var(--crema); color: var(--negro); }
+.esc.oliva { background: var(--oliva); color: #fff; }
+.esc > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,16,18,.55), rgba(16,16,18,.25) 40%, rgba(16,16,18,.7)); }
+.cam { position: absolute; inset: 0; }
+.txt { position: absolute; left: 150px; width: 780px; text-align: center; z-index: 2; }
+.pre { padding-inline: 20px; }
+.txt.arriba { top: 330px; }
+.txt.medio { top: 640px; }
+.pre { font-size: 58px; font-weight: 600; letter-spacing: -.02em; line-height: 1.15; }
+.pre .w { display: inline-block; white-space: pre; }
+.big { font-weight: 800; letter-spacing: -.045em; line-height: .95; margin-top: 18px; text-transform: uppercase; white-space: nowrap; display: inline-block; transform-origin: 50% 60%; }
+.esc.negro .big, .esc.oliva .big { color: var(--olivaCl); }
+.esc.crema .big { color: var(--oliva); }
+.esc.foto .big { color: #fff; text-shadow: 0 4px 40px rgba(0,0,0,.35); }
+.esc.foto .pre { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,.4); }
+.nota { position: absolute; left: 150px; width: 780px; top: 640px; text-align: center; font-size: 34px; color: rgba(255,255,255,.72); }
+.obj { position: absolute; left: 0; right: 0; top: 880px; height: 700px; }
+.obj svg { position: absolute; }
+.fin .txt { top: 560px; color: var(--negro); }
+.fin .h { font-size: 92px; font-weight: 700; letter-spacing: -.035em; line-height: 1.08; }
+.fin .h .w { display: inline-block; white-space: pre; }
+.m { background: linear-gradient(transparent 62%, rgba(163,194,106,.55) 62%, rgba(163,194,106,.55) 90%, transparent 90%); }
+.logo { position: absolute; left: 0; right: 0; top: 1150px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 40px; font-weight: 600; letter-spacing: -.03em; color: var(--negro); }
+.logo i { width: 16px; height: 16px; border-radius: 50%; background: #5b6e32; }
+#grano { position: absolute; inset: 0; z-index: 9; mix-blend-mode: overlay; opacity: .07; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="escenas"></div>
+<canvas id="grano" width="540" height="960" style="width:1080px;height:1920px"></canvas>
+<script src="fotos-reel-guiones.js"></script>
+<script>
+const FPS = 30;
+const id = new URLSearchParams(location.search).get('id');
+const G = GUIONES[id];
+const cont = document.getElementById('escenas');
+const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+const sale = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+// golpe: de 2,1x a 1x con un rebote chico
+const golpe = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + 1.1 * Math.pow(1 - x, 3) * Math.cos(x * 7);
+const pesos = n => '$' + Math.round(n).toLocaleString('es-AR');
+
+function palabras(html, clase) {
+  const el = document.createElement('div'); el.className = clase; let m = 0;
+  html.split(/(<mark>|<\/mark>)/).forEach(seg => {
+    if (seg === '<mark>') { m = 1; return; } if (seg === '</mark>') { m = 0; return; }
+    seg.split(/(\s+)/).filter(Boolean).forEach(w => {
+      if (/^\s+$/.test(w)) el.appendChild(document.createTextNode(' '));
+      else { const s = document.createElement('span'); s.className = 'w' + (m ? ' m' : ''); s.textContent = w; el.appendChild(s); }
+    });
+  });
+  return el;
+}
+
+// objetos dibujados (colores de la marca)
+const SVG = {
+  ticket: `<svg width="430" height="560" viewBox="0 0 430 560" style="left:325px;top:40px">
+    <path d="M10 0h410v520l-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20-20.5-20-20.5 20L10 520z" fill="#F3EEE6"/>
+    <g font-family="ui-monospace,Menlo,monospace" fill="#101012">
+      <text x="215" y="80" font-size="34" font-weight="700" text-anchor="middle">CAFÉ DE LA ESQUINA</text>
+      <text x="215" y="122" font-size="24" text-anchor="middle" fill="#6f675d">lun · 8:47</text>
+      <line x1="40" y1="160" x2="390" y2="160" stroke="#101012" stroke-width="3" stroke-dasharray="10 8"/>
+      <text x="40" y="225" font-size="32">1 cortado</text><text x="390" y="225" font-size="32" text-anchor="end">$4.000</text>
+      <text x="40" y="280" font-size="26" fill="#6f675d">para llevar</text>
+      <line x1="40" y1="330" x2="390" y2="330" stroke="#101012" stroke-width="3" stroke-dasharray="10 8"/>
+      <text x="40" y="410" font-size="44" font-weight="700">TOTAL</text><text x="390" y="410" font-size="44" font-weight="700" text-anchor="end">$4.000</text>
+      <text x="215" y="480" font-size="24" text-anchor="middle" fill="#6f675d">¡gracias, vuelva mañana!</text>
+    </g></svg>`,
+  taza: `<svg width="520" height="600" viewBox="0 0 520 600" style="left:280px;top:20px">
+    <g class="vapor" fill="none" stroke="#6f675d" stroke-width="14" stroke-linecap="round">
+      <path d="M190 230c-30-40 30-60 0-110s30-70 0-100"/><path d="M260 230c-30-40 30-60 0-110s30-70 0-100"/><path d="M330 230c-30-40 30-60 0-110s30-70 0-100"/></g>
+    <ellipse cx="260" cy="560" rx="230" ry="30" fill="#E8DFD2"/>
+    <path d="M100 280h320v120a160 160 0 0 1-320 0z" fill="#fff" stroke="#101012" stroke-width="10"/>
+    <path d="M420 310h20a60 60 0 0 1 0 120h-26" fill="none" stroke="#101012" stroke-width="10"/>
+    <ellipse cx="260" cy="282" rx="160" ry="22" fill="#8a5a3c"/>
+    <text class="grados" x="260" y="470" font-family="Inter,sans-serif" font-size="56" font-weight="800" text-anchor="middle" fill="#5b6e32">63°</text></svg>`,
+  billetes: (() => { let s = ''; for (let i = 0; i < 14; i++) s += `<svg class="bill" width="300" height="140" viewBox="0 0 300 140">
+    <rect x="3" y="3" width="294" height="134" rx="14" fill="#A3C26A" stroke="#dcecb8" stroke-width="6"/>
+    <circle cx="150" cy="70" r="38" fill="none" stroke="#455426" stroke-width="8"/><text x="150" y="86" font-family="Inter,sans-serif" font-size="44" font-weight="800" text-anchor="middle" fill="#455426">$</text>
+    <text x="22" y="40" font-family="Inter,sans-serif" font-size="26" font-weight="800" fill="#455426">4.000</text></svg>`; return s; })()
+};
+
+let ini = 0;
+const ESC = G.escenas.map((e, i) => {
+  const d = document.createElement('div');
+  d.className = 'esc ' + (e.fin ? 'crema fin' : e.img ? 'foto negro' : (e.fondo || 'negro'));
+  const cam = document.createElement('div'); cam.className = 'cam'; d.appendChild(cam);
+  let img = null;
+  if (e.img) { img = document.createElement('img'); img.src = '../fotos/' + e.img; cam.appendChild(img);
+               const v = document.createElement('div'); v.className = 'velo'; cam.appendChild(v); }
+  let obj = null;
+  if (e.obj) { obj = document.createElement('div'); obj.className = 'obj'; obj.innerHTML = SVG[e.obj]; cam.appendChild(obj); }
+  const t = document.createElement('div'); t.className = 'txt ' + (e.obj ? 'arriba' : 'medio');
+  let pre = null, big = null;
+  if (e.fin) t.appendChild(palabras(e.h, 'h'));
+  if (e.pre) { pre = palabras(e.pre, 'pre'); t.appendChild(pre); }
+  if (e.big || e.contar) { big = document.createElement('div'); big.className = 'big';
+    big.innerHTML = e.contar ? pesos(e.contar) : e.big; t.appendChild(big); }
+  cam.appendChild(t);
+  let nota = null;
+  if (e.nota) { nota = document.createElement('div'); nota.className = 'nota'; nota.textContent = e.nota; cam.appendChild(nota); }
+  if (e.fin) { const l = document.createElement('div'); l.className = 'logo'; l.innerHTML = '<i></i> Café en tu Casa'; cam.appendChild(l); }
+  cont.appendChild(d);
+  const o = { e, d, cam, img, obj, t, pre, big, nota, words: [...t.querySelectorAll('.w')], a: ini, b: ini + Math.round(e.d * FPS) };
+  ini = o.b; return o;
+});
+window.TOTAL = ini;
+
+// la palabra grande ocupa todo el ancho útil (780 px), sin pasarse
+function ajustar() {
+  ESC.forEach(o => { if (!o.big) return; o.d.style.display = 'block';
+    let fs = 300; o.big.style.fontSize = fs + 'px';
+    while (o.big.getBoundingClientRect().width > 730 && fs > 60) { fs -= 4; o.big.style.fontSize = fs + 'px'; }
+    if (o.e.contar) o.big.style.minWidth = o.big.getBoundingClientRect().width + 'px';
+    o.d.style.display = 'none'; });
+}
+
+const gc = document.getElementById('grano').getContext('2d');
+let semilla = 11; const rnd = () => (semilla = (semilla * 16807) % 2147483647) / 2147483647;
+const ruido = gc.createImageData(540, 960);
+for (let i = 0; i < ruido.data.length; i += 4) { const v = rnd() * 255; ruido.data[i] = ruido.data[i + 1] = ruido.data[i + 2] = v; ruido.data[i + 3] = 255; }
+const BILL = [...Array(14)].map(() => ({ x: rnd() * 900 - 60, v: 0.8 + rnd() * 0.8, r: rnd() * 80 - 40, vr: rnd() * 6 - 3, d: rnd() * 60 }));
+
+window.cuadro = f => {
+  ESC.forEach(o => { o.d.style.display = (f >= o.a && (f < o.b || o === ESC[ESC.length - 1])) ? 'block' : 'none'; });
+  const o = ESC.find(o => f >= o.a && f < o.b) || ESC[ESC.length - 1];
+  const t = f - o.a, dur = o.b - o.a;
+  // texto chico: palabra por palabra, rápido
+  o.words.forEach((w, j) => { const x = suave((t - 1 - j * (o.e.fin ? 2 : 1.6)) / 4);
+    w.style.opacity = x; w.style.transform = `translateY(${(1 - x) * 30}px)`; });
+  // golpe de la palabra grande
+  const tg = o.pre ? Math.min(10, 2 + o.words.length * 1.6) : 2;
+  if (o.big) {
+    const x = (t - tg) / 7;
+    o.big.style.opacity = x <= 0 ? 0 : 1;
+    o.big.style.transform = `scale(${x <= 0 ? 2.1 : golpe(x) })`;
+    if (o.e.contar) o.big.textContent = pesos(o.e.contar * sale((t - tg) / 30));
+  }
+  // la cámara tiembla un instante cuando cae el golpe y después se acerca despacio
+  const tb = t - tg - 4, sh = tb >= 0 && tb < 6 ? (6 - tb) * 2.2 : 0;
+  const z = o.img ? 1.12 - 0.12 * sale(t / 10) + 0.04 * (t / dur) : 1 + 0.025 * (t / dur);
+  o.cam.style.transform = `translate(${sh * Math.sin(t * 2.7)}px, ${sh * Math.cos(t * 3.1)}px) scale(${z})`;
+  if (o.nota) o.nota.style.opacity = suave((t - tg - 26) / 8);
+  if (o.e.obj === 'ticket') { const y = sale((t - 4) / 9); o.obj.firstElementChild.style.transform = `translateY(${(1 - y) * -1300}px) rotate(${-7 + (1 - y) * 20}deg)`; }
+  if (o.e.obj === 'taza') { const k = suave((t - 14) / (dur - 18));
+    o.obj.querySelector('.vapor').style.opacity = 1 - k;
+    o.obj.querySelector('.vapor').style.transform = `translateY(${-k * 40}px)`;
+    o.obj.querySelector('.grados').textContent = Math.round(63 - 25 * k) + '°'; }
+  if (o.e.obj === 'billetes') [...o.obj.querySelectorAll('.bill')].forEach((b, i) => { const B = BILL[i], s = t - B.d;
+    b.style.left = B.x + 'px'; b.style.top = (-260 + s * 15 * B.v) + 'px'; b.style.opacity = s > 0 ? 1 : 0;
+    b.style.transform = `rotate(${B.r + s * B.vr}deg)`; });
+  gc.putImageData(ruido, -(f * 37 % 200), -(f * 53 % 300)); gc.putImageData(ruido, 540 - (f * 37 % 200), 960 - (f * 53 % 300));
+  window.CAJAS = [...o.t.children, ...(o.nota ? [o.nota] : []), ...o.d.querySelectorAll('.logo')].map(el => { const r = el.getBoundingClientRect();
+    return { nombre: el.className + ' "' + el.textContent.slice(0, 24) + '"', x: r.x, y: r.y, w: r.width, h: r.height }; });
+};
+window.listo = Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })))
+  .then(() => document.fonts.ready).then(() => { ajustar(); window.cuadro(0); return true; });
+</script>
+</body>
+</html>

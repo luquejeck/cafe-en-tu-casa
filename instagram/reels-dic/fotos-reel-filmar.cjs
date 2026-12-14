@@ -33,7 +33,7 @@ function fueraDeZona(c) {
   for (const id of ids) {
     const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
     page.on('pageerror', e => console.error('ERROR en la página:', e.message));
-    await page.goto(pathToFileURL(path.join(aqui, 'fotos-reel.html')).href + '?id=' + id);
+    await page.goto(pathToFileURL(path.join(aqui, GUIONES[id].pagina || 'fotos-reel.html')).href + '?id=' + id);
     await page.evaluate(() => window.listo);
     const total = await page.evaluate(() => window.TOTAL);
     const destino = path.join(dir, id + '.mp4');

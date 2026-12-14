@@ -69,6 +69,16 @@ const GUIONES = {
     { img: 'magnifica-latte-cenital.jpg', d: 3.3, h: 'Café de cafetería, en tu casa.', p: 'Un botón: muele el grano en el momento.' },
     { fin: 1, d: 4.2, ep: 'Aguinaldo', h: 'Mandáselo a quien ya lo gastó <mark>antes de cobrarlo</mark>.' }
   ]},
+  // PROTOTIPO "La cuenta del bar" (pedido de Lucas 14/12: estilo texto cinético, sin voz). Plantilla cinetica.html
+  // $4.000 x 365 = $1.460.000 (el guion original decía "dos millones": se usa la cuenta real)
+  'la-cuenta-bar': { pagina: 'cinetica.html', musica: 'funk', portada: 2.0, escenas: [
+    { d: 2.5, fondo: 'negro', pre: 'Todas las mañanas pagás', big: '$4.000', obj: 'ticket' },
+    { d: 2.2, fondo: 'crema', pre: 'por un café', big: 'tibio', obj: 'taza' },
+    { d: 2.0, img: 'relato-apurado-916.jpg', pre: 'tomado', big: 'caminando' },
+    { d: 3.4, fondo: 'oliva', pre: 'Al año son', contar: 1460000, obj: 'billetes', nota: '$4.000 × 365 días · valores aproximados' },
+    { d: 3.6, img: 'espresso-magnifica.jpg', pre: '¿Y si el mejor café del día', big: 'estuviera<br>en tu cocina?' },
+    { fin: 1, d: 4.0, h: 'Mandáselo a quien baja al bar <mark>todos los días</mark>.' }
+  ]},
   // jue 31/12 11:00 · fin de año: tu 2026 en cafés
   'anio-en-cafes': { musica: 'sobremesa', portada: 1.6, escenas: [
     { img: 'pedido-bar-tazas.jpg', d: 2.6, ep: 'Fin de año', h: 'Tu 2026, <mark>en cafés</mark>.', grande: 1 },
