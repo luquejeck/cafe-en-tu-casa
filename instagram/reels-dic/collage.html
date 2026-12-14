@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Reel collage</title>
+<style>
+/* Reels "collage": fotos reales impresas (borde blanco, cinta, sombra) que se van apilando sobre una mesa de
+   papel, y la palabra clave en recorte de papel que cae de golpe. Grano, viñeta y un leve temblor de cámara.
+   Pedido de Lucas 14/12 ("más realista, con texturas, fotos reales"). 1080x1920, 30 fps.
+   Guion en fotos-reel-guiones.js con pagina:'collage.html'. Cada escena:
+     { d, img, pre:'texto chico', big:'PALABRA', contar:1460000, nota:'al pie', rot:-4, x:0, y:0, fin:1 }
+   Se filma con: node instagram/reels-dic/fotos-reel-filmar.cjs <guion> */
+:root { --crema: #EDE5D8; --negro: #141312; --oliva: #455426; --olivaCl: #A3C26A;
+        --disp: 'Inter', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: var(--crema); font-family: var(--disp); -webkit-font-smoothing: antialiased; }
+#cam { position: absolute; inset: -40px; transform-origin: 50% 40%; }
+#papel { position: absolute; inset: 0; width: 1160px; height: 2000px; }
+.print { position: absolute; left: 50%; top: 250px; width: 740px; padding: 22px 22px 70px; background: #faf8f3;
+         box-shadow: 0 2px 3px rgba(0,0,0,.18), 0 22px 50px rgba(40,25,10,.35); transform-origin: 50% 50%; }
+.print img { display: block; width: 100%; height: 860px; object-fit: cover; filter: contrast(1.04) saturate(.92) sepia(.08); }
+.print::after { content: ""; position: absolute; inset: 22px 22px 70px; background: linear-gradient(135deg, rgba(255,255,255,.12), rgba(255,255,255,0) 40%); pointer-events: none; }
+.cinta { position: absolute; top: -26px; left: 50%; width: 220px; height: 58px; margin-left: -110px; background: rgba(236,226,200,.78);
+         box-shadow: 0 1px 2px rgba(0,0,0,.12); transform: rotate(-3deg); clip-path: polygon(2% 8%, 98% 0, 100% 92%, 0 100%); }
+.txt { position: absolute; left: 150px; width: 780px; top: 1180px; text-align: center; z-index: 50; }
+.pre { display: inline-block; background: var(--negro); color: #fff; font-size: 50px; font-weight: 600; letter-spacing: -.01em;
+       padding: 10px 24px 14px; transform: rotate(-2deg); box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+.pre .w { display: inline-block; white-space: pre; }
+.bigw { margin-top: 18px; }
+.big { display: inline-block; background: #fff; color: var(--negro); font-weight: 800; letter-spacing: -.045em; line-height: .92;
+       padding: 14px 26px 22px; text-transform: uppercase; white-space: nowrap; transform-origin: 50% 60%;
+       box-shadow: 0 3px 4px rgba(0,0,0,.15), 0 18px 40px rgba(0,0,0,.28); clip-path: polygon(0 3%, 3% 0, 97% 2%, 100% 0, 99% 97%, 96% 100%, 2% 98%, 0 100%); }
+.big.verde { background: var(--olivaCl); }
+.nota { margin-top: 22px; display: inline-block; font-family: ui-monospace, Menlo, monospace; font-size: 30px; color: var(--negro);
+        background: rgba(250,248,243,.92); padding: 6px 14px; }
+.fin { position: absolute; inset: 0; z-index: 60; background: rgba(234,225,210,.93); display: none; }
+.fin .h { position: absolute; left: 150px; width: 780px; top: 560px; text-align: center; font-size: 92px; font-weight: 700; letter-spacing: -.035em; line-height: 1.08; color: var(--negro); }
+.fin .h .w { display: inline-block; white-space: pre; }
+.m { background: linear-gradient(transparent 60%, rgba(163,194,106,.7) 60%, rgba(163,194,106,.7) 92%, transparent 92%); }
+.logo { position: absolute; left: 0; right: 0; top: 1150px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 40px; font-weight: 600; letter-spacing: -.03em; color: var(--negro); }
+.logo i { width: 16px; height: 16px; border-radius: 50%; background: #5b6e32; }
+#vin { position: absolute; inset: 0; z-index: 70; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(30,20,10,.35) 100%); pointer-events: none; }
+#grano { position: absolute; inset: 0; z-index: 71; mix-blend-mode: overlay; opacity: .16; pointer-events: none; }
+#flash { position: absolute; inset: 0; z-index: 72; background: #fff; opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="cam"><canvas id="papel" width="580" height="1000"></canvas><div id="mesa"></div></div>
+<div id="textos"></div>
+<div class="fin" id="fin"></div>
+<div id="vin"></div>
+<canvas id="grano" width="540" height="960" style="width:1080px;height:1920px"></canvas>
+<div id="flash"></div>
+<script src="fotos-reel-guiones.js"></script>
+<script>
+const FPS = 30;
+const G = GUIONES[new URLSearchParams(location.search).get('id')];
+const sale = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(1 - x, 3);
+const suave = x => x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x);
+const golpe = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + 1.0 * Math.pow(1 - x, 3) * Math.cos(x * 7);
+const pesos = n => '$' + Math.round(n).toLocaleString('es-AR');
+let semilla = 5; const rnd = () => (semilla = (semilla * 16807) % 2147483647) / 2147483647;
+
+// mesa de papel: base cálida, fibras y manchas suaves
+(() => { const c = document.getElementById('papel').getContext('2d'), W = 580, H = 1000;
+  c.fillStyle = '#EAE1D2'; c.fillRect(0, 0, W, H);
+  const im = c.getImageData(0, 0, W, H);
+  for (let i = 0; i < im.data.length; i += 4) { const n = (rnd() - .5) * 18; im.data[i] += n; im.data[i + 1] += n; im.data[i + 2] += n * .9; }
+  c.putImageData(im, 0, 0);
+  for (let i = 0; i < 26; i++) { const g = c.createRadialGradient(rnd() * W, rnd() * H, 0, rnd() * W, rnd() * H, 60 + rnd() * 160);
+    g.addColorStop(0, 'rgba(150,120,80,.06)'); g.addColorStop(1, 'rgba(150,120,80,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H); }
+  c.strokeStyle = 'rgba(120,95,60,.12)'; c.lineWidth = .6;
+  for (let i = 0; i < 900; i++) { const x = rnd() * W, y = rnd() * H, a = rnd() * 6.28, l = 3 + rnd() * 12;
+    c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + Math.cos(a) * l * .5 + rnd() * 3, y + Math.sin(a) * l * .5, x + Math.cos(a) * l, y + Math.sin(a) * l); c.stroke(); }
+})();
+
+function palabras(html, clase) {
+  const el = document.createElement('div'); el.className = clase; let m = 0;
+  html.split(/(<mark>|<\/mark>)/).forEach(seg => {
+    if (seg === '<mark>') { m = 1; return; } if (seg === '</mark>') { m = 0; return; }
+    seg.split(/(\s+)/).filter(Boolean).forEach(w => {
+      if (/^\s+$/.test(w)) el.appendChild(document.createTextNode(' '));
+      else { const s = document.createElement('span'); s.className = 'w' + (m ? ' m' : ''); s.textContent = w; el.appendChild(s); }
+    });
+  });
+  return el;
+}
+
+const mesa = document.getElementById('mesa'), textos = document.getElementById('textos'), fin = document.getElementById('fin');
+let ini = 0;
+const ESC = G.escenas.map((e, i) => {
+  const o = { e, a: ini, b: ini + Math.round(e.d * FPS) }; ini = o.b;
+  if (e.fin) {
+    fin.appendChild(palabras(e.h, 'h'));
+    const l = document.createElement('div'); l.className = 'logo'; l.innerHTML = '<i></i> Café en tu Casa'; fin.appendChild(l);
+    o.words = [...fin.querySelectorAll('.w')]; return o;
+  }
+  const p = document.createElement('div'); p.className = 'print';
+  p.innerHTML = `<img src="../fotos/${e.img}"><div class="cinta"></div>`;
+  p.style.zIndex = i + 1; mesa.appendChild(p); o.p = p;
+  o.rot = e.rot != null ? e.rot : (i % 2 ? 4 : -4) + (rnd() - .5) * 3;
+  o.dx = e.x != null ? e.x : (rnd() - .5) * 60; o.dy = e.y != null ? e.y : (rnd() - .5) * 40;
+  const t = document.createElement('div'); t.className = 'txt'; t.style.display = 'none';
+  if (e.pre) t.appendChild(palabras(e.pre, 'pre'));
+  if (e.big || e.contar) { const w = document.createElement('div'); w.className = 'bigw';
+    const b = document.createElement('div'); b.className = 'big' + (e.contar ? ' verde' : ''); b.innerHTML = e.contar ? pesos(e.contar) : e.big;
+    w.appendChild(b); t.appendChild(w); o.big = b; }
+  if (e.nota) { const n = document.createElement('div'); n.className = 'nota'; n.textContent = e.nota; t.appendChild(n); o.nota = n; }
+  textos.appendChild(t); o.t = t; o.words = [...t.querySelectorAll('.w')];
+  return o;
+});
+window.TOTAL = ini;
+
+function ajustar() { ESC.forEach(o => { if (!o.big) return; o.t.style.display = 'block';
+  let fs = 220; o.big.style.fontSize = fs + 'px';
+  while (o.big.getBoundingClientRect().width > 740 && fs > 50) { fs -= 4; o.big.style.fontSize = fs + 'px'; }
+  if (o.e.contar) o.big.style.minWidth = o.big.getBoundingClientRect().width + 'px';
+  o.t.style.display = 'none'; }); }
+
+const gc = document.getElementById('grano').getContext('2d');
+const ruido = gc.createImageData(540, 960);
+for (let i = 0; i < ruido.data.length; i += 4) { const v = rnd() * 255; ruido.data[i] = ruido.data[i + 1] = ruido.data[i + 2] = v; ruido.data[i + 3] = 255; }
+
+window.cuadro = f => {
+  const cur = ESC.find(o => f >= o.a && f < o.b) || ESC[ESC.length - 1];
+  const t = f - cur.a;
+  // fotos: cada una cae sobre la mesa y queda; las anteriores se corren un poco y se oscurecen
+  ESC.forEach((o, i) => { if (!o.p) return;
+    if (f < o.a) { o.p.style.display = 'none'; return; }
+    o.p.style.display = 'block';
+    const x = sale((f - o.a) / 8), age = ESC.indexOf(cur) - i;
+    const s = 1.35 - .35 * x, r = o.rot + (1 - x) * (i % 2 ? 9 : -9);
+    const ox = o.dx + (age > 0 ? (i % 2 ? 1 : -1) * 40 * Math.min(age, 3) : 0), oy = o.dy - (age > 0 ? 30 * Math.min(age, 3) : 0);
+    o.p.style.opacity = Math.min(1, (f - o.a) / 3);
+    o.p.style.transform = `translate(calc(-50% + ${ox}px), ${oy}px) rotate(${r}deg) scale(${s})`;
+    o.p.style.filter = age > 0 ? `brightness(${1 - .08 * Math.min(age, 3)})` : 'none'; });
+  // textos de la escena actual
+  ESC.forEach(o => { if (o.t) o.t.style.display = o === cur ? 'block' : 'none'; });
+  fin.style.display = cur.e.fin ? 'block' : 'none';
+  cur.words.forEach((w, j) => { const x = suave((t - (cur.e.fin ? 2 : 6) - j * (cur.e.fin ? 2 : 1.4)) / 4);
+    w.style.opacity = x; w.style.transform = `translateY(${(1 - x) * 24}px)`; });
+  const tg = 6 + Math.min(8, cur.words.length * 1.4) + 2;
+  if (cur.big) { const x = (t - tg) / 7; cur.big.style.opacity = x <= 0 ? 0 : 1;
+    cur.big.style.transform = `rotate(${cur.e.contar ? 1.5 : -1.5}deg) scale(${x <= 0 ? 2 : golpe(x)})`;
+    if (cur.e.contar) cur.big.textContent = pesos(cur.e.contar * sale((t - tg) / 30)); }
+  if (cur.nota) cur.nota.style.opacity = suave((t - tg - 28) / 8);
+  // cámara: se acerca despacio, tiembla cuando cae la foto y cuando cae la palabra
+  const s1 = t < 6 ? (6 - t) * 2 : 0, tb = t - tg - 3, s2 = tb >= 0 && tb < 6 ? (6 - tb) * 2.4 : 0, sh = s1 + s2;
+  document.getElementById('cam').style.transform = `translate(${sh * Math.sin(f * 2.3)}px, ${sh * Math.cos(f * 2.9)}px) scale(${1 + .03 * (f / window.TOTAL)})`;
+  document.getElementById('flash').style.opacity = !cur.e.fin && t < 3 && cur !== ESC[0] ? (3 - t) * .12 : 0;
+  gc.putImageData(ruido, -(f * 37 % 200), -(f * 53 % 300)); gc.putImageData(ruido, 540 - (f * 37 % 200), 960 - (f * 53 % 300));
+  window.CAJAS = (cur.e.fin ? [...fin.children] : [...cur.t.querySelectorAll('.pre, .big, .nota')]).map(el => { const r = el.getBoundingClientRect();
+    return { nombre: el.className + ' "' + el.textContent.slice(0, 24) + '"', x: r.x, y: r.y, w: r.width, h: r.height }; });
+};
+window.listo = Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; })))
+  .then(() => document.fonts.ready).then(() => { ajustar(); window.cuadro(0); return true; });
+</script>
+</body>
+</html>

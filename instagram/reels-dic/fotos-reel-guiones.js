@@ -79,6 +79,16 @@ const GUIONES = {
     { d: 3.6, img: 'espresso-magnifica.jpg', pre: '¿Y si el mejor café del día', big: 'estuviera<br>en tu cocina?' },
     { fin: 1, d: 4.0, h: 'Mandáselo a quien baja al bar <mark>todos los días</mark>.' }
   ]},
+  // Versión COLLAGE (Lucas 14/12: "más realista, con texturas, fotos reales"). Plantilla collage.html.
+  // Fotos del ticket, el café frío y los billetes: generadas con Canva (IA), en instagram/fotos/cuenta-*.jpg
+  'la-cuenta-collage': { pagina: 'collage.html', musica: 'funk', portada: 2.2, escenas: [
+    { d: 2.6, img: 'cuenta-ticket.jpg', pre: 'Todas las mañanas pagás', big: '$4.000', rot: -4 },
+    { d: 2.3, img: 'cuenta-tibio.jpg', pre: 'por un café', big: 'tibio', rot: 5 },
+    { d: 2.2, img: 'relato-apurado-916.jpg', pre: 'tomado', big: 'caminando', rot: -3 },
+    { d: 3.5, img: 'cuenta-billetes.jpg', pre: 'Al año son', contar: 1460000, nota: '$4.000 × 365 días · valores aprox.', rot: 4 },
+    { d: 3.7, img: 'espresso-magnifica.jpg', pre: '¿Y si el mejor café del día', big: 'estuviera<br>en tu cocina?', rot: -2, x: 0, y: 0 },
+    { fin: 1, d: 4.0, h: 'Mandáselo a quien baja al bar <mark>todos los días</mark>.' }
+  ]},
   // jue 31/12 11:00 · fin de año: tu 2026 en cafés
   'anio-en-cafes': { musica: 'sobremesa', portada: 1.6, escenas: [
     { img: 'pedido-bar-tazas.jpg', d: 2.6, ep: 'Fin de año', h: 'Tu 2026, <mark>en cafés</mark>.', grande: 1 },
