@@ -54,3 +54,14 @@ Zona segura (APRENDIZAJES.md), sin precio de la máquina, cierre "Mandáselo a�
   a las apuradas, la casa que cambió, el momento propio del día.
 - **Mínimo dos reels por mes con relato en off** hecho con ElevenLabs (voz rioplatense, cálida, adulta) y
   **siempre con música** de fondo (lo-fi de `instagram/musica.py`, bajo la voz).
+
+## 9. Identidad de los reels de nicho (15/12/2026)
+Pedido de Lucas: salir del look "plantilla de IA" y que se vea la marca. Base en `instagram/remotion/src/astra/base.tsx`.
+- **Sin cabecera de plantilla**: nada de etiqueta de sección, contador "01 / 05" ni barra de avance arriba.
+- **Solo Inter** (como el manual). Nada de serif cursiva ni letra manuscrita. Lo destacado va en Inter 800.
+- **Resaltador oliva** (#A3C26A) detrás de la frase clave, que se pinta palabra por palabra (estilo "Marker" de la marca).
+- **El punto oliva es la firma**: logo chico arriba en todo el video, punto final de los títulos en oliva, la
+  transición es el punto que crece y tapa la pantalla, y el cierre es un botón negro con punto + el logo completo.
+- **Fondos solo de la marca**: crema #F3EEE6, travertino #E8DFD2, claro #F5F5F7, negro #101012 u oliva #5B6E32.
+- **Legibilidad**: el gancho se lee desde el primer cuadro; cada texto queda en pantalla al menos ~2 s después de
+  terminar de entrar; nada importante debajo de y=1450 (ahí van el texto y los botones de Instagram).

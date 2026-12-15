@@ -1,7 +1,7 @@
 // 09 · ¿De dónde viene tu café? — mapa de puntos, la cámara viaja a cada origen y los arcos llegan a Buenos Aires.
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { Marco, PAL, Titulo, Cierre, Etiqueta, En, lin, io, out } from './base';
+import { Marco, PAL, Titulo, Cierre, Etiqueta, En, lin, io, out, DESTACADO } from './base';
 
 export const DUR_A09 = 690;
 const P = PAL.cacao;
@@ -60,8 +60,8 @@ export const A09Origen: React.FC = () => {
   const { z, px, py } = camara(f);
   const sale = lin(f, FIN - 10, FIN + 4, 0, 1, io);
   return (
-    <Marco pal={P} etiqueta="ORIGEN DEL GRANO" cortes={[0, ...ORIG.map((_, i) => O0 + i * DO), VIAJE, FIN]} dur={DUR_A09} grano={.07}>
-      <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale * .85, filter: `blur(${sale * 8}px)`, WebkitMaskImage: 'linear-gradient(180deg, transparent 0, transparent 560px, #000 700px, #000 1700px, transparent 1850px)' }}>
+    <Marco pal={P} etiqueta="ORIGEN DEL GRANO" cortes={[0, ...ORIG.map((_, i) => O0 + i * DO), VIAJE, FIN]} dur={DUR_A09} grano={.07} puntos={[FIN]}>
+      <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale * .85, filter: `blur(${sale * 8}px)`, WebkitMaskImage: 'linear-gradient(180deg, transparent 0, transparent 600px, #000 760px, #000 1560px, transparent 1700px)' }}>
         <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
           <g transform={`translate(${CENTRO[0] - z * px}, ${CENTRO[1] + 60 + (z - 1) * 100 - z * py}) scale(${z})`}>
             {PUNTOS.map(([x, y], k) => {
@@ -85,19 +85,19 @@ export const A09Origen: React.FC = () => {
               </g>;
             })}
             {f >= VIAJE + 30 && <><circle cx={BA[0]} cy={BA[1]} r={7 * lin(f, VIAJE + 30, VIAJE + 40, 0, 1, out)} fill={P.tinta} />
-              <text x={BA[0] + 14} y={BA[1] + 5} fill={P.tinta} fontFamily="'DM Mono', monospace" fontSize={13} opacity={lin(f, VIAJE + 40, VIAJE + 50)}>BUENOS AIRES</text></>}
+              <text x={BA[0] + 14} y={BA[1] + 5} fill={P.tinta} fontFamily="Inter" fontWeight={700} fontSize={13} opacity={lin(f, VIAJE + 40, VIAJE + 50)}>BUENOS AIRES</text></>}
           </g>
         </svg>
       </div>
-      <En a={0} b={O0 + 2}><Titulo a="¿De dónde viene" b="tu café?" desde={0} hasta={O0 - 10} top={300} size={100} /></En>
+      <En a={0} b={O0 + 2}><Titulo a="¿De dónde viene" b="tu café?" desde={-14} hasta={O0 - 8} top={300} size={100} /></En>
       {ORIG.map((o, i) => {
         const s = O0 + i * DO;
         return <En key={i} a={s} b={s + DO}>
           <Etiqueta texto={`ORIGEN 0${i + 1} · ${o.ll[1] > 0 ? o.ll[1] + '° N' : -o.ll[1] + '° S'}`} desde={s + 4} hasta={s + DO - 10} top={250} color={P.acento} />
-          <Titulo a={o.n} b={o.d} desde={s + 6} hasta={s + DO - 10} top={310} size={84} />
+          <Titulo a={o.n} b={o.d} desde={s + 6} hasta={s + DO - 10} top={300} size={78} />
         </En>;
       })}
-      <En a={VIAJE} b={FIN}><Titulo a="Y viaja miles de kilómetros" b="hasta tu taza." desde={VIAJE + 4} hasta={FIN - 10} top={310} size={76} /></En>
+      <En a={VIAJE} b={FIN}><Titulo a="Y viaja miles de kilómetros" b="hasta tu taza." desde={VIAJE + 4} hasta={FIN - 10} top={300} size={74} /></En>
       <Cierre desde={FIN} a="Ahora ya sabés" b="de dónde viene." cta="Mandáselo al que dice que todo café es igual" top={600} ctaTop={1020} />
     </Marco>);
 };

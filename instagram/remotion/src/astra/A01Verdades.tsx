@@ -1,7 +1,7 @@
 // 01 · Lo que nadie te dice antes de comprar una cafetera de grano — mazo de tarjetas.
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { Marco, PAL, Titulo, Linea, Bloque, Foto, Cierre, Etiqueta, En, lin, io, out, inn, SERIF, usePal } from './base';
+import { Marco, PAL, Titulo, Linea, Bloque, Foto, Cierre, Etiqueta, En, lin, io, out, inn, SERIF, usePal, DESTACADO } from './base';
 
 export const DUR_A01 = 690;
 const T0 = 75, DT = 105;
@@ -12,7 +12,7 @@ const ITEMS = [
   { a: 'Las visitas', b: 'van a pedir otro.', sub: 'Prepará más tazas de las que pensás.', foto: 'pedido-bar-tazas.jpg', foco: '50% 60%' },
   { a: 'Vas a mirar distinto', b: 'el café de la oficina.', sub: 'Y no hay vuelta atrás.', foto: 'hora-11-compu.jpg', foco: '50% 40%' },
 ];
-const CX = 160, CY = 640, CW = 760, CH = 840;
+const CX = 170, CY = 610, CW = 740, CH = 760;
 
 const Tarjeta: React.FC<{ i: number }> = ({ i }) => {
   const f = useCurrentFrame(); const p = usePal();
@@ -26,8 +26,9 @@ const Tarjeta: React.FC<{ i: number }> = ({ i }) => {
   return <div style={{ position: 'absolute', left: CX + dx, top: CY + dy, width: CW, height: CH, zIndex: viene > .5 ? 6 : 4,
     transform: `scale(${sc}) rotate(${rot}deg)`, opacity: espera * (1 - vaSe * .4), filter: `blur(${(1 - viene) * 3 + vaSe * 10}px) brightness(${.85 + .15 * viene})` }}>
     <Foto src={it.foto} x={0} y={0} w={CW} h={CH} desde={s - 30} entra="nada" foco={it.foco} zoom={[1.14, 1.02]} radio={34} />
-    <div style={{ position: 'absolute', left: -56, top: -150, zIndex: 9, fontFamily: SERIF, fontStyle: 'italic', fontWeight: 700, fontSize: 250, lineHeight: 1,
-      color: 'transparent', WebkitTextStroke: `3px ${p.acento}`, opacity: lin(f, s + 6, s + 18) }}>0{i + 1}</div>
+    <div style={{ position: 'absolute', left: 30, bottom: 26, zIndex: 9, display: 'flex', alignItems: 'center', gap: 16, opacity: lin(f, s + 6, s + 16) }}>
+      <div style={{ width: 92, height: 92, borderRadius: '50%', background: '#101012', color: '#F5F5F7', ...DESTACADO, fontSize: 46, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</div>
+      <div style={{ width: 18, height: 18, borderRadius: '50%', background: '#A3C26A' }} /></div>
   </div>;
 };
 
@@ -39,7 +40,7 @@ export const A01Verdades: React.FC = () => {
     <Marco pal={PAL.arena} etiqueta="ANTES DE COMPRAR" cortes={cortes} dur={DUR_A01}>
       {/* gancho: abanico de tarjetas */}
       <En a={0} b={T0 + 6}>
-        <Titulo a="Lo que nadie te dice" b="antes de comprar una cafetera de grano." desde={0} hasta={T0 - 8} top={300} size={74} />
+        <Titulo a="Lo que nadie te dice" b="antes de comprar una cafetera de grano." desde={-14} hasta={T0 - 6} top={250} size={76} />
         {ITEMS.map((it, i) => {
           const a = 8 + i * 5, t = lin(f, a, a + 16, 0, 1, out), ida = lin(f, T0 - 14, T0 + 4, 0, 1, inn);
           const ang = (i - 2) * 8, dx = (i - 2) * 175 * t, dy = Math.abs(i - 2) * 45 * t;
@@ -54,9 +55,9 @@ export const A01Verdades: React.FC = () => {
         return <React.Fragment key={i}>
           <Tarjeta i={i} />
           <En a={s} b={s + DT}>
-            <Etiqueta texto={`VERDAD 0${i + 1} · DE 05`} desde={s + 2} hasta={s + DT - 14} top={228} />
-            <Titulo a={it.a} b={it.b} desde={s + 4} hasta={s + DT - 14} top={290} size={70} />
-            <Bloque top={1530}><Linea texto={it.sub} desde={s + 20} hasta={s + DT - 14} size={40} peso={500} color={PAL.arena.gris} paso={2} /></Bloque>
+            <Etiqueta texto={`VERDAD 0${i + 1} · DE 05`} desde={s + 2} hasta={s + DT - 14} top={236} />
+            <Titulo a={it.a} b={it.b} desde={s + 4} hasta={s + DT - 12} top={300} size={70} />
+            <Bloque top={1400}><Linea texto={it.sub} desde={s + 14} hasta={s + DT - 12} size={42} peso={500} color={PAL.arena.gris} paso={2} /></Bloque>
           </En>
         </React.Fragment>;
       })}
@@ -67,7 +68,7 @@ export const A01Verdades: React.FC = () => {
           return <div key={i} style={{ position: 'absolute', left: 540 - 130 + (i - 2) * 150, top: 880 + Math.abs(i - 2) * 40, width: 260, height: 340,
             transform: `rotate(${(i - 2) * 6}deg) translateY(${(1 - t) * 160}px)`, opacity: t }}>
             <Foto src={it.foto} x={0} y={0} w={260} h={340} entra="nada" foco={it.foco} radio={20} zoom={[1, 1]} />
-            <div style={{ position: 'absolute', left: 14, top: 8, fontFamily: SERIF, fontStyle: 'italic', fontWeight: 700, fontSize: 70, color: '#fff',
+            <div style={{ position: 'absolute', left: 14, top: 8, ...DESTACADO, fontSize: 70, color: '#fff',
               textShadow: '0 4px 16px rgba(0,0,0,.4)', zIndex: 8 }}>{i + 1}</div>
           </div>;
         })}

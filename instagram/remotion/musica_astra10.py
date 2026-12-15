@@ -171,13 +171,13 @@ def a04(dur):  # reloj + marimba 120
         ac = P[k % 4]
         for p, i in arp:
             t = t0 + p * m.b / 4
-            if F(20) <= t < F(548): poner(m.mus, marimba(ac[i][:-1] + str(int(ac[i][-1]) + 1)), t, .6)
-    m.acordes(F(75), F(548), [[p[0][:-1] + '2'] for p in P], lambda n, d: sub(n, d), .8, golpes=(0, 8), dur=m.b * 2, pista=m.baj)
+            if F(20) <= t < F(592): poner(m.mus, marimba(ac[i][:-1] + str(int(ac[i][-1]) + 1)), t, .6)
+    m.acordes(F(75), F(592), [[p[0][:-1] + '2'] for p in P], lambda n, d: sub(n, d), .8, golpes=(0, 8), dur=m.b * 2, pista=m.baj)
     m.patron(m.bat, F(75), F(525), (0, 8), bombo_suave, .8)
     fx = [(75 + k * 7.5, 'tick' if k % 2 == 0 else 'tock', .8) for k in range(60)]
     for s in (0, 8, 22, 44): fx.append((75 + s * 7.5, 'whoosh', .35))
-    fx += [(525, 'ding', 1), (525, 'impacto', .5), (562, 'whoosh', .6)]
-    m.acordes(F(548), dur, P, lambda n, d: pad([n], d, 1600) * .5, .8)
+    fx += [(525, 'ding', 1), (525, 'impacto', .5), (604, 'whoosh', .6)]
+    m.acordes(F(592), dur, P, lambda n, d: pad([n], d, 1600) * .5, .8)
     m.fx_(fx); return m.mezcla(.2)
 
 def a05(dur):  # jazz swing 132
@@ -195,10 +195,10 @@ def a05(dur):  # jazz swing 132
            ('Mezcla de granos de distintos orígenes para lograr un sabor parejo.')]
     for i, d in enumerate(ent):
         s = 60 + i * 108; fx.append((s, 'hoja', 1))
-        fin = s + 26 + len(d) / 1.5
-        c = s + 26
-        while c < fin: fx.append((c, 'tecla', .55)); c += rng.uniform(1.6, 3.2)
-        fx += [(fin + 2, 'campanita', .7), (s + 76, 'pluma', 1)]
+        fin = s + 16 + len(d) / 3
+        c = s + 16
+        while c < fin: fx.append((c, 'tecla', .55)); c += rng.uniform(1.0, 2.0)
+        fx += [(fin + 2, 'campanita', .7), (s + 42, 'pluma', 1)]
     fx += [(600, 'hoja', .8), (620, 'brillo', .5)]
     m.fx_(fx); return m.mezcla(.2)
 
@@ -211,12 +211,12 @@ def a06(dur):  # concurso, pizzicato 132
     m.patron(m.bat, F(70), F(580), (4, 12), clap, .6); m.patron(m.bat, F(70), F(580), (0, 8), bombo_suave, .8)
     fx = [(6, 'pop', .7), (10, 'pop', .7)]
     for i in range(3):
-        s = 70 + i * 120
+        s = 70 + i * 110
         fx += [(s, 'whoosh', .5), (s + 16, 'pop', .8), (s + 22, 'pop', .8)]
-        fx += [(s + 30, 'tick', 1), (s + 57, 'tick', 1), (s + 83, 'tick', 1), (s + 110, 'ding', .7)]
-    fx += [(430, 'brillo', .7), (504, 'whoosh', .5), (580, 'whoosh', .6)]
+        fx += [(s + 30, 'tick', 1), (s + 53, 'tick', 1), (s + 77, 'tick', 1), (s + 100, 'ding', .7)]
+    fx += [(400, 'brillo', .7), (488, 'whoosh', .5), (580, 'whoosh', .6)]
     m.acordes(F(580), dur, P, lambda n, d: pad([n], d, 1500) * .5, .7)
-    m.fx_(fx); return m.mezcla(.18, apagar=[(70 + i * 120 + 30, 70 + i * 120 + 110, .55) for i in range(3)])
+    m.fx_(fx); return m.mezcla(.18, apagar=[(70 + i * 110 + 30, 70 + i * 110 + 100, .55) for i in range(3)])
 
 def a07(dur):  # bossa nova 128
     m = Tema(dur, 128); P = [acorde('D3', 'F#3', 'A3', 'C#4'), acorde('E3', 'G3', 'B3', 'D4'), acorde('A2', 'C#3', 'G3', 'B3'), acorde('D3', 'F#3', 'A3', 'C#4')]
@@ -240,10 +240,10 @@ def a08(dur):  # suspenso que se resuelve 100
     m.patron(m.bat, F(60), F(540), (0, 8), bombo_suave, .8); m.patron(m.bat, F(60), F(540), (4, 12), lambda: aro() * .5, .6)
     fx = []
     for i, txt in enumerate(['Guardar el café en la heladera.', 'Comprar molido para todo el mes.', 'Recalentarlo en el microondas.']):
-        s = 60 + i * 160; c = s + 8
-        while c < s + 40: fx.append((c, 'tecla', .6)); c += rng.uniform(1.4, 2.6)
-        fx += [(s + 50, 'marcador', 1.1), (s + 56, 'golpe', .8), (s + 70, 'swell', .5), (s + 72, 'brillo', .7)]
-        for k, n in enumerate(['C5', 'E5', 'G5', 'C6']): poner(m.mus, campana(n, 1.4) * .35, F(s + 72) + k * .09, .7)
+        s = 60 + i * 160; c = s + 6
+        while c < s + 28: fx.append((c, 'tecla', .6)); c += rng.uniform(1.0, 1.8)
+        fx += [(s + 34, 'marcador', 1.1), (s + 40, 'golpe', .8), (s + 48, 'swell', .5), (s + 50, 'brillo', .7)]
+        for k, n in enumerate(['C5', 'E5', 'G5', 'C6']): poner(m.mus, campana(n, 1.4) * .35, F(s + 50) + k * .09, .7)
     fx += [(540, 'whoosh', .7)]
     m.acordes(F(540), dur, [acorde('C3', 'E3', 'G3', 'B3'), acorde('F3', 'A3', 'C4', 'E4')], lambda n, d: pad([n], d, 2000) * .5, .8)
     m.fx_(fx); return m.mezcla(.25)

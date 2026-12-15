@@ -1,10 +1,10 @@
 // 10 · POV: tu primer café de grano en casa — formato película: franjas negras, capítulos y subtítulos.
 import React from 'react';
 import { Img, staticFile, useCurrentFrame } from 'remotion';
-import { Marco, Paleta, Cierre, En, lin, io, out, SERIF, MONO } from './base';
+import { Marco, Paleta, Cierre, En, lin, io, out, SERIF, MONO, DESTACADO } from './base';
 
 export const DUR_A10 = 720;
-const P: Paleta = { fondo: '#0B0B0B', tinta: '#F5F1EA', gris: '#8B8782', acento: '#E8C27A' };
+const P: Paleta = { fondo: '#101012', tinta: '#F5F5F7', gris: '#8E8E93', acento: '#A3C26A', marca: '#5B6E32', sobreMarca: '#F5F5F7', punto: '#5B6E32', oscuro: true };
 const C0 = 75, DC = 125, FINAL = C0 + 4 * DC, FIN = FINAL + 70;
 const CAPS = [
   { n: 'I', t: 'El paquete', foto: 'oler-paquete.jpg', foco: '50% 30%', s1: 'Lo abrís. Lo olés dos veces.', s2: 'Nadie te avisó de este olor.' },
@@ -20,13 +20,14 @@ const Plano: React.FC<{ src: string; foco: string; a: number; b: number; zoom?: 
   return <div style={{ position: 'absolute', inset: 0, opacity: lin(f, a, a + 12) * (1 - lin(f, b - 8, b)) }}>
     <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: foco, transformOrigin: foco,
       transform: `scale(${lin(f, a, b, zoom[0], zoom[1])}) translateX(${lin(f, a, b, -dx, dx)}px)`, filter: 'contrast(1.05) saturate(.92)' }} />
+    <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, transparent 50%, rgba(16,16,18,.55) 72%, rgba(16,16,18,.75) 100%)' }} />
   </div>;
 };
 
 const Sub: React.FC<{ t: string; a: number; b: number }> = ({ t, a, b }) => {
   const f = useCurrentFrame();
   if (f < a || f >= b) return null;
-  return <div style={{ position: 'absolute', left: 80, right: 80, top: 1920 - BANDA - 210, textAlign: 'center', zIndex: 22, fontFamily: SERIF, fontStyle: 'italic', fontWeight: 700,
+  return <div style={{ position: 'absolute', left: 80, right: 80, top: 1920 - BANDA - 210, textAlign: 'center', zIndex: 22, ...DESTACADO,
     fontSize: 64, lineHeight: 1.15, color: '#fff', textShadow: '0 4px 30px rgba(0,0,0,.75)', opacity: lin(f, a, a + 8) * (1 - lin(f, b - 8, b)),
     filter: `blur(${lin(f, a, a + 10, 10, 0, out) + lin(f, b - 8, b, 0, 10)}px)` }}>{t}</div>;
 };
@@ -35,15 +36,15 @@ export const A10Primero: React.FC = () => {
   const f = useCurrentFrame();
   const banda = lin(f, 0, 14, 0, BANDA, io) * (1 - lin(f, FIN - 10, FIN, 0, 1, io));
   return (
-    <Marco pal={P} etiqueta="POV · TU PRIMER CAFÉ" cortes={[0, ...CAPS.map((_, i) => C0 + i * DC), FINAL]} dur={DUR_A10} grano={.12}>
+    <Marco pal={P} etiqueta="POV · TU PRIMER CAFÉ" cortes={[0, ...CAPS.map((_, i) => C0 + i * DC), FINAL]} dur={DUR_A10} grano={.12} puntos={[C0, FIN]}>
       {/* gancho */}
-      <Plano src="oler-paquete.jpg" foco="50% 25%" a={0} b={C0} zoom={[1.25, 1.1]} />
+      <Plano src="oler-paquete.jpg" foco="50% 25%" a={-12} b={C0} zoom={[1.25, 1.1]} />
       <En a={0} b={C0}>
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 1180, textAlign: 'center', zIndex: 22, fontFamily: MONO, fontSize: 34, letterSpacing: '.3em', color: P.acento,
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 1180, textAlign: 'center', zIndex: 22, fontFamily: MONO, fontWeight: 700, fontSize: 34, letterSpacing: '.3em', color: P.acento,
           opacity: lin(f, 2, 8) * (1 - lin(f, C0 - 8, C0)) }}>POV</div>
-        <div style={{ position: 'absolute', left: 80, right: 80, top: 1240, textAlign: 'center', zIndex: 22, fontFamily: SERIF, fontStyle: 'italic', fontWeight: 700, fontSize: 96,
-          lineHeight: 1.08, color: '#fff', textShadow: '0 6px 40px rgba(0,0,0,.7)', opacity: lin(f, 4, 14) * (1 - lin(f, C0 - 8, C0)),
-          filter: `blur(${lin(f, 4, 18, 16, 0, out)}px)` }}>es tu primer café de grano en casa.</div>
+        <div style={{ position: 'absolute', left: 80, right: 80, top: 1240, textAlign: 'center', zIndex: 22, ...DESTACADO, fontSize: 96,
+          lineHeight: 1.08, color: '#fff', textShadow: '0 6px 40px rgba(0,0,0,.7)', opacity: lin(f, -4, 6) * (1 - lin(f, C0 - 8, C0)),
+          filter: `blur(${lin(f, -4, 8, 16, 0, out)}px)` }}>es tu primer café de grano en casa.</div>
       </En>
       {CAPS.map((c, i) => {
         const s = C0 + i * DC;
@@ -51,9 +52,9 @@ export const A10Primero: React.FC = () => {
           {/* tarjeta de capítulo sobre negro */}
           <En a={s} b={s + 24}>
             <div style={{ position: 'absolute', inset: 0, background: P.fondo, zIndex: 15 }} />
-            <div style={{ position: 'absolute', left: 0, right: 0, top: 860, textAlign: 'center', zIndex: 22, fontFamily: MONO, fontSize: 30, letterSpacing: '.3em', color: P.gris,
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 860, textAlign: 'center', zIndex: 22, fontFamily: MONO, fontWeight: 600, fontSize: 30, letterSpacing: '.3em', color: P.gris,
               opacity: lin(f, s, s + 6) * (1 - lin(f, s + 18, s + 24)) }}>CAPÍTULO {c.n}</div>
-            <div style={{ position: 'absolute', left: 0, right: 0, top: 910, textAlign: 'center', zIndex: 22, fontFamily: SERIF, fontStyle: 'italic', fontWeight: 700, fontSize: 92,
+            <div style={{ position: 'absolute', left: 0, right: 0, top: 910, textAlign: 'center', zIndex: 22, ...DESTACADO, fontSize: 92,
               color: P.acento, opacity: lin(f, s + 2, s + 8) * (1 - lin(f, s + 18, s + 24)), letterSpacing: `${lin(f, s, s + 24, .02, .08)}em` }}>{c.t}</div>
           </En>
           <Plano src={c.foto} foco={c.foco} a={s + 22} b={s + DC} dx={i % 2 ? -30 : 30} />

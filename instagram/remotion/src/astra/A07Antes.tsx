@@ -1,7 +1,7 @@
 // 07 · Antes y después de tener cafetera de grano — deslizador que revela la foto.
 import React from 'react';
 import { Img, staticFile, useCurrentFrame } from 'remotion';
-import { Marco, PAL, Titulo, Cierre, En, lin, io, out, MONO } from './base';
+import { Marco, PAL, Titulo, Cierre, En, lin, io, out, MONO, DESTACADO } from './base';
 
 export const DUR_A07 = 660;
 const P = PAL.menta;
@@ -12,11 +12,11 @@ const PARES = [
   { a: 'Cuando vienen visitas:', b: 'de “¿tenés mate?” a “¿me hacés otro?”', antes: 'visita-mate.jpg', fa: '50% 35%', despues: 'familia-cafe-mesa.jpg', fd: '50% 50%' },
   { a: 'Las mañanas:', b: 'de apurado a sin apuro.', antes: 'hora-11-compu.jpg', fa: '50% 35%', despues: 'manana-sin-apuro-55.jpg', fd: '55% 45%' },
 ];
-const X = 70, Y = 560, W = 940, H = 980;
+const X = 70, Y = 590, W = 940, H = 840;
 
 const Chip: React.FC<{ t: string; lado: 'izq' | 'der'; op: number; fondo: string }> = ({ t, lado, op, fondo }) =>
   <div style={{ position: 'absolute', top: 26, [lado === 'izq' ? 'left' : 'right']: 26, padding: '10px 22px', borderRadius: 40, background: fondo, color: '#fff',
-    fontFamily: MONO, fontSize: 26, letterSpacing: '.14em', opacity: op, zIndex: 4 }}>{t}</div>;
+    fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: '.14em', opacity: op, zIndex: 4 }}>{t}</div>;
 
 const Par: React.FC<{ i: number }> = ({ i }) => {
   const f = useCurrentFrame();
@@ -46,7 +46,7 @@ const Par: React.FC<{ i: number }> = ({ i }) => {
 const Gancho: React.FC = () => {
   const f = useCurrentFrame();
   const pos = .5 + Math.sin(f / 9) * .32, sale = lin(f, S0 - 12, S0, 0, 1, io);
-  return <div style={{ position: 'absolute', left: X, top: Y, width: W, height: H, borderRadius: 32, overflow: 'hidden', opacity: lin(f, 0, 6) * (1 - sale),
+  return <div style={{ position: 'absolute', left: X, top: Y, width: W, height: H, borderRadius: 32, overflow: 'hidden', opacity: 1 - sale,
     filter: `blur(${sale * 14}px)`, boxShadow: '0 30px 70px rgba(0,0,0,.18)' }}>
     <Img src={staticFile('cara-decepcion-60.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: 'saturate(.55)' }} />
     <Img src={staticFile('pareja-domingo-60.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', clipPath: `inset(0 ${100 - pos * 100}% 0 0)` }} />
@@ -58,9 +58,9 @@ const Gancho: React.FC = () => {
 
 export const A07Antes: React.FC = () => (
   <Marco pal={P} etiqueta="ANTES / DESPUÉS" cortes={[0, ...PARES.map((_, i) => S0 + i * DS), FIN]} dur={DUR_A07}>
-    <En a={0} b={S0 + 2}><Titulo a="Tener cafetera de grano en casa," b="antes y después." desde={0} hasta={S0 - 10} top={250} size={74} /><Gancho /></En>
+    <En a={0} b={S0 + 2}><Titulo a="Tener cafetera de grano en casa," b="antes y después." desde={-14} hasta={S0 - 8} top={240} size={72} /><Gancho /></En>
     {PARES.map((p, i) => <En key={i} a={S0 + i * DS} b={S0 + (i + 1) * DS}>
-      <Titulo a={p.a} b={p.b} desde={S0 + i * DS + 2} hasta={S0 + (i + 1) * DS - 12} top={250} size={68} />
+      <Titulo a={p.a} b={p.b} desde={S0 + i * DS + 2} hasta={S0 + (i + 1) * DS - 12} top={240} size={66} />
       <Par i={i} />
     </En>)}
     <Cierre desde={FIN} a="¿En qué etapa" b="estás vos?" cta="Comentá: antes o después" top={620} ctaTop={1060} />
