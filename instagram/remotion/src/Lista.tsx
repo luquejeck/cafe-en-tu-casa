@@ -126,7 +126,8 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
       })()}
 
       {/* textos y remates */}
-      {it.nota && tipo !== 'vf' && <Mano texto={it.nota} y={yNota} desde={T(18)} size={notaSize} />}
+      {it.nota && tipo !== 'vf' && (r.notaGrande ? <Golpe texto={it.nota} desde={T(10)} top={yNota + 10} size={68} paso={1} peso={700} />
+        : <Mano texto={it.nota} y={yNota} desde={T(18)} size={notaSize} />)}
       {tipo === 'vf' && <>
         <AbsoluteFill style={{ background: '#fff', opacity: lin(f, T(44), T(44) + 2) * lin(f, T(46), T(52), 1, 0), zIndex: 30 }} />
         <Sello texto={it.veredicto} x={540} y={1080} desde={T(45)} rot={-10} color={acento} size={130} />

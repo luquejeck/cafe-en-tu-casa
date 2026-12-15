@@ -47,7 +47,7 @@
       "numeros": true, "chips": [["comentá tu número 👇", "#3C6A2A"], ["mandáselo al grupo de la familia 🎄", "#C2412D"]] }
   },
   {
-    "id": "Signos", "archivo": "signos", "tema": "pop", "acento": "#6B4E86", "dt": 42,
+    "id": "Signos", "archivo": "signos", "tema": "pop", "acento": "#6B4E86", "dt": 42, "notaGrande": true,
     "portada": { "fondo": "#3B2A55", "arriba": "QUÉ CAFÉ SOS", "grande": "según", "abajo": "tu signo", "chip": "buscá el tuyo 👀",
       "emojis": ["♈", "♌", "♏", "♒", "☕"] },
     "rotulo": "{fecha}",
