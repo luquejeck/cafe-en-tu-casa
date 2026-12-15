@@ -65,3 +65,7 @@ Pedido de Lucas: salir del look "plantilla de IA" y que se vea la marca. Base en
 - **Fondos solo de la marca**: crema #F3EEE6, travertino #E8DFD2, claro #F5F5F7, negro #101012 u oliva #5B6E32.
 - **Legibilidad**: el gancho se lee desde el primer cuadro; cada texto queda en pantalla al menos ~2 s después de
   terminar de entrar; nada importante debajo de y=1450 (ahí van el texto y los botones de Instagram).
+- **Ajuste 15/12 (Lucas: "más llamativo, sin perder la marca")**: punto intermedio entre limpio y expresivo.
+  Palabras gigantes en Inter 800 que corren detrás de fotos y textos (una en contorno oliva y otra rellena), golpe
+  de cámara con sonido de impacto en cada cambio de escena, barrido diagonal oliva, renglón destacado inclinado
+  (rompe el eje), fotos con bloque oliva desplazado detrás (tipo riso) y palabras que entran con rebote.

@@ -53,7 +53,7 @@ export const A03Anatomia: React.FC = () => {
   const w = 1080 - card * 240, h = 1920 - card * 760, x = (1080 - w) / 2, y = 560 * card + 0;
   const deriva = Math.sin(f / 50) * 8 * z;
   return (
-    <Marco pal={P} etiqueta="ANATOMÍA · ESPRESSO" cortes={[0, C0, C0 + DC, C0 + 2 * DC, C0 + 3 * DC, C0 + 4 * DC, FIN]} dur={DUR_A03} grano={.08} puntos={[FIN + 12]}>
+    <Marco pal={P} etiqueta="ANATOMÍA · ESPRESSO" cortes={[0, C0, C0 + DC, C0 + 2 * DC, C0 + 3 * DC, C0 + 4 * DC, FIN]} dur={DUR_A03} grano={.08} puntos={[FIN + 12]} gigEncima gigantes={[[0, 'ESPRESSO'], [C0, 'CREMA'], [C0 + DC, '7–9 G'], [C0 + 2 * DC, '25 SEGUNDOS'], [C0 + 3 * DC, '9 BAR'], [C0 + 4 * DC, '30 ML'], [FIN + 12, 'GUARDALO']]}>
       <div style={{ position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 30 * card, overflow: 'hidden', zIndex: 2,
         filter: `brightness(${1 - z * .25 - zf * .45})` }}>
         <div style={{ position: 'absolute', left: -x, top: -y, width: 1080, height: 1920,

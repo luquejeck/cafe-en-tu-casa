@@ -36,7 +36,7 @@ export const A10Primero: React.FC = () => {
   const f = useCurrentFrame();
   const banda = lin(f, 0, 14, 0, BANDA, io) * (1 - lin(f, FIN - 10, FIN, 0, 1, io));
   return (
-    <Marco pal={P} etiqueta="POV · TU PRIMER CAFÉ" cortes={[0, ...CAPS.map((_, i) => C0 + i * DC), FINAL]} dur={DUR_A10} grano={.12} puntos={[C0, FIN]}>
+    <Marco pal={P} etiqueta="POV · TU PRIMER CAFÉ" cortes={[0, ...CAPS.map((_, i) => C0 + i * DC), FINAL]} dur={DUR_A10} grano={.12} puntos={[C0, FIN]} gigEncima gigantes={[[0, 'POV'], ...CAPS.map((c, i) => [C0 + i * DC, c.t.toUpperCase()] as [number, string]), [FINAL, 'SIN VUELTA ATRÁS'], [FIN, 'EL MÍO FUE']]}>
       {/* gancho */}
       <Plano src="oler-paquete.jpg" foco="50% 25%" a={-12} b={C0} zoom={[1.25, 1.1]} />
       <En a={0} b={C0}>

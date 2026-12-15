@@ -42,7 +42,7 @@ const Error: React.FC<{ i: number }> = ({ i }) => {
 export const A08Errores: React.FC = () => {
   const f = useCurrentFrame();
   return (
-    <Marco pal={P} etiqueta="ERRORES COMUNES" cortes={[0, E0, E0 + DE, E0 + 2 * DE, FIN]} dur={DUR_A08}>
+    <Marco pal={P} etiqueta="ERRORES COMUNES" cortes={[0, E0, E0 + DE, E0 + 2 * DE, FIN]} dur={DUR_A08} gigantes={[[0, 'ERRORES'], [E0, 'HELADERA'], [E0 + DE, 'MOLIDO'], [E0 + 2 * DE, 'MICROONDAS'], [FIN, '¿CUÁNTOS?']]}>
       <En a={0} b={E0 + 2}>
         <Titulo a="3 errores que" b="arruinan tu café en casa." desde={-14} hasta={E0 - 8} top={280} size={84} />
         <Etiqueta texto="¿CUÁNTOS HACÉS?" desde={12} hasta={E0 - 10} top={650} color={P.acento} />

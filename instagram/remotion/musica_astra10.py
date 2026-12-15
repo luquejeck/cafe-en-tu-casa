@@ -112,6 +112,9 @@ class Tema:
     def fx_(s, lista):
         for c, nombre, g in lista: poner(s.fx, FXS[nombre](), F(c), g)
     def mezcla(s, rev=.25, apagar=None):
+        # golpe de efecto en cada corte de escena (acompaña el sacudón de cámara de la base)
+        for c in CORTES.get(ACTUAL[0], []):
+            if F(c) < s.dur - .2: poner(s.fx, FXS['impacto'](), F(c), .55); poner(s.fx, FXS['whoosh'](), max(0, F(c - 7)), .35)
         n = len(s.mus); mus = reverb(s.mus, 2.0, rev) if s.mus.any() else s.mus
         cuerpo = s.bat * .9 + s.baj * .8 + mus * .85
         if apagar:
@@ -274,10 +277,15 @@ def a10(dur):  # piano y cuerdas 72
     m.fx_(fx)
     return m.mezcla(.35, apagar=[(450 + 34, 450 + 78, .15)])   # "Silencio."
 
+ACTUAL = ['']
+CORTES = dict(A01Verdades=[75, 180, 285, 390, 495, 600], A02Tres=[90, 200, 310, 420, 520], A03Anatomia=[100, 178, 256, 334, 412, 490],
+              A04Minuto=[135, 240, 405, 525, 604], A05Diccionario=[60, 168, 276, 384, 492, 600], A06Test=[70, 180, 290, 400, 580],
+              A07Antes=[60, 180, 300, 420, 540], A08Errores=[60, 220, 380, 540], A09Origen=[70, 170, 270, 370, 470, 570], A10Primero=[75, 200, 325, 450, 575])
 TEMAS = dict(A01Verdades=a01, A02Tres=a02, A03Anatomia=a03, A04Minuto=a04, A05Diccionario=a05, A06Test=a06, A07Antes=a07, A08Errores=a08, A09Origen=a09, A10Primero=a10)
 
 def main(comp, entrada, salida):
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', entrada], capture_output=True, text=True).stdout)
+    ACTUAL[0] = comp
     st = TEMAS[comp](dur)
     with tempfile.TemporaryDirectory() as tmp:
         wav = os.path.join(tmp, 'a.wav'); guardar(st, wav)

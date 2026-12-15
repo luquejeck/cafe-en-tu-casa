@@ -60,7 +60,7 @@ export const A09Origen: React.FC = () => {
   const { z, px, py } = camara(f);
   const sale = lin(f, FIN - 10, FIN + 4, 0, 1, io);
   return (
-    <Marco pal={P} etiqueta="ORIGEN DEL GRANO" cortes={[0, ...ORIG.map((_, i) => O0 + i * DO), VIAJE, FIN]} dur={DUR_A09} grano={.07} puntos={[FIN]}>
+    <Marco pal={P} etiqueta="ORIGEN DEL GRANO" cortes={[0, ...ORIG.map((_, i) => O0 + i * DO), VIAJE, FIN]} dur={DUR_A09} grano={.07} puntos={[FIN]} gigantes={[[0, 'ORIGEN'], ...ORIG.map((o, i) => [O0 + i * DO, o.n.toUpperCase()] as [number, string]), [VIAJE, 'BUENOS AIRES'], [FIN, 'ORIGEN']]}>
       <div style={{ position: 'absolute', inset: 0, opacity: 1 - sale * .85, filter: `blur(${sale * 8}px)`, WebkitMaskImage: 'linear-gradient(180deg, transparent 0, transparent 600px, #000 760px, #000 1560px, transparent 1700px)' }}>
         <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
           <g transform={`translate(${CENTRO[0] - z * px}, ${CENTRO[1] + 60 + (z - 1) * 100 - z * py}) scale(${z})`}>

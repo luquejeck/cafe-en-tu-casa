@@ -26,7 +26,7 @@ const Opcion: React.FC<{ letra: string; texto: string; y: number; desde: number 
 export const A06Test: React.FC = () => {
   const f = useCurrentFrame();
   return (
-    <Marco pal={P} etiqueta="TEST · 3 PREGUNTAS" cortes={[0, Q0, Q0 + DQ, Q0 + 2 * DQ, RES, FIN]} dur={DUR_A06}>
+    <Marco pal={P} etiqueta="TEST · 3 PREGUNTAS" cortes={[0, Q0, Q0 + DQ, Q0 + 2 * DQ, RES, FIN]} dur={DUR_A06} gigantes={[[0, 'A O B'], [Q0, 'MAÑANA'], [Q0 + DQ, 'EN CASA'], [Q0 + 2 * DQ, 'DISFRUTAR'], [RES, 'RESULTADO'], [FIN, 'ESCRIBINOS']]}>
       <En a={0} b={Q0 + 2}>
         <Titulo a="¿Qué cafetera" b="va con vos?" desde={-14} hasta={Q0 - 8} top={500} size={110} />
         <Etiqueta texto="ANOTÁ TUS LETRAS · A O B" desde={16} hasta={Q0 - 10} top={850} color={P.acento} />

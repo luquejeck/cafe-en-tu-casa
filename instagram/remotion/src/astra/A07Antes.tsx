@@ -57,7 +57,7 @@ const Gancho: React.FC = () => {
 };
 
 export const A07Antes: React.FC = () => (
-  <Marco pal={P} etiqueta="ANTES / DESPUÉS" cortes={[0, ...PARES.map((_, i) => S0 + i * DS), FIN]} dur={DUR_A07}>
+  <Marco pal={P} etiqueta="ANTES / DESPUÉS" cortes={[0, ...PARES.map((_, i) => S0 + i * DS), FIN]} dur={DUR_A07} gigantes={[[0, 'ANTES • DESPUÉS'], [S0, '8 AM'], [S0 + DS, 'CORTADO'], [S0 + 2 * DS, 'VISITAS'], [S0 + 3 * DS, 'MAÑANAS'], [FIN, 'TU ETAPA']]}>
     <En a={0} b={S0 + 2}><Titulo a="Tener cafetera de grano en casa," b="antes y después." desde={-14} hasta={S0 - 8} top={240} size={72} /><Gancho /></En>
     {PARES.map((p, i) => <En key={i} a={S0 + i * DS} b={S0 + (i + 1) * DS}>
       <Titulo a={p.a} b={p.b} desde={S0 + i * DS + 2} hasta={S0 + (i + 1) * DS - 12} top={240} size={66} />

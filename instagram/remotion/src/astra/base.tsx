@@ -56,7 +56,7 @@ export const Linea: React.FC<{ texto: string; desde: number; size: number; serif
           backgroundImage: marca ? `linear-gradient(${p.marca},${p.marca})` : undefined, backgroundRepeat: 'no-repeat',
           backgroundPosition: '0 62%', backgroundSize: marca ? `${pinta}% 58%` : undefined,
           opacity: lin(f, a, a + 7) * (1 - sal), filter: `blur(${lin(f, a, a + 8, 10, 0, out) + sal * 14}px)`,
-          transform: `translateY(${lin(f, a, a + 10, 22, 0, out) - sal * 20}px)` }}>{marca ? w : conPunto(w, p.punto ?? p.acento)}</span>;
+          transform: `translateY(${lin(f, a, a + 10, 30, 0, back(2.2)) - sal * 20}px) scale(${lin(f, a, a + 9, 1.35, 1, out)})` }}>{marca ? w : conPunto(w, p.punto ?? p.acento)}</span>;
       })}
     </div>;
   };
@@ -66,12 +66,13 @@ export const Bloque: React.FC<{ top: number; left?: number; right?: number; chil
     <div style={{ position: 'absolute', left, right, top, textAlign: align, zIndex: z }}>{children}</div>;
 
 // título de dos renglones: Inter + renglón destacado con resaltador
-export const Titulo: React.FC<{ a: string; b: string; desde: number; hasta?: number; top: number; size?: number; align?: 'center' | 'flex-start' }> =
-  ({ a, b, desde, hasta, top, size = 84, align = 'center' }) =>
+export const Titulo: React.FC<{ a: string; b: string; desde: number; hasta?: number; top: number; size?: number; align?: 'center' | 'flex-start'; inclina?: number }> =
+  ({ a, b, desde, hasta, top, size = 84, align = 'center', inclina = -2.5 }) =>
     <Bloque top={top} align={align === 'center' ? 'center' : 'left'}>
       <Linea texto={a} desde={desde} size={size} hasta={hasta} align={align} />
-      <div style={{ height: size * .12 }} />
-      <Linea texto={b} desde={desde + 6} size={size} serif hasta={hasta} align={align} />
+      <div style={{ height: size * .14 }} />
+      <div style={{ transform: `rotate(${inclina}deg)`, transformOrigin: '50% 50%' }}>
+        <Linea texto={b} desde={desde + 6} size={size * 1.08} serif hasta={hasta} align={align} /></div>
     </Bloque>;
 
 export const Etiqueta: React.FC<{ texto: string; desde: number; hasta?: number; top: number; color?: string; align?: 'center' | 'flex-start' }> =
@@ -108,18 +109,22 @@ const Puntos: React.FC<{ en: number[] }> = ({ en }) => {
 export const Foto: React.FC<{ src: string; x: number; y: number; w: number; h: number; desde?: number; hasta?: number; radio?: number;
   zoom?: [number, number]; foco?: string; sombra?: boolean; entra?: 'clip' | 'sube' | 'blur' | 'nada'; z?: number; filtro?: string; style?: React.CSSProperties }> =
   ({ src, x, y, w, h, desde = 0, hasta = 1e9, radio = 28, zoom = [1.12, 1], foco = '50% 50%', sombra = true, entra = 'clip', z = 5, filtro = '', style }) => {
-    const f = useCurrentFrame();
+    const f = useCurrentFrame(); const p = usePal();
     const t = lin(f, desde, desde + 20, 0, 1, io), s = lin(f, hasta, hasta + 12, 0, 1, inn);
     if (f < desde - 1 || f > hasta + 14) return null;
     const clip = entra === 'clip' ? `inset(${(1 - t) * 50}% ${(1 - t) * 50}% ${(1 - t) * 50}% ${(1 - t) * 50}% round ${radio}px)` : `inset(0 round ${radio}px)`;
     const dy = entra === 'sube' ? (1 - t) * 120 : 0;
     const bl = entra === 'blur' ? (1 - t) * 20 : 0;
-    return <div style={{ position: 'absolute', left: x, top: y + dy, width: w, height: h, zIndex: z, clipPath: clip,
+    const off = 22 * t;
+    return <>
+    {sombra && <div style={{ position: 'absolute', left: x + off, top: y + dy + off, width: w, height: h, zIndex: z - 1, borderRadius: radio,
+      background: p.oscuro ? MARCA.oliva : MARCA.olivaCl, opacity: t * (1 - s) }} />}
+    <div style={{ position: 'absolute', left: x, top: y + dy, width: w, height: h, zIndex: z, clipPath: clip,
       opacity: (entra === 'clip' ? 1 : t) * (1 - s), filter: `blur(${bl + s * 16}px) ${filtro}`,
-      boxShadow: sombra ? '0 30px 70px rgba(0,0,0,.16)' : undefined, borderRadius: radio, overflow: 'hidden', ...style }}>
+      borderRadius: radio, overflow: 'hidden', ...style }}>
       <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: foco,
         transform: `scale(${lin(f, desde, hasta === 1e9 ? desde + 200 : hasta, zoom[0], zoom[1])})`, transformOrigin: foco }} />
-    </div>;
+    </div></>;
   };
 
 // cierre: título, botón lleno con la llamada a la acción y el logo de la marca firmando
@@ -142,18 +147,58 @@ export const Cierre: React.FC<{ desde: number; a: string; b: string; cta: string
   </>;
 };
 
-export const Marco: React.FC<{ pal: Paleta; etiqueta?: string; cortes: number[]; dur: number; children: React.ReactNode; grano?: number; puntos?: number[]; bajar?: number; firma?: boolean }> =
-  ({ pal, cortes, children, grano = .05, puntos, bajar = 0, firma = true }) => {
+export const Marco: React.FC<{ pal: Paleta; etiqueta?: string; cortes: number[]; dur: number; children: React.ReactNode; grano?: number; puntos?: number[]; bajar?: number; firma?: boolean;
+  gigantes?: [number, string][]; gigEncima?: boolean }> =
+  ({ pal, cortes, children, grano = .06, puntos, bajar = 0, firma = true, gigantes, gigEncima }) => {
+    const f = useCurrentFrame();
     const en = puntos ?? [cortes[1], cortes[cortes.length - 1]].filter(c => c > 20);
+    // golpe de cámara en cada corte: zoom que rebota + sacudón corto
+    const g = cortes.filter(c => c > 0).reduce((acc, c) => acc + (f >= c && f < c + 14 ? Math.exp(-(f - c) / 3.2) : 0), 0);
+    const tr = `translateY(${bajar}px) translate(${Math.sin(f * 2.9) * g * 12}px, ${Math.cos(f * 3.7) * g * 9}px) scale(${1 + g * .055}) rotate(${Math.sin(f * 1.7) * g * .8}deg)`;
+    const barridos = cortes.filter(c => c > 0 && !en.includes(c));
     return <Ctx.Provider value={pal}>
       <AbsoluteFill style={{ background: pal.fondo, overflow: 'hidden' }}>
-        <AbsoluteFill style={{ transform: `translateY(${bajar}px)` }}>{children}</AbsoluteFill>
+        <AbsoluteFill style={{ transform: tr }}>
+          {gigantes && !gigEncima && <Gigantes lista={gigantes} />}
+          {children}
+          {gigantes && gigEncima && <Gigantes lista={gigantes} encima />}
+        </AbsoluteFill>
         {firma && <Firma />}
+        <Barridos en={barridos} />
         <Puntos en={en} />
         <Grano opacidad={grano} />
       </AbsoluteFill>
     </Ctx.Provider>;
   };
+
+// palabras gigantes que corren detrás (o encima, fundidas) de fotos y textos: dos renglones en sentido contrario
+const Gigantes: React.FC<{ lista: [number, string][]; encima?: boolean }> = ({ lista, encima }) => {
+  const f = useCurrentFrame(); const p = usePal();
+  const k = lista.reduce((acc, [a], i) => (f >= a ? i : acc), -1);
+  if (k < 0) return null;
+  const [a, w] = lista[k];
+  const t = f - a, ent = lin(f, a, a + 10, 0, 1, out);
+  const fila = (txt: string) => Array(4).fill(txt).join('  •  ');
+  const base: React.CSSProperties = { position: 'absolute', left: 0, whiteSpace: 'nowrap', fontFamily: SANS, fontWeight: 800, fontSize: 330, letterSpacing: '-.05em', lineHeight: 1,
+    zIndex: encima ? 30 : 0, pointerEvents: 'none', mixBlendMode: encima ? 'overlay' : undefined };
+  const contorno = p.oscuro ? MARCA.olivaCl : MARCA.oliva;
+  return <>
+    <div style={{ ...base, top: 560, color: 'transparent', WebkitTextStroke: `4px ${contorno}`, opacity: (encima ? .9 : .5) * ent,
+      transform: `translateX(${-200 - t * 4.5 + (1 - ent) * 500}px) rotate(-7deg)` }}>{fila(w)}</div>
+    <div style={{ ...base, top: 1130, color: encima ? '#fff' : (p.oscuro ? MARCA.oliva : MARCA.olivaCl), opacity: (encima ? .55 : .35) * ent,
+      transform: `translateX(${-2600 + t * 4.5 - (1 - ent) * 500}px) rotate(-7deg)` }}>{fila(w)}</div>
+  </>;
+};
+
+// barrido de marca en los cortes: una franja oliva cruza en diagonal
+const Barridos: React.FC<{ en: number[] }> = ({ en }) => {
+  const f = useCurrentFrame(); const p = usePal();
+  const c = en.find(c => f >= c - 6 && f <= c + 6);
+  if (c === undefined) return null;
+  const k = lin(f, c - 6, c + 6, 0, 1, io);
+  return <div style={{ position: 'absolute', left: -1200 + k * 2400, top: -400, width: 520, height: 2800, zIndex: 55, transform: 'rotate(18deg)',
+    background: p.oscuro ? MARCA.olivaCl : MARCA.oliva, boxShadow: `140px 0 0 ${p.oscuro ? MARCA.oliva : MARCA.olivaCl}` }} />;
+};
 
 // ventana de tiempo
 export const En: React.FC<{ a: number; b: number; children: React.ReactNode }> = ({ a, b, children }) => {

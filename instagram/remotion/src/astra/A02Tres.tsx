@@ -33,7 +33,7 @@ export const A02Tres: React.FC = () => {
   const gana = lin(f, PUNTAJE + 20, PUNTAJE + 40, 0, 1, io);
   const sale = lin(f, FIN - 14, FIN, 0, 1, io);
   return (
-    <Marco pal={P} etiqueta="CAFÉ EN CASA · COMPARATIVA" cortes={[0, R0, R0 + DR, R0 + 2 * DR, PUNTAJE, FIN]} dur={DUR_A02} puntos={[FIN]}>
+    <Marco pal={P} etiqueta="CAFÉ EN CASA · COMPARATIVA" cortes={[0, R0, R0 + DR, R0 + 2 * DR, PUNTAJE, FIN]} dur={DUR_A02} puntos={[FIN]} gigantes={[[0, 'GRANO MOLIDO CÁPSULA'], [PUNTAJE, 'GRANO'], [FIN, 'EQUIPO']]}>
       <En a={0} b={PUNTAJE + 24}><Titulo a="Grano, molido o cápsula:" b="¿cuál conviene en casa?" desde={-14} hasta={PUNTAJE + 12} top={230} size={72} /></En>
       <En a={PUNTAJE + 24} b={FIN}><Titulo a="Por eso en casa" b="somos de grano." desde={PUNTAJE + 26} hasta={FIN - 14} top={230} size={72} /></En>
       <div style={{ opacity: 1 - sale, filter: `blur(${sale * 12}px)` }}>

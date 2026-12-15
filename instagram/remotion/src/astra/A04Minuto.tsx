@@ -25,7 +25,7 @@ export const A04Minuto: React.FC = () => {
   const golpe = lin(f, B, B + 6, 0, 1) * lin(f, B + 6, B + 20, 1, 0);
   const cortes = [0, ...PASOS.map(p => Math.round(cuadro(p.s))), 604];
   return (
-    <Marco pal={P} etiqueta="RITUAL · 60 SEGUNDOS" cortes={cortes} dur={DUR_A04} puntos={[604]}>
+    <Marco pal={P} etiqueta="RITUAL · 60 SEGUNDOS" cortes={cortes} dur={DUR_A04} puntos={[604]} gigantes={[[0, '60 SEGUNDOS'], ...PASOS.map(p => [Math.round(cuadro(p.s)), p.a.replace(/[.,]/g, '').toUpperCase()] as [number, string]), [604, 'TU TIEMPO']]}>
       <En a={0} b={A + 4}><Titulo a="Tu café de la mañana," b="en 60 segundos." desde={-14} hasta={A - 8} top={270} size={84} /></En>
       {PASOS.map((p, i) => {
         const a = Math.round(cuadro(p.s)), b = i < PASOS.length - 1 ? Math.round(cuadro(PASOS[i + 1].s)) : 592;

@@ -24,7 +24,7 @@ const Pagina: React.FC<{ i: number }> = ({ i }) => {
   const cursor = f < s + 16 + e.d.length / 3 + 10 && Math.floor(f / 6) % 2 === 0;
   return <div style={{ position: 'absolute', inset: 0, perspective: 1800, zIndex: 5 }}>
     <div style={{ position: 'absolute', left: 60, right: 60, top: 200, bottom: 120, transformOrigin: sale > 0 ? '0% 50%' : '100% 50%', transform: `rotateY(${ang}deg)`,
-      opacity: 1 - Math.abs(ang) / 110, background: P.fondo, borderRadius: 8 }}>
+      opacity: 1 - Math.abs(ang) / 110, borderRadius: 8 }}>
       <div style={{ position: 'absolute', left: 30, right: 30, top: 60, display: 'flex', justifyContent: 'space-between', fontFamily: SANS, fontWeight: 600, fontSize: 26, color: P.gris, letterSpacing: '.12em' }}>
         <span>N.º 0{i + 1}</span><span>{e.w.toUpperCase().slice(0, 3)}—</span></div>
       <div style={{ position: 'absolute', left: 30, right: 30, top: 106, height: 2, background: P.tinta }} />
@@ -50,7 +50,7 @@ const Ruleta: React.FC = () => {
 };
 
 export const A05Diccionario: React.FC = () => (
-  <Marco pal={P} etiqueta="DICCIONARIO DEL CAFETERO" cortes={[0, ...ENTRADAS.map((_, i) => E0 + i * DE), FIN]} dur={DUR_A05} puntos={[FIN]}>
+  <Marco pal={P} etiqueta="DICCIONARIO DEL CAFETERO" cortes={[0, ...ENTRADAS.map((_, i) => E0 + i * DE), FIN]} dur={DUR_A05} puntos={[FIN]} gigantes={[[0, 'DICCIONARIO'], ...ENTRADAS.map((e, i) => [E0 + i * DE, e.w.toUpperCase()] as [number, string]), [FIN, 'TU PALABRA']]}>
     <En a={0} b={E0 + 2}>
       <Titulo a="Diccionario del" b="cafetero." desde={-14} hasta={E0 - 8} top={560} size={110} />
       <Etiqueta texto="5 PALABRAS PARA PEDIR COMO UN EXPERTO" desde={14} hasta={E0 - 10} top={930} />

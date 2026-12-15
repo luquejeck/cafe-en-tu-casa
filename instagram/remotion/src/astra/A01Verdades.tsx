@@ -37,7 +37,7 @@ export const A01Verdades: React.FC = () => {
   const cortes = [0, ...ITEMS.map((_, i) => T0 + i * DT), T0 + ITEMS.length * DT];
   const fin = T0 + ITEMS.length * DT;
   return (
-    <Marco pal={PAL.arena} etiqueta="ANTES DE COMPRAR" cortes={cortes} dur={DUR_A01}>
+    <Marco pal={PAL.arena} etiqueta="ANTES DE COMPRAR" cortes={cortes} dur={DUR_A01} gigantes={[[0, 'ANTES DE COMPRAR'], [T0, 'GRANO'], [T0 + DT, 'MESADA'], [T0 + 2 * DT, 'PROBAR'], [T0 + 3 * DT, 'VISITAS'], [T0 + 4 * DT, 'OFICINA'], [fin, 'GUARDALO']]}>
       {/* gancho: abanico de tarjetas */}
       <En a={0} b={T0 + 6}>
         <Titulo a="Lo que nadie te dice" b="antes de comprar una cafetera de grano." desde={-14} hasta={T0 - 6} top={250} size={76} />
