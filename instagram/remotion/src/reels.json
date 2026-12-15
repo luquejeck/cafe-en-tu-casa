@@ -123,7 +123,7 @@
       { "titulo": "Al que tiene todo", "src": "recortes/tiene-todo-60.png", "w": 680, "color": "#F0D79A", "nota": "\"no me regalen nada\"", "regalo": "¿cafetera de grano tiene? 🤔", "sello": "IMPOSIBLE", "selloColor": "#B7791F" },
       { "titulo": "Al amigo invisible", "src": "recortes/caja-regalo-kraft.png", "w": 600, "color": "#D7C6E3", "nota": "presupuesto chico", "regalo": "un buen café en grano", "sello": "ZAFASTE", "selloColor": "#6B4E86" }
     ],
-    "final": { "titulo": "Y si es para vos…", "revela": "recortes/regalatela-magnifica.png",
+    "final": { "titulo": "Y si es para vos…", "revela": "recortes/espresso-magnifica.png",
       "chips": [["escribinos y te contamos qué hay disponible", "#3C6A2A"], ["mandáselo a quien no sabe qué regalar 🎁", "#C2412D"]] }
   },
   {

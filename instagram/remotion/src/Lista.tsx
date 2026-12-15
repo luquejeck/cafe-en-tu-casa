@@ -181,7 +181,7 @@ const Final: React.FC<{ r: Reel; dur: number }> = ({ r, dur }) => {
   const sz = Math.min(104, 1500 / Math.max(...partir(fi.titulo, 18).map((l: string) => l.length)) * 1.1);
   const cosas: string[] = fi.grid || fi.emojis || [];
   const pos = grilla(cosas.length);
-  const yChips = 330 + (fi.titulo.length > 18 ? 2 : 1) * sz * 1.1 + 70;
+  const yChips = 330 + (fi.titulo.length * sz * .55 > 800 ? 2 : 1) * sz * 1.1 + 70;
   return (
     <Escena dur={dur + 10} sale="nada">
       <Arcos cy={1050} />
@@ -192,7 +192,7 @@ const Final: React.FC<{ r: Reel; dur: number }> = ({ r, dur }) => {
         {f >= 48 && <AbsoluteFill style={{ background: '#fff', opacity: lin(f, 48, 56, 1, 0), zIndex: 30 }} />}
         {f >= 48 && <AbsoluteFill style={{ background: C.papel, zIndex: 4 }} />}
         {f >= 48 && <Arcos cy={1120} />}
-        {f >= 48 && <Sticker src={fi.revela} w={encaja(fi.revela, 640, 640)} x={540} y={1460} desde={48} z={5} />}
+        {f >= 48 && <Sticker src={fi.revela} w={encaja(fi.revela, 720, 620)} x={540} y={1470} desde={48} z={5} />}
         <Confeti desde={50} n={80} cx={540} cy={1000} />
         <Chispas n={10} semilla="rv" color={C.dorado} zona={[150, 800, 930, 1450]} />
       </>}
