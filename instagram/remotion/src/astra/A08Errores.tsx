@@ -45,8 +45,8 @@ export const A08Errores: React.FC = () => {
     <Marco pal={P} etiqueta="ERRORES COMUNES" cortes={[0, E0, E0 + DE, E0 + 2 * DE, FIN]} dur={DUR_A08}>
       <En a={0} b={E0 + 2}>
         <Titulo a="3 errores que" b="arruinan tu café en casa." desde={-14} hasta={E0 - 8} top={280} size={84} />
-        <Etiqueta texto="¿CUÁNTOS HACÉS?" desde={12} hasta={E0 - 10} top={560} color={P.acento} />
-        {[0, 1, 2].map(k => <div key={k} style={{ position: 'absolute', left: 120 + k * 290, top: 760, width: 260, height: 360, borderRadius: 20, overflow: 'hidden',
+        <Etiqueta texto="¿CUÁNTOS HACÉS?" desde={12} hasta={E0 - 10} top={650} color={P.acento} />
+        {[0, 1, 2].map(k => <div key={k} style={{ position: 'absolute', left: 120 + k * 290, top: 800, width: 260, height: 360, borderRadius: 20, overflow: 'hidden',
           transform: `rotate(${(k - 1) * 4}deg) translateY(${lin(f, 4 + k * 4, 20 + k * 4, 200, 0, out)}px)`, opacity: lin(f, 4 + k * 4, 14 + k * 4) * (1 - lin(f, E0 - 10, E0)) }}>
           <Foto src={ERR[k].foto} x={0} y={0} w={260} h={360} entra="nada" foco={ERR[k].foco} radio={20} zoom={[1, 1]} sombra={false} />
           <div style={{ position: 'absolute', inset: 0, background: P.tinta, transformOrigin: 'left', transform: `scaleY(${lin(f, 30 + k * 5, 38 + k * 5)})`, opacity: .85, zIndex: 9 }} />
