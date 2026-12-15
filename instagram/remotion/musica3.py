@@ -46,6 +46,7 @@ def cues(r):
             fx.append((F(a + T(6)), 'pop'))
             if tipo == 'versus': fx += [(F(a + T(38)), 'whoosh'), (F(a + T(54)), 'golpe')]
             elif tipo == 'vf': fx += [(F(a + T(45)), 'impacto'), (F(a + T(45)), 'golpe')]
+            elif tipo == 'flag': fx.append((F(a + T(30)), 'golpe'))
             elif it.get('sello'): fx.append((F(a + T(34)), 'golpe'))
             if it.get('brilla'): fx.append((F(a + T(36)), 'brillo'))
             if it.get('regalo'): fx.append((F(a + T(44)), 'pop'))

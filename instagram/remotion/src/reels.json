@@ -97,7 +97,7 @@
       "chips": [["comentá el número 👇", "#3C6A2A"], ["mandáselo al que dice que deja el café 🙄", "#C2412D"]] }
   },
   {
-    "id": "Flags", "archivo": "red-green-flags", "tema": "funk", "acento": "#C2412D", "dt": 84,
+    "id": "Flags", "archivo": "red-green-flags", "tema": "funk", "acento": "#C2412D", "dt": 84, "notaGrande": true,
     "portada": { "fondo": "#C2412D", "arriba": "RED FLAGS", "grande": "y green", "abajo": "flags de un cafetero", "chip": "¿cuántas tenés? 🚩",
       "emojis": ["🚩", "💚", "🚩", "💚"] },
     "rotulo": "{flagTexto}",

@@ -86,7 +86,7 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
   const topT = tipo === 'hora' ? 520 : 370;
   const mt = medirTitulo(it.titulo, topT, tipo === 'vf' ? 104 : 130);
   const yNota = mt.abajo + 34;
-  const notaSize = it.nota && it.nota.length > 30 ? 50 : 60;
+  const notaSize = it.nota && it.nota.length > 30 ? 56 : 70;
   const notaLineas = it.nota && it.nota.length > 34 ? 2 : 1;
   let piso = yNota + notaLineas * notaSize * 1.05 + 40;
   if (it.regalo) piso += 110;
@@ -134,6 +134,7 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
         <Golpe texto={it.nota} desde={T(50)} top={yNota + 6} size={52} paso={1} peso={700} color={acento} />
       </>}
       {it.barras && <Rasgos items={it.barras} x={150} y={1260} desde={T(28)} color={acento} />}
+      {tipo === 'flag' && <Sello texto={it.flag === 'red' ? 'RED FLAG' : 'GREEN FLAG'} x={540} y={Math.max(820, piso + 60)} desde={T(30)} rot={-8} color={acento} size={70} />}
       {it.sello && tipo !== 'vf' && <Sello texto={it.sello} x={tipo === 'versus' ? 800 : 770} y={tipo === 'versus' ? 1330 : Math.max(760, piso + 40)} desde={T(tipo === 'versus' ? 54 : 34)} rot={10} color={acento} size={50} />}
       {it.regalo && <Chip x={540} y={yNota + notaLineas * notaSize + 70} desde={T(44)} rot={-2} fondo={C.verde} size={42}>🎁 {it.regalo}</Chip>}
       {it.brilla && <Confeti desde={T(36)} n={50} cx={540} cy={900} />}
