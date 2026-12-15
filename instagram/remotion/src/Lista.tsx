@@ -153,12 +153,12 @@ const Libreta: React.FC<{ r: Reel }> = ({ r }) => {
         Propósitos 2027 ✍️</div>
       <Trazo d="M 150 445 C 400 470, 700 430, 930 452" desde={6} dur={10} color={C.rojo} ancho={8} />
       {r.items.map((it: Item, i: number) => {
-        const t0 = i * r.dt + 8, y = 520 + i * 170, txt = `${i + 1}. ${it.titulo}`, w = Math.min(820, txt.length * 39);
+        const t0 = i * r.dt + 8, y = 520 + i * 170, txt = `${i + 1}. ${it.titulo}`, w = Math.min(860, txt.length * 42);
         return <React.Fragment key={i}>
-          <Mano texto={txt} y={y} desde={t0} size={86} rot={-1.5} vel={.7} color="#25313F" />
-          <Emoji e={it.emoji} size={90} x={150} y={y + 52} desde={t0 + 4} rot={-8} />
-          <Mano texto={it.nota} y={y + 92} desde={t0 + 28} size={50} color={it.cumple ? C.verde : C.gris} rot={-1} />
-          {!it.cumple && <Trazo d={`M ${540 - w / 2} ${y + 52} C ${540 - w / 6} ${y + 40}, ${540 + w / 6} ${y + 62}, ${540 + w / 2} ${y + 46}`} desde={t0 + 22}
+          <Mano texto={txt} y={y} desde={t0} size={104} rot={-1.5} vel={.7} color="#25313F" />
+          <Emoji e={it.emoji} size={96} x={110} y={y + 60} desde={t0 + 4} rot={-8} />
+          <Mano texto={it.nota} y={y + 104} desde={t0 + 28} size={58} color={it.cumple ? C.verde : C.gris} rot={-1} />
+          {!it.cumple && <Trazo d={`M ${540 - w / 2} ${y + 60} C ${540 - w / 6} ${y + 48}, ${540 + w / 6} ${y + 70}, ${540 + w / 2} ${y + 54}`} desde={t0 + 22}
             dur={it.fuerte ? 5 : 8} color={C.rojo} ancho={it.fuerte ? 16 : 9} />}
           {it.fuerte && <Sello texto="JAMÁS" x={860} y={y + 20} desde={t0 + 30} rot={14} color={C.rojo} size={60} />}
           {it.cumple && <><Trazo d={elipse(540, y + 60, w / 2 + 50, 78, -3)} desde={t0 + 22} dur={14} color={C.verde} ancho={9} />
