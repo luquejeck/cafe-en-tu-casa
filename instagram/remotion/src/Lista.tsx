@@ -25,7 +25,7 @@ const partir = (t: string, max = 16) => {
 // título serif que se escribe letra por letra, en una o dos líneas; devuelve el borde de abajo
 const medirTitulo = (t: string, top: number, max = 130) => {
   const ls = partir(t); const size = Math.min(max, ...ls.map(l => 1800 / Math.max(l.length, 1)));
-  return { ls, size, abajo: top + ls.length * size * 1.04 };
+  return { ls, size, abajo: top + ls.length * size * 1.04 + size * .28 };
 };
 const Titulo: React.FC<{ texto: string; top: number; desde: number; color?: string; max?: number; paso?: number }> = ({ texto, top, desde, color = C.verde, max = 130, paso = 1 }) => {
   const m = medirTitulo(texto, top, max);
@@ -130,8 +130,8 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
         : <Mano texto={it.nota} y={yNota} desde={T(18)} size={notaSize} />)}
       {tipo === 'vf' && <>
         <AbsoluteFill style={{ background: '#fff', opacity: lin(f, T(44), T(44) + 2) * lin(f, T(46), T(52), 1, 0), zIndex: 30 }} />
-        <Sello texto={it.veredicto} x={540} y={1080} desde={T(45)} rot={-10} color={acento} size={130} />
-        <Mano texto={it.nota} y={yNota} desde={T(52)} size={notaSize} color={acento} />
+        <Sello texto={it.veredicto} x={540} y={1230} desde={T(45)} rot={-10} color={acento} size={130} />
+        <Golpe texto={it.nota} desde={T(50)} top={yNota + 6} size={52} paso={1} peso={700} color={acento} />
       </>}
       {it.barras && <Rasgos items={it.barras} x={150} y={1260} desde={T(28)} color={acento} />}
       {it.sello && tipo !== 'vf' && <Sello texto={it.sello} x={tipo === 'versus' ? 800 : 770} y={tipo === 'versus' ? 1330 : Math.max(760, piso + 40)} desde={T(tipo === 'versus' ? 54 : 34)} rot={10} color={acento} size={50} />}
