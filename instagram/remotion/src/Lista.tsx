@@ -106,7 +106,7 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
             {it.hora.slice(0, 2)}<span style={{ opacity: Math.floor(f / 15) % 2 ? .2 : 1 }}>:</span>{it.hora.slice(3)}</div>
         : <Rotulo texto={tipo === 'vf' ? `¿MITO O VERDAD? · ${i + 1}/${r.items.length}` : rotulo(r, it, i)} y={300} desde={2}
             fondo={tipo === 'flag' ? acento : C.tinta} />}
-      <Titulo texto={it.titulo} top={topT} desde={3} color={tipo === 'flag' ? acento : C.verde} paso={k < .7 ? .6 : 1} />
+      <Titulo texto={it.titulo} top={topT} desde={3} max={tipo === 'vf' ? 104 : 130} color={tipo === 'flag' ? acento : C.verde} paso={k < .7 ? .6 : 1} />
       <Trazo d={`M 200 ${mt.abajo + 6} C 420 ${mt.abajo + 30}, 680 ${mt.abajo - 16}, 880 ${mt.abajo + 10}`} desde={T(14)} dur={8} color={acento} ancho={9} />
       {it.brilla && <Chispas n={10} semilla={'br' + i} color={C.dorado} zona={[160, 650, 920, 1450]} />}
 
@@ -130,7 +130,9 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
         : <Mano texto={it.nota} y={yNota} desde={T(18)} size={notaSize} />)}
       {tipo === 'vf' && <>
         <AbsoluteFill style={{ background: '#fff', opacity: lin(f, T(44), T(44) + 2) * lin(f, T(46), T(52), 1, 0), zIndex: 30 }} />
-        <Sello texto={it.veredicto} x={540} y={1230} desde={T(45)} rot={-10} color={acento} size={130} />
+        {f >= T(45) && <div style={{ position: 'absolute', left: 540, top: 1230, zIndex: 20, background: acento, color: '#fff', fontFamily: SANS, fontWeight: 900, fontSize: 120,
+          padding: '8px 44px', borderRadius: 22, border: '8px solid #fff', boxShadow: '0 18px 40px rgba(0,0,0,.35)', letterSpacing: '.03em',
+          transform: `translate(-50%,-50%) rotate(-8deg) scale(${lin(f, T(45), T(45) + 6, 2.6, 1, out)})` }}>{it.veredicto}</div>}
         <Golpe texto={it.nota} desde={T(50)} top={yNota + 6} size={52} paso={1} peso={700} color={acento} />
       </>}
       {it.barras && <Rasgos items={it.barras} x={150} y={1260} desde={T(28)} color={acento} />}
