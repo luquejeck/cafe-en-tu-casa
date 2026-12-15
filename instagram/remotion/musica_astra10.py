@@ -112,8 +112,8 @@ class Tema:
     def fx_(s, lista):
         for c, nombre, g in lista: poner(s.fx, FXS[nombre](), F(c), g)
     def mezcla(s, rev=.25, apagar=None):
-        # golpe de efecto en cada corte de escena (acompaña el sacudón de cámara de la base)
-        for c in CORTES.get(ACTUAL[0], []):
+        # golpes en los cortes: desactivados (versión Astra sin sacudón de cámara); poner GOLPES=True para volver
+        for c in (CORTES.get(ACTUAL[0], []) if GOLPES else []):
             if F(c) < s.dur - .2: poner(s.fx, FXS['impacto'](), F(c), .55); poner(s.fx, FXS['whoosh'](), max(0, F(c - 7)), .35)
         n = len(s.mus); mus = reverb(s.mus, 2.0, rev) if s.mus.any() else s.mus
         cuerpo = s.bat * .9 + s.baj * .8 + mus * .85
@@ -278,6 +278,7 @@ def a10(dur):  # piano y cuerdas 72
     return m.mezcla(.35, apagar=[(450 + 34, 450 + 78, .15)])   # "Silencio."
 
 ACTUAL = ['']
+GOLPES = False
 CORTES = dict(A01Verdades=[75, 180, 285, 390, 495, 600], A02Tres=[90, 200, 310, 420, 520], A03Anatomia=[100, 178, 256, 334, 412, 490],
               A04Minuto=[135, 240, 405, 525, 604], A05Diccionario=[60, 168, 276, 384, 492, 600], A06Test=[70, 180, 290, 400, 580],
               A07Antes=[60, 180, 300, 420, 540], A08Errores=[60, 220, 380, 540], A09Origen=[70, 170, 270, 370, 470, 570], A10Primero=[75, 200, 325, 450, 575])

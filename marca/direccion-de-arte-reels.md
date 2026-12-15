@@ -69,3 +69,5 @@ Pedido de Lucas: salir del look "plantilla de IA" y que se vea la marca. Base en
   Palabras gigantes en Inter 800 que corren detrás de fotos y textos (una en contorno oliva y otra rellena), golpe
   de cámara con sonido de impacto en cada cambio de escena, barrido diagonal oliva, renglón destacado inclinado
   (rompe el eje), fotos con bloque oliva desplazado detrás (tipo riso) y palabras que entran con rebote.
+
+**Decisión 15/12 (Lucas):** entre las tres versiones (Astra original, marca prolija, marca expresiva), se queda con el **estilo Astra**. Los reels de nicho vuelven a: Playfair cursiva para la palabra clave, DM Mono en etiquetas, un color de acento por video y palabras que entran con desenfoque. Se mantienen los arreglos de lectura y superposición, el logo arriba y en el cierre, y sin barra de avance. La capa expresiva (palabras gigantes, sacudón, barridos) queda apagada; los golpes de sonido se reactivan con `GOLPES=True` en `musica_astra10.py`.

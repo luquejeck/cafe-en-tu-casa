@@ -4,7 +4,7 @@ import { Img, staticFile, useCurrentFrame } from 'remotion';
 import { Marco, Paleta, Cierre, En, lin, io, out, SERIF, MONO, DESTACADO } from './base';
 
 export const DUR_A10 = 720;
-const P: Paleta = { fondo: '#101012', tinta: '#F5F5F7', gris: '#8E8E93', acento: '#A3C26A', marca: '#5B6E32', sobreMarca: '#F5F5F7', punto: '#5B6E32', oscuro: true };
+const P: Paleta = { fondo: '#0B0B0B', tinta: '#F5F1EA', gris: '#8B8782', acento: '#E8C27A' };
 const C0 = 75, DC = 125, FINAL = C0 + 4 * DC, FIN = FINAL + 70;
 const CAPS = [
   { n: 'I', t: 'El paquete', foto: 'oler-paquete.jpg', foco: '50% 30%', s1: 'Lo abrís. Lo olés dos veces.', s2: 'Nadie te avisó de este olor.' },
