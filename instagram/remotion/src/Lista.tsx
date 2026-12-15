@@ -67,7 +67,7 @@ const Portada: React.FC<{ r: Reel }> = ({ r }) => {
       <Escribe texto={p.grande} desde={0} size={Math.min(250, 1900 / p.grande.length)} top={330 + sA * 1.15} color="#F2D27A" paso={.9} />
       <Sans texto={p.abajo} top={330 + sA * 1.15 + 250} desde={8} size={sB} color="#F4EEDF" rot={-3} />
       {cosas.map((c, i) => p.stickers
-        ? <Sticker key={i} src={c} w={encaja(c, n <= 3 ? 400 : 330, n <= 3 ? 420 : 360)} x={pos[i][0]} y={pos[i][1]} desde={12 + i * 4} rot={[-9, 8, 4, -7, 2][i]} ancla="centro" borde={6} />
+        ? <Sticker key={i} src={c} w={encaja(c, n <= 3 ? 420 : 380, n <= 3 ? 440 : 400)} x={pos[i][0]} y={pos[i][1]} desde={12 + i * 4} rot={[-9, 8, 4, -7, 2][i]} ancla="centro" borde={6} />
         : <Emoji key={i} e={c} size={230} x={pos[i][0]} y={pos[i][1]} desde={12 + i * 4} rot={[-9, 8, 4, -7, 2][i]} />)}
       <Chip x={540} y={330 + sA * 1.15 + 250 + sB * 1.1 + 60} desde={30} rot={-3} fondo="#F4EEDF" color={C.tinta} size={42}>{p.chip}</Chip>
     </Escena>
@@ -124,7 +124,6 @@ const ItemEscena: React.FC<{ r: Reel; it: Item; i: number }> = ({ r, it, i }) =>
           <Badge x={545} y={1170} desde={T(30)} texto="vs" fondo={C.tinta} size={130} />
         </>;
       })()}
-      </>}
 
       {/* textos y remates */}
       {it.nota && tipo !== 'vf' && <Mano texto={it.nota} y={yNota} desde={T(18)} size={notaSize} />}
@@ -196,7 +195,7 @@ const Final: React.FC<{ r: Reel; dur: number }> = ({ r, dur }) => {
         <Chispas n={10} semilla="rv" color={C.dorado} zona={[150, 800, 930, 1450]} />
       </>}
       {cosas.map((c, i) => fi.grid
-        ? <Sticker key={i} src={c} w={encaja(c, cosas.length > 4 ? 290 : 360, cosas.length > 4 ? 260 : 300)} x={pos[i][0]} y={pos[i][1]} desde={8 + i * 4} rot={[-8, 7, 5, -6, 0, 4][i]} ancla="centro" borde={6} z={i === 4 ? 5 : 3} />
+        ? <Sticker key={i} src={c} w={encaja(c, cosas.length > 4 ? 320 : 380, cosas.length > 4 ? 300 : 340)} x={pos[i][0]} y={pos[i][1]} desde={8 + i * 4} rot={[-8, 7, 5, -6, 0, 4][i]} ancla="centro" borde={6} z={i === 4 ? 5 : 3} />
         : <Emoji key={i} e={c} size={cosas.length > 6 ? 150 : 190} x={pos[i][0]} y={pos[i][1]} desde={8 + i * 3} rot={[-8, 7, 5, -6, 0, 4][i % 6]} />)}
       {(fi.numeros || fi.etiquetas) && cosas.map((_, i) => <Badge key={'b' + i} x={pos[i][0] - 120} y={pos[i][1] - 100} desde={12 + i * 4} fondo={r.acento}
         texto={fi.etiquetas ? fi.etiquetas[i] : String(i + 1)} size={fi.etiquetas ? 96 : 80} />)}
