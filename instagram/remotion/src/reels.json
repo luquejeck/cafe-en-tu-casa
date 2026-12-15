@@ -1,0 +1,158 @@
+[
+  {
+    "id": "Pedis", "archivo": "lo-que-pedis", "tema": "funk", "acento": "#C2412D", "dt": 105,
+    "portada": { "fondo": "#C2412D", "arriba": "LO QUE PEDÍS", "grande": "vs", "abajo": "LO QUE TE LLEGA", "chip": "¿te pasó? 👇",
+      "stickers": ["recortes/pedis-cortado-ideal.png", "recortes/pedis-cortado-real.png", "recortes/cara-decepcion-60.png"] },
+    "rotulo": "ROUND {n} DE {N}",
+    "items": [
+      { "tipo": "versus", "titulo": "Un cortado", "color": "#E7B9A6",
+        "a": { "src": "recortes/pedis-cortado-ideal.png", "w": 470 }, "b": { "src": "recortes/pedis-cortado-real.png", "w": 470 }, "nota": "en jarrito, con soda…", "sello": "QUEMADO" },
+      { "tipo": "versus", "titulo": "Un latte", "color": "#F0D79A",
+        "a": { "src": "recortes/pedis-latte-ideal.png", "w": 380 }, "b": { "src": "recortes/pedis-latte-real.png", "w": 330 }, "nota": "con arte, cremoso…", "sello": "TIBIO" },
+      { "tipo": "versus", "titulo": "\"Un cafecito rápido\"", "color": "#B7CBE0",
+        "a": { "src": "recortes/pedis-cortado-ideal.png", "w": 400 }, "b": { "src": "recortes/cuenta-ticket.png", "w": 440 }, "nota": "y te llega…", "sello": "LA CUENTA" },
+      { "tipo": "normal", "titulo": "Tu cara", "src": "recortes/cara-decepcion-60.png", "w": 640, "color": "#D7C6E3", "nota": "cada vez que pasa", "sello": "TRAICIONADO", "selloColor": "#6B4E86" }
+    ],
+    "final": { "titulo": "¿Cuál te tocó a vos?", "grid": ["recortes/pedis-cortado-real.png", "recortes/pedis-latte-real.png", "recortes/cuenta-ticket.png", "recortes/cara-decepcion-60.png"],
+      "chips": [["comentá el que te pasó 👇", "#3C6A2A"], ["mandáselo al que siempre pide cortado ☕", "#C2412D"]] }
+  },
+  {
+    "id": "Visitas", "archivo": "visitas", "tema": "house", "acento": "#3E6E9E", "dt": 90,
+    "portada": { "fondo": "#3E6E9E", "arriba": "TIPOS DE VISITAS", "grande": "cuando", "abajo": "les ofrecés café", "chip": "etiquetá a la tuya 👇",
+      "stickers": ["recortes/visita-mate.png", "recortes/visita-experto.png", "recortes/visita-azucar.png", "recortes/visita-descafeinado.png"] },
+    "rotulo": "VISITA {n} DE {N}",
+    "items": [
+      { "titulo": "La del mate", "src": "recortes/visita-mate.png", "w": 600, "color": "#E7B9A6", "nota": "\"no, gracias, yo traje\"", "sello": "AUTOSUFICIENTE", "barras": [["café", 0], ["mate", 5]] },
+      { "titulo": "El sommelier", "src": "recortes/visita-experto.png", "w": 620, "color": "#F0D79A", "nota": "le siente notas a chocolate", "sello": "EXIGENTE", "selloColor": "#B7791F", "barras": [["nariz", 5], ["humildad", 1]] },
+      { "titulo": "La de tres de azúcar", "src": "recortes/visita-azucar.png", "w": 620, "color": "#D7C6E3", "nota": "¿café con azúcar o azúcar con café?", "sello": "DULCE", "selloColor": "#6B4E86", "barras": [["azúcar", 5], ["culpa", 0]] },
+      { "titulo": "El del descafeinado", "src": "recortes/visita-descafeinado.png", "w": 620, "color": "#B7CBE0", "nota": "\"a esta hora no, que no duermo\"", "sello": "PRECAVIDO", "selloColor": "#3E6E9E", "barras": [["miedo", 5], ["cafeína", 0]] },
+      { "titulo": "\"Uno cortito nomás\"", "src": "recortes/pareja-domingo-60.png", "w": 760, "color": "#C9DDA6", "nota": "y se quedan tres horas", "sello": "SOBREMESA", "selloColor": "#3C6A2A", "barras": [["charla", 5], ["apuro", 0]] }
+    ],
+    "final": { "titulo": "¿Cuál es tu visita?", "grid": ["recortes/visita-mate.png", "recortes/visita-experto.png", "recortes/visita-azucar.png", "recortes/visita-descafeinado.png", "recortes/pareja-domingo-60.png"],
+      "numeros": true, "chips": [["comentá el número 👇", "#3C6A2A"], ["y etiquetala 😅", "#C2412D"]] }
+  },
+  {
+    "id": "Familia", "archivo": "familia-fiestas", "tema": "navidad", "acento": "#C2412D", "dt": 90, "nieve": true,
+    "portada": { "fondo": "#7A1F1A", "arriba": "TU FAMILIA EN LAS FIESTAS", "grande": "según", "abajo": "cómo toma el café", "chip": "🎄 mandalo al grupo",
+      "stickers": ["recortes/tio-fiestas.png", "recortes/abuela-pan-dulce.png", "recortes/cunado-opina.png", "recortes/prima-iced.png"] },
+    "rotulo": "INTEGRANTE {n} DE {N}",
+    "items": [
+      { "titulo": "El tío", "src": "recortes/tio-fiestas.png", "w": 640, "color": "#E7B9A6", "nota": "brinda hasta con el café", "sello": "A LOS GRITOS", "barras": [["volumen", 5], ["café", 2]] },
+      { "titulo": "La abuela", "src": "recortes/abuela-pan-dulce.png", "w": 620, "color": "#F0D79A", "nota": "moja el pan dulce en el café con leche", "sello": "TRADICIÓN", "selloColor": "#B7791F", "barras": [["amor", 5], ["pan dulce", 5]] },
+      { "titulo": "El cuñado", "src": "recortes/cunado-opina.png", "w": 600, "color": "#B7CBE0", "nota": "\"el de Colombia es mejor, eh\"", "sello": "OPINÓLOGO", "selloColor": "#3E6E9E", "barras": [["opiniones", 5], ["datos", 1]] },
+      { "titulo": "La prima", "src": "recortes/prima-iced.png", "w": 540, "color": "#D7C6E3", "nota": "iced latte, 35 grados, Nochebuena", "sello": "FRESCA", "selloColor": "#6B4E86", "barras": [["hielo", 5], ["calor", 5]] },
+      { "titulo": "Y el que hace café para todos", "src": "recortes/familia-cafe-mesa.png", "w": 820, "color": "#C9DDA6", "nota": "en casa, con la cafetera", "sello": "EL MVP", "selloColor": "#3C6A2A", "brilla": true }
+    ],
+    "final": { "titulo": "¿Quién sos vos en tu familia?", "grid": ["recortes/tio-fiestas.png", "recortes/abuela-pan-dulce.png", "recortes/cunado-opina.png", "recortes/prima-iced.png", "recortes/familia-cafe-mesa.png"],
+      "numeros": true, "chips": [["comentá tu número 👇", "#3C6A2A"], ["mandáselo al grupo de la familia 🎄", "#C2412D"]] }
+  },
+  {
+    "id": "Signos", "archivo": "signos", "tema": "pop", "acento": "#6B4E86", "dt": 42,
+    "portada": { "fondo": "#3B2A55", "arriba": "QUÉ CAFÉ SOS", "grande": "según", "abajo": "tu signo", "chip": "buscá el tuyo 👀",
+      "emojis": ["♈", "♌", "♏", "♒", "☕"] },
+    "rotulo": "{fecha}",
+    "items": [
+      { "titulo": "Aries", "emoji": "♈", "fecha": "21/3 – 19/4", "color": "#E7B9A6", "cafe": "☕", "nota": "espresso doble: sin vueltas" },
+      { "titulo": "Tauro", "emoji": "♉", "fecha": "20/4 – 20/5", "color": "#C9DDA6", "cafe": "🥐", "nota": "café con leche y medialunas" },
+      { "titulo": "Géminis", "emoji": "♊", "fecha": "21/5 – 20/6", "color": "#F0D79A", "cafe": "☕", "nota": "un cortado… y después otro" },
+      { "titulo": "Cáncer", "emoji": "♋", "fecha": "21/6 – 22/7", "color": "#B7CBE0", "cafe": "🫖", "nota": "café con leche en taza grande, en familia" },
+      { "titulo": "Leo", "emoji": "♌", "fecha": "23/7 – 22/8", "color": "#F0D79A", "cafe": "📸", "nota": "latte con arte (para la foto)" },
+      { "titulo": "Virgo", "emoji": "♍", "fecha": "23/8 – 22/9", "color": "#C9DDA6", "cafe": "⚖️", "nota": "espresso medido al gramo" },
+      { "titulo": "Libra", "emoji": "♎", "fecha": "23/9 – 22/10", "color": "#D7C6E3", "cafe": "🥛", "nota": "lágrima: ni mucho ni poco" },
+      { "titulo": "Escorpio", "emoji": "♏", "fecha": "23/10 – 21/11", "color": "#E7B9A6", "cafe": "🖤", "nota": "ristretto: intenso como vos" },
+      { "titulo": "Sagitario", "emoji": "♐", "fecha": "22/11 – 21/12", "color": "#F0D79A", "cafe": "🥤", "nota": "café para llevar, siempre yendo" },
+      { "titulo": "Capricornio", "emoji": "♑", "fecha": "22/12 – 19/1", "color": "#B7CBE0", "cafe": "💼", "nota": "americano en la oficina" },
+      { "titulo": "Acuario", "emoji": "♒", "fecha": "20/1 – 18/2", "color": "#D7C6E3", "cafe": "🧊", "nota": "iced latte en pleno invierno" },
+      { "titulo": "Piscis", "emoji": "♓", "fecha": "19/2 – 20/3", "color": "#C9DDA6", "cafe": "☁️", "nota": "capuchino con canela, soñando" }
+    ],
+    "final": { "titulo": "¿Te salió bien?", "emojis": ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"],
+      "chips": [["comentá tu signo 👇", "#3C6A2A"], ["mandáselo a tu Escorpio 😏", "#6B4E86"]] }
+  },
+  {
+    "id": "Mitos", "archivo": "mitos-vf", "tema": "pop", "acento": "#3C6A2A", "dt": 105,
+    "portada": { "fondo": "#22201C", "arriba": "MITOS DEL CAFÉ", "grande": "¿verdad", "abajo": "o mentira?", "chip": "contá cuántas acertás ✅",
+      "stickers": ["recortes/cafe-heladera.png", "recortes/granos-oscuros.png", "recortes/taza-microondas.png"] },
+    "rotulo": "MITO {n} DE {N}",
+    "items": [
+      { "tipo": "vf", "titulo": "\"El café se guarda en la heladera\"", "src": "recortes/cafe-heladera.png", "w": 760, "color": "#B7CBE0", "veredicto": "FALSO", "nota": "toma humedad y olores: frasco cerrado y en la alacena" },
+      { "tipo": "vf", "titulo": "\"Más oscuro, más cafeína\"", "src": "recortes/granos-oscuros.png", "w": 640, "color": "#E7B9A6", "veredicto": "FALSO", "nota": "es más intenso de sabor, no de cafeína" },
+      { "tipo": "vf", "titulo": "\"Recién molido tiene más aroma\"", "src": "recortes/oler-paquete.png", "w": 600, "color": "#C9DDA6", "veredicto": "VERDADERO", "nota": "el molido pierde aroma rápido" },
+      { "tipo": "vf", "titulo": "\"Recalentarlo no cambia nada\"", "src": "recortes/taza-microondas.png", "w": 720, "color": "#F0D79A", "veredicto": "FALSO", "nota": "se pone más amargo: mejor hacerlo en el momento" }
+    ],
+    "final": { "titulo": "¿Cuántas acertaste?", "grid": ["recortes/cafe-heladera.png", "recortes/granos-oscuros.png", "recortes/oler-paquete.png", "recortes/taza-microondas.png"],
+      "chips": [["comentá tu puntaje: 0 a 4 👇", "#3C6A2A"], ["guardalo para el próximo debate 📌", "#22201C"]] }
+  },
+  {
+    "id": "Propositos", "archivo": "propositos-2027", "tema": "house", "acento": "#C2412D", "dt": 66, "modo": "libreta",
+    "portada": { "fondo": "#22201C", "arriba": "PROPÓSITOS 2027", "grande": "que no", "abajo": "vas a cumplir", "chip": "seamos sinceros 😅",
+      "emojis": ["🏋️", "📱", "💸", "☕"] },
+    "items": [
+      { "titulo": "ir al gimnasio", "emoji": "🏋️", "nota": "(3 veces, en marzo)" },
+      { "titulo": "usar menos el celular", "emoji": "📱", "nota": "(lo leés en el celular)" },
+      { "titulo": "ahorrar", "emoji": "💸", "nota": "(arranca el lunes)" },
+      { "titulo": "dejar el café", "emoji": "☕", "nota": "JAMÁS 😂", "fuerte": true },
+      { "titulo": "tomar MEJOR café", "emoji": "✨", "nota": "este sí 💚", "cumple": true }
+    ],
+    "final": { "titulo": "¿Cuál vas a cumplir vos?", "emojis": ["🏋️", "📱", "💸", "☕", "✨"], "numeros": true,
+      "chips": [["comentá el número 👇", "#3C6A2A"], ["mandáselo al que dice que deja el café 🙄", "#C2412D"]] }
+  },
+  {
+    "id": "Flags", "archivo": "red-green-flags", "tema": "funk", "acento": "#C2412D", "dt": 84,
+    "portada": { "fondo": "#C2412D", "arriba": "RED FLAGS", "grande": "y green", "abajo": "flags de un cafetero", "chip": "¿cuántas tenés? 🚩",
+      "emojis": ["🚩", "💚", "🚩", "💚"] },
+    "rotulo": "{flagTexto}",
+    "items": [
+      { "tipo": "flag", "flag": "red", "titulo": "Lo recalienta en el micro", "src": "recortes/taza-microondas.png", "w": 640, "nota": "tres veces" },
+      { "tipo": "flag", "flag": "green", "titulo": "Te hace un café sin que se lo pidas", "src": "recortes/primer-sorbo.png", "w": 560, "nota": "amor verdadero" },
+      { "tipo": "flag", "flag": "red", "titulo": "Le pone tres de azúcar", "src": "recortes/visita-azucar.png", "w": 580, "nota": "y revuelve con ruido" },
+      { "tipo": "flag", "flag": "green", "titulo": "Huele el paquete al abrirlo", "src": "recortes/oler-paquete.png", "w": 560, "nota": "sabe lo que hace" },
+      { "tipo": "flag", "flag": "red", "titulo": "Lo deja enfriar y dice \"me gusta así\"", "src": "recortes/cuenta-tibio.png", "w": 520, "nota": "nadie le cree" },
+      { "tipo": "flag", "flag": "green", "titulo": "Muele el grano en el momento", "src": "recortes/manana-sin-apuro-55.png", "w": 720, "nota": "casate", "brilla": true }
+    ],
+    "final": { "titulo": "¿Cuántas red flags tenés?", "emojis": ["🚩", "💚", "🚩", "💚", "🚩", "💚"],
+      "chips": [["comentá: 0, 1, 2 o 3 🚩", "#C2412D"], ["mandáselo a tu red flag 😅", "#3C6A2A"]] }
+  },
+  {
+    "id": "Regalar", "archivo": "que-regalarle", "tema": "navidad", "acento": "#3C6A2A", "dt": 90, "nieve": true,
+    "portada": { "fondo": "#3C6A2A", "arriba": "QUÉ REGALARLE", "grande": "a cada", "abajo": "uno en Navidad", "chip": "🎁 guía rápida",
+      "stickers": ["recortes/suegra-70.png", "recortes/jefe-55.png", "recortes/tiene-todo-60.png", "recortes/caja-regalo-kraft.png"] },
+    "rotulo": "REGALO {n} DE {N}",
+    "items": [
+      { "titulo": "A tu suegra", "src": "recortes/suegra-70.png", "w": 600, "color": "#E7B9A6", "nota": "nada le viene bien", "regalo": "algo que use todos los días", "sello": "DIFÍCIL" },
+      { "titulo": "A tu jefe", "src": "recortes/jefe-55.png", "w": 620, "color": "#B7CBE0", "nota": "nunca tiene tiempo", "regalo": "un café en un minuto", "sello": "APURADO", "selloColor": "#3E6E9E" },
+      { "titulo": "Al que tiene todo", "src": "recortes/tiene-todo-60.png", "w": 680, "color": "#F0D79A", "nota": "\"no me regalen nada\"", "regalo": "¿cafetera de grano tiene? 🤔", "sello": "IMPOSIBLE", "selloColor": "#B7791F" },
+      { "titulo": "Al amigo invisible", "src": "recortes/caja-regalo-kraft.png", "w": 600, "color": "#D7C6E3", "nota": "presupuesto chico", "regalo": "un buen café en grano", "sello": "ZAFASTE", "selloColor": "#6B4E86" }
+    ],
+    "final": { "titulo": "Y si es para vos…", "revela": "recortes/regalatela-magnifica.png",
+      "chips": [["escribinos y te contamos qué hay disponible", "#3C6A2A"], ["mandáselo a quien no sabe qué regalar 🎁", "#C2412D"]] }
+  },
+  {
+    "id": "Entiende", "archivo": "solo-entiende", "tema": "pop", "acento": "#B7791F", "dt": 90,
+    "portada": { "fondo": "#B7791F", "arriba": "COSAS QUE SOLO", "grande": "entiende", "abajo": "el que toma café", "chip": "si te pasan todas, compartilo 👀",
+      "stickers": ["recortes/primer-sorbo.png", "recortes/oler-paquete.png", "recortes/hora-23-insomne.png"] },
+    "rotulo": "{n} DE {N}",
+    "items": [
+      { "titulo": "El primer sorbo", "src": "recortes/primer-sorbo.png", "w": 600, "color": "#F0D79A", "nota": "silencio, por favor", "sello": "PAZ", "selloColor": "#B7791F" },
+      { "titulo": "Abrir un paquete nuevo", "src": "recortes/oler-paquete.png", "w": 600, "color": "#C9DDA6", "nota": "y olerlo cinco veces", "sello": "AROMA", "selloColor": "#3C6A2A" },
+      { "titulo": "La taza que te olvidaste", "fondo": "taza-olvidada.jpg", "color": "#B7CBE0", "nota": "y ahora está fría 🥶", "sello": "OTRA VEZ", "selloColor": "#3E6E9E" },
+      { "titulo": "El café quemado", "src": "recortes/cara-decepcion-60.png", "w": 640, "color": "#E7B9A6", "nota": "que pagaste igual", "sello": "DOLOR" },
+      { "titulo": "El café de las 11 de la noche", "src": "recortes/hora-23-insomne.png", "w": 600, "color": "#D7C6E3", "nota": "error", "sello": "3 AM", "selloColor": "#6B4E86" }
+    ],
+    "final": { "titulo": "¿Cuál te pasa más?", "grid": ["recortes/primer-sorbo.png", "recortes/oler-paquete.png", "recortes/pedis-latte-real.png", "recortes/cara-decepcion-60.png", "recortes/hora-23-insomne.png"],
+      "numeros": true, "chips": [["comentá el número 👇", "#3C6A2A"], ["mandáselo a tu compañero de café ☕", "#B7791F"]] }
+  },
+  {
+    "id": "Horas", "archivo": "hora-por-hora", "tema": "house", "acento": "#3E6E9E", "dt": 105,
+    "portada": { "fondo": "#3E6E9E", "arriba": "TU CAFÉ", "grande": "hora", "abajo": "por hora", "chip": "¿cuál es el tuyo? ⏰",
+      "stickers": ["recortes/manana-sin-apuro-55.png", "recortes/hora-11-compu.png", "recortes/hora-17-merienda.png", "recortes/hora-23-insomne.png"] },
+    "rotulo": "{hora}",
+    "items": [
+      { "tipo": "hora", "hora": "07:00", "titulo": "El que te despierta", "src": "recortes/manana-sin-apuro-55.png", "w": 760, "color": "#F0D79A", "nota": "sin él, no hay persona", "sello": "MODO ON", "selloColor": "#B7791F" },
+      { "tipo": "hora", "hora": "11:00", "titulo": "El que te salva la mañana", "src": "recortes/hora-11-compu.png", "w": 600, "color": "#B7CBE0", "nota": "el segundo (y no el último)", "sello": "RESCATE", "selloColor": "#3E6E9E" },
+      { "tipo": "hora", "hora": "17:00", "titulo": "El de la merienda", "src": "recortes/hora-17-merienda.png", "w": 760, "color": "#E7B9A6", "nota": "con medialunas, obvio", "sello": "SAGRADO" },
+      { "tipo": "hora", "hora": "23:00", "titulo": "El que no tenías que tomar", "src": "recortes/hora-23-insomne.png", "w": 620, "color": "#D7C6E3", "nota": "son las 3 AM y seguís despierto", "sello": "ERROR", "selloColor": "#6B4E86" }
+    ],
+    "final": { "titulo": "¿Cuál es tu café favorito?", "grid": ["recortes/manana-sin-apuro-55.png", "recortes/hora-11-compu.png", "recortes/hora-17-merienda.png", "recortes/hora-23-insomne.png"],
+      "etiquetas": ["07", "11", "17", "23"], "chips": [["comentá la hora 👇", "#3C6A2A"], ["mandáselo al del café de las 23 😵", "#3E6E9E"]] }
+  }
+]
