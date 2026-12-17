@@ -1,10 +1,11 @@
 // 06 · Test: ¿qué cafetera va con vos? — preguntas con cuenta regresiva y opciones A/B.
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { Marco, PAL, Titulo, Linea, Bloque, Cierre, Etiqueta, Foto, En, lin, io, out, back, SERIF, SANS, MONO, DESTACADO } from './base';
+import { Marco, Titulo, Linea, Bloque, Cierre, Etiqueta, Foto, En, lin, io, out, back, SERIF, SANS, MONO, DESTACADO } from './base';
 
 export const DUR_A06 = 690;
-const P = PAL.ciruela;
+// verde oliva de la marca sobre crema (pedido de Lucas 17/12: nada de violeta)
+const P = { fondo: '#F3EEE6', tinta: '#101012', gris: '#7C776E', acento: '#5B6E32' };
 const Q0 = 70, DQ = 110, RES = Q0 + 3 * DQ, FIN = RES + 180;
 const PREG = [
   { q: 'A la mañana tenés…', a: '5 minutos', b: 'media hora' },
@@ -56,12 +57,12 @@ export const A06Test: React.FC = () => {
       <En a={RES} b={FIN}>
         <Etiqueta texto="RESULTADOS" desde={RES} hasta={FIN - 12} top={230} color={P.acento} />
         <Titulo a="Si sacaste" b="mayoría de A…" desde={RES + 2} hasta={RES + 80} top={300} size={80} />
-        <Foto src="espresso-magnifica.jpg" x={110} y={620} w={860} h={640} desde={RES + 8} hasta={RES + 78} foco="45% 55%" radio={30} />
-        <Bloque top={1310}><Linea texto="Automática de grano: botón, y listo." desde={RES + 16} hasta={RES + 80} size={50} peso={600} /></Bloque>
+        <Foto src="espresso-magnifica.jpg" x={255} y={530} w={570} h={760} desde={RES + 8} hasta={RES + 78} foco="50% 50%" zoom={[1.05, 1]} radio={30} />
+        <Bloque top={1325}><Linea texto="Automática de grano: botón, y listo." desde={RES + 16} hasta={RES + 80} size={50} peso={600} /></Bloque>
         {f >= RES + 88 && <>
           <Titulo a="Si sacaste" b="mayoría de B…" desde={RES + 90} hasta={FIN - 12} top={300} size={80} />
-          <Foto src="oler-paquete.jpg" x={110} y={620} w={860} h={640} desde={RES + 94} hasta={FIN - 14} foco="50% 30%" radio={30} />
-          <Bloque top={1310}><Linea texto="Te gusta el ritual: molinillo y cafetera manual." desde={RES + 102} hasta={FIN - 12} size={50} peso={600} /></Bloque>
+          <Foto src="oler-paquete.jpg" x={255} y={530} w={570} h={760} desde={RES + 94} hasta={FIN - 14} foco="50% 35%" zoom={[1.05, 1]} radio={30} />
+          <Bloque top={1325}><Linea texto="Te gusta el ritual: molinillo y cafetera manual." desde={RES + 102} hasta={FIN - 12} size={50} peso={600} /></Bloque>
         </>}
       </En>
       <Cierre desde={FIN} a="Comentá tus letras" b="y te decimos cuál." cta="Escribinos y te contamos qué hay disponible" top={560} ctaTop={1000} />
