@@ -14,6 +14,7 @@
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
+| 16/12 | Si no llegás a filmar tu reel esta semana: ¿subimos el reel de nicho "¿Qué cafetera va con vos?" (estilo Astra) el dom 20 a las 18 h desde la app? | Sí, con la etiqueta "Contenido con IA", sin hashtags ni precio |
 
 ## Decisiones de Lucas
 
@@ -33,6 +34,44 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 16/12/2026 · Mesa del miércoles (seguimiento)
+
+> Mesa corta hecha por el gerente en una sola pasada (propuestas y crítica de cada rol escritas por él, sin
+> sesiones separadas de cada agente).
+
+**Números (Metricool, 16/12 a la noche; la cuenta del 16/12 todavía no cargó).** Medianas: reels 180 (móvil 272), carruseles 159.
+- Reel 13/12 relato 1 con voz "Regalos de Navidad para todos": 123 vistas (0,7×), alcance 97, 0 guardados, 0 compartidos, **2,2 s de tiempo medio**: igual que el 8/12 (2,4 s), se van en el primer cuadro.
+- Carrusel 14/12 amigo invisible: 128 (0,8×), alcance 38, 0 guardados, 0 compartidos.
+- Carrusel 15/12 "Faltan 10 días" (con precio): 124 en un día (0,8×), alcance 36, 0 guardados, 0 compartidos.
+- Trial reel del aguinaldo: salió hoy a las 18 h, sin datos todavía.
+- Cuenta: 814 seguidores (+1 desde el lunes; meta 0 a +3). Vistas 14-15/12: 370. Cuentas que interactuaron: 6 por día (la meta era superar 45 en la semana).
+- **Meta de guardados o compartidos: 0 de 3 piezas** por ahora (faltan el 17 y el 18/12).
+- Programado hasta el domingo: 17/12 Marta con quiz (sin precio) y 18/12 aguinaldo (sin precio). Sin Dedica, sin Krups, sin promesas de fecha. OK. El domingo 20 no hay nada programado.
+- Ojo: el acta del lunes ponía los DMs el "mié 17/12", pero el 17 es jueves.
+
+**Propuestas.**
+- Creativo: (1) si el reel de Lucas no sale jue o vie, el dom 20 sube desde la app un reel de nicho estilo Astra ("¿Qué cafetera va con vos?", test A/B que pide comentar), marcado como contenido con IA; (2) los relatos con voz arrancan con texto grande en el primer cuadro (en enero).
+- Crecimiento: (1) los DMs a @almadelnorte.tostadores y @dcocinas.arg van el jue 17; (2) si el trial del aguinaldo pasa 272 vistas a las 48 h, Lucas lo comparte al feed.
+- Comunidad: (1) jueves 10-11 h, Lucas contesta cada respuesta del quiz de Marta con otra pregunta; (2) historia del viernes con el amigo invisible y "Mandáselo a…".
+- Ventas: (1) el carrusel del 18/12 suma "Si querés hacer la cuenta con tus números, escribinos por WhatsApp (link en la bio)"; (2) recordar los números del viernes.
+
+**Crítica cruzada.**
+- Analista: con 1 a 3 días de datos no hay conclusión sobre los carruseles. Lo único firme es el tiempo medio de los reels con voz (2,2 y 2,4 s).
+- Comunidad sobre ventas: de acuerdo con la línea de WhatsApp, siempre que la pregunta quede al final.
+- Creativo sobre crecimiento: compartir el trial al feed solo si pasa 272; si no, queda como prueba.
+- Ventas sobre creativo: el reel de nicho no lleva precio ni nombra modelos sin stock. Va con "Escribinos y te contamos qué hay disponible".
+- Crecimiento sobre comunidad: la historia del amigo invisible va el viernes y no compite con el aguinaldo del 18. El sticker del aguinaldo va primero.
+
+**Decisiones del gerente.**
+1. **Hecho (0 créditos):** carrusel del 18/12, línea de WhatsApp antes de la pregunta final. Nuevo id 472657486.
+2. DMs: Lucas los manda el **jue 17/12** (mismos textos del acta del 14/12).
+3. Trial del aguinaldo: si el vie 18 a las 18 h pasa 272 vistas, Lucas lo comparte al feed desde la app. Si no, queda como prueba.
+4. Si el reel de Lucas no sale jue o vie, el dom 20 a las 18 h sube desde la app `assets/img/ig/reels-nicho/test-que-cafetera.mp4` con la etiqueta "Contenido con IA", sin hashtags y sin precio (0 créditos). Va a Lucas como decisión.
+5. Para enero: los relatos con voz abren con el texto del gancho en el primer cuadro.
+6. Las metas de la semana no cambian. Se miden el viernes.
+
+**Disidencias.** Creativo quería subir el reel de nicho el sábado aunque Lucas filme. Se mantiene la regla de un reel de Lucas por semana como prioridad.
 
 ### 14/12/2026 · Mesa del lunes (semana del 14 al 20/12)
 
