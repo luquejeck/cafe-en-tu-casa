@@ -4,7 +4,8 @@ import { useCurrentFrame } from 'remotion';
 import { Marco, PAL, Titulo, Cierre, Etiqueta, Foto, En, lin, io, out, SERIF, SANS, MONO, MANO, DESTACADO } from './base';
 
 export const DUR_A05 = 690;
-const P = PAL.papel;
+// verde oliva de la marca (pedido de Lucas 18/12: lo naranja pasa a verde)
+const P = { ...PAL.papel, acento: '#5B6E32' };
 const E0 = 60, DE = 108, FIN = E0 + 5 * DE;
 const ENTRADAS = [
   { w: 'Ristretto', fon: '/ris·tré·to/', g: 's. m.', d: 'Espresso corto y concentrado: la misma dosis de café, con menos agua.', ej: '«Un ristretto, por favor.»', foto: 'espresso-magnifica.jpg', foco: '47% 72%' },
@@ -29,7 +30,7 @@ const Pagina: React.FC<{ i: number }> = ({ i }) => {
         <span>N.º 0{i + 1}</span><span>{e.w.toUpperCase().slice(0, 3)}—</span></div>
       <div style={{ position: 'absolute', left: 30, right: 30, top: 106, height: 2, background: P.tinta }} />
       <div style={{ position: 'absolute', left: 24, top: 150, ...DESTACADO, fontSize: 170, color: P.acento, lineHeight: 1,
-        letterSpacing: '-.02em', filter: `blur(${lin(f, s + 6, s + 16, 14, 0, out)}px)`, opacity: lin(f, s + 6, s + 14) }}>{e.w}{<span style={{ color: P.acento === '#5B6E32' ? '#A3C26A' : P.acento }}>.</span>}</div>
+        letterSpacing: '-.02em', filter: `blur(${lin(f, s + 6, s + 16, 14, 0, out)}px)`, opacity: lin(f, s + 6, s + 14) }}>{e.w}{<span style={{ color: P.acento }}>.</span>}</div>
       <div style={{ position: 'absolute', left: 30, top: 345, fontFamily: SANS, fontWeight: 500, fontSize: 34, color: P.gris, opacity: lin(f, s + 10, s + 18) }}>
         {e.fon} <span style={{ fontFamily: SANS, fontWeight: 700, marginLeft: 16 }}>{e.g}</span></div>
       <div style={{ position: 'absolute', left: 30, right: 40, top: 430, fontFamily: SANS, fontWeight: 500, fontSize: 52, lineHeight: 1.28, color: P.tinta, letterSpacing: '-.02em' }}>
