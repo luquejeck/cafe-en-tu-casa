@@ -35,6 +35,53 @@
 
 ## Actas
 
+### 18/12/2026 · Mesa del viernes (cierre)
+
+La corrió el gerente en una pasada, con los roles de la mesa (analista, creativo, crecimiento, comunidad, ventas, productor).
+
+**La semana (analista, Metricool al 18/12).**
+- Seguidores: 814 todo el período (+0 desde el miércoles).
+- Reel 13/12 (relato con voz): 128 views, alcance 99, 2,25 s de retención media, 0 guardados y 0 compartidos.
+- Carrusel 14/12 (amigo invisible): 138 views (0,8×), 0 guardados y 0 compartidos.
+- Carrusel 15/12 ("Faltan 10 días"): 125 views (0,8×), 1 comentario.
+- Carrusel 17/12 (quiz de Marta): 59 views, alcance 21, 1 comentario. Es lo más bajo del mes. Con 24 h encima, todavía puede subir algo.
+- Trial reel aguinaldo (16/12): 2 views. **No llegó a 272**, así que no se comparte al feed.
+- Carrusel aguinaldo (18/12, 10 h): todavía sin datos.
+- Cuenta: views 214 el 14/12, 156 el 15/12 y 41 el 16/12. Cuentas que interactuaron: 6, 6 y 1.
+- Meta "≥1 guardado o compartido en 3 piezas": **0 de 3**.
+- Reel de Lucas "El café de mi viejo": no aparece en los datos.
+
+**Propuestas y crítica cruzada.**
+- **Creativo.** Usar las 10 historias nuevas (foto con contexto) el finde y armar el reel del domingo con el Diccionario.
+  - El analista lo respalda: las historias con foto real de escena son lo único que no probamos esta semana, y no cuestan créditos.
+- **Comunidad.** Historias con stickers que pidan una respuesta de un toque (deslizador, quiz, encuesta).
+  - El analista marca que la interacción viene en 1–6 cuentas por día. Un sticker de toque es lo más barato para mover ese número. Responder DMs sigue siendo la palanca.
+- **Ventas.** Precio en historias el finde.
+  - Se rechaza: sin consultas registradas no hay dato de que el precio en historias convierta. Además, la Magnifica S es una sola unidad en tránsito. Queda para el lunes, con el dato de WhatsApp de Lucas.
+- **Crecimiento.** Compartir el trial reel aguinaldo al feed.
+  - Se rechaza: tuvo 2 views y no pasó la regla de 272.
+  - Sin pauta en diciembre: Lucas lo decidió el 14/12.
+
+**Decisiones del gerente.**
+1. **Historias del finde**, que sube Lucas desde la app, sin precio:
+   - Sábado: 05 "Domingo sin apuro" con deslizador ☕ y 06 "Cada uno con su café" con encuesta.
+   - Domingo: 07 "¿Cuántos cafés salen de un kilo?" con quiz (respuesta 130). A las 18 h, el reel del Diccionario compartido a historia.
+2. **Reel del domingo 20 a las 18 h:** el Diccionario, en verde, que sube Lucas desde la app. No se programa porque diciembre está en 20/20 créditos.
+3. **Metricool, 0 créditos:**
+   - Agregado el primer comentario en el post del 22/12 ("Café para 15") y en el del 24/12 ("La mañana del 25").
+   - Nuevos ids: 474728758 y 474728786.
+   - Los textos del 21, 22 y 24/12 se revisaron: sin precio, sin Dedica, sin Krups, sin palabras prohibidas.
+4. **Aprendizaje:**
+   - Los carruseles de lista o quiz de esta semana quedaron en 0,4–0,8× la mediana y con 0 guardados.
+   - El formato que más alcanzó fue el reel (99 cuentas).
+   - Las piezas de enero arrancan con reels de problema real y texto grande en el primer segundo. Los carruseles quedan para contenido de guardar (cuentas, medidas).
+
+**Backlog para el lunes 21.**
+- Rehacer el 29/12 "Propósitos 2027" como cuenta honesta.
+- Veredicto de E3.
+- Datos de WhatsApp y Mercado Libre de la semana (los pasa Lucas).
+- Ver cómo rindió el Diccionario del domingo frente a la mediana móvil de 272.
+
 ### 16/12/2026 · Mesa del miércoles (seguimiento)
 
 > Mesa corta hecha por el gerente en una sola pasada (propuestas y crítica de cada rol escritas por él, sin
