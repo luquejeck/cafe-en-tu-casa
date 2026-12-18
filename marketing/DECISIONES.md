@@ -14,12 +14,13 @@
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
-| 16/12 | Si no llegás a filmar tu reel esta semana: ¿subimos el reel de nicho "¿Qué cafetera va con vos?" (estilo Astra) el dom 20 a las 18 h desde la app? | Sí, con la etiqueta "Contenido con IA", sin hashtags ni precio |
+| 18/12 | Pauta chica en enero para salir de los mismos 814 | Sí: promocionar el mejor reel de la semana si pasa 3× la mediana, con un tope a definir por Lucas, avisando antes |
 
 ## Decisiones de Lucas
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 18/12 | Cambio de plan por números planos (815 → 814 seguidores en 2 meses; relatos con IA 2,2–2,4 s de retención; carruseles 0,4–0,8×) | Sí: 3 reels por semana (2 filmados por Lucas con guion del equipo + 1 animado del equipo). Se dejan los relatos con IA y los carruseles de lista. En enero se reciclan los dos mejores de octubre. Guiones de la semana del 21/12: `marketing/guiones/reels-filmados-semana-21-12.md`. Pauta de enero: pendiente. |
 | 14/12 | Pauta de $18.000 (umbral 333 a las 48 h, 17 al 24/12) | No: sin pauta publicitaria en diciembre |
 | 28/11 | El Gerente semanal reemplaza al reporte y al aplicador | Sí |
 | 28/11 | Analytics del sitio | No: se mide con los WhatsApp de Instagram |
