@@ -2,17 +2,16 @@ import json, subprocess, sys, os
 from PIL import Image
 F = '../../fotos/'
 H = [
- # archivo, etiqueta, linea1, linea2, precio, desplazamiento
- ('hora-23-insomne', 'ENCUESTA · VOTÁ ABAJO 👇', '¿Café después', 'de las 23?', False, 610),
- ('hora-17-merienda', 'LA MERIENDA', 'A las 5 de la tarde,', 'café para dos.', False, 200),
- ('hora-11-compu', 'HOME OFFICE', 'El café de las 11', 'es sagrado.', False, 290),
- ('oler-paquete', 'QUIZ · ADIVINÁ 👇', '¿Cuánto dura fresco', 'el grano abierto?', False, 560),
- ('primer-sorbo', 'MAGNIFICA S', 'El primer sorbo,', 'sin salir de casa.', True, 520),
- ('caja-regalo-kraft', 'REGALO DE NAVIDAD', 'Este año, el regalo', 'es para vos.', False, 260),
- ('tiene-todo-60', 'PREGUNTA 👇', '¿Qué le regalás', 'al que tiene todo?', False, 380),
- ('suegra-70', 'NAVIDAD EN FAMILIA', 'La suegra', 'probando tu café.', False, 590),
- ('jefe-55', 'MAGNIFICA S', 'Llegás tarde.', 'Tu café ya está.', True, 560),
- ('taza-microondas', 'ENCUESTA · VOTÁ ABAJO 👇', '¿Recalentás el café', 'en el microondas?', False, 90),
+ ('primero-de-enero', 'ENCUESTA · VOTÁ ABAJO 👇', '1 de enero:', '¿café o más sidra?', False, '45% 50%'),
+ ('iced-latte-magnifica', 'MAGNIFICA S', 'Hace calor.', 'Iced latte en casa.', True, '60% 50%'),
+ ('brindis-oficina', 'BRINDIS DE FIN DE AÑO', '¿Quién lleva el café', 'a la oficina?', False, '55% 50%'),
+ ('manana-manos-taza', 'MAGNIFICA S', 'Un botón.', 'Café recién molido.', True, '45% 50%'),
+ ('pareja-domingo-60', 'DOMINGO', 'Domingo sin apuro,', 'café en el sillón.', False, '70% 50%'),
+ ('familia-cafe-mesa', 'NAVIDAD EN FAMILIA', 'Cada uno', 'con su café.', False, '50% 50%'),
+ ('manana-sin-apuro-55', 'QUIZ · ADIVINÁ 👇', '¿Cuántos cafés', 'salen de un kilo?', False, '55% 50%'),
+ ('pareja-magnifica', 'REGALO DE NAVIDAD', 'Un regalo', 'para los dos.', False, '45% 50%'),
+ ('no-entraba-magnifica', 'MAGNIFICA S · 24 CM DE ANCHO', '¿Entra en', 'tu mesada?', False, '40% 50%'),
+ ('amigo-invisible-cafe', 'IDEAS DE REGALO 👇', 'Amigo invisible', 'para el cafetero.', False, '50% 50%'),
 ]
 plantilla = open('plantilla.html').read()
 datos = []
@@ -22,7 +21,8 @@ for i, (f, et, a, b, precio, off) in enumerate(H, 1):
     color = '#%02x%02x%02x' % franja
     pr = ('<div class="p1"><b>$1.199.494</b> por transferencia · 20% OFF</div>'
           '<div class="p2">o 9 cuotas sin interés de $166.596 en Mercado Libre</div>') if precio else ''
-    html = (plantilla.replace('{COLOR}', color).replace('{FOTO}', F + f + '.jpg').replace('{OFF}', str(off))
+    subprocess.run(['python3', '../../extender-foto.py', F + f + '.jpg', f'_base/{f}.jpg', '474'], check=True)
+    html = (plantilla.replace('{COLOR}', color).replace('{FOTO}', f'_base/{f}.jpg').replace('{OFF}', off)
             .replace('{ET}', et).replace('{A}', a).replace('{B}', b).replace('{PRECIO}', pr))
     open(f'_h{i}.html', 'w').write(html)
     datos.append((f'_h{i}.html', f'historia-{i:02d}-{f}.jpg'))
