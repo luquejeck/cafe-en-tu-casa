@@ -21,11 +21,11 @@ por Lucas + 1 animado del equipo. Sin relatos con IA ni carruseles de lista nuev
 - WhatsApp desde IG: que Lucas pase el número el viernes 25 o el sábado 26.
 **Por qué:** la semana pasada cayó a 1.009 vistas (−60 %), 2 guardados + compartidos (de 12) y +1 seguidor. El
 Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del aguinaldo: 132 vistas, 0 guardados.
-**Reels de la semana** (guiones en `marketing/guiones/reels-filmados-semana-21-12.md`):
+**Reels de la semana** (Lucas eligió el 21/12 los guiones de `marketing/guiones/reels-lucas-vuelve-a-camara.md`: 8 reels a cámara, dos por semana hasta el 16/1; F1 y F2 quedan de reserva):
 | Día | Reel | Quién lo sube |
 |---|---|---|
-| Mar 23/12 19 h | F1 "Me tocó hacer el café para todos" (filmado) | Lucas, desde la app |
-| Sáb 26/12 11 h | F2 "¿Cuál es el tuyo?" (filmado) | Lucas, desde la app |
+| Mar 23/12 19 h | #1 "Lo que nadie te dice antes de comprar una cafetera de grano" (Lucas a cámara) | Lucas, desde la app |
+| Sáb 26/12 11 h | #2 "¿Vale la pena una cafetera de grano?" (Lucas a cámara) | Lucas, desde la app |
 | Dom 27/12 11 h | "La cuenta del bar" (animado, `assets/img/ig/reels-dic/la-cuenta-bar.mp4`) | Lucas, desde la app |
 
 **Programado en Metricool (de transición, 0 créditos; diciembre 20/20):**
@@ -35,7 +35,7 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 | Mar 22/12 10 h | Café para 15 (carrusel) | activa (id 474728758) |
 | Jue 24/12 11 h | La mañana del 25 (reel) | activa (id 474728786) |
 | Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 452482099) |
-| Mar 29/12 10 h | Propósitos 2027 | **borrador desde el 21/12** (id 478375446): tenía porcentajes inventados. El hueco lo cubre un reel de Lucas si quiere. |
+| Mar 29/12 10 h | Propósitos 2027 | **borrador desde el 21/12** (id 478375446): tenía porcentajes inventados. El hueco lo cubre el reel #6 de Lucas (19 h). |
 | Jue 31/12 11 h | Tu 2026 en cafés (reel) | activa (id 452482365) |
 | Lun 5/1 10 h | Cápsula vs grano (carrusel) | activa, **precio corregido el 21/12** a $1.199.494 / 9 cuotas de $166.596 (id 478375429) |
 | Mié 7/1 10 h | Cortado o lágrima (carrusel) | activa (id 431574675), sin precio |

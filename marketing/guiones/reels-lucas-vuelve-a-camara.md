@@ -21,16 +21,29 @@
 - Si te trabás, cortá y volvé a decir la frase: los cortes rápidos ayudan a que la gente no se vaya.
 - Se mide a las 48 h: pasa si supera 272 vistas, retiene más de 6 s y tiene al menos 1 guardado o compartido.
 
-## Las 3 que grabaría primero
+## Elegidas por Lucas (21/12): #1, #2, #4, #5, #6, #7, #8 y #10
 
-| Orden | Idea | Por qué |
+Son 8 reels: dos por semana durante cuatro semanas. No van: #3 (torrado) y #9 (WhatsApp).
+Los reemplazan a F1 y F2 (`reels-filmados-semana-21-12.md`), que quedan de reserva.
+
+| Día | Reel | Hora |
 |---|---|---|
-| 1 | **#1 "Lo que nadie te dice antes de comprar una cafetera de grano"** (elegida) | La honestidad da confianza y se guarda. |
-| 2 | **#2 "Te respondo: ¿vale la pena?"** (elegida) | Responde la duda que frena la compra y lleva a WhatsApp. |
-| 3 | **#3 "Nunca le pongas este café a una cafetera de grano"** | Es el gancho más fuerte de la lista y tiene el mismo tono: el que sabe te avisa. |
+| Mar 23/12 | #1 Lo que nadie te dice antes de comprar | 19 h |
+| Sáb 26/12 | #2 ¿Vale la pena una cafetera de grano? | 11 h |
+| Mar 29/12 | #6 ¿Tu espresso sale aguado? (cubre el hueco del borrador) | 19 h |
+| Vie 2/1 | #4 Lo que te pregunto antes de recomendarte una | 19 h |
+| Mar 6/1 | #5 El botón que nadie toca | 19 h |
+| Vie 9/1 | #7 Cómo elegir café en grano en el súper | 19 h |
+| Mar 13/1 | #10 No te compres una si… | 19 h |
+| Vie 16/1 | #8 ¿Cuántos cafés salen de un kilo? | 19 h |
 
-Las tres juntas arman una serie: "Lo que te digo aunque te venda cafeteras". Si querés, ese es el texto fijo arriba de
-cada video.
+**Para grabar en dos tandas, con la misma ropa y la misma luz:**
+- **Tanda 1 (lun 22 o mar 23, en la cocina, 40 min):** #1, #2, #6 y #4. Necesitás la máquina con el cajón de la borra y
+  el depósito de agua a mano, una taza grande, un café aguado y uno con crema, una cinta métrica y el celular con
+  un chat de WhatsApp sin datos.
+- **Tanda 2 (antes del 6/1):** #5, #10 y #8 en la cocina (balanza, bolsa de 1 kg, frasco de instantáneo), y #7 en
+  el súper.
+- Cada video, en tomas cortas: decís una frase, cortás y seguís. No hace falta que salga de una.
 
 ## #1 · "Lo que nadie te dice antes de comprar una cafetera de grano"
 
@@ -66,7 +79,7 @@ Sale mejor si respondés un comentario o un WhatsApp real: lo ponés en pantalla
 **Caption:** ¿Vale la pena una cafetera de grano? Depende de cuánto café tomás. ☕ Hacé la cuenta: lo que gastás por semana en el bar, por 52. ¿Cuánto te da? Si querés, la hacemos juntos por WhatsApp (link en la bio). 👇
 **Portada:** la toma 1.
 
-## #3 · "Nunca le pongas este café a una cafetera de grano"
+## #3 · (no va)  "Nunca le pongas este café a una cafetera de grano"
 
 **Objetivo:** guardados y compartidos · **Duración:** 20–25 s · **Audio:** tu voz.
 **Quién lo manda a quién:** al que se compró una cafetera y le pone el café del súper de siempre.
@@ -168,7 +181,7 @@ que digas tiene que salir de tu balanza.
 **Caption:** ¿Cuántos cafés salen de un kilo de café en grano? Lo pesé: unos ___. ☕ Mandáselo al que dice que el café en grano es caro. ¿Cuánto habías dicho vos? 👇
 **Portada:** la toma 1.
 
-## #9 · "Qué pasa cuando me escribís por WhatsApp"
+## #9 · (no va)  "Qué pasa cuando me escribís por WhatsApp"
 
 **Objetivo:** consultas · **Duración:** 20–25 s · **Audio:** tu voz.
 **Quién lo manda a quién:** a quien está dudando y no se anima a escribir.
