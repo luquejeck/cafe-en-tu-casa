@@ -10,80 +10,50 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 
 ## Semana actual
 
-**Semana del 14 al 20/12/2026**
-**Foco:** que los guardados y compartidos no dependan de una sola pieza. Lucas pone la cara (reel desde la app) y
-hace la rutina de 10 min.
+**Semana del 21 al 27/12/2026 (Navidad)** · arranca el plan nuevo (Lucas, 18/12): 3 reels por semana, 2 filmados
+por Lucas + 1 animado del equipo. Sin relatos con IA ni carruseles de lista nuevos.
+**Foco:** que Lucas filme y suba los dos reels de la semana. Es lo único que movió los números en dos meses
+(su reel del 8/12: 480 vistas, 13 s de retención, 8 guardados).
 **Metas (analista):**
-- al menos 1 guardado o compartido en 3 piezas (amigo invisible 14/12, 5 errores 17/12, aguinaldo 18/12);
-- 0 a +3 seguidores;
-- cuentas que interactuaron por encima de 45;
-- el reel de Lucas por encima de 272 (mediana móvil).
-**Por qué:** la semana pasada hubo 2.511 vistas (+49 %), pero 10 de los 12 guardados + compartidos vinieron del
-reel de Lucas (466, 4,2×). Los carruseles "útiles" dieron 0,9× y 0 guardados.
-**Cambios (lunes 14/12, 0 créditos, productor):**
-- 15/12: sin la promesa "te confirmamos la fecha" y con primer comentario.
-- 17/12: "5 errores" pasa a ser la historia de Marta con quiz A/B/C, sin precio y con primer comentario.
-**Lucas:**
-- reel "El café de mi viejo" desde la app (jue 17 o vie 18 a las 18 h; si no, dom 20);
-- rutina de 10 min de lunes a viernes;
-- comentar en @almadelnorte.tostadores (lun) y en @dcocinas.arg (mar), y mandarles los DMs el mié 17;
-- números del viernes 18/12;
-- confirmar que el carrusel del 14/12 se publicó.
-Textos en `marketing/DECISIONES.md`, acta del 14/12.
-**Pauta:** no hay pauta en diciembre (Lucas, 14/12). Se vuelve a plantear en enero.
+- cada reel filmado por encima de 272 vistas (mediana) a las 48 h, con retención > 6 s y al menos 1 guardado o
+  compartido;
+- 815 → 815-818 seguidores;
+- WhatsApp desde IG: que Lucas pase el número el viernes 25 o el sábado 26.
+**Por qué:** la semana pasada cayó a 1.009 vistas (−60 %), 2 guardados + compartidos (de 12) y +1 seguidor. El
+Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del aguinaldo: 132 vistas, 0 guardados.
+**Reels de la semana** (guiones en `marketing/guiones/reels-filmados-semana-21-12.md`):
+| Día | Reel | Quién lo sube |
+|---|---|---|
+| Mar 23/12 19 h | F1 "Me tocó hacer el café para todos" (filmado) | Lucas, desde la app |
+| Sáb 26/12 11 h | F2 "¿Cuál es el tuyo?" (filmado) | Lucas, desde la app |
+| Dom 27/12 11 h | "La cuenta del bar" (animado, `assets/img/ig/reels-dic/la-cuenta-bar.mp4`) | Lucas, desde la app |
 
-**Rutina de 10 min (comunidad):** 3 min para contestar, 4 min para comentar en 5 cuentas y 3 min para una historia
-con sticker.
-- Lun: amigo invisible, encuesta.
-- Mar: quiz "¿cuántos cafés salen de un kilo?" (130).
-- Mié 10 h: foto del café de la mañana, "¿cortado o latte?".
-- Jue: quiz de Marta con link al post.
-- Vie: aguinaldo, encuesta "¿gusto o cuentas?", y pregunta "¿Cuál fue tu error con tu primera cafetera?".
-Todas las historias llevan "Mandáselo a…". Respuestas con las plantillas del acta: nada de fechas, ni Dedica, ni
-Krups, ni "fotos de la caja".
+**Programado en Metricool (de transición, 0 créditos; diciembre 20/20):**
+| Fecha | Pieza | Estado |
+|---|---|---|
+| Lun 21/12 10 h | Traductor del café (carrusel) | activa |
+| Mar 22/12 10 h | Café para 15 (carrusel) | activa (id 474728758) |
+| Jue 24/12 11 h | La mañana del 25 (reel) | activa (id 474728786) |
+| Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 452482099) |
+| Mar 29/12 10 h | Propósitos 2027 | **borrador desde el 21/12** (id 478375446): tenía porcentajes inventados. El hueco lo cubre un reel de Lucas si quiere. |
+| Jue 31/12 11 h | Tu 2026 en cafés (reel) | activa (id 452482365) |
+| Lun 5/1 10 h | Cápsula vs grano (carrusel) | activa, **precio corregido el 21/12** a $1.199.494 / 9 cuotas de $166.596 (id 478375429) |
+| Mié 7/1 10 h | Cortado o lágrima (carrusel) | activa (id 431574675), sin precio |
 
-**Stock:** Dedica sin stock, fuera de todas las piezas. Magnifica S: una unidad en camino. Si se vende, Lucas
-avisa ese día y pasan a borrador las piezas con precio (15/12 y 29/12). Ventas tiene listo el protocolo (borrador
-y `stock:false` en `productos.js`).
+**Pauta:** no hay en diciembre (Lucas, 14/12). Enero: pendiente el tope (ver Pendientes de Lucas).
+**Stock:** Dedica sin stock, fuera de todo. Magnifica S: una unidad en camino. Krups: no.
+**Herramientas nuevas (21/12):** widget de iPhone "Números de Instagram" (https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW,
+se actualiza en cada mesa) y tablero con datos de Metricool (https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7).
 
-**Pendiente para la mesa del 21/12:**
-- rehacer el 29/12 "Propósitos 2027" como la cuenta honesta ($3.538 × 365 ≈ $1.290.000 si tomás uno por día
-  afuera, valores aproximados);
-- veredicto de E3.
-
-**Diciembre en Metricool (2/12, noche, pedido de Lucas "todo diciembre, nada de fotos sueltas"):** 20 de 20
-créditos. Cero fotos sueltas desde el 3/12: 9 carruseles + 6 reels. Sin Dedica, precio solo en 15/12.
-| Fecha | Pieza | Formato | Estado |
-|---|---|---|---|
-| Jue 3/12 18:00 | Rubén ep.1 "¿Cuánto es por año?" | reel | activa |
-| Vie 4/12 10:00 | Cómo toma el café cada uno en tu familia | carrusel | activa |
-| Mar 8/12 18:00 | "¿Alguien hace café?" (las 5 fiestas) | reel | activa (nueva, ex borrador A/B) |
-| Mié 9/12 10:00 | Home office: 5 reuniones que podían ser un mail | carrusel | activa (era foto suelta) |
-| Jue 10/12 10:00 | Dos vecinos | carrusel | activa |
-| Vie 11/12 10:00 | Cómo elegir café en grano en el súper (primera línea con búsqueda, 9/12) | carrusel | activa (id 461498056) |
-| Dom 13/12 18:00 | Relato 1 "Siempre último en la lista" con voz (Andrea) | reel | activa (id 464307155; voz puesta el 11/12, decisión de Lucas) |
-| Lun 14/12 10:00 | Amigo invisible: 6 regalos para el que ama el café | carrusel | activa (nueva) |
-| Mar 15/12 10:00 | Faltan 10 días (Magnifica, con precio; sin promesa de fecha desde el 14/12) | carrusel | activa (editada 14/12) |
-| Mié 16/12 18:00 | Aguinaldo con voz "Cobraste el aguinaldo: mirá cuánto dura" (música funk; pedido de Lucas 10/12) | trial reel | activa (id 463196493), sale con voz (Lucas 10/12: "subirlas igual", sin esperar Starter). "Las mañanas a las apuradas" pasa a enero. |
-| Jue 17/12 10:00 | 5 errores: "Marta, 56… ¿Qué se olvidó?" quiz A/B/C, sin precio | carrusel | activa (editada 14/12) |
-| Vie 18/12 10:00 | Aguinaldo: "Cobraste el aguinaldo. Ya tiene dueño." (6 placas) | carrusel | activa (id 463196580). "Regalátela: 5 señales" pasa a enero. |
-| Lun 21/12 10:00 | Traductor del café ("Lo que digo / Lo que significa", pedido de Lucas 10/12) | carrusel | activa (id 462645512; reemplaza a "Por dentro", que pasa a enero) |
-| Mar 22/12 10:00 | 15 en la mesa, una cafetera | carrusel | activa (nueva, ex borrador Dedica) |
-| Jue 24/12 11:00 | La mañana del 25 (Nochebuena) | reel | activa (nueva) |
-| Lun 28/12 10:00 | Iced latte en 3 pasos | carrusel | activa |
-| Mar 29/12 10:00 | Propósitos 2027 (sin precio) → rehacer como cuenta de plata honesta (mesa del 21/12) | carrusel | activa (era foto suelta con precio) |
-| Jue 31/12 11:00 | Tu 2026 en cafés (fin de año) | reel | activa (nueva) |
-| 4/12 | Borrador viejo de la Dedica | — | borrador: Lucas lo borra en la app |
-
-Fotos de las fiestas (Flow, 3/12): ya están en las piezas del 8, 14, 22, 24, 28, 29 y 31/12 (editadas, 0 créditos).
-Voz de los relatos (3/12): hecha con ElevenLabs (voz Andrea) y filmada; falta el plan Starter para uso comercial.
-Con el sí de Lucas se editan los posts del 13 y 16/12 (0 créditos). El iced latte del 28/12 ya no nombra a la Dedica.
+**Pendiente para la mesa del mié 23/12:** vistas del Traductor (21/12) y de Café para 15 (22/12); confirmar si F1
+salió.
 
 ## Experimentos activos
 
 | # | Experimento | Hipótesis | Cómo se mide | Empieza | Veredicto el |
 |---|---|---|---|---|---|
 | E3 | Rutina diaria de comunidad (15 min de Lucas). | Sube el alcance de las piezas propias entre seguidores. | Alcance medio de fotos y carruseles (sin cambiar la métrica). Se anotan los días cumplidos: con menos de 3, "no concluyente por ejecución". | 30/11 | 21/12 (va perdiendo: +13 %) |
+| E6 | Reels filmados por Lucas (2 por semana, guion del equipo). | Pasan la mediana y retienen más que los relatos con IA. | Vistas a 48 h vs 272, retención > 6 s y ≥1 guardado o compartido. | 23/12 | 4/1 |
 | E5 | Rutina de 10 min de lunes a viernes, con historia con sticker y "Mandáselo a…". | Las cuentas que interactuaron suben sobre la base de 45 por semana. | Cuentas que interactuaron + días cumplidos (historias y captura del viernes). | 4/1 | 15/1 |
 | E4 | Primer reel en colaboración con una cuenta de café o cocina. | Una colaboración trae más seguidores que un mes de piezas. | Seguidores ganados la semana del reel. | a definir | — |
 
@@ -148,3 +118,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 7-13/12 | 813 | +3 | 2.511 (+49 %) | sin dato | sin dato | 12 (10 del reel de Lucas) | sin dato (primer viernes: 18/12) | ventas ML 0 · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato |
 | 14-16/12 (mié) | 814 | +1 | 370 (14-15/12; 16/12 sin cargar) | sin dato | sin dato | 0 (amigo invisible, 15/12 y relato 13/12 en 0) | sin dato (primer viernes: 18/12) | mesa del mié: 18/12 con línea de WhatsApp, DMs el jue 17, plan B de reel dom 20 |
 | 14-18/12 (cierre vie) | 814 | +1 | ~491 (14-16/12; 17-18/12 sin cargar) | sin dato | sin dato | 0 (meta 0/3: 13, 14, 15 y 17/12 en 0) | sin dato | ventas ML sin dato · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato · trial aguinaldo 2 views (no pasa 272) · 1.º comentario agregado a 22 y 24/12 |
+| 14-20/12 | 815 | +1 | 1.009 (14-19/12, −60 %; 20/12 sin cargar) | 28 cuentas que interactuaron | sin dato | 2 (Diccionario 2; aguinaldo 0) | sin dato | ventas sin dato · WA sin dato · Diccionario trial 79 vistas, 3,6 s · aguinaldo carrusel 132 vistas · 29/12 a borrador · 5/1 precio corregido |

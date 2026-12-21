@@ -36,6 +36,25 @@
 
 ## Actas
 
+### 21/12/2026 · Mesa del lunes (corrida semanal)
+
+Mesa en una pasada: el gerente hizo de analista, creativo, productor, crecimiento, comunidad y ventas.
+- **Números 14-19/12:** 1.009 vistas (−60 % vs 2.511), 28 cuentas que interactuaron, 815 seguidores (+1; 2 ganados,
+  0 perdidos), 2 guardados + compartidos. WhatsApp sin dato. Lucas no contestó los mails de la semana.
+- **Decisión 1 (productor, 0 créditos):** el 29/12 "Propósitos 2027" pasa a borrador (id 478375446). Tenía
+  porcentajes inventados y era un carrusel de lista, que el plan nuevo deja.
+- **Decisión 2 (ventas, 0 créditos):** el carrusel del 5/1 tenía el precio viejo ($1.205.521 / $167.433). Corregido a
+  $1.199.494 por transferencia o 9 cuotas sin interés de $166.596, con "Escribinos y te contamos qué hay
+  disponible" (id 478375429). La página del calendario también quedó con el precio nuevo.
+- **Decisión 3 (creativo):** esta semana van los reels del plan nuevo: F1 (mar 23, 19 h), F2 (sáb 26, 11 h) y "La
+  cuenta del bar" (dom 27, 11 h). Lo programado del 21 al 31/12 queda como transición.
+- **Experimento E6 (nuevo):** reels filmados por Lucas vs mediana 272; pasa si supera 272 a las 48 h, con retención
+  > 6 s y al menos 1 guardado o compartido. El trial del Diccionario se cierra como fallido.
+- **E3:** sin datos de días cumplidos: no concluyente por ejecución.
+- **Pendientes viejos del 28/11:** los 4 tostadores ya están en `colaboraciones.md` y el sitio ya tiene "Hola, vengo
+  de Instagram". Cerrados.
+- **Para Lucas:** tope de pauta de enero, filmar F1 y F2, y qué hacer con el hueco del 29/12.
+
 ### 21/12/2026 · Dato para la mesa del lunes (lo pidió Lucas)
 
 **Resultado del Diccionario** (reel de prueba, subido el 18/12 a las 12:59):
