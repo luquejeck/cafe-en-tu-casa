@@ -102,7 +102,7 @@ PIEZAS = {
     V(3.0, 6.6), T(3.05, 4.45, 215, [('El agua está divina.', 600, M)]), T(5.0, 6.5, 205, [('Un hielito y listo.', 600, M)]),
     V(7.7, 9.55, a=.5), T(7.9, 9.5, 300, [('Hay gente así.', 600, 94), ('La queremos.', 600, 94)], ali='d', x=1000), L(8.4, 9.5, 545, xd=1000)]),
  'v2': dict(dur=11.5, capas=lambda: [
-    V(0, 90, alto=640, a=.30), T(0, 3.0, 262, [('¿Cuál sos?', 600, 150)]), T(3.75, 8.4, 262, [('¿Cuál sos?', 600, 150)], paso=.05), 
+    V(0, 90, alto=640, a=.30), T(0, 3.0, 232, [('¿Cuál sos?', 600, 150)]), T(3.75, 8.4, 232, [('¿Cuál sos?', 600, 150)], paso=.05), 
     FI(1.0, 3.0, 'A', (540, 1225), fondo=OLIVA, tinta=BLANCO), T(1.05, 3.0, 1290, [('Cortado.', 600, M), ('Café y un chorrito de leche.', 500, P_)], TINTA, sombra=0),
     FI(4.0, 5.85, 'B', (540, 1225), fondo=OLIVA, tinta=BLANCO), T(4.05, 5.85, 1290, [('Capuchino.', 600, M), ('Café, leche y mucha espuma.', 500, P_)], TINTA, sombra=0),
     FI(6.75, 8.4, 'C', (540, 1370), fondo=OLIVA, tinta=BLANCO), T(6.8, 8.4, 1425, [('Latte.', 600, M), ('Mucha leche, poca espuma.', 500, P_)], TINTA, sombra=0),
@@ -112,14 +112,14 @@ PIEZAS = {
     T(6.45, 7.66, 330, [('Todavía no.', 600, G)], TINTA, sombra=0),
     T(9.75, 99, 285, [('Ahora sí.', 600, G), ('Buen día.', 600, G)], TINTA, sombra=0), T(10.7, 99, 1372, [('Mandáselo al que no se le puede hablar.', 600, 42)], sombra=.6), L(11.0, 99, 1442)]),
  'v4': dict(dur=13.0, capas=lambda: [
-    V(0, 2.3, alto=760, a=.5), T(0, 2.2, 270, [('Elegí uno:', 600, G), ('¿cuál llega primero?', 600, 100)])]
-    +[FI(0, 10.1 if k == 2 else 9.4, 'ABC'[k], pos_v4(k), r=40) for k in (0, 1, 2)]
-    +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el C.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, P_)], TINTA, sombra=0), L(11.9, 99, 1446, TINTA, OLIVA, sombra=0)]),
+    V(0, 1.75, alto=760, a=.35), T(0, 1.7, 250, [('Elegí uno:', 600, G), ('¿cuál llega primero?', 600, 100)])]
+    +[FI(0, 10.1 if k == 2 else 9.4, 'CBA'[k], pos_v4(k), r=40) for k in (0, 1, 2)]
+    +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el A.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, P_)], TINTA, sombra=0), L(11.9, 99, 1446, TINTA, OLIVA, sombra=0)]),
  'v5': dict(dur=13.6, foto=Foto(10.5, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.10, (.75, .8)), capas=lambda: [
     V(0, 2.9, a=.35), T(0, 2.75, 270, [('¿Qué pasa cuando', 600, 108), ('apretás el botón?', 600, 108)]),
-    V(3.0, 10.4, a=.3), T(3.05, 5.35, 300, [('Muele.', 600, 150)]), T(5.65, 7.75, 300, [('Moja.', 600, 150)]), T(8.0, 10.35, 300, [('Sirve.', 600, 150)]),
+    V(3.0, 10.4, a=.3), T(3.05, 5.35, 1190, [('Muele.', 600, 150)]), T(5.65, 7.75, 215, [('Moja.', 600, 150)]), T(8.0, 10.35, 300, [('Sirve.', 600, 150)]),
     T(3.05, 10.35, 1440, [('Representación ilustrativa.', 500, 34)], sombra=.7),
-    V(10.5, 99, alto=900, a=.55), T(10.65, 99, 290, [('Vos, un botón.', 600, G), ('El resto lo hace sola.', 600, 98)]), T(11.6, 99, 1392, [('Precios en el link de la bio.', 600, P_)], sombra=.7), L(11.8, 99, 1466)]),
+    V(10.5, 99, alto=900, a=.55), T(10.65, 99, 225, [('Vos, un botón.', 600, G), ('El resto lo hace sola.', 600, 98)]), L(11.3, 99, 470)]),
 }
 def fotograma(pz, car, t, capas, cache={}):
     f = pz.get('foto')
