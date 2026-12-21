@@ -36,6 +36,21 @@
 
 ## Actas
 
+### 21/12/2026 · Dato para la mesa del lunes (lo pidió Lucas)
+
+**Resultado del Diccionario** (reel de prueba, subido el 18/12 a las 12:59):
+- 79 views, alcance 76, 3,6 s de retención media, 2 guardados, 3 likes.
+- El 85 % lo pasó en los primeros 3 s.
+- Como comparación, "¿Cuál es tu preferido?" (8/12) tuvo 480 views, 13 s de retención y 8 guardados.
+
+**Lectura:** falla el arranque, no la idea. Los reels que retienen muestran la cafetera o un número fuerte en el primer segundo.
+
+**Decisión:** el Diccionario no pasa al feed. Los reels que se prueben de acá en adelante arrancan con la máquina sirviendo y la pregunta en pantalla, como el del 8/12. Esto confirma el plan del 18/12 (reels filmados).
+
+**Herramientas nuevas:**
+- Widget de iPhone "Números de Instagram" (`widgets/numeros-ig/`). Su `data.json` se actualiza en cada mesa.
+- Tablero web "Tablero de Instagram", en vivo desde Metricool.
+
 ### 18/12/2026 · Mesa del viernes (cierre)
 
 La corrió el gerente en una pasada, con los roles de la mesa (analista, creativo, crecimiento, comunidad, ventas, productor).
