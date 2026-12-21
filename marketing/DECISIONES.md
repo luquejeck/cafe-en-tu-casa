@@ -36,6 +36,28 @@
 
 ## Actas
 
+### 21/12/2026 · Mesa extraordinaria: videos en 3D (pedido de Lucas)
+**Participaron:** analista, creativo, productor, crecimiento, comunidad y ventas; cada uno propuso y votó por separado (5, 4, 3, 2, 1 puntos). Brief y boleta en `marketing/mesa-3d/`.
+**Investigación:** el modelo nuevo mejora en noción espacial, 3D, simulación y video por código. Para nosotros el salto es pasar de placas y fotos a **escenas 3D con luz y materiales reales** (Blender, `instagram/blender/`), sin gastar créditos.
+**19 propuestas → 10 ideas → votos (90 puntos):**
+
+| # | Idea | Analista | Creativo | Productor | Crecim. | Comunidad | Ventas | Total |
+|---|---|---|---|---|---|---|---|---|
+| 1 | La pileta más chica | – | 4 | 4 | 4 | 3 | 2 | **17** |
+| 2 | Cortado al medio | 3 | 3 | 5 | 2 | – | 3 | **16** |
+| 3 | No me hables (dominó) | – | 5 | 3 | 3 | 2 | – | **13** |
+| 4 | ¿Cuál llega primero? | 2 | 2 | – | 5 | 4 | – | **13** |
+| 5 | Adentro del botón | 4 | 1 | 2 | – | – | 4 | **11** |
+| 6 | Un kilo | 1 | – | 1 | – | 1 | 5 | 8 |
+| 7 | Tu año en tazas | 5 | – | – | 1 | – | 1 | 7 |
+| 8 | ¿Qué número sos? | – | – | – | – | 5 | – | 5 |
+| 9 | ¿Cuántos granos hay? | – | – | – | – | – | – | 0 |
+| 10 | Café de verano | – | – | – | – | – | – | 0 |
+
+**Se producen las 5 primeras.** Mejoras tomadas de los votos: la última ficha duda en silencio (creativo), gana el que viene último y no se cuenta en la portada (crecimiento), letra fija A/B/C (productor), interior rotulado "representación ilustrativa" (creativo).
+**Advertencia del analista:** no tenemos datos propios de 3D; lo que respalda es el tema, no la técnica. **Se mide** a 48 h contra la mediana de 272 vistas, tiempo medio y salto antes de 3 s. Si dos de los cinco superan los 6 s de tiempo medio, el 3D queda como formato fijo.
+**No se programa nada** hasta que Lucas los apruebe (Metricool está en 20/20 en diciembre).
+
 ### 21/12/2026 · Mesa del lunes (corrida semanal)
 
 Mesa en una pasada: el gerente hizo de analista, creativo, productor, crecimiento, comunidad y ventas.
