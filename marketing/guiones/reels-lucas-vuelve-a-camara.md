@@ -49,23 +49,6 @@ Decí solo lo que hacés vos con tu máquina. Antes de grabar, confirmá cada pa
 **Caption:** Lo que nadie te dice antes de comprar una cafetera de grano: vaciar el cajón de la borra, cambiar el agua y descalcificar cuando avisa. ☕ Guardalo si estás por comprar una. ¿Esto te frenaría? 👇
 **Portada:** la toma 1 con el texto.
 
-## #10 · "Adiviná qué café es por el sonido"
-
-**Objetivo:** comentarios y retención · **Duración:** 15–20 s · **Audio:** solo el sonido real (se pide subir el volumen).
-**Quién lo manda a quién:** al amigo cafetero, como desafío.
-
-| # | Toma | Texto en pantalla | s |
-|---|---|---|---|
-| 1 | Vos a cámara con el dedo en los labios ("shh") | **Subí el volumen 🔊 ¿Qué café es?** | 0–3 |
-| 2 | Pantalla tapada (tu mano delante de la lente) y solo se oye el molido | Sonido 1 | 3–6 |
-| 3 | Pantalla tapada, solo el vaporizador espumando | Sonido 2 | 6–9 |
-| 4 | Pantalla tapada, el café cayendo en la taza | Sonido 3 | 9–12 |
-| 5 | Vos a cámara | **¿Cuántos adivinaste? Respuestas en el primer comentario 👇** | 12–16 |
-
-**Caption:** Subí el volumen: ¿qué es cada sonido? ☕🔊 Mandáselo a quien se cree experto en café. Respuestas en el primer comentario. 👇
-**Primer comentario:** 1: el molinillo moliendo el grano. 2: el vaporizador espumando la leche. 3: el espresso cayendo. ¿Cuántos sacaste?
-**Portada:** la toma 1.
-
 ## #2 · "Te respondo: ¿vale la pena una cafetera de grano?"
 
 **Objetivo:** consultas y comentarios · **Duración:** 25–30 s · **Audio:** tu voz.
