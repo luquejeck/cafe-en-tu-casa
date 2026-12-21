@@ -66,8 +66,8 @@ class Velo:
         q = (1 if s.t0 <= 0 else cl((t-s.t0)/.3))*(cl((s.t1-t)/.3) if s.t1 < 90 else 1)
         if s.t0 <= t < s.t1 and q > 0: im.alpha_composite(con_alfa(s.im, q), (0, s.y))
 class Logo:
-    def __init__(s, t0, t1, y, color=BLANCO, punto=OLCL, tam=44, sombra=.5):
-        pal, an = linea('Café en tu Casa', 600, tam, color, sombra, -.02); d = int(tam*.42); ancho = d+tam*.34+an; x = (W-ancho)/2; s.t0, s.t1, s.y = t0, t1, y; k = 4; b = Image.new('RGBA', (d*k,)*2, (0, 0, 0, 0)); ImageDraw.Draw(b).ellipse((0, 0, d*k-1, d*k-1), fill=punto+(255,)); s.b = b.resize((d, d), 1); s.bx = int(x); s.by = int(tam*1.02-tam*.36-d/2); s.p = [(im, x+d+tam*.34+dx) for im, dx in pal]
+    def __init__(s, t0, t1, y, color=BLANCO, punto=OLCL, tam=44, sombra=.5, xd=None):
+        pal, an = linea('Café en tu Casa', 600, tam, color, sombra, -.02); d = int(tam*.42); ancho = d+tam*.34+an; x = xd-ancho if xd else (W-ancho)/2; s.t0, s.t1, s.y = t0, t1, y; k = 4; b = Image.new('RGBA', (d*k,)*2, (0, 0, 0, 0)); ImageDraw.Draw(b).ellipse((0, 0, d*k-1, d*k-1), fill=punto+(255,)); s.b = b.resize((d, d), 1); s.bx = int(x); s.by = int(tam*1.02-tam*.36-d/2); s.p = [(im, x+d+tam*.34+dx) for im, dx in pal]
     def pintar(s, im, t, ctx):
         if not s.t0 <= t < s.t1: return
         q = sale((t-s.t0)/.5)*(1-cl((t-(s.t1-.2))/.2) if s.t1 < 90 else 1); im.alpha_composite(con_alfa(s.b, q), (s.bx, s.y+s.by))
@@ -77,6 +77,18 @@ class Foto:
     def __init__(s, t0, ruta, z0=1.0, z1=1.07, foco=(.5, .5)): s.t0 = t0; s.im = Image.open(os.path.join(RAIZ, ruta)).convert('RGB'); s.z = (z0, z1); s.f = foco
     def cuadro(s, t):
         k = (t-s.t0)/3; z = s.z[0]+(s.z[1]-s.z[0])*k; w, h = s.im.size; e = max(W/w, H/h)*z; cw, ch = W/e, H/e; x = (w-cw)*s.f[0]; y = (h-ch)*s.f[1]; return s.im.resize((W, H), Image.LANCZOS, box=(x, y, x+cw, y+ch))
+def cerco_suave(im):
+    """v1: el follaje del fondo se desenfoca (con muestras bajas titila); lo de adelante no se toca."""
+    from scipy.ndimage import label, gaussian_filter, binary_opening, binary_dilation, minimum_filter
+    a = np.asarray(im).astype('f4'); m = (a[..., 1] > a[..., 2]*1.45) & (a[..., 1] >= a[..., 0]*.98) & (a[..., 1] < 165); m = binary_opening(m, iterations=1); l, n = label(m)
+    if not n: return im
+    top = np.bincount(l[:40].ravel(), minlength=n+1); top[0] = 0; cu = np.bincount(l.ravel()); ok = np.zeros(n+1, bool); alt = np.where(l.any(1))[0].max() if n else 0
+    k = int(top.argmax()); 
+    if top[k] < 500: return im
+    fila = np.where((l == k).any(1))[0].max(); ids = np.unique(l[:fila]); ids = ids[ids > 0]
+    cand = np.isin(l, ids); cand[fila+1:] = False
+    v = a[..., 1]; bw = cand.astype('f4'); s = 7.; den = gaussian_filter(bw, s)+1e-4; q = np.stack([gaussian_filter(a[..., c]*bw, s)/den for c in range(3)], -1)
+    w = gaussian_filter(minimum_filter(bw, 3), .8)[..., None]; return Image.fromarray((a*(1-w)+q*w).clip(0, 255).astype('u1'))
 def pos_v4(k):
     P = json.load(open(os.path.join(AQUI, 'v4_pos.json')))
     def f(t):
@@ -85,10 +97,10 @@ def pos_v4(k):
 T, V, FI, L = Texto, Velo, Ficha, Logo
 G, M, P_ = 118, 92, 46                                 # título, título chico, epígrafe
 PIEZAS = {
- 'v1': dict(dur=10.5, capas=lambda: [
+ 'v1': dict(dur=10.5, limpiar=cerco_suave, capas=lambda: [
     T(0, 2.35, 232, [('35 grados.', 600, 128), ('Y vos: “me hago un cafecito”.', 600, 66)], TINTA, sombra=0),
-    V(3.0, 6.6), T(3.05, 4.45, 330, [('El agua está divina.', 600, M)]), T(5.0, 6.5, 330, [('Un hielito y listo.', 600, M)]),
-    V(7.7, 9.55, a=.5), T(7.9, 9.5, 300, [('Hay gente así.', 600, G), ('La queremos.', 600, G)]), T(8.35, 9.5, 1300, [('Mandáselo.', 600, P_)], TINTA, sombra=0) , L(8.5, 9.5, 1400, TINTA, OLIVA, sombra=0)]),
+    V(3.0, 6.6), T(3.05, 4.45, 215, [('El agua está divina.', 600, M)]), T(5.0, 6.5, 205, [('Un hielito y listo.', 600, M)]),
+    V(7.7, 9.55, a=.5), T(7.9, 9.5, 300, [('Hay gente así.', 600, 94), ('La queremos.', 600, 94)], ali='d', x=1000), L(8.4, 9.5, 545, xd=1000)]),
  'v2': dict(dur=11.5, capas=lambda: [
     V(0, 90, alto=640, a=.30), T(0, 3.0, 262, [('¿Cuál sos?', 600, 150)]), T(3.75, 8.4, 262, [('¿Cuál sos?', 600, 150)], paso=.05), 
     FI(1.0, 3.0, 'A', (540, 1225), fondo=OLIVA, tinta=BLANCO), T(1.05, 3.0, 1290, [('Cortado.', 600, M), ('Café y un chorrito de leche.', 500, P_)], TINTA, sombra=0),
@@ -115,7 +127,9 @@ def fotograma(pz, car, t, capas, cache={}):
     else:
         n = int(round(t*FPS))+1; r = f'{car}/{n:04d}.png'
         while not os.path.exists(r) and n > 1: n -= 1; r = f'{car}/{n:04d}.png'
-        im = Image.open(r).convert('RGB').resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 55, 2))
+        im = Image.open(r).convert('RGB')
+        if pz.get('limpiar'): im = pz['limpiar'](im)
+        im = im.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 55, 2))
     im = im.convert('RGBA')
     for c in capas: c.pintar(im, t, None)
     a = np.asarray(im.convert('RGB')).astype('i2'); g = cache.setdefault('g', [np.random.default_rng(i).normal(0, 2.1, (H, W, 1)).astype('i2') for i in range(6)]); return np.clip(a+g[int(t*FPS) % 6], 0, 255).astype('u1')
