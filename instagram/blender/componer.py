@@ -108,7 +108,7 @@ PIEZAS = {
     T(6.55, 8.5, 205, [('C. Latte.', 600, 124), ('Mucha leche, poca espuma.', 500, 54)]),
     T(9.2, 10.85, 262, [('¿A, B o C?', 600, 150), ('¿Y el de tu vieja?', 500, 64)]), FI(9.3, 10.85, 'A', (190, 830), fondo=OLIVA, tinta=BLANCO), FI(9.42, 10.85, 'B', (515, 830), fondo=OLIVA, tinta=BLANCO), FI(9.54, 10.85, 'C', (895, 700), fondo=OLIVA, tinta=BLANCO), L(9.6, 10.85, 1330, TINTA, OLIVA, sombra=0)]),
  'v3': dict(dur=13.0, capas=lambda: [
-    V(0, 3.2, alto=820, a=.5), T(0, 3.1, 270, [('No me hables', 600, G), ('hasta que caiga', 600, G), ('la última.', 600, G)]),
+    V(0, 3.2, alto=820, a=.5), T(0, 3.1, 232, [('No me hables', 600, 112), ('hasta el primer café.', 600, 104)]),
     T(6.45, 7.66, 330, [('Todavía no.', 600, G)], TINTA, sombra=0),
     T(9.75, 99, 285, [('Ahora sí.', 600, G), ('Buen día.', 600, G)], TINTA, sombra=0), T(10.7, 99, 1372, [('Mandáselo al que no se le puede hablar.', 600, 42)], sombra=.6), L(11.0, 99, 1442)]),
  'v4': dict(dur=13.0, capas=lambda: [
