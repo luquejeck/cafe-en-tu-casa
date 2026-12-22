@@ -3,7 +3,9 @@
 Se suben desde la app de Instagram (no gastan crédito). Al subirlos, activar el rótulo de contenido con IA de Instagram.
 Sin hashtags hasta el 27/12; desde el 28/12, hasta 3.
 
-## 1 · La pileta más chica · `pileta.mp4`
+## 1 · La pileta más chica · `pileta.mp4` · NO SUBIR
+**Lucas, 22/12:** "no lo entendí la verdad, no es muy bueno". Queda afuera salvo que pida rehacerlo.
+
 Hay gente que con 35 grados igual se hace un café caliente. Los respetamos.
 Mandáselo a esa persona.
 

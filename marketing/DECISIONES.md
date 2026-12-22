@@ -57,6 +57,7 @@
 **Se producen las 5 primeras.** Mejoras tomadas de los votos: la última ficha duda en silencio (creativo), gana el que viene último y no se cuenta en la portada (crecimiento), letra fija A/B/C (productor), interior rotulado "representación ilustrativa" (creativo).
 **Advertencia del analista:** no tenemos datos propios de 3D; lo que respalda es el tema, no la técnica. **Se mide** a 48 h contra la mediana de 272 vistas, tiempo medio y salto antes de 3 s. Si dos de los cinco superan los 6 s de tiempo medio, el 3D queda como formato fijo.
 **No se programa nada** hasta que Lucas los apruebe (Metricool está en 20/20 en diciembre).
+**22/12, Lucas sobre La pileta más chica (la más votada):** "no lo entendí la verdad, no es muy bueno". No se sube. Lectura nuestra: juntaba tres ideas (calor, pileta, hielo) y el remate no salía de la imagen. **Regla para los próximos:** una sola idea, que se entienda sin caption y sin explicarla; se prueba contándola en una frase antes de modelar.
 
 ### 21/12/2026 · Mesa del lunes (corrida semanal)
 
