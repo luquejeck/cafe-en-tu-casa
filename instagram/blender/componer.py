@@ -110,7 +110,7 @@ PIEZAS = {
  'v3': dict(dur=13.0, capas=lambda: [
     V(0, 3.2, alto=820, a=.5), T(0, 3.1, 232, [('No me hables', 600, 112), ('hasta el primer café.', 600, 104)]),
     T(6.45, 7.66, 330, [('Todavía no.', 600, G)], TINTA, sombra=0),
-    T(9.75, 99, 285, [('Ahora sí.', 600, G), ('Buen día.', 600, G)], TINTA, sombra=0), T(10.7, 99, 1372, [('Mandáselo al que no se le puede hablar.', 600, 42)], sombra=.6), L(11.0, 99, 1442)]),
+    T(9.75, 99, 205, [('Ahora sí. Buen día.', 600, 104)], TINTA, sombra=0), T(10.7, 99, 340, [('Mandáselo al que no se le puede hablar.', 500, 46)], TINTA, sombra=0), L(11.0, 99, 1482, TINTA, OLIVA, sombra=0)]),
  'v4': dict(dur=13.0, capas=lambda: [
     V(0, 1.75, alto=760, a=.35), T(0, 1.7, 250, [('Elegí uno:', 600, G), ('¿cuál llega primero?', 600, 100)])]
     +[FI(0, 10.1 if k == 2 else 9.4, 'CBA'[k], pos_v4(k), r=40) for k in (0, 1, 2)]
