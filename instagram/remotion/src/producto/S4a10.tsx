@@ -23,12 +23,12 @@ export const DUR_S10 = 330;
 export const S10: React.FC = () => {
   const f = useCurrentFrame(), B = 150, D = 330, m = tr(f, B - 8, B + 26, CAM), vuelta = tr(f, D - 26, D, CAM), k = m * (1 - vuelta), n = (f / D * 96) % 48;
   return <Fondo>
-    {k > 0 && <div style={{ opacity: k }}><Maq w={1000} y={1590 + (1 - k) * 60} sombra z={4} /></div>}
-    <Sombra y={mz(1300, 560, k)} w={760} o={1 - k} />
-    <Pieza q="n1" n={n} w={mz(1240, 640, k)} h={.76} y={mz(980, 440, k)} z={8} />
+    {k > 0 && <div style={{ opacity: k }}><Maq w={960} y={1570 + (1 - k) * 60} sombra z={4} /></div>}
+    <Sombra y={mz(1400, 620, k)} w={900} o={1 - k} />
+    <Pieza q="n1" n={n} w={mz(1980, 1080, k)} h={.76} y={mz(1030, 455, k)} z={8} />
     <div style={{ opacity: 1 - vuelta }}><Texto t={'¿Qué marca\nestá primera?'} y={250} de={-99} a={62} size={150} /><Texto t={"De’Longhi."} y={250} de={72} a={B - 12} size={200} /><Bajada t="En cafeteras espresso*" y={480} de={80} a={B - 12} size={76} peso={600} /></div>
-    <Bajada t="La marca, en cafeteras espresso*" y={216} de={B + 16} a={D - 24} size={62} peso={600} />
+    <Bajada t={"La marca De’Longhi*"} y={225} de={B + 16} a={D - 24} size={76} peso={600} />
     {f > D - 24 && <div style={{ opacity: tr(f, D - 16, D) }}><Texto t={'¿Qué marca\nestá primera?'} y={250} size={150} /></div>}
-    <div style={{ position: 'absolute', zIndex: 20, left: 60, right: 60, top: 1612, textAlign: 'center', fontFamily: SANS, fontWeight: 500, fontSize: 40, lineHeight: 1.25, letterSpacing: '-.01em', color: T.osc }}>*Líder de ventas en 2021, según un instituto<br />de investigación independiente. Dato de De’Longhi.</div>
+    <div style={{ position: 'absolute', zIndex: 20, left: 30, right: 30, top: 1622, textAlign: 'center', fontFamily: SANS, fontWeight: 500, fontSize: 40, lineHeight: 1.25, letterSpacing: '-.01em', color: T.osc }}>*Líder de ventas en cafeteras espresso, año 2021,<br />según un instituto de investigación independiente.<br />Dato de De’Longhi.</div>
   </Fondo>;
 };

@@ -7,7 +7,7 @@ export const nn = (n: number) => String(n).padStart(2, '0');
 export const CAFE = '#5a2c14', LECHE = '#f6e9d6';
 // cuadro de una secuencia 3D (q-00.webp …)
 export const Pieza: React.FC<{ q: string; n: number; w: number; x?: number; y: number; ax?: number; ay?: number; z?: number; o?: number; giro?: number; blur?: number; h?: number }> = ({ q, n, w, x = 540, y, ax = .5, ay = .5, z = 5, o = 1, giro = 0, blur = 0, h = 1 }) => o <= 0 ? null :
-  <Img src={foto(`${q}-${nn(Math.max(0, Math.round(n)))}.webp`)} style={{ position: 'absolute', zIndex: z, width: w, height: w * h, left: x - w * ax, top: y - w * h * ay, opacity: o, transform: giro ? `rotate(${giro}deg)` : undefined, filter: blur > .2 ? `blur(${blur}px)` : undefined }} />;
+  <Img src={foto(`${q}-${nn(Math.max(0, Math.floor(n + 1e-6)))}.webp`)} style={{ position: 'absolute', zIndex: z, width: w, height: w * h, left: x - w * ax, top: y - w * h * ay, opacity: o, transform: giro ? `rotate(${giro}deg)` : undefined, filter: blur > .2 ? `blur(${blur}px)` : undefined }} />;
 export const Sombra: React.FC<{ x?: number; y: number; w: number; o?: number; z?: number }> = ({ x = 540, y, w, o = 1, z = 2 }) => <div style={{ position: 'absolute', zIndex: z, left: x - w / 2, top: y - w * .085, width: w, height: w * .17, borderRadius: '50%', opacity: o, background: 'radial-gradient(closest-side, rgba(40,52,18,.36), rgba(40,52,18,0))' }} />;
 // vaso apoyado en (x, y); g = cuánto se llenó; chorro = color o nada
 export const Vaso: React.FC<{ q: string; g?: number; x?: number; y?: number; w?: number; o?: number; chorro?: string; k?: number; z?: number; sombra?: boolean; alto?: number }> = ({ q, g = 1, x = 540, y = 1590, w = 830, o = 1, chorro, k = 1, z = 5, sombra = true, alto = 800 }) => <div style={{ opacity: o }}>
