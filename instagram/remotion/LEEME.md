@@ -49,7 +49,7 @@ Los tiempos de cada frase de la voz están en `src/producto/voces.ts`: los usan 
 
 ```bash
 TRABAJO=/tmp/trabajo PY=python3 bash entregar-serie.sh S1 pausa
-TRABAJO=/tmp/trabajo PY=python3 bash entregar-serie.sh S4 del-grano-a-la-taza voz.mp3 4   # voz y cuadro donde entra; la música baja sola
+TRABAJO=/tmp/trabajo PY=python3 bash entregar-serie.sh S4 del-grano-a-la-taza voz/S4.mp3 4   # voz y cuadro donde entra; la música baja sola
 ```
 
 Objetos nuevos: `instagram/blender/objetos.py` (grano que se deshace, montones, cápsula, pantalla, prensador, N°1) y `recortes.py leche|frasco`.
