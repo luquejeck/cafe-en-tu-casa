@@ -36,6 +36,11 @@
 
 ## Actas
 
+## 22/12/2026 · Línea visual elegida por Lucas: lenguaje tipo Apple, sin fondo negro
+- "Me gustan todos menos los de fondo negro". Quedan cuatro estilos: **blanco**, **verde claro**, **texto grande** y **mosaico**. **Ninguna pieza nueva lleva fondo ni cuadros negros** (la máquina negra en foto sí).
+- 24 piezas (8 por modelo) en `assets/img/ig/linea/`, con `node instagram/maquina/linea.cjs [modelo]`. Reemplazan a las de `assets/img/ig/maquina/` y al estilo 2 de `estilos/`.
+- De Apple se toma la forma (frase corta, aire, producto enorme); logo, letra, colores y textos son nuestros.
+
 ## 22/12/2026 · Lucas aprobó el estilo de producto y lo pidió para todos los modelos
 - 24 piezas en `assets/img/ig/maquina/`: Magnifica S (12), Krups Roma (6), Dedica (6). Se generan con `node instagram/maquina/piezas.cjs [modelo]` (reemplaza a `ficha.cjs`); recortes con `recortar.py`.
 - Krups y Dedica siguen con `stock: false`. Que existan las piezas **no** habilita a publicarlas: eso lo decide Lucas o esperan a que entre stock.
