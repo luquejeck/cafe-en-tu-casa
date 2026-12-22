@@ -137,6 +137,9 @@ if __name__ == '__main__':
     k, car, sal = sys.argv[1:4]; pz = PIEZAS[k]; capas = pz['capas']()
     if len(sys.argv) > 4:
         ims = [Image.fromarray(fotograma(pz, car, float(t), capas)).resize((360, 640), 1) for t in sys.argv[5:]]; h = Image.new('RGB', (360*len(ims), 640)); [h.paste(x, (i*360, 0)) for i, x in enumerate(ims)]; h.save(sal, quality=88); sys.exit()
-    p = subprocess.Popen(['ffmpeg', '-nostdin' if False else '-hide_banner', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-movflags', '+faststart', sal], stdin=subprocess.PIPE)
-    for i in range(round(pz['dur']*FPS)): p.stdin.write(fotograma(pz, car, i/FPS, capas).tobytes())
+    p = subprocess.Popen(['ffmpeg', '-nostdin' if False else '-hide_banner', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '19', '-preset', 'fast', '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-movflags', '+faststart', sal], stdin=subprocess.PIPE)
+    from multiprocessing import get_context
+    def _uno(i): return fotograma(pz, car, i/FPS, capas).tobytes()
+    with get_context('fork').Pool(3) as pool:
+        for b in pool.imap(_uno, range(round(pz['dur']*FPS)), chunksize=2): p.stdin.write(b)
     p.stdin.close(); assert p.wait() == 0; print('listo', sal)
