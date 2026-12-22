@@ -50,6 +50,8 @@ En `assets/img/ig/serie-3d/`, cada uno con su portada. Se suben desde la app (0 
 10. **¿Qué marca está primera?** (`10-marca-n1`) · De'Longhi, líder de ventas en cafeteras espresso en 2021, según un instituto de investigación independiente. Es la marca de las cafeteras que te mostramos acá.
    El dato es de la marca y de 2021: no quitar la aclaración ni decir "la cafetera N°1".
 
+**Voz aprobada por Lucas (22/12, "me gusta la voz"):** Andrea – Voz Argentina, de ElevenLabs (`cpyVq55GSZbVc2KGJvmt`, modelo eleven_v4). Usar esta en los próximos videos con voz.
+
 Los dibujos muestran proporciones aproximadas. 2 y "Cinco cafés. Una máquina.", y 5 y "Cero cápsulas", tocan el mismo tema: separarlos dos semanas.
 
 ## Orden sugerido y medición
