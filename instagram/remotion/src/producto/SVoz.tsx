@@ -20,7 +20,7 @@ export const S4: React.FC = () => {
 
 // 5 · Cápsula o grano
 export const S5: React.FC = () => {
-  const f = useCurrentFrame(), [, B, C, D] = V5, M = B + 64;
+  const f = useCurrentFrame(), [, B, C, D] = V5, M = B + 73;
   const p = tr(f, B - 10, B + 14, CAM), q = tr(f, C - 12, C + 14, CAM), cae = Math.max(0, f - (C - 26)), nc = (f * .4) % 36, ng = (12 + f * .4) % 24;
   return <Fondo><Capa de={0} a={D + 4}>
     <Sombra x={mz(290, 540, p)} y={1440} w={mz(360, 560, p)} o={1 - cl(cae / 10)} /><Pieza q="capsulag" n={Math.floor(nc)} w={mz(560, 860, p)} x={mz(290, 540, p)} y={1120 + 2.6 * cae * cae} giro={cae * 2.2} z={7} />
@@ -33,10 +33,10 @@ export const S5: React.FC = () => {
 
 // 6 · Los 60 granos de Beethoven
 export const S6: React.FC = () => {
-  const f = useCurrentFrame(), [, B, C, D, E] = V6, img = Math.min(71, Math.max(0, f * .58)), t = (img + 1) / 24, cuenta = Math.min(60, Math.max(0, Math.floor((30 * t * t - 5) / 2.1)));
+  const f = useCurrentFrame(), [, B, C, D, E] = V6, bis = f >= D, img = bis ? 7 + (f - D) * .42 : Math.min(71, 7 + f * .45), t = (img + 1) / 24, cuenta = Math.min(60, Math.max(0, Math.floor((30 * t * t - 5) / 2.1)));
   return <Fondo><Capa de={0} a={E + 4}>
-    <Sombra y={1583} w={690} /><Pieza q="frasco" n={Math.floor(img)} w={mz(860, 960, tr(f, 0, E))} h={1.25} y={1590} ay={.896} />
-    <Texto t={'¿Cuántos granos\nlleva un café?'} y={222} a={B - 8} size={130} /><Texto t={'Dicen que Beethoven\nusaba 60.'} y={222} de={B} a={C - 8} size={112} />
+    <Sombra y={1583} w={690} />{f < D + 8 && <Pieza q="frasco" n={Math.min(71, 7 + f * .45)} w={mz(860, 960, tr(f, 0, E))} h={1.25} y={1590} ay={.896} o={1 - tr(f, D - 4, D + 6)} />}{f >= D - 6 && <Pieza q="frasco" n={Math.max(3, 7 + (f - D) * .42)} w={mz(860, 960, tr(f, 0, E))} h={1.25} y={1590} ay={.896} o={tr(f, D - 6, D + 4)} />}
+    <Texto t={'¿Cuántos granos\nlleva un café?'} y={222} a={B - 8} size={130} /><Texto t={'Dicen que Beethoven\nusaba 60.'} y={222} de={B} a={C - 8} size={98} />
     <Texto t={'Ni uno más.\nNi uno menos.'} y={222} de={C} a={D - 8} size={146} /><Texto t={'Los contaba\nuno por uno.'} y={222} de={D} a={E - 8} size={150} />
     <div style={{ position: 'absolute', zIndex: 21, left: 0, right: 0, top: 1615, textAlign: 'center', fontFamily: SANS, fontWeight: 600, fontSize: 96, letterSpacing: '-.04em', color: T.osc, fontVariantNumeric: 'tabular-nums' }}>{cuenta} <span style={{ color: T.oliva }}>granos</span></div>
   </Capa><Cierre de={E} t={'Vos apretás\nun botón.'} size={146} w={1000} /></Fondo>;
@@ -48,7 +48,7 @@ export const S7: React.FC = () => {
   return <Fondo>
     <Capa de={0} a={B}><Sombra y={1583} w={640} /><Pieza q="leche" n={23} w={mz(830, 870, tr(f, 0, B))} h={1.25} y={1590} ay={.896} /></Capa>
     <Capa de={B} a={E}><Sombra y={1583} w={640} />
-      {v > 0 && <div style={{ position: 'absolute', zIndex: 4, left: 590, top: mz(-1300, -60, v), width: 40, height: 1330, borderRadius: 20, transform: 'rotate(7deg)', transformOrigin: '50% 100%', background: 'linear-gradient(90deg, #8f9396, #f4f6f7 30%, #c3c7ca 55%, #808487)' }} />}
+      {v > 0 && <div style={{ position: 'absolute', zIndex: 4, left: 0, width: 1080, top: 520, height: 1000, overflow: 'hidden', WebkitMaskImage: 'linear-gradient(transparent, #000 150px)' }}><div style={{ position: 'absolute', left: 590, top: mz(-1420, -580, v), width: 40, height: 1330, borderRadius: 20, transform: 'rotate(7deg)', transformOrigin: '50% 100%', background: 'linear-gradient(90deg, #8f9396, #f4f6f7 30%, #c3c7ca 55%, #808487)' }} /></div>}
       <Pieza q="leche" n={g * 23} w={mz(830, 900, tr(f, B, E))} h={1.25} y={1590} ay={.896} z={5} />{f > C + 8 && <Vapor x={540} y={mz(1200, 1000, g)} de={C + 8} z={6} esc={1.25} />}</Capa>
     <Capa de={E} a={G + 4}><Vaso q="capuchino" g={cl(.1 + (f - E) / 50)} chorro={f < E + 26 ? CAFE : '#f6e9d6'} k={f < E + 42 ? 1 : 1 + tr(f, E + 42, E + 50)} w={840} /></Capa>
     <Texto t={'¿Cómo se hace\nla espuma?'} y={222} a={B - 8} size={138} /><Texto t={'Leche fría.'} y={250} de={B} a={C - 8} size={180} /><Texto t={'Vapor.'} y={250} de={C} a={D - 8} size={210} /><Texto t={'Y crece.'} y={250} de={D} a={E - 8} size={200} />

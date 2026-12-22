@@ -50,7 +50,10 @@ def S5(P):
 def S6(P):
     _, B, C, D, E, Z = V['6']; tono('c', 2); suelo(P, 0, Z)
     for n in range(60):
-        t = (((n+1)*2.1+5)/30)**.5*24/.58; P.pon(madera(rng.uniform(1700, 3000), rng.uniform(.5, .9), .06), t*F, .5, rng.uniform(-.4, .4), .25)
+        q = (((n+1)*2.1+5)/30)**.5
+        for t in ((q*24-7)/.45, D+(q*24-7)/.42):
+            if t < 0 or (t > D and n > 60) or t > E+4: continue
+            P.pon(madera(rng.uniform(1700, 3000), rng.uniform(.5, .9), .06), t*F, .5, rng.uniform(-.4, .4), .25)
     campana(P, B+14, 84, .5); aire(P, D-8, 20, .3); aire(P, E-8, 28, .6); campana(P, E+8, 81)
 def S7(P):
     _, B, C, D, E, G, Z = V['7']; tono('b', -2); suelo(P, 0, Z); aire(P, B-8, 20, .4); P.pon(viento((E-C-10)*F, 1800, 6500), (C+6)*F, .8, 0, .2); campana(P, D, 81, .4); vaso(P, E, 42); aire(P, G-8, 28, .6); campana(P, G+8, 84)
