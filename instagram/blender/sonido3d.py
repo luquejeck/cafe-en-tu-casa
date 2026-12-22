@@ -92,12 +92,12 @@ def v4(P):
     for i, k in enumerate((72, 76, 79, 84)): P.pon(metal(hz(k), 1.2, .8), 10.95+i*.09, .6, 0, .5)
     musica(P, LOFI, 11.0, 13., 100, .9)
 def v5(P):
-    P.pon(madera(1500, 1.2, .06), 0.0, 1.); P.pon(madera(700, .6, .08), .09, .8)
-    for t in np.sort(rng.uniform(.15, 2.8, 60)): P.pon(madera(rng.uniform(420, 980), rng.uniform(.25, .6)), t, .8, rng.uniform(-.7, .7), .25)
-    P.pon(molino(2.65), 2.75, 1., 0, .1); P.pon(viento(.5), 2.6, .6); P.pon(viento(2.5, 90, 500), 5.4, 1.1)
-    for t in np.arange(6.9, 7.9, .13): P.pon(metal(rng.uniform(900, 1500), .12, .5), t, .4, rng.uniform(-.4, .4), .4)
-    P.pon(chorro(2.65), 7.9, 1.2, 0, .15); P.pon(viento(.6), 10.25, .7); musica(P, LOFI, 0, 13.6, 92, .8); P.pon(metal(1568, 1.4, .7), 10.6, .6, 0, .6)
-DUR = {'v1': 10.5, 'v2': 11.5, 'v3': 13., 'v4': 13., 'v5': 13.6}
+    d = 1.1; P.pon(madera(1500, 1.2, .06), .9, 1.); P.pon(madera(700, .6, .08), .99, .8); P.pon(viento(.9, 300, 2400), 1.05, 1.)
+    for t in np.sort(rng.uniform(1.6, 3.9, 55)): P.pon(madera(rng.uniform(420, 980), rng.uniform(.25, .6)), t, .8, rng.uniform(-.7, .7), .25)
+    P.pon(molino(2.65), 2.75+d, 1., 0, .1); P.pon(viento(.5), 2.6+d, .6); P.pon(viento(2.5, 90, 500), 5.4+d, 1.1)
+    for t in np.arange(6.9, 7.9, .13): P.pon(metal(rng.uniform(900, 1500), .12, .5), t+d, .4, rng.uniform(-.4, .4), .4)
+    P.pon(chorro(2.65), 7.9+d, 1.2, 0, .15); P.pon(viento(.6), 10.25+d, .7); musica(P, LOFI, 0, 14.6, 92, .8); P.pon(metal(1568, 1.4, .7), 10.6+d, .6, 0, .6)
+DUR = {'v1': 10.5, 'v2': 11.5, 'v3': 13., 'v4': 13., 'v5': 14.6}
 if __name__ == '__main__':
     k, sal = sys.argv[1:3]; P = Pista(DUR[k]); globals()[k](P); x = P.x+cola(P.r)*.55; n = int(DUR[k]*SR); x = x[:n]; f = int(.25*SR)
     if k not in ('v1', 'v2'): x[-f*2:] *= np.linspace(1, 0, f*2)[:, None]**.7

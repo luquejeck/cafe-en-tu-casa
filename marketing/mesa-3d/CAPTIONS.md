@@ -31,7 +31,7 @@ Mandáselo a alguien y vean quién acierta.
 **Ojo:** no contar el ganador en el texto ni en la portada.
 
 ## 5 · Adentro del botón · `boton.mp4`
-Lo que pasa adentro de una cafetera automática mientras vos esperás con la taza: muele, moja y sirve.
+Lo que pasa adentro de una cafetera automática mientras vos esperás con la taza: caen los granos, los muele, pasa el agua y sale el café.
 Los precios están en el link de la bio.
 
 **Primer comentario:** El interior es una representación ilustrativa. Si querés saber qué hay disponible, escribinos y te contamos.

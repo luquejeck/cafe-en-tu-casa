@@ -115,17 +115,19 @@ PIEZAS = {
     V(0, 1.75, alto=760, a=.35), T(0, 1.7, 250, [('Elegí uno:', 600, G), ('¿cuál llega primero?', 600, 100)])]
     +[FI(0, 10.1 if k == 2 else 9.4, 'CBA'[k], pos_v4(k), r=40) for k in (0, 1, 2)]
     +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el A.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, 40)], TINTA, x=440, sombra=0), L(11.9, 99, 1440, TINTA, OLIVA, tam=40, sombra=0, xd=600)]),
- 'v5': dict(dur=13.6, foto=Foto(10.5, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.10, (.75, .8)), capas=lambda: [
-    V(0, 2.9, a=.35), T(0, 2.75, 270, [('¿Qué pasa cuando', 600, 108), ('apretás el botón?', 600, 108)]),
-    V(3.0, 10.4, a=.3), T(3.05, 5.35, 1190, [('Muele.', 600, 150)]), T(5.65, 7.75, 215, [('Moja.', 600, 150)]), T(8.0, 10.35, 300, [('Sirve.', 600, 150)]),
-    T(3.05, 10.35, 1440, [('Representación ilustrativa.', 500, 34)], sombra=.7),
-    V(10.5, 99, alto=900, a=.55), T(10.65, 99, 225, [('Vos, un botón.', 600, G), ('El resto lo hace sola.', 600, 98)]), L(11.3, 99, 470)]),
+ 'v5': dict(dur=14.6, desfase=1.1, abre=(1.6, Foto(0, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.0, (.75, .8))), foto=Foto(11.6, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.10, (.75, .8)), capas=lambda: [
+    V(0, 1.6, alto=900, a=.55), T(0, 1.6, 225, [('Apretás el botón', 600, G), ('y adentro pasa esto.', 600, 98)]),
+    T(1.95, 3.95, 215, [('Caen los granos.', 600, G)]), T(4.15, 6.5, 1190, [('Los muele.', 600, G)]), T(6.75, 8.9, 215, [('Pasa el agua caliente.', 600, 90)]), T(9.15, 11.5, 215, [('Y sale el café.', 600, G)]),
+    T(1.95, 11.5, 1440, [('Representación ilustrativa.', 500, 34)], sombra=.7),
+    V(11.6, 99, alto=900, a=.55), T(11.75, 99, 225, [('Vos, un botón.', 600, G), ('El resto lo hace sola.', 600, 98)]), L(12.5, 99, 500)]),
 }
 def fotograma(pz, car, t, capas, cache={}):
-    f = pz.get('foto')
-    if f and t >= f.t0: im = f.cuadro(t)
+    f = pz.get('foto'); ab = pz.get('abre')
+    if ab and t < ab[0]:
+        k = cl((t-.95)/(ab[0]-.95))**3; ab[1].z = (1+.03*t+1.9*k,)*2; ab[1].f = (.80, .74); im = ab[1].cuadro(t)
+    elif f and t >= f.t0: im = f.cuadro(t)
     else:
-        n = int(round(t*FPS))+1; r = f'{car}/{n:04d}.png'
+        n = int(round((t-pz.get('desfase', 0))*FPS))+1; r = f'{car}/{n:04d}.png'
         while not os.path.exists(r) and n > 1: n -= 1; r = f'{car}/{n:04d}.png'
         im = Image.open(r).convert('RGB')
         if pz.get('limpiar'): im = pz['limpiar'](im)
