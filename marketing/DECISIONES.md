@@ -36,6 +36,10 @@
 
 ## Actas
 
+## 22/12/2026 · Lucas aprobó el estilo de producto y lo pidió para todos los modelos
+- 24 piezas en `assets/img/ig/maquina/`: Magnifica S (12), Krups Roma (6), Dedica (6). Se generan con `node instagram/maquina/piezas.cjs [modelo]` (reemplaza a `ficha.cjs`); recortes con `recortar.py`.
+- Krups y Dedica siguen con `stock: false`. Que existan las piezas **no** habilita a publicarlas: eso lo decide Lucas o esperan a que entre stock.
+
 ### 22/12/2026 · Cambio de rumbo: la máquina es la protagonista (Lucas)
 **Pedido textual:** "Quiero hacer contenido principalmente de máquinas, sin lo que veníamos haciendo de mostrar la máquina en contextos, sino fotos de la máquina, cualidades de la máquina, beneficios de la máquina, características que tiene, qué podemos hacer y todo eso."
 **Desde ahora:** foto limpia de producto, una característica por pieza, fondo blanco o negro de marca. Sin escenas de casa, familia ni situaciones.
