@@ -117,7 +117,7 @@ PIEZAS = {
     +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el A.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, 40)], TINTA, x=440, sombra=0), L(11.9, 99, 1440, TINTA, OLIVA, tam=40, sombra=0, xd=600)]),
  'v5': dict(dur=14.6, desfase=1.1, abre=(1.6, Foto(0, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.0, (.75, .8))), foto=Foto(11.6, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.10, (.75, .8)), capas=lambda: [
     V(0, 1.6, alto=900, a=.55), T(0, 1.6, 225, [('Apretás el botón', 600, G), ('y adentro pasa esto.', 600, 98)]),
-    T(1.95, 3.95, 215, [('Caen los granos.', 600, G)]), T(4.15, 6.5, 1190, [('Los muele.', 600, G)]), T(6.75, 8.9, 215, [('Pasa el agua caliente.', 600, 90)]), T(9.15, 11.5, 215, [('Y sale el café.', 600, G)]),
+    T(1.95, 3.95, 215, [('Caen los granos.', 600, G)]), T(4.75, 6.5, 1210, [('Los muele.', 600, G)]), T(6.75, 8.9, 215, [('Pasa el agua caliente.', 600, 90)]), T(9.15, 11.5, 215, [('Y sale el café.', 600, G)]),
     T(1.95, 11.5, 1440, [('Representación ilustrativa.', 500, 34)], sombra=.7),
     V(11.6, 99, alto=900, a=.55), T(11.75, 99, 225, [('Vos, un botón.', 600, G), ('El resto lo hace sola.', 600, 98)]), L(12.5, 99, 500)]),
 }

@@ -21,6 +21,7 @@ por Lucas + 1 animado del equipo. Sin relatos con IA ni carruseles de lista nuev
 - WhatsApp desde IG: que Lucas pase el número el viernes 25 o el sábado 26.
 **Por qué:** la semana pasada cayó a 1.009 vistas (−60 %), 2 guardados + compartidos (de 12) y +1 seguidor. El
 Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del aguinaldo: 132 vistas, 0 guardados.
+**Reels en 3D (22/12):** `assets/img/ig/reels-3d/`, captions en `marketing/mesa-3d/CAPTIONS.md`. Listos y a la espera de Lucas: `domino`, `carrera`, `cortado`, `boton`. `pileta` descartado por Lucas ("no lo entendí"). No están programados (20/20 en diciembre): los sube Lucas desde la app, de a uno, y se mide cada uno a 48 h contra 272 vistas.
 **Reels de la semana** (Lucas eligió el 21/12 los guiones de `marketing/guiones/reels-lucas-vuelve-a-camara.md`: 8 reels a cámara, dos por semana hasta el 16/1; F1 y F2 quedan de reserva):
 | Día | Reel | Quién lo sube |
 |---|---|---|
