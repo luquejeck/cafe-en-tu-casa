@@ -3,7 +3,7 @@ python v6_magnifica.py <carpeta> [desde] [paso] [escala] [cuadros sueltos separa
 from magnifica import *
 sal = sys.argv[1]; ini, paso = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1); pct = int(sys.argv[4]) if len(sys.argv) > 4 else 70
 LISTA = [int(k) for k in sys.argv[5].split(',')] if len(sys.argv) > 5 else range(ini, 260, paso); os.makedirs(sal, exist_ok=True)
-S = estudio(24, 1080, 1920); S.render.resolution_percentage = pct; S.render.threads_mode = 'FIXED'; S.render.threads = 2 if paso > 1 else 4
+S = estudio(14, 1080, 1920); S.render.resolution_percentage = pct; S.render.threads_mode = 'FIXED'; S.render.threads = 2 if paso > 1 else 4
 piso = obj('piso', malla('piso', [(-150, -150, 0), (150, -150, 0), (150, 150, 0), (-150, 150, 0)], [[0, 1, 2, 3]]), mat('piso', '#ffffff', .9)); piso.is_shadow_catcher = True; piso.visible_glossy = False
 m = maquina(lleno=False); T = bpy.data.objects['tecla02']; t0 = T.location.copy(); C = camara(80); C.data.clip_end = 1000; MC = mat('chorro', '#5a2a10', .15, capa=1, emi=.12); viejos = []
 # claves: (cuadro, giro, posición de cámara, hacia dónde mira)
