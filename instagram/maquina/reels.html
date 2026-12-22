@@ -1,0 +1,94 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="estilo.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden}
+#r{position:relative;width:1080px;height:1920px;overflow:hidden;background:#fff}
+.e{position:absolute;inset:0;overflow:hidden}
+.v{background:linear-gradient(#eef2e2,#cfdcae)}
+.x{position:absolute;left:70px;right:70px;text-align:center}
+.x h1{font-size:122px;line-height:1.0}.v h1{color:#3a481d}.v p{color:#5b6e32}.x p{font-size:50px;margin-top:22px}
+.l{left:0!important;right:0;text-align:center;font-size:40px;bottom:auto!important}
+.card{position:absolute;left:70px;width:940px;border-radius:64px;overflow:hidden;background:#fff}
+.sh{filter:drop-shadow(0 40px 36px rgba(58,72,29,.28))}
+.vaso{position:absolute;border:12px solid #fff;border-top:0;border-radius:26px 26px 120px 120px;box-shadow:0 40px 60px rgba(58,72,29,.24);overflow:hidden;background:rgba(255,255,255,.55)}
+.vaso div{position:absolute;left:0;right:0}
+</style>
+<div id="r"></div>
+<script>
+const R = document.getElementById('r'), Q = new URLSearchParams(location.search).get('v');
+const F = 'magnifica-s-1.png', IM = '../../assets/img/';
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 4);
+const io = x => { x = cl(x); return x < .5 ? 8 * x ** 4 : 1 - Math.pow(-2 * x + 2, 4) / 2; };
+const mix = (a, b, k) => a + (b - a) * k;
+// entrada: sube y aparece; salida opcional en t2
+const en = (t, t1, t2 = 1e9, d = 46) => { const k = eo((t - t1) / .6), s = cl((t2 - t) / .22); return `opacity:${Math.min(k, s)};transform:translateY(${(1 - k) * d}px)`; };
+const tx = (y, h, p, st, sz) => `<div class="x" style="top:${y}px;${st}"><h1${sz ? ` style="font-size:${sz}px"` : ''}>${h}</h1>${p ? `<p>${p}</p>` : ''}</div>`;
+const im = (f, w, x, y, c = '', st = '') => `<img class="${c}" src="${f}" style="width:${w}px;left:${x}px;top:${y}px;${st}">`;
+// foto frontal con el punto (fx, fy) de la imagen puesto en (cx, cy)
+const foco = (w, fx, fy, cx, cy, c = '', st = '') => im(F, w, cx - fx * w, cy - fy * w, c, st);
+const logo = (y, st = '') => `<div class="l" style="top:${y}px;${st}">Café en tu Casa</div>`;
+const LINK = 'Los precios, en el link de la bio.';
+
+const V = {
+  boton(t) {
+    if (t < 2.4) return `<div class="e">${foco(1720 + t * 34, .498, .056, 540, 640 + 60 * (1 - eo(t / .9)))}${tx(250, '¿Cuánto trabajo da<br>un buen café?', '', t < .05 ? '' : 'opacity:1', 108)}</div>`;
+    if (t < 4.9) {
+      const u = t - 2.4, ap = cl(1 - Math.abs(u - 1.45) / .16), k = 940 / 640 * (1 + u * .025), bx = 416, by = 583, W = 1100 * k;
+      const ox = 470 - 560 * k, oy = 470 - 560 * k, px = ox + bx * k, py = oy + by * k, pulso = (u * 1.4) % 1;
+      const onda = u > 1.45 ? cl((u - 1.45) / .7) : 0;
+      return `<div class="e v">${tx(250, 'Un botón.', '', en(u, .05), 176)}<div class="card" style="top:560px;height:940px;transform:scale(${mix(.94, 1, eo(u / .7))})">${im(IM + 'magnifica-s-4.webp', W, ox, oy)}
+        <div style="position:absolute;left:${px - 62}px;top:${py - 62}px;width:124px;height:124px;border-radius:34px;border:8px solid #a3c26a;opacity:${cl((u - .5) / .3)};transform:scale(${1 - ap * .13 + (u < 1.3 ? .05 * Math.sin(pulso * 6.283) : 0)})"></div>
+        <div style="position:absolute;left:${px - 62}px;top:${py - 62}px;width:124px;height:124px;border-radius:34px;background:#a3c26a;opacity:${onda ? .55 * (1 - onda) : 0};transform:scale(${1 + onda * 1.6})"></div></div></div>`;
+    }
+    if (t < 7.9) {
+      const u = t - 4.9, k = 940 / 500 * (1 + u * .03), W = 1100 * k;
+      const pal = u < 1.3 ? ['Muele.', .02] : ['Sirve.', 1.3];
+      return `<div class="e v">${tx(250, pal[0], '', en(u, pal[1]), 176)}<div class="card" style="top:560px;height:940px">${im(IM + 'magnifica-s-2.webp', W, 470 - 497 * k, 470 - 700 * k)}</div></div>`;
+    }
+    const u = t - 7.9;
+    return `<div class="e v">${logo(215, en(u, .35))}${tx(290, 'Listo.', LINK, en(u, .02), 176)}${foco(1180, .498, .943, 540, 1710 + 90 * (1 - eo(u / .8)), 'sh')}</div>`;
+  },
+
+  recorrido(t) {
+    // [desde, ancho de la foto, foco x, foco y, título, bajada]
+    const K = [
+      [0, 1180, .498, .47, '24 cm de ancho.', 'Mirá todo lo que entra.'],
+      [2.2, 2350, .498, .16, '250 g de grano.', 'Van acá arriba.'],
+      [4.4, 2450, .498, .325, 'Sin pantallas.', 'Elegís la taza y apretás.'],
+      [6.6, 2450, .498, .66, 'Dos cafés.', 'A la vez.'],
+      [8.8, 2350, .385, .47, 'Vaporizador.', 'La espuma la hacés vos.'],
+      [11, 1180, .498, .47, 'Todo en 24 cm.', LINK],
+    ];
+    let i = K.length - 1; while (i && t < K[i][0]) i--;
+    const a = K[Math.max(0, i - 1)], b = K[i], k = i ? io((t - b[0]) / .95) : 1, z = 1 + (t - b[0]) * .006;
+    const w = mix(a[1], b[1], k) * z, fx = mix(a[2], b[2], k), fy = mix(a[3], b[3], k);
+    const fin = K[i + 1] ? K[i + 1][0] : 1e9;
+    const st = i ? en(t, b[0] + (i === K.length - 1 ? .7 : .3), fin) : `opacity:${cl((fin - t) / .22)}`;
+    return `<div class="e v">${foco(w, fx, fy, 540, 1130, 'sh')}
+      <div style="position:absolute;left:0;right:0;top:0;height:760px;opacity:${cl((w - 1240) / 200)};background:linear-gradient(#eef2e2 0,#e8edd8 74%,rgba(228,235,209,0))"></div>
+      ${tx(280, b[4], b[5], st, 118)}${logo(205)}</div>`;
+  },
+
+  cinco(t) {
+    const C = '#4a2a17', L = '#c99a6b', E = '#f7efe2', D = [
+      ['Espresso.', 'Corto e intenso.', 330, 80, 8, 0],
+      ['Café largo.', 'Más agua, más suave.', 660, 84, 5, 0],
+      ['Cortado.', 'Café con un poco de leche.', 480, 56, 28, 5],
+      ['Capuchino.', 'Café, leche y mucha espuma.', 660, 30, 30, 30],
+      ['Latte.', 'Mucha leche y poca espuma.', 800, 22, 60, 9]];
+    if (t < 1.9) return `<div class="e v">${tx(270, '¿Cuántos cafés<br>sabe hacer?', '', 'opacity:1', 128)}${foco(1200, .498, .943, 540, 1700, 'sh', `transform:scale(${1 + t * .012})`)}</div>`;
+    const u = t - 1.9, P = 1.65, i = Math.floor(u / P);
+    if (i < 5) {
+      const q = u - i * P, k = eo(q / .75), a = i ? D[i - 1] : ['', '', 330, 0, 0, 0], b = D[i], m = j => mix(a[j], b[j], k), h = m(2);
+      const cr = i < 2 ? '#b07a45' : L, y0 = 1560 - h, base = m(3), le = m(4), es = m(5);
+      return `<div class="e v">${logo(205)}${tx(290, b[0], b[1], en(q, .04), 150)}
+        <div class="vaso" style="left:240px;width:600px;top:${y0}px;height:${h}px"><div style="bottom:0;height:${base}%;background:${i === 1 ? '#5d3820' : C}"></div><div style="bottom:${base}%;height:${le + .3}%;background:${cr}"></div><div style="bottom:${base + le}%;height:${es}%;background:${E}"></div></div>
+        <div class="x" style="top:1620px;display:block">${D.map((_, j) => `<span style="display:inline-block;width:${j === i ? 64 : 20}px;height:20px;border-radius:10px;margin:0 9px;background:${j === i ? '#5b6e32' : '#b5c48c'}"></span>`).join('')}</div></div>`;
+    }
+    const v = u - 5 * P;
+    return `<div class="e v">${logo(205, en(v, .35))}${tx(290, 'Cinco cafés.<br>Una máquina.', '¿Cuál es el tuyo?', en(v, .02), 124)}${foco(1190, .498, .943, 540, 1730 + 90 * (1 - eo(v / .8)), 'sh')}</div>`;
+  },
+};
+window.seek = t => { R.innerHTML = V[Q](t); };
+seek(0);
+</script>
