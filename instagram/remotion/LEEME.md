@@ -39,3 +39,5 @@ TRABAJO=/tmp/trabajo PY=python3 bash entregar-producto.sh boton   # o entra, o c
 
 Los granos, la cápsula y los vasos son 3D propios, hechos con `instagram/blender/recortes.py`, y están en `instagram/fotos/producto`
 (24 cuadros cada uno). `lado-sin-chorro.webp` es la foto de la máquina sin los chorros, para poder animarlos.
+
+Estilo: sobrio, sin rebotes ni temblores (pedido de Lucas, 22/12). `instagram/blender/color_vasos.py <pngs> <salida> espresso largo cortado capuchino latte` suaviza la crema y pasa los vasos a webp.

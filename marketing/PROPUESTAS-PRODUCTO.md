@@ -24,9 +24,11 @@ Espresso, largo, cortado, capuchino y latte. El café lo hace la máquina; la le
 
 ## Reels (se suben desde la app, 0 créditos; música propia)
 Rehechos en Remotion el 22/12 por pedido de Lucas ("más llamativos y con mejor retención"). Reemplazan a `reel-boton`, `reel-recorrido` y `reel-cinco`.
-1. **Un botón hace todo esto** (`reel-un-boton.mp4`, 11 s) · Un botón: muele, sirve y vos tomás. Mandáselo a quien no quiere complicarse.
-2. **¿Entra en 24 cm?** (`reel-entra-24.mp4`, 12,8 s) · Medí tu mesada: 24 cm de ancho, 44 de fondo y 36 de alto. ¿Entra en la tuya?
-3. **¿Qué café es?** (`reel-que-cafe-es.mp4`, 14 s) · Cinco cafés para adivinar. El café lo hace la máquina; la leche la espumás vos. ¿Cuántos sacaste?
+1. **Un botón hace todo esto** (`reel-un-boton.mp4`, 12 s) · Un botón: muele, sirve y vos tomás. Mandáselo a quien no quiere complicarse.
+2. **¿Entra en 24 cm?** (`reel-entra-24.mp4`, 14 s) · Medí tu mesada: 24 cm de ancho, 44 de fondo y 36 de alto. ¿Entra en la tuya?
+3. **¿Qué café es?** (`reel-que-cafe-es.mp4`, 15 s) · Cinco cafés para adivinar. El café lo hace la máquina; la leche la espumás vos. ¿Cuántos sacaste?
+
+**Estilo de animación (Lucas, 22/12: "me gustó pero el estilo de las animaciones no tanto"):** sobrio, línea Apple. Nada rebota, tiembla ni entra torcido; textos con desenfoque suave, cámara que frena despacio, sin olas ni explosiones de dibujito. Vale para todos los reels nuevos.
 
 **Qué cambió para retener:** el primer cuadro ya muestra la máquina o el café con la pregunta escrita; hay un cambio visual cada segundo o segundo y medio, al ritmo de la música;
 se abre una intriga que se contesta al final (rebobinado, "¿entra?", adivinanza); y los reels 1 y 2 terminan donde empiezan, para que se vean de nuevo sin notar el corte.
