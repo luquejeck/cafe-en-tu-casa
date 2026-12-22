@@ -22,3 +22,11 @@ bl/bin/python componer.py v1 cuadros/v1 mudo.mp4   # tipografía de marca + colo
 - Se renderiza a 724 × 1286 con pocas muestras y reducción de ruido, y se amplía; el texto se dibuja a 1080 × 1920.
 - Un cuadro tarda 8 a 12 s con 4 núcleos: unos 40 minutos por reel.
 - Para cambiar un texto no hace falta volver a renderizar: solo `componer.py`.
+
+## Magnifica S en 3D (`magnifica.py`)
+Modelo de la ECAM11.112.B en medidas reales (1 unidad = 1 cm). Las medidas salen de resolver juntas las dos fotos del catálogo
+(`frente.webp`, `lado.webp`); los símbolos del panel, "Magnifica S" y el logo son los vectores del manual oficial (`magnifica/*.png`).
+Silueta contra las fotos: 98,7 % de frente y 96,9 % de costado.
+- `python magnifica.py salida.png ángulo [escala]`: una foto desde cualquier ángulo, con fondo transparente.
+- `python v6_magnifica.py carpeta [desde paso escala]`: video de prueba (gira, botón de dos cafés, se llenan los vasos).
+- Lo que **no** está: la espalda (no hay foto de referencia). No mostrarla ni inventarla.
