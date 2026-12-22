@@ -30,6 +30,8 @@ Rehechos en Remotion el 22/12 por pedido de Lucas ("más llamativos y con mejor 
 
 **Estilo de animación (Lucas, 22/12: "me gustó pero el estilo de las animaciones no tanto"):** sobrio, línea Apple. Nada rebota, tiembla ni entra torcido; textos con desenfoque suave, cámara que frena despacio, sin olas ni explosiones de dibujito. Vale para todos los reels nuevos.
 
+**Preferido de Lucas (22/12):** "¿Qué café es?": "me encantó ese diseño estilo 3D, quedó tremendo". Referencia para los próximos reels: un objeto 3D grande y centrado (vaso, grano), fondo verde claro liso, un texto grande arriba y la máquina en foto real al cierre.
+
 **Qué cambió para retener:** el primer cuadro ya muestra la máquina o el café con la pregunta escrita; hay un cambio visual cada segundo o segundo y medio, al ritmo de la música;
 se abre una intriga que se contesta al final (rebobinado, "¿entra?", adivinanza); y los reels 1 y 2 terminan donde empiezan, para que se vean de nuevo sin notar el corte.
 **Meta a las 48 h:** más de 272 vistas y más de 6 s de tiempo medio.
