@@ -23,10 +23,15 @@ Espresso, largo, cortado, capuchino y latte. El café lo hace la máquina; la le
 4. **1,8 litros de agua.** (`posteo-4`) · El depósito se saca, se llena y se vuelve a poner. ¿Cuántos cafés se toman por día en tu casa?
 
 ## Reels (se suben desde la app, 0 créditos; música propia)
-1. **Un botón** (`reel-boton.mp4`, 11 s) · ¿Cuánto trabajo da un buen café? Este. Mandáselo a quien no quiere complicarse.
-2. **Todo en 24 cm** (`reel-recorrido.mp4`, 13,6 s) · Un recorrido de cerca por la Magnifica S. ¿Entra en tu mesada?
-3. **¿Cuántos cafés sabe hacer?** (`reel-cinco.mp4`, 12,8 s) · Cinco, y seguro que uno es el tuyo. ¿Cuál?
+Rehechos en Remotion el 22/12 por pedido de Lucas ("más llamativos y con mejor retención"). Reemplazan a `reel-boton`, `reel-recorrido` y `reel-cinco`.
+1. **Un botón hace todo esto** (`reel-un-boton.mp4`, 11 s) · Un botón: muele, sirve y vos tomás. Mandáselo a quien no quiere complicarse.
+2. **¿Entra en 24 cm?** (`reel-entra-24.mp4`, 12,8 s) · Medí tu mesada: 24 cm de ancho, 44 de fondo y 36 de alto. ¿Entra en la tuya?
+3. **¿Qué café es?** (`reel-que-cafe-es.mp4`, 14 s) · Cinco cafés para adivinar. El café lo hace la máquina; la leche la espumás vos. ¿Cuántos sacaste?
+
+**Qué cambió para retener:** el primer cuadro ya muestra la máquina o el café con la pregunta escrita; hay un cambio visual cada segundo o segundo y medio, al ritmo de la música;
+se abre una intriga que se contesta al final (rebobinado, "¿entra?", adivinanza); y los reels 1 y 2 terminan donde empiezan, para que se vean de nuevo sin notar el corte.
+**Meta a las 48 h:** más de 272 vistas y más de 6 s de tiempo medio.
 
 ## Orden sugerido y medición
-Primero el carrusel A y el reel "Un botón": contestan las dos dudas más básicas. A las 48 h se comparan con 132 vistas (último carrusel de lista) y 272 (mediana de reels).
-El reel 3 y el carrusel C tocan el mismo tema: separarlos al menos dos semanas, y también del reel 3D "Cortado al medio".
+Primero el carrusel A y el reel "Un botón hace todo esto": contestan las dos dudas más básicas. A las 48 h se comparan con 132 vistas (último carrusel de lista) y 272 (mediana de reels).
+El reel 3 ("¿Qué café es?") y el carrusel C tocan el mismo tema: separarlos al menos dos semanas, y también del reel 3D "Cortado al medio".

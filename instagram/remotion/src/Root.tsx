@@ -16,6 +16,9 @@ import { A08Errores, DUR_A08 } from './astra/A08Errores';
 import { A09Origen, DUR_A09 } from './astra/A09Origen';
 import { A10Primero, DUR_A10 } from './astra/A10Primero';
 import { ReelLista, LISTA, durReel } from './Lista';
+import { Boton, DUR_P_BOTON } from './producto/Boton';
+import { Entra, DUR_P_ENTRA } from './producto/Entra';
+import { QueCafe, DUR_P_CAFE } from './producto/QueCafe';
 const V = { fps: 30, width: 1080, height: 1920 };
 export const Root: React.FC = () => (<>
   <Composition id="LaCuenta" component={LaCuenta} durationInFrames={DURACION} {...V} />
@@ -33,5 +36,8 @@ export const Root: React.FC = () => (<>
   <Composition id="A08Errores" component={A08Errores} durationInFrames={DUR_A08} {...V} />
   <Composition id="A09Origen" component={A09Origen} durationInFrames={DUR_A09} {...V} />
   <Composition id="A10Primero" component={A10Primero} durationInFrames={DUR_A10} {...V} />
+  <Composition id="ProductoBoton" component={Boton} durationInFrames={DUR_P_BOTON} {...V} />
+  <Composition id="ProductoEntra" component={Entra} durationInFrames={DUR_P_ENTRA} {...V} />
+  <Composition id="ProductoQueCafe" component={QueCafe} durationInFrames={DUR_P_CAFE} {...V} />
   {LISTA.map(r => <React.Fragment key={r.id}><Composition id={r.id} component={ReelLista as any} defaultProps={{ id: r.id }} durationInFrames={durReel(r)} {...V} /></React.Fragment>)}
 </>);

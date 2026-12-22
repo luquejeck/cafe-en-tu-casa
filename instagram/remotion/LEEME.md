@@ -28,3 +28,14 @@ python3 musica2.py cajon /tmp/mudo.mp4 ../../assets/img/ig/reels-dic/cajon.mp4
 
 - Piezas comunes en `src/kit2.tsx` (stickers, números gigantes, barridos, confeti, barra de progreso).
 - La música es sintetizada (sin derechos). Si cambian los tiempos de un reel, actualizá `CUES` en `musica2.py`.
+
+## Reels de producto (22/12): ProductoBoton, ProductoEntra, ProductoQueCafe
+
+Código en `src/producto`, sonido en `sonido_producto.py` (120 bpm, un pulso cada 15 cuadros). Si cambian los tiempos, actualizá los dos.
+
+```bash
+TRABAJO=/tmp/trabajo PY=python3 bash entregar-producto.sh boton   # o entra, o cafe
+```
+
+Los granos, la cápsula y los vasos son 3D propios, hechos con `instagram/blender/recortes.py`, y están en `instagram/fotos/producto`
+(24 cuadros cada uno). `lado-sin-chorro.webp` es la foto de la máquina sin los chorros, para poder animarlos.
