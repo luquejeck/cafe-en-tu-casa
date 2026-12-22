@@ -114,7 +114,7 @@ PIEZAS = {
  'v4': dict(dur=13.0, capas=lambda: [
     V(0, 1.75, alto=760, a=.35), T(0, 1.7, 250, [('Elegí uno:', 600, G), ('¿cuál llega primero?', 600, 100)])]
     +[FI(0, 10.1 if k == 2 else 9.4, 'CBA'[k], pos_v4(k), r=40) for k in (0, 1, 2)]
-    +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el A.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, P_)], TINTA, sombra=0), L(11.9, 99, 1446, TINTA, OLIVA, sombra=0)]),
+    +[V(10.9, 99, alto=760, a=.5), T(11.0, 99, 285, [('Ganó el A.', 600, G), ('¿Le acertaste?', 600, G)]), T(11.7, 99, 1372, [('Mandáselo al que siempre pierde.', 600, 40)], TINTA, x=440, sombra=0), L(11.9, 99, 1440, TINTA, OLIVA, tam=40, sombra=0, xd=600)]),
  'v5': dict(dur=13.6, foto=Foto(10.5, 'assets/img/escenas/magnifica-mueble.jpg', 1.0, 1.10, (.75, .8)), capas=lambda: [
     V(0, 2.9, a=.35), T(0, 2.75, 270, [('¿Qué pasa cuando', 600, 108), ('apretás el botón?', 600, 108)]),
     V(3.0, 10.4, a=.3), T(3.05, 5.35, 1190, [('Muele.', 600, 150)]), T(5.65, 7.75, 215, [('Moja.', 600, 150)]), T(8.0, 10.35, 300, [('Sirve.', 600, 150)]),
