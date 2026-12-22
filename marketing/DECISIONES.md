@@ -36,6 +36,13 @@
 
 ## Actas
 
+### 22/12/2026 · Cambio de rumbo: la máquina es la protagonista (Lucas)
+**Pedido textual:** "Quiero hacer contenido principalmente de máquinas, sin lo que veníamos haciendo de mostrar la máquina en contextos, sino fotos de la máquina, cualidades de la máquina, beneficios de la máquina, características que tiene, qué podemos hacer y todo eso."
+**Desde ahora:** foto limpia de producto, una característica por pieza, fondo blanco o negro de marca. Sin escenas de casa, familia ni situaciones.
+**Reglas que siguen:** datos solo de `assets/js/productos.js`; solo la Magnifica S (Dedica y Krups sin stock); sin precios en la pieza.
+**Primera tanda:** `assets/img/ig/maquina/magnifica-1..6.jpg` (fuente `instagram/maquina/`). Falta el OK de Lucas.
+**A medir:** la ficha técnica en carrusel todavía no se probó con este diseño; el carrusel de lista del aguinaldo hizo 132 vistas y 0 guardados.
+
 ### 21/12/2026 · Mesa extraordinaria: videos en 3D (pedido de Lucas)
 **Participaron:** analista, creativo, productor, crecimiento, comunidad y ventas; cada uno propuso y votó por separado (5, 4, 3, 2, 1 puntos). Brief y boleta en `marketing/mesa-3d/`.
 **Investigación:** el modelo nuevo mejora en noción espacial, 3D, simulación y video por código. Para nosotros el salto es pasar de placas y fotos a **escenas 3D con luz y materiales reales** (Blender, `instagram/blender/`), sin gastar créditos.
