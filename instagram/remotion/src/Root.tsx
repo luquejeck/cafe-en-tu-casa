@@ -18,6 +18,9 @@ import { A10Primero, DUR_A10 } from './astra/A10Primero';
 import { ReelLista, LISTA, durReel } from './Lista';
 import { Boton, DUR_P_BOTON } from './producto/Boton';
 import { Entra, DUR_P_ENTRA } from './producto/Entra';
+import { S4, S5, S6, S7, S9, DUR_S4, DUR_S5, DUR_S6, DUR_S7, DUR_S9 } from './producto/SVoz';
+import { S8, S10, DUR_S8, DUR_S10 } from './producto/S4a10';
+import { S1, S2, S3, DUR_S1, DUR_S2, DUR_S3 } from './producto/S1a3';
 import { QueCafe, DUR_P_CAFE } from './producto/QueCafe';
 const V = { fps: 30, width: 1080, height: 1920 };
 export const Root: React.FC = () => (<>
@@ -38,6 +41,16 @@ export const Root: React.FC = () => (<>
   <Composition id="A10Primero" component={A10Primero} durationInFrames={DUR_A10} {...V} />
   <Composition id="ProductoBoton" component={Boton} durationInFrames={DUR_P_BOTON} {...V} />
   <Composition id="ProductoEntra" component={Entra} durationInFrames={DUR_P_ENTRA} {...V} />
+  <Composition id="S1" component={S1} durationInFrames={DUR_S1} {...V} />
+  <Composition id="S2" component={S2} durationInFrames={DUR_S2} {...V} />
+  <Composition id="S3" component={S3} durationInFrames={DUR_S3} {...V} />
+  <Composition id="S8" component={S8} durationInFrames={DUR_S8} {...V} />
+  <Composition id="S10" component={S10} durationInFrames={DUR_S10} {...V} />
+  <Composition id="S4" component={S4} durationInFrames={DUR_S4} {...V} />
+  <Composition id="S5" component={S5} durationInFrames={DUR_S5} {...V} />
+  <Composition id="S6" component={S6} durationInFrames={DUR_S6} {...V} />
+  <Composition id="S7" component={S7} durationInFrames={DUR_S7} {...V} />
+  <Composition id="S9" component={S9} durationInFrames={DUR_S9} {...V} />
   <Composition id="ProductoQueCafe" component={QueCafe} durationInFrames={DUR_P_CAFE} {...V} />
   {LISTA.map(r => <React.Fragment key={r.id}><Composition id={r.id} component={ReelLista as any} defaultProps={{ id: r.id }} durationInFrames={durReel(r)} {...V} /></React.Fragment>)}
 </>);

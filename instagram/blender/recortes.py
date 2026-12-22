@@ -1,5 +1,5 @@
 """Recortes 3D con fondo transparente para los reels de Remotion (granos, cápsula y vasos que se llenan).
-python recortes.py <grano|capsula|espresso|largo|cortado|capuchino|latte> <carpeta> [cuadros] [solo_cuadro]"""
+python recortes.py <grano|capsula|espresso|largo|cortado|capuchino|latte|leche|frasco> <carpeta> [cuadros] [solo_cuadro]"""
 import re, inspect
 from kit3d import *
 import kit3d
@@ -54,18 +54,37 @@ DEF = {
  'largo':    (6.0, [(0, '#45200e'), (5.0, '#673417'), (6.0, '#7a4020')], .34, crema_m, 0),
  'cortado':  (4.5, [(0, CAF), (2.7, '#5a2c14'), (3.3, '#a26a3e'), (4.5, CLA)], .45, espuma_m, 0),
  'capuchino':(4.7, [(0, CAF), (2.1, '#5a2c14'), (2.9, '#a8703f'), (4.7, '#c89564')], 2.75, espuma_m, .75),
+ 'leche':    (3.7, [(0, '#f3e8d6'), (7, '#fbf3e6')], 3.6, espuma_m, .7),   # leche que se espuma con vapor
+ 'frasco':   (0, [(0, CAF), (7, CAF)], 0, crema_m, 0),                      # granos que caen (cuerpos rígidos)
  'latte':    (6.5, [(0, '#e9cfa9'), (2.6, '#dcb88a'), (3.7, '#a56c3d'), (4.9, '#9a6236'), (6.5, '#cfa273')], .85, espuma_m, .15),
 }
 LV, CP, FL, MF, DO = DEF[que]; LECHE = MF is espuma_m; ML = capas_m(CP); MF = MF()
 luz((-13, -13, 15), (0, 0, 4), 1500, 5, tam_y=16); luz((15, -7, 9), (0, 0, 4), 650, 4, '#fff2e2', tam_y=16); luz((0, 15, 12), (0, 0, 4), 900, 12)
 C.location = (0, -27, 10.6); mirar(C, (0, 0, 4.0)); S.world.node_tree.nodes['Background'].inputs[1].default_value = .42
+if que == 'frasco':
+    # paredes invisibles altas para que ningún grano se escape
+    P = [(0, B-1.5), (R+3, B-1.5), (R+3, 90)]+[(rx(z)-e-.03, z) for z in np.r_[[90], np.linspace(H, B, 20)]]+[(0, B)]
+    col = torno('col', P, 64, None); col.hide_render = True
+    bpy.ops.rigidbody.world_add(); W = S.rigidbody_world; W.substeps_per_frame = 10; W.solver_iterations = 20; S.gravity = (0, 0, -60); W.point_cache.frame_end = 200
+    def rb(o, tipo, forma):
+        bpy.context.view_layer.objects.active = o
+        for x in bpy.context.selected_objects: x.select_set(False)
+        o.select_set(True); bpy.ops.rigidbody.object_add(type=tipo); o.rigid_body.collision_shape = forma; o.rigid_body.friction = .6; o.rigid_body.restitution = .05; o.rigid_body.use_margin = True; o.rigid_body.collision_margin = .01
+    rb(col, 'PASSIVE', 'MESH'); G = granos(3); random.seed(4)
+    for n in range(60):
+        g = bpy.data.objects.new(f'g{n}', G[n % len(G)]); S.collection.objects.link(g); g.scale = (.78,)*3
+        a = random.random()*6.28; q = 2.0*random.random()**.5; g.location = (q*math.cos(a), q*math.sin(a), 9+n*2.1); g.rotation_euler = [random.random()*6.28 for _ in range(3)]
+        rb(g, 'ACTIVE', 'CONVEX_HULL')
+    for i in range(N):
+        S.frame_set(i+1); render(i) if solo in (None, i) else None
+    sys.exit()
 LAST = []
 for i in range(N):
     if solo is not None and i != solo: continue
     for o in LAST: bpy.data.objects.remove(o, do_unlink=True)
     LAST = []; g = i/(N-1)
-    if g > 0:
-        zl = B+(LV-B)*min(1, g/.78 if LECHE else g); fl = FL*(min(1, g*5) if not LECHE else max(0, (g-.6)/.4))
+    if g > 0 or que == 'leche':
+        zl = B+(LV-B)*min(1, g/.78 if LECHE else g) if que != 'leche' else B+(LV-B)*(1-.12*g); fl = FL*(min(1, g*5) if not LECHE else max(0, (g-.6)/.4) if que != 'leche' else g)
         r = lambda z: rx(z)-e*1.04
         LAST.append(torno('liq', [(0, B+.01)]+[(r(z), z) for z in np.linspace(B+.01, zl, 24)]+[(0, zl)], 128, ML))
         if fl > .01:
