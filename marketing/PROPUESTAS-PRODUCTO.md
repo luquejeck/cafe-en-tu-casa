@@ -36,6 +36,22 @@ Rehechos en Remotion el 22/12 por pedido de Lucas ("más llamativos y con mejor 
 se abre una intriga que se contesta al final (rebobinado, "¿entra?", adivinanza); y los reels 1 y 2 terminan donde empiezan, para que se vean de nuevo sin notar el corte.
 **Meta a las 48 h:** más de 272 vistas y más de 6 s de tiempo medio.
 
+## Serie 3D: diez reels (22/12, pedido de Lucas: "quiero que me hagas 10 videos, a alguno hacelo con voz en off")
+En `assets/img/ig/serie-3d/`, cada uno con su portada. Se suben desde la app (0 créditos). Todos en el estilo de "¿Qué café es?". Se entienden sin sonido.
+1. **Pausá el video** (`01-pausa`) · Pausá el video y contanos qué café te tocó. Mandáselo a alguien y que pruebe.
+2. **¿Cuánta leche lleva?** (`02-cuanta-leche`) · Espresso, nada. Cortado, un poco. Latte, mucha. Capuchino, menos leche y más espuma. Son proporciones aproximadas: en tu casa, a tu gusto. ¿Cuál es el tuyo?
+3. **¿Cuál es más fuerte?** (`03-mismo-grano`) · El corto lleva menos agua y queda más intenso. El largo, más agua y más suave. Mismo grano, distinta agua. ¿Vos, corto o largo?
+4. **Del grano a la taza** (`04`, con voz) · El grano entero guarda el aroma. Por eso se muele recién cuando apretás el botón. Los precios están en el link de la bio.
+5. **¿Cápsula o grano?** (`05`, con voz) · Un botón, igual que la cápsula. Pero con café en grano, molido en el momento y del que más te guste. ¿De qué lado estás?
+6. **Los 60 granos de Beethoven** (`06`, con voz) · Dicen que Beethoven contaba 60 granos para cada café. Vos apretás un botón. Mandáselo a quien es así de meticuloso con el café.
+7. **La espuma la hacés vos** (`07`, con voz) · El café lo hace la máquina. La espuma la hacés vos, con leche fría y vapor. Sale con un poco de práctica.
+8. **Un grano, 13 formas de molerlo** (`08-13-moliendas`) · Más fino, más intenso. Más grueso, más suave. Vos elegís el punto.
+9. **Lo que no tiene** (`09`, con voz) · Sin pantalla, sin cápsulas y sin curso de barista. Botones: apretás uno y sale tu café.
+10. **¿Qué marca está primera?** (`10-marca-n1`) · De'Longhi, líder de ventas en cafeteras espresso en 2021, según un instituto de investigación independiente. Es la marca de las cafeteras que te mostramos acá.
+   El dato es de la marca y de 2021: no quitar la aclaración ni decir "la cafetera N°1".
+
+Los dibujos muestran proporciones aproximadas. 2 y "Cinco cafés. Una máquina.", y 5 y "Cero cápsulas", tocan el mismo tema: separarlos dos semanas.
+
 ## Orden sugerido y medición
 Primero el carrusel A y el reel "Un botón hace todo esto": contestan las dos dudas más básicas. A las 48 h se comparan con 132 vistas (último carrusel de lista) y 272 (mediana de reels).
 El reel 3 ("¿Qué café es?") y el carrusel C tocan el mismo tema: separarlos al menos dos semanas, y también del reel 3D "Cortado al medio".

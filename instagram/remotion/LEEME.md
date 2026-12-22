@@ -41,3 +41,15 @@ Los granos, la cápsula y los vasos son 3D propios, hechos con `instagram/blende
 (24 cuadros cada uno). `lado-sin-chorro.webp` es la foto de la máquina sin los chorros, para poder animarlos.
 
 Estilo: sobrio, sin rebotes ni temblores (pedido de Lucas, 22/12). `instagram/blender/color_vasos.py <pngs> <salida> espresso largo cortado capuchino latte` suaviza la crema y pasa los vasos a webp.
+
+## Serie 3D (22/12): S1 a S10
+
+Piezas comunes en `src/producto/serie.tsx`; S1-S3 en `S1a3.tsx`, S8 y S10 en `S4a10.tsx`, los cinco con voz (S4, S5, S6, S7, S9) en `SVoz.tsx`.
+Los tiempos de cada frase de la voz están en `src/producto/voces.ts`: los usan el video y el sonido (`sonido_serie.py`).
+
+```bash
+TRABAJO=/tmp/trabajo PY=python3 bash entregar-serie.sh S1 pausa
+TRABAJO=/tmp/trabajo PY=python3 bash entregar-serie.sh S4 del-grano-a-la-taza voz.mp3 4   # voz y cuadro donde entra; la música baja sola
+```
+
+Objetos nuevos: `instagram/blender/objetos.py` (grano que se deshace, montones, cápsula, pantalla, prensador, N°1) y `recortes.py leche|frasco`.

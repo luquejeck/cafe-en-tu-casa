@@ -8,7 +8,7 @@ const Capa: React.FC<{ de: number; a: number; children: React.ReactNode }> = ({ 
 // 4 · Del grano a la taza
 export const S4: React.FC = () => {
   const f = useCurrentFrame(), [, B, C, D, E] = V4, R = C + 34;
-  const n = f < R ? (12 + f * .42 + 240) % 24 : Math.min(63, 24 + (f - R) * .62), n2 = f < R && f > R - 40 ? mz(n, 23.4, 0) : n, ac = mz(1, 1.04, tr(f, 0, R, IO)), ye = mz(0, 40, tr(f, R, R + 40, CAM));
+  const n = f < R ? (12 + f * .42 + 240) % 24 : Math.min(63, 24 + (f - R) * .62), n2 = f < R && f > R - 40 ? mz(n, 23.4, 0) : n, ac = mz(1, 1.04, tr(f, 0, R, IO)), ye = mz(0, -170, tr(f, R + 22, R + 80, CAM));
   return <Fondo>
     <Capa de={0} a={D - 4}><Sombra y={1560} w={420} o={1 - tr(f, R + 6, R + 20)} /><Pieza q="rompe" n={Math.floor(n2)} w={1180 * ac} h={1.3333} y={1190 + ye} ay={mz(.30, .42, tr(f, R - 20, R + 30, CAM))} /></Capa>
     <Capa de={D} a={E + 4}><Vaso q="espresso" g={cl(.12 + (f - D) / 46)} chorro={CAFE} k={f < D + 40 ? 1 : 1 + tr(f, D + 40, D + 48)} w={mz(830, 900, tr(f, D, E))} />{f > D + 26 && <Vapor x={540} y={900} de={D + 26} z={6} />}</Capa>
@@ -36,7 +36,7 @@ export const S6: React.FC = () => {
   const f = useCurrentFrame(), [, B, C, D, E] = V6, img = Math.min(71, Math.max(0, f * .58)), t = (img + 1) / 24, cuenta = Math.min(60, Math.max(0, Math.floor((30 * t * t - 5) / 2.1)));
   return <Fondo><Capa de={0} a={E + 4}>
     <Sombra y={1583} w={690} /><Pieza q="frasco" n={Math.floor(img)} w={mz(860, 960, tr(f, 0, E))} h={1.25} y={1590} ay={.896} />
-    <Texto t={'¿Cuántos granos\nlleva un café?'} y={222} a={B - 8} size={130} /><Texto t="Beethoven" y={215} de={B} a={C - 8} size={170} /><Texto t={'usaba 60.'} y={385} de={B + 14} a={C - 8} size={170} color={T.oliva} />
+    <Texto t={'¿Cuántos granos\nlleva un café?'} y={222} a={B - 8} size={130} /><Texto t={'Dicen que Beethoven\nusaba 60.'} y={222} de={B} a={C - 8} size={112} />
     <Texto t={'Ni uno más.\nNi uno menos.'} y={222} de={C} a={D - 8} size={146} /><Texto t={'Los contaba\nuno por uno.'} y={222} de={D} a={E - 8} size={150} />
     <div style={{ position: 'absolute', zIndex: 21, left: 0, right: 0, top: 1615, textAlign: 'center', fontFamily: SANS, fontWeight: 600, fontSize: 96, letterSpacing: '-.04em', color: T.osc, fontVariantNumeric: 'tabular-nums' }}>{cuenta} <span style={{ color: T.oliva }}>granos</span></div>
   </Capa><Cierre de={E} t={'Vos apretás\nun botón.'} size={146} w={1000} /></Fondo>;
