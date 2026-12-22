@@ -7,7 +7,7 @@ S = estudio(14, 1080, 1920); S.render.resolution_percentage = pct; S.render.thre
 piso = obj('piso', malla('piso', [(-150, -150, 0), (150, -150, 0), (150, 150, 0), (-150, 150, 0)], [[0, 1, 2, 3]]), mat('piso', '#ffffff', .9)); piso.is_shadow_catcher = True; piso.visible_glossy = False
 m = maquina(lleno=False); T = bpy.data.objects['tecla02']; t0 = T.location.copy(); C = camara(80); C.data.clip_end = 1000; MC = mat('chorro', '#5a2a10', .15, capa=1, emi=.12); viejos = []
 # claves: (cuadro, giro, posición de cámara, hacia dónde mira)
-K = [(0, -40, (0, -205, 40), (-1.5, 0, 21)), (74, 28, (0, -200, 36), (1.5, 0, 21)), (118, 8, (-2, -146, 34), (-.6, 0, 23)), (134, 7, (-2, -144, 34), (-.6, 0, 23)), (164, -5, (0, -142, 27), (0, 0, 21)), (222, -12, (0, -136, 26), (0, 0, 20.5)), (259, -30, (0, -200, 38), (-1, 0, 21))]
+K = [(0, -40, (0, -205, 40), (-1.5, 0, 21)), (74, 28, (0, -200, 36), (1.5, 0, 21)), (118, 8, (-2, -146, 34), (-.6, 0, 23)), (134, 7, (-2, -144, 34), (-.6, 0, 23)), (164, -5, (0, -142, 27), (0, 0, 21)), (222, -12, (-1, -152, 28), (-1, 0, 20.8)), (259, -30, (0, -200, 38), (-1, 0, 21))]
 def clave(f):
     for a, b in zip(K, K[1:]):
         if f <= b[0]: k = ease((f-a[0])/(b[0]-a[0])); return [mez(a[i], b[i], k) for i in (1, 2, 3)]
