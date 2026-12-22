@@ -1,23 +1,32 @@
 """La Magnifica S en 3D (24 x 44 x 36 cm), modelada con las medidas del catálogo y las proporciones de las fotos.
 1 unidad = 1 cm; el frente mira a -y; la base está en z=0. from magnifica import maquina → devuelve un vacío del que cuelga todo."""
 from kit3d import *
-from PIL import Image
-from scipy.ndimage import gaussian_filter
+from PIL import Image, ImageDraw, ImageFont
+from scipy.ndimage import gaussian_filter, minimum_filter
 AQUI = os.path.dirname(os.path.abspath(__file__)); FOTOS = AQUI+'/../fotos/producto/'
 PX, CX, Y0, Z0 = 45.4, 1100, 889, 22.5          # foto de frente: píxeles por cm, centro, y del borde inferior del panel y su altura
 def imagen(nombre, a):                          # a: (alto, ancho) 0..1 → imagen de Blender
     h, w = a.shape; im = bpy.data.images.new(nombre, w, h, alpha=False, float_buffer=True); im.colorspace_settings.name = 'Non-Color'
     p = np.ones((h, w, 4), np.float32); p[..., :3] = a[::-1, :, None]; im.pixels.foreach_set(p.ravel()); im.pack(); return im
+def letra(t): return ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf', t)
 def serigrafia():
     """los dibujitos blancos del panel, sacados de la foto"""
     l = np.asarray(Image.open(FOTOS+'frente.webp').convert('L'), float)/255; r = np.clip((l-gaussian_filter(l, 13))*3.6-.28, 0, 1); m = np.zeros_like(r)
     f = lambda x0, y0, x1, y1: (slice(int(100+y0*1.074), int(100+y1*1.074)), slice(int(521+x0*1.074), int(521+x1*1.074)))
     for c in [(272, 488, 321, 712), (411, 494, 440, 536), (410, 558, 447, 583), (598, 630, 634, 658), (430, 628, 478, 656), (472, 674, 508, 712), (564, 674, 592, 712), (759, 488, 800, 712), (830, 392, 992, 456)]: m[f(*c)] = 1
     yy, xx = np.mgrid[:2200, :2200]; d = np.hypot(xx-(521+537*1.074), yy-(100+577*1.074))/1.074; m[(d > 92) & (d < 113) & (yy < 100+640*1.074)] = 1
-    return imagen('serigrafia', r*m)
+    # al doble de tamaño; el nombre sale de la otra foto (más nítida) y MIN / MAX se escriben de nuevo
+    r = np.asarray(Image.fromarray((r*m*255).astype('uint8')).resize((4400, 4400), Image.LANCZOS), float)/255
+    X = lambda d: int(2*(521+d*1.074)); Y = lambda d: int(2*(100+d*1.074)); r[Y(385):Y(462), X(822):X(1004)] = 0
+    n = Image.open(FOTOS+'lado.webp').convert('L').crop((1306, 440, 1532, 524)).resize((X(1000)-X(828), Y(460)-Y(388)), Image.LANCZOS); n = np.asarray(n, float)/255; r[Y(388):Y(388)+n.shape[0], X(828):X(828)+n.shape[1]] = np.clip((n-gaussian_filter(minimum_filter(n, 25), 10)-.10)*3, 0, 1)
+    im = Image.fromarray((np.clip(r, 0, 1)*255).astype('uint8')); d = ImageDraw.Draw(im); f = letra(42)
+    for t, x, y in (('MIN', 429, 571), ('MAX', 622, 650)): d.rectangle((X(x-17), Y(y-13), X(x+17), Y(y+13)), fill=0); d.text((X(x), Y(y)), t, font=f, fill=235, anchor='mm')
+    return imagen('serigrafia', np.asarray(im, float)/255)
 def logo():
     l = np.asarray(Image.open(FOTOS+'lado.webp').convert('L').crop((868, 842, 1102, 924)).resize((936, 328), Image.LANCZOS), float)/255
-    return imagen('logo', np.clip((l-.32)*2.2, 0, 1))
+    m = Image.new('L', (936, 328), 0); q = l > .62; ys, xs = np.where(q); c = (int(np.percentile(xs, .3))-6, int(np.percentile(ys, .3))-6, int(np.percentile(xs, 99.7))+6, int(np.percentile(ys, 99.7))+6)
+    ImageDraw.Draw(m).rounded_rectangle(c, radius=(c[3]-c[1])//2, fill=255)      # afuera del óvalo, nada
+    return imagen('logo', np.clip((l-.45)*2.6, 0, 1)*np.asarray(m, float)/255)
 def m_negro(n='negro', c='#08080a', r=.16): return mat(n, c, r, capa=1, capa_rug=.05)
 def con_dibujo(m, im, uv):
     """uv(nodo separador) → pone el dibujo blanco sobre el negro"""
