@@ -89,3 +89,11 @@ Reemplazarían a los posteos de `CALENDARIO-ENERO-2027.md`. Martes y jueves a la
 | Jue 18/2 | **¿Grano o molido?** · `ideas-12` | El grano se muele en el momento. Y si te regalaron café molido, también sirve: tiene una boca aparte. ¿Qué hay en tu casa? |
 
 Los reels de la serie 3D tocan varios de estos temas: no subir el mismo tema la misma semana.
+
+## Revisión de lo programado en Metricool (23/12, pedido de Lucas: "fijate si se puede mejorar")
+Nada cambiado todavía: falta su OK. Los nueve son del estilo viejo (foto oscura, escenas de casa).
+- **24/12 reel Navidad (474728786):** queda como está.
+- **28/12 iced latte (452482099):** placa final negra, "Guardalo" y textos chicos. Cambiar por `ideas/helado-1..5`. Texto: "Hielo hasta arriba, leche fría y un espresso doble por encima. Si lo querés dulce, el azúcar va en el espresso caliente: en la leche fría no se disuelve. ¿Frío o caliente en verano? Mandáselo a quien no afloja con el espresso." + 3 hashtags.
+- **29/12 propósitos (478375446):** ya es borrador; dejarlo ahí.
+- **31/12 reel (452482365):** cambiar por `serie-3d/12-tu-2026-en-cafes.mp4` y su portada. Texto: "Con dos por día, tu 2026 tuvo unos 730 cafés. Los mejores, acompañados. ¡Feliz 2027 de parte de Café en tu Casa! Mandáselo a tu compañía de café." + 3 hashtags.
+- **5/1, 7/1, 12/1, 14/1 y 19/1 (478375429, 431574675, 431575285, 431575465, 431575795):** a borrador; los reemplazan las piezas nuevas. Rescatar más adelante, en nuestro estilo, el de cuidados de la máquina (14/1): es útil para quien ya compró.

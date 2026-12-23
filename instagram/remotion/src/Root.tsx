@@ -21,6 +21,7 @@ import { Entra, DUR_P_ENTRA } from './producto/Entra';
 import { S4, S5, S6, S7, S9, DUR_S4, DUR_S5, DUR_S6, DUR_S7, DUR_S9 } from './producto/SVoz';
 import { S8, S10, DUR_S8, DUR_S10 } from './producto/S4a10';
 import { S11, DUR_S11 } from './producto/S11';
+import { S12, DUR_S12 } from './producto/S12';
 import { S1, S2, S3, DUR_S1, DUR_S2, DUR_S3 } from './producto/S1a3';
 import { QueCafe, DUR_P_CAFE } from './producto/QueCafe';
 const V = { fps: 30, width: 1080, height: 1920 };
@@ -48,6 +49,7 @@ export const Root: React.FC = () => (<>
   <Composition id="S8" component={S8} durationInFrames={DUR_S8} {...V} />
   <Composition id="S10" component={S10} durationInFrames={DUR_S10} {...V} />
   <Composition id="S11" component={S11} durationInFrames={DUR_S11} {...V} />
+  <Composition id="S12" component={S12} durationInFrames={DUR_S12} {...V} />
   <Composition id="S4" component={S4} durationInFrames={DUR_S4} {...V} />
   <Composition id="S5" component={S5} durationInFrames={DUR_S5} {...V} />
   <Composition id="S6" component={S6} durationInFrames={DUR_S6} {...V} />

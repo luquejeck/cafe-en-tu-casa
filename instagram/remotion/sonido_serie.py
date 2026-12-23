@@ -63,7 +63,11 @@ def S9(P):
     P.pon(madera(1300, 1., .06), (E+14)*F, .9); aire(P, G-8, 28, .6); vaso(P, G+6, 50, .6); campana(P, G+8, 81)
 def S11(P):
     tono('a', 1); base(P, 0, 312, mudo=((122, 142),)); aire(P, 0, 30, .4); P.pon(madera(1300, 1., .06), 126*F, .9); vaso(P, 143, 78); campana(P, 222, 79, .5); aire(P, 224, 28, .5); campana(P, 236, 84)
-DUR.update(S11=312, S1=390, S2=435, S3=390, S8=390, S10=330, **{'S'+k: v[-1] for k, v in V.items()})
+def S12(P):
+    tono('b', 2); base(P, 0, 405, mudo=((112, 126),)); vaso(P, 0, 46, .7); aire(P, 56, 20, .4); vaso(P, 66, 40)
+    for i in range(18): P.pon(madera(700+45*i, .6), (126+i*5)*F, .5, .3*(-1)**i, .1)
+    campana(P, 216, 84); aire(P, 236, 22, .5); campana(P, 250, 79, .5); aire(P, 304, 28, .7); campana(P, 318, 86); arpegio(P, 318, 390, .22)
+DUR.update(S12=405, S11=312, S1=390, S2=435, S3=390, S8=390, S10=330, **{'S'+k: v[-1] for k, v in V.items()})
 def leer(p):
     r = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout; return np.frombuffer(r, '<f4').astype(float)
 if __name__ == '__main__':
