@@ -25,7 +25,7 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 **Reels de la semana** (Lucas eligió el 21/12 los guiones de `marketing/guiones/reels-lucas-vuelve-a-camara.md`: 8 reels a cámara, dos por semana hasta el 16/1; F1 y F2 quedan de reserva):
 | Día | Reel | Quién lo sube |
 |---|---|---|
-| Mar 23/12 19 h | #1 "Lo que nadie te dice antes de comprar una cafetera de grano" (Lucas a cámara) | Lucas, desde la app |
+| Mié 23/12 19 h | #1 "Lo que nadie te dice antes de comprar una cafetera de grano" (Lucas a cámara) | Lucas, desde la app |
 | Sáb 26/12 11 h | #2 "¿Vale la pena una cafetera de grano?" (Lucas a cámara) | Lucas, desde la app |
 | Dom 27/12 11 h | "La cuenta del bar" (animado, `assets/img/ig/reels-dic/la-cuenta-bar.mp4`) | Lucas, desde la app |
 
@@ -46,8 +46,8 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 **Herramientas nuevas (21/12):** widget de iPhone "Números de Instagram" (https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW,
 se actualiza en cada mesa) y tablero con datos de Metricool (https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7).
 
-**Pendiente para la mesa del mié 23/12:** vistas del Traductor (21/12) y de Café para 15 (22/12); confirmar si F1
-salió.
+**Lo que queda de la semana (mesa del mié 23/12, todo desde la app, 0 créditos):** jue 24, 10 h, historia con "Café para 15" y encuesta · vie 25, 19 h, reel "Magnifica S en 3D" (`assets/img/ig/serie-3d/11-magnifica-3d.mp4`) · sáb 26, 12 h, historia con sticker de preguntas.
+**Pendiente para la mesa del vie 25/12:** si salió el reel #1 de Lucas, vistas del reel del 24, y su respuesta sobre los cambios en Metricool.
 
 ## Experimentos activos
 
@@ -120,3 +120,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 14-16/12 (mié) | 814 | +1 | 370 (14-15/12; 16/12 sin cargar) | sin dato | sin dato | 0 (amigo invisible, 15/12 y relato 13/12 en 0) | sin dato (primer viernes: 18/12) | mesa del mié: 18/12 con línea de WhatsApp, DMs el jue 17, plan B de reel dom 20 |
 | 14-18/12 (cierre vie) | 814 | +1 | ~491 (14-16/12; 17-18/12 sin cargar) | sin dato | sin dato | 0 (meta 0/3: 13, 14, 15 y 17/12 en 0) | sin dato | ventas ML sin dato · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato · trial aguinaldo 2 views (no pasa 272) · 1.º comentario agregado a 22 y 24/12 |
 | 14-20/12 | 815 | +1 | 1.009 (14-19/12, −60 %; 20/12 sin cargar) | 28 cuentas que interactuaron | sin dato | 2 (Diccionario 2; aguinaldo 0) | sin dato | ventas sin dato · WA sin dato · Diccionario trial 79 vistas, 3,6 s · aguinaldo carrusel 132 vistas · 29/12 a borrador · 5/1 precio corregido |
+| 21-23/12 (mié) | 815 | 0 | 622 (21 y 22/12; 23/12 sin cargar) | 249 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 261 vistas (1,5×); Traductor: 141 (0,8×) · reel de Lucas #1 sin salir a las 18:12 · ventas ML: ningún mail |

@@ -36,6 +36,24 @@
 
 ## Actas
 
+### 23/12/2026 · Mesa del miércoles (seguimiento)
+**Números (23/12, 18:12):** Traductor del café (21/12) 141 vistas, alcance 38, 0 guardados y 0 compartidos: 0,8× la mediana de carruseles (172). Café para 15 (22/12) 261 vistas, alcance 117, 1 compartido: 1,5× con unas 32 h. 815 seguidores. Vistas de la cuenta: 153 el 21 y 469 el 22. Sin historias en Metricool desde el 19/12. Sin mails de venta de ML. WhatsApp: sin dato.
+**Programado hasta el domingo:** solo el reel "La mañana del 25" (jue 24/12, 11 h). Sin precios, sin modelos sin stock, sin hashtags.
+**Corrección del gerente:** el brief decía que la primera escena de ese reel muestra una máquina manual que no vendemos. Es falso: vista en grande, es la Magnifica S. La propuesta de crecimiento de cambiarla (con el acuerdo de los demás) cae por eso.
+
+| Propuesta | Quién | Crítica | Decisión |
+|---|---|---|---|
+| Reel "Un botón hace todo esto" | Creativo, crecimiento y ventas | Los tres la retiran: ilumina el botón de un café y muestra dos | No sale así |
+| "Magnifica S en 3D" vie 25/12, 19 h | Creativo, crecimiento | Ventas no quería sumar una pieza el 25; comunidad la prefiere el sábado si no sale el reel de Lucas | **Sí**, la sube Lucas desde la app (0 créditos). Gerente la revisó: sin fallas |
+| Historia jue 24, 10 h, "Café para 15" con encuesta | Comunidad | Todos de acuerdo | **Sí**, Lucas |
+| Historia sáb 26, 12 h, sticker de preguntas | Comunidad | Ventas y creativo suman link; comunidad dice que saca a la gente | **Sí, sin link**: a quien pregunta se le contesta y ahí se ofrece WhatsApp |
+| Encuesta "¿Quién hizo el café en Navidad?" | Creativo | La retira: repite la del jueves | No |
+| Cambiar la primera escena del reel del 24 | Crecimiento | Parte de un dato equivocado | No |
+
+**En Metricool no se cambió nada.** Siguen esperando el OK de Lucas (pedido el 23/12): cambiar 28/12 y 31/12 por las versiones nuevas, pasar a borrador cinco posteos viejos de enero y programar ocho nuevos.
+**Texto del reel del 25:** "Dos cafés a la vez, con un solo botón. Así es la Magnifica S, de todos lados. ¿Con quién te tomás el segundo?" (sin hashtags).
+**Se mide:** dom 27/12 a las 19 h, contra 272 vistas y 6 s de tiempo medio.
+
 ## 22/12/2026 · Línea visual elegida por Lucas: lenguaje tipo Apple, sin fondo negro
 - "Me gustan todos menos los de fondo negro". Quedan cuatro estilos: **blanco**, **verde claro**, **texto grande** y **mosaico**. **Ninguna pieza nueva lleva fondo ni cuadros negros** (la máquina negra en foto sí).
 - 24 piezas (8 por modelo) en `assets/img/ig/linea/`, con `node instagram/maquina/linea.cjs [modelo]`. Reemplazan a las de `assets/img/ig/maquina/` y al estilo 2 de `estilos/`.
