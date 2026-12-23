@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8"><title>Estilo letras: color plano + una palabra resaltada</title>
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(../fotos/fuentes/Inter-normal-400.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
+@font-face{font-family:Inter;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
+@font-face{font-family:Inter;font-style:italic;font-weight:400;src:url(../fotos/fuentes/Inter-italic.woff2)}
+:root{--verde:#CBDD8F;--crema:#F4E7D3;--bosque:#33421B;--cafe:#4A2817;--oliva:#5B6E32;--durazno:#F0C9A0}
+*{box-sizing:border-box;margin:0}body{display:flex;flex-wrap:wrap;gap:20px;width:3300px;background:#fff}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Inter;color:var(--t);background:var(--f);padding:84px 72px;letter-spacing:-.055em}
+.verde{--f:var(--verde);--t:var(--bosque)}.crema{--f:var(--crema);--t:var(--cafe)}.bosque{--f:var(--bosque);--t:var(--verde)}.cafe{--f:var(--cafe);--t:var(--durazno)}
+.s{position:absolute;top:60px;left:72px;font-size:30px;letter-spacing:.02em;font-weight:500}
+.m{position:absolute;bottom:58px;right:72px;font-size:36px;font-weight:700;letter-spacing:-.03em}.m i{display:inline-block;width:18px;height:18px;border-radius:9px;background:currentColor;margin-right:12px;vertical-align:3px}
+h1,mark{letter-spacing:-.06em;white-space:nowrap}h1{font-weight:400;font-size:132px;line-height:1.02;margin-top:64px}h1 b{font-weight:700}h1 em{font-weight:400}h1 .g{font-size:1.5em;line-height:.95;display:block}
+mark{display:inline-block;background:var(--m,var(--bosque));color:var(--mt,var(--verde));padding:.02em .17em .08em .14em;font-weight:700;border-radius:.1em}
+.gi{transform:rotate(-2deg)}
+.sel{background:rgba(255,255,255,.38);color:inherit;border:3px solid currentColor;border-radius:0;position:relative}.sel u{position:absolute;width:16px;height:16px;background:currentColor;border-radius:3px}
+.pl{display:flex;flex-wrap:wrap;gap:18px}.pl span{border:3px solid currentColor;border-radius:60px;padding:14px 32px 17px;font-size:42px;font-weight:500;letter-spacing:-.035em}.pl.no span{text-decoration:line-through;text-decoration-thickness:4px}
+.b{position:absolute;background:var(--bb,var(--crema));color:var(--bt,var(--cafe));font-size:44px;letter-spacing:-.035em;padding:20px 34px 24px;border-radius:26px 26px 26px 0;line-height:1.15}
+.a{position:absolute}.sm{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(40,40,10,.38),rgba(40,40,10,0))}
+.n{position:absolute;font-size:40px;line-height:1.1;letter-spacing:-.035em;text-align:center}.n b{display:block;font-size:76px;letter-spacing:-.05em}
+svg{position:absolute;left:0;top:0;fill:none;stroke:var(--t);stroke-width:4;stroke-linecap:round}
+</style>
+<div class="p verde" id="l1"><div class="s">Antes de comprarla</div><h1>Lo que todos<b class="g" style="font-size:1.4em">preguntan</b><em>antes de elegir.</em></h1>
+<div class="sm" style="left:400px;top:1200px;width:620px;height:110px"></div><img class="a" src="../fotos/producto/maq3d-a.webp" style="width:610px;left:430px;top:640px">
+<div class="b" style="left:72px;top:740px">¿Entra en<br><b>mi mesada?</b></div><div class="b" style="left:72px;top:940px;--bb:var(--bosque);--bt:var(--verde)">¿Es <b>difícil?</b></div><div class="m" style="right:auto;left:72px"><i></i>Café en tu Casa</div></div>
+
+<div class="p cafe" id="l2"><div class="s">Magnifica S</div><h1 style="font-size:150px">Un botón.<br><b>Dos cafés</b><br><em>a la vez.</em></h1>
+<div class="a" style="left:72px;right:72px;bottom:150px;height:560px;border-radius:36px;overflow:hidden;background:var(--durazno)"><img class="a" src="../fotos/producto/maq3d-b.webp" style="width:900px;left:18px;top:-545px"></div><div class="m"><i></i>Café en tu Casa</div></div>
+
+<div class="p crema" id="l3"><div class="s">Mitos</div><h1><b class="g" style="font-size:1.75em">Mitos</b>de las cafeteras<br><em>automáticas</em></h1>
+<div class="pl no" style="margin-top:84px"><span>Son difíciles de usar</span><span>Llevan cápsulas</span><span>Hay que saber de café</span></div>
+<div class="b gi" style="left:72px;top:1060px;--bb:var(--verde);--bt:var(--bosque);font-size:54px">Spoiler: <b>es apretar un botón.</b></div><div class="m"><i></i>Café en tu Casa</div></div>
+
+<div class="p bosque" id="l4"><div class="s">El molinillo</div><h1 style="margin-top:44px;font-size:124px"><b style="font-size:430px;line-height:.86;letter-spacing:-.07em;display:block;margin-left:-14px">13</b>formas de moler<br><mark style="--m:var(--durazno);--mt:var(--cafe)">el mismo grano.</mark></h1>
+<div class="a" style="left:72px;right:72px;top:975px;display:flex;justify-content:space-between;align-items:center" id="pts"></div><div class="a" style="left:72px;right:72px;top:1080px;display:flex;justify-content:space-between;font-size:44px;letter-spacing:-.035em"><span>Más fino,<br><b>más intenso</b></span><span style="text-align:right">Más grueso,<br><b>más suave</b></span></div><div class="m"><i></i>Café en tu Casa</div></div>
+
+<div class="p verde" id="l5"><h1 style="text-align:center;margin-top:0;font-size:120px">Todo esto<br><mark>en 24 cm</mark></h1>
+<div class="sm" style="left:300px;top:1075px;width:480px;height:90px"></div><img class="a" src="../fotos/producto/frente.webp" style="width:800px;left:140px;top:370px">
+<svg width="1080" height="1350"><path d="M262 620q60 -30 92 30M236 1010q70 40 108 -30M818 620q-60 -30 -92 30M846 1010q-70 40 -112 -40"/></svg>
+<div class="n" style="left:44px;top:505px;width:220px"><b>250 g</b>de granos</div><div class="n" style="left:30px;top:890px;width:220px"><b>1,8 L</b>de agua</div><div class="n" style="right:44px;top:505px;width:230px"><b>13</b>moliendas</div><div class="n" style="right:30px;top:890px;width:220px"><b>2</b>cafés<br>a la vez</div><div class="m" style="left:0;right:0;text-align:center"><i></i>Café en tu Casa</div></div>
+
+<div class="p cafe" id="l6"><div class="s">¿Cuál va con vos?</div><h1 style="text-align:center;font-size:170px;line-height:.98">Cápsula<br><span style="display:inline-block;border:4px solid;border-radius:60px;font-size:52px;padding:4px 34px 10px;line-height:1.2;vertical-align:middle"><em>o</em></span><br><b>grano</b></h1>
+<div class="a" style="left:72px;right:72px;bottom:150px;height:460px;border-radius:36px;background:var(--crema)"></div><img class="a" src="../fotos/producto/capsulag-06.webp" style="width:400px;left:120px;top:770px"><img class="a" src="../fotos/producto/grano-03.webp" style="width:330px;left:600px;top:810px">
+<div class="b" style="right:44px;top:700px;--bb:var(--verde);--bt:var(--bosque);border-radius:26px 26px 0 26px">¿De qué lado estás?</div><div class="m"><i></i>Café en tu Casa</div></div>
+
+<div class="p verde" id="l7"><div class="s">El vaporizador</div><h1 style="font-size:148px">El café,<br><em>la máquina.</em><br><b>La espuma,</b><br><mark class="sel" style="margin-top:26px">vos.<u style="left:-9px;top:-9px"></u><u style="right:-9px;top:-9px"></u><u style="left:-9px;bottom:-9px"></u><u style="right:-9px;bottom:-9px"></u></mark></h1>
+<img class="a" src="../fotos/producto/leche-20.webp" style="width:520px;right:40px;top:690px"><div class="b" style="left:72px;top:1010px;--bb:var(--bosque);--bt:var(--verde)">Leche fría<br><b>y vapor.</b></div><div class="m" style="right:auto;left:72px"><i></i>Café en tu Casa</div></div>
+
+<div class="p crema" id="l8"><div class="s">Tu café</div><h1 style="font-size:126px"><em>Hoy tengo ganas</em><br>de un <mark class="gi" style="margin-top:22px;--m:var(--cafe);--mt:var(--durazno)">cortado.</mark></h1>
+<div class="a" style="left:40px;right:40px;top:500px;display:flex;justify-content:space-between" id="vasos"></div>
+<div class="pl a" style="left:72px;right:60px;top:1010px" id="caf"></div><div class="m"><i></i>Café en tu Casa</div></div>
+
+<div class="p bosque" id="l9"><div class="s">Lo que no tiene</div><h1 style="font-size:166px">Sin pantalla.<br>Sin cápsulas.<br><em>Sin curso</em><br><em>de barista.</em></h1>
+<div class="a" style="left:72px;top:945px;font-size:150px;font-weight:700"><mark style="--m:var(--verde);--mt:var(--bosque)">Con botones.</mark></div><div class="m"><i></i>Café en tu Casa</div></div>
+<script>
+pts.innerHTML=[...Array(13)].map((_,i)=>`<i style="width:${20+i*3.6}px;height:${20+i*3.6}px;border-radius:50%;background:currentColor"></i>`).join('');
+vasos.innerHTML=['espresso','cortado','latte'].map(v=>`<img src="../fotos/producto/${v}-23.webp" style="width:330px">`).join('');
+caf.innerHTML=['Espresso','Largo','Cortado','Capuchino','Latte'].map(v=>`<span ${v=='Cortado'?'style="background:var(--cafe);color:var(--durazno);border-color:var(--cafe)"':''}>${v}</span>`).join('');
+</script>

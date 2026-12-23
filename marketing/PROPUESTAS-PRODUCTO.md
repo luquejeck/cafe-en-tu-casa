@@ -57,3 +57,9 @@ Los dibujos muestran proporciones aproximadas. 2 y "Cinco cafés. Una máquina."
 ## Orden sugerido y medición
 Primero el carrusel A y el reel "Un botón hace todo esto": contestan las dos dudas más básicas. A las 48 h se comparan con 132 vistas (último carrusel de lista) y 272 (mediana de reels).
 El reel 3 ("¿Qué café es?") y el carrusel C tocan el mismo tema: separarlos al menos dos semanas, y también del reel 3D "Cortado al medio".
+
+## Estilo "letras" (23/12, Lucas mandó una captura de una cuenta de marketing: "me gusta este estilo")
+Nueve piezas de muestra en `assets/img/ig/letras/` (`letras-1..9.jpg` y `grilla.jpg`). Se generan con `node instagram/maquina/letras.cjs`. Falta el OK de Lucas; nada cargado.
+**Qué se toma:** color plano, mucho aire, letra fina + gruesa + inclinada en la misma frase, una palabra resaltada, globitos y etiquetas. **Qué es nuestro:** verde, crema, verde bosque y marrón café, letra Inter y la máquina como protagonista. No se copian textos, colores ni logo de esa cuenta.
+1 Lo que todos preguntan · 2 Un botón, dos cafés · 3 Mitos · 4 13 formas de moler · 5 Todo esto en 24 cm · 6 Cápsula o grano · 7 La espuma, vos · 8 Hoy tengo ganas de un cortado · 9 Sin pantalla, con botones.
+1, 3 y 6 son tapas posibles de carrusel (faltan las placas de adentro).
