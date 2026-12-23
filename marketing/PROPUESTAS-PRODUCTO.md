@@ -63,3 +63,15 @@ Nueve piezas de muestra en `assets/img/ig/letras/` (`letras-1..9.jpg` y `grilla.
 **Qué se toma:** color plano, mucho aire, letra fina + gruesa + inclinada en la misma frase, una palabra resaltada, globitos y etiquetas. **Qué es nuestro:** verde, crema, verde bosque y marrón café, letra Inter y la máquina como protagonista. No se copian textos, colores ni logo de esa cuenta.
 1 Lo que todos preguntan · 2 Un botón, dos cafés · 3 Mitos · 4 13 formas de moler · 5 Todo esto en 24 cm · 6 Cápsula o grano · 7 La espuma, vos · 8 Hoy tengo ganas de un cortado · 9 Sin pantalla, con botones.
 1, 3 y 6 son tapas posibles de carrusel (faltan las placas de adentro).
+
+## Ideas nuevas en nuestro estilo original (23/12)
+**Regla de Lucas (23/12):** "mantener el estilo de marca con las ideas de ese Instagram, pero algo importante es mantener el estilo nuestro original". De otras cuentas se toman ideas de contenido, no la estética. El estilo "letras" queda descartado como estética.
+**Nuestro estilo:** fondo blanco, gris clarito, verde suave o verde oliva; título corto centrado en Inter seminegrita; máquina en foto grande; tarjetas redondeadas. Sin marrón de fondo, sin inclinadas, sin carteles torcidos.
+Seis piezas en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`). Falta el OK de Lucas; nada cargado.
+1. **Mitos de la cafetera automática** · Tres cosas que se dicen mucho. Con la Magnifica S: apretás un botón, usa café en grano y también hacés largos y cafés con leche. ¿Cuál habías escuchado?
+2. **Todo esto en 24 cm** · 250 g de granos, 1,8 litros de agua, 13 moliendas y dos cafés a la vez. Mide 24 cm de ancho, 44 de fondo y 36 de alto.
+3. **¿Cápsula o grano?** · La cápsula ya viene molida. El grano se muele cuando apretás el botón. ¿De qué lado estás?
+4. **Lo que no se negocia en un buen café** · Grano entero, recién molido y a tu gusto. ¿Qué le sumarías?
+5. **Antes de elegir, mirá tres cosas** · Tu mesada, tu café y tu mañana. Si dudás en alguna, escribinos y te ayudamos.
+6. **Tu semana en cafés** · El café lo hace la máquina; la leche la espumás vos. Las proporciones son aproximadas. ¿Qué día es hoy para vos?
+Separar dos semanas de las que tocan el mismo tema: 2 y "¿Entra en 24 cm?", 3 y "Cero cápsulas", 6 y "Cinco cafés. Una máquina."
