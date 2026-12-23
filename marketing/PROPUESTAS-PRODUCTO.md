@@ -67,11 +67,25 @@ Nueve piezas de muestra en `assets/img/ig/letras/` (`letras-1..9.jpg` y `grilla.
 ## Ideas nuevas en nuestro estilo original (23/12)
 **Regla de Lucas (23/12):** "mantener el estilo de marca con las ideas de ese Instagram, pero algo importante es mantener el estilo nuestro original". De otras cuentas se toman ideas de contenido, no la estética. El estilo "letras" queda descartado como estética.
 **Nuestro estilo:** fondo blanco, gris clarito, verde suave o verde oliva; título corto centrado en Inter seminegrita; máquina en foto grande; tarjetas redondeadas. Sin marrón de fondo, sin inclinadas, sin carteles torcidos.
-Seis piezas en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`). Falta el OK de Lucas; nada cargado.
-1. **Mitos de la cafetera automática** · Tres cosas que se dicen mucho. Con la Magnifica S: apretás un botón, usa café en grano y también hacés largos y cafés con leche. ¿Cuál habías escuchado?
-2. **Todo esto en 24 cm** · 250 g de granos, 1,8 litros de agua, 13 moliendas y dos cafés a la vez. Mide 24 cm de ancho, 44 de fondo y 36 de alto.
-3. **¿Cápsula o grano?** · La cápsula ya viene molida. El grano se muele cuando apretás el botón. ¿De qué lado estás?
-4. **Lo que no se negocia en un buen café** · Grano entero, recién molido y a tu gusto. ¿Qué le sumarías?
-5. **Antes de elegir, mirá tres cosas** · Tu mesada, tu café y tu mañana. Si dudás en alguna, escribinos y te ayudamos.
-6. **Tu semana en cafés** · El café lo hace la máquina; la leche la espumás vos. Las proporciones son aproximadas. ¿Qué día es hoy para vos?
-Separar dos semanas de las que tocan el mismo tema: 2 y "¿Entra en 24 cm?", 3 y "Cero cápsulas", 6 y "Cinco cafés. Una máquina."
+**Lucas, 23/12:** "Me gusta muchísimo, haceme todos los posteos con estas ideas parecidas". Es la línea aprobada para los posteos.
+14 publicaciones en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`): 2 carruseles de 5 placas y 12 posteos. Todo es Magnifica S. Nada cargado: las fechas son propuesta y faltan el OK de Lucas y la confirmación de stock.
+Reemplazarían a los posteos de `CALENDARIO-ENERO-2027.md`. Martes y jueves a las 10 h: 8 créditos en enero y 6 en febrero. Hashtags: #cafeencasa #magnificas #delonghi
+
+| Fecha | Pieza | Texto |
+|---|---|---|
+| Mar 5/1 | **Antes de elegir, mirá tres cosas** · carrusel `elegir-1..5` | Tu mesada, tu café y tu mañana. Con esas tres respuestas ya sabés qué cafetera buscar. ¿Dudás en alguna? Escribinos y te ayudamos. |
+| Jue 7/1 | **¿Qué café sos?** · `ideas-8` | Espresso, cortado, capuchino o latte. ¿Cuál sos? Mandáselo a alguien y adiviná el suyo. |
+| Mar 12/1 | **Mitos de la cafetera automática** · carrusel `mitos-1..5` | Que es difícil, que lleva cápsulas, que solo hace espresso. Con la Magnifica S, ninguno es cierto. ¿Cuál habías escuchado? |
+| Jue 14/1 | **Todo esto en 24 cm** · `ideas-2` | 250 g de granos, 1,8 litros de agua, 13 moliendas y dos cafés a la vez. Mide 24 cm de ancho, 44 de fondo y 36 de alto. ¿Entra en tu mesada? |
+| Mar 19/1 | **¿Quién hace qué?** · `ideas-7` | Ella muele, hace el café y lo sirve. Vos apretás el botón. Si lo querés con leche, la espuma la hacés vos. Los precios están en el link de la bio. |
+| Jue 21/1 | **¿Cuánta leche lleva?** · `ideas-14` | Espresso, nada. Cortado, un poco. Capuchino, leche y mucha espuma. Latte, mucha. Son proporciones aproximadas: en tu casa, a tu gusto. ¿Cuál es el tuyo? |
+| Mar 26/1 | **Lo que no vas a necesitar** · `ideas-10` | Ni cápsulas, ni filtros, ni molinillo aparte. Café en grano, agua y un botón. Mandáselo a quien cree que es complicado. |
+| Jue 28/1 | **Tu semana en cafés** · `ideas-6` | Un café distinto cada día y el sábado, dos. El café lo hace la máquina; la leche la espumás vos. ¿Qué día es hoy para vos? |
+| Mar 2/2 | **¿Es para vos?** · `ideas-13` | Cuatro cosas para saber si una automática va con vos. ¿Cuántas marcaste? Escribinos y te contamos qué hay disponible. |
+| Jue 4/2 | **¿Corto o largo?** · `ideas-11` | Mismo grano, distinta agua. El corto queda más intenso y el largo, más suave. ¿Vos? |
+| Mar 9/2 | **¿Cápsula o grano?** · `ideas-3` | La cápsula ya viene molida. El grano se muele cuando apretás el botón. ¿De qué lado estás? |
+| Jue 11/2 | **Tu mañana en tres pasos** · `ideas-9` | Te levantás, apretás un botón y tomás tu café. Mandáselo a quien no habla hasta el primero. |
+| Mar 16/2 | **Lo que no se negocia en un buen café** · `ideas-4` | Grano entero, recién molido y a tu gusto. ¿Qué le sumarías? |
+| Jue 18/2 | **¿Grano o molido?** · `ideas-12` | El grano se muele en el momento. Y si te regalaron café molido, también sirve: tiene una boca aparte. ¿Qué hay en tu casa? |
+
+Los reels de la serie 3D tocan varios de estos temas: no subir el mismo tema la misma semana.
