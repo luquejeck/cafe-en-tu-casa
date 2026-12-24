@@ -68,7 +68,7 @@ const PRODUCTOS = [
     precioML:    1499367,
     cuotas: 9,
     stock: true,
-    disponibilidad: 'Unidad en camino · Despacho apenas llega',   // texto opcional junto al stock; borralo cuando haya en depósito
+    disponibilidad: 'Hay una unidad disponible',   // texto opcional junto al stock; borralo cuando haya en depósito
     color: 'Negro',
     medidas: { ancho: 24, profundidad: 44, alto: 36 },
     linkML: 'https://www.mercadolibre.com.ar/cafetera-delonghi-ecam11112b-magnifica-s-super-auto/up/MLAU3558782080?pdp_filters=item_id:MLA2561979252',
