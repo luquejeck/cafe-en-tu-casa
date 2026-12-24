@@ -68,7 +68,7 @@ Nueve piezas de muestra en `assets/img/ig/letras/` (`letras-1..9.jpg` y `grilla.
 **Regla de Lucas (23/12):** "mantener el estilo de marca con las ideas de ese Instagram, pero algo importante es mantener el estilo nuestro original". De otras cuentas se toman ideas de contenido, no la estética. El estilo "letras" queda descartado como estética.
 **Nuestro estilo:** fondo blanco, gris clarito, verde suave o verde oliva; título corto centrado en Inter seminegrita; máquina en foto grande; tarjetas redondeadas. Sin marrón de fondo, sin inclinadas, sin carteles torcidos.
 **Lucas, 23/12:** "Me gusta muchísimo, haceme todos los posteos con estas ideas parecidas". Es la línea aprobada para los posteos.
-14 publicaciones en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`): 2 carruseles de 5 placas y 12 posteos. Todo es Magnifica S. **Los ocho de enero están programados desde el 24/12**; los seis de febrero, sin cargar. Falta confirmar stock antes del 5/1.
+14 publicaciones en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`): 2 carruseles de 5 placas y 12 posteos. Todo es Magnifica S. **Los ocho de enero están programados desde el 24/12**; los seis de febrero, sin cargar. Stock confirmado por Lucas el 24/12.
 Reemplazarían a los posteos de `CALENDARIO-ENERO-2027.md`. Martes y jueves a las 10 h: 8 créditos en enero y 6 en febrero. Hashtags: #cafeencasa #magnificas #delonghi
 
 | Fecha | Pieza | Texto |
