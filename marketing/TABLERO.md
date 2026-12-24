@@ -49,7 +49,7 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 | Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | **borrador** desde el 24/12 |
 
 **Pauta:** no hay en diciembre (Lucas, 14/12). Enero: pendiente el tope (ver Pendientes de Lucas).
-**Stock:** Dedica sin stock, fuera de todo. Magnifica S: hay stock (Lucas, 24/12). Krups: no.
+**Stock:** Dedica sin stock, fuera de todo. Magnifica S: **una unidad, ya en mano** (Lucas, 24/12). Cuando se venda: `stock: false` en el sitio y mover los posteos de enero que falten. Krups: no.
 **Herramientas nuevas (21/12):** widget de iPhone "Números de Instagram" (https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW,
 se actualiza en cada mesa) y tablero con datos de Metricool (https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7).
 
