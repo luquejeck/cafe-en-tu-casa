@@ -20,6 +20,7 @@
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 24/12 | Actualizar lo programado en Metricool al estilo nuevo | Sí: "Hacé todos los cambios" (contestado desde otra sesión). Aplicado el 24/12: 28/12 y 31/12 con versiones nuevas, los cinco viejos de enero a borrador y ocho nuevos programados (5 al 28/1, martes y jueves 10 h). Enero: 8 de 20 créditos según nuestra cuenta. |
 | 18/12 | Cambio de plan por números planos (815 → 814 seguidores en 2 meses; relatos con IA 2,2–2,4 s de retención; carruseles 0,4–0,8×) | Sí: 3 reels por semana (2 filmados por Lucas con guion del equipo + 1 animado del equipo). Se dejan los relatos con IA y los carruseles de lista. En enero se reciclan los dos mejores de octubre. Guiones de la semana del 21/12: `marketing/guiones/reels-filmados-semana-21-12.md`. Pauta de enero: pendiente. |
 | 14/12 | Pauta de $18.000 (umbral 333 a las 48 h, 17 al 24/12) | No: sin pauta publicitaria en diciembre |
 | 28/11 | El Gerente semanal reemplaza al reporte y al aplicador | Sí |
@@ -50,7 +51,7 @@
 | Encuesta "¿Quién hizo el café en Navidad?" | Creativo | La retira: repite la del jueves | No |
 | Cambiar la primera escena del reel del 24 | Crecimiento | Parte de un dato equivocado | No |
 
-**En Metricool no se cambió nada.** Siguen esperando el OK de Lucas (pedido el 23/12): cambiar 28/12 y 31/12 por las versiones nuevas, pasar a borrador cinco posteos viejos de enero y programar ocho nuevos.
+**En Metricool no se cambió nada en la mesa** (se aplicó el 24/12, ver Decisiones de Lucas). Quedaron esperando el OK de Lucas (pedido el 23/12): cambiar 28/12 y 31/12 por las versiones nuevas, pasar a borrador cinco posteos viejos de enero y programar ocho nuevos.
 **Texto del reel del 25:** "Dos cafés a la vez, con un solo botón. Así es la Magnifica S, de todos lados. ¿Con quién te tomás el segundo?" (sin hashtags).
 **Se mide:** dom 27/12 a las 19 h, contra 272 vistas y 6 s de tiempo medio.
 

@@ -34,12 +34,19 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 |---|---|---|
 | Lun 21/12 10 h | Traductor del café (carrusel) | activa |
 | Mar 22/12 10 h | Café para 15 (carrusel) | activa (id 474728758) |
-| Jue 24/12 11 h | La mañana del 25 (reel) | activa (id 474728786) |
-| Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 452482099) |
+| Jue 24/12 11 h | La mañana del 25 (reel) | publicada |
+| Lun 28/12 10 h | Iced latte en 3 pasos, versión nueva en 3D (carrusel) | activa (id 484423800) |
 | Mar 29/12 10 h | Propósitos 2027 | **borrador desde el 21/12** (id 478375446): tenía porcentajes inventados. El hueco lo cubre el reel #6 de Lucas (19 h). |
-| Jue 31/12 11 h | Tu 2026 en cafés (reel) | activa (id 452482365) |
-| Lun 5/1 10 h | Cápsula vs grano (carrusel) | activa, **precio corregido el 21/12** a $1.199.494 / 9 cuotas de $166.596 (id 478375429) |
-| Mié 7/1 10 h | Cortado o lágrima (carrusel) | activa (id 431574675), sin precio |
+| Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel nuevo) | activa (id 484423964) |
+| Mar 5/1 10 h | Antes de elegir, mirá tres cosas (carrusel) | activa (id 484424980) |
+| Jue 7/1 10 h | ¿Qué café sos? | activa (id 484425378) |
+| Mar 12/1 10 h | Mitos de la cafetera automática (carrusel) | activa (id 484427570) |
+| Jue 14/1 10 h | Todo esto en 24 cm | activa (id 484427682) |
+| Mar 19/1 10 h | ¿Quién hace qué? | activa (id 484427799) |
+| Jue 21/1 10 h | ¿Cuánta leche lleva? | activa (id 484427914) |
+| Mar 26/1 10 h | Lo que no vas a necesitar | activa (id 484428029) |
+| Jue 28/1 10 h | Tu semana en cafés | activa (id 484428220) |
+| Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | **borrador** desde el 24/12 |
 
 **Pauta:** no hay en diciembre (Lucas, 14/12). Enero: pendiente el tope (ver Pendientes de Lucas).
 **Stock:** Dedica sin stock, fuera de todo. Magnifica S: una unidad en camino. Krups: no.

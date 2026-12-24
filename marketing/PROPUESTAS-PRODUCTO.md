@@ -1,4 +1,4 @@
-# Propuestas de producto · 22/12/2026 (falta el OK de Lucas, nada cargado)
+# Propuestas de producto · 22/12/2026 (enero programado el 24/12)
 
 Pedido de Lucas: más carruseles, posteos y reels, con más foco en el producto, dentro del manual y para nuestro público.
 **Público:** 40 a 60 años. Pregunta antes de comprar, no quiere complicarse y se está dando un gusto. Cada pieza contesta una duda de compra.
@@ -68,7 +68,7 @@ Nueve piezas de muestra en `assets/img/ig/letras/` (`letras-1..9.jpg` y `grilla.
 **Regla de Lucas (23/12):** "mantener el estilo de marca con las ideas de ese Instagram, pero algo importante es mantener el estilo nuestro original". De otras cuentas se toman ideas de contenido, no la estética. El estilo "letras" queda descartado como estética.
 **Nuestro estilo:** fondo blanco, gris clarito, verde suave o verde oliva; título corto centrado en Inter seminegrita; máquina en foto grande; tarjetas redondeadas. Sin marrón de fondo, sin inclinadas, sin carteles torcidos.
 **Lucas, 23/12:** "Me gusta muchísimo, haceme todos los posteos con estas ideas parecidas". Es la línea aprobada para los posteos.
-14 publicaciones en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`): 2 carruseles de 5 placas y 12 posteos. Todo es Magnifica S. Nada cargado: las fechas son propuesta y faltan el OK de Lucas y la confirmación de stock.
+14 publicaciones en `assets/img/ig/ideas/` (`node instagram/maquina/ideas.cjs`): 2 carruseles de 5 placas y 12 posteos. Todo es Magnifica S. **Los ocho de enero están programados desde el 24/12**; los seis de febrero, sin cargar. Falta confirmar stock antes del 5/1.
 Reemplazarían a los posteos de `CALENDARIO-ENERO-2027.md`. Martes y jueves a las 10 h: 8 créditos en enero y 6 en febrero. Hashtags: #cafeencasa #magnificas #delonghi
 
 | Fecha | Pieza | Texto |
@@ -91,7 +91,7 @@ Reemplazarían a los posteos de `CALENDARIO-ENERO-2027.md`. Martes y jueves a la
 Los reels de la serie 3D tocan varios de estos temas: no subir el mismo tema la misma semana.
 
 ## Revisión de lo programado en Metricool (23/12, pedido de Lucas: "fijate si se puede mejorar")
-Nada cambiado todavía: falta su OK. Los nueve son del estilo viejo (foto oscura, escenas de casa).
+**Aplicado el 24/12 con el OK de Lucas ("Hacé todos los cambios").** Copia de lo anterior en `marketing/respaldos/metricool-2026-12-24-antes.json`. Los nueve eran del estilo viejo (foto oscura, escenas de casa).
 - **24/12 reel Navidad (474728786):** queda como está.
 - **28/12 iced latte (452482099):** placa final negra, "Guardalo" y textos chicos. Cambiar por `ideas/helado-1..5`. Texto: "Hielo hasta arriba, leche fría y un espresso doble por encima. Si lo querés dulce, el azúcar va en el espresso caliente: en la leche fría no se disuelve. ¿Frío o caliente en verano? Mandáselo a quien no afloja con el espresso." + 3 hashtags.
 - **29/12 propósitos (478375446):** ya es borrador; dejarlo ahí.
