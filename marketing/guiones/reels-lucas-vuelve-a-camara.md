@@ -28,14 +28,14 @@ Los reemplazan a F1 y F2 (`reels-filmados-semana-21-12.md`), que quedan de reser
 
 | Día | Reel | Hora |
 |---|---|---|
-| Mar 23/12 | #1 Lo que nadie te dice antes de comprar | 19 h |
+| Mié 23/12 (no salió) | #1 Lo que nadie te dice antes de comprar | 19 h |
 | Sáb 26/12 | #2 ¿Vale la pena una cafetera de grano? | 11 h |
-| Mar 29/12 | #6 ¿Tu espresso sale aguado? (cubre el hueco del borrador) | 19 h |
-| Vie 2/1 | #4 Lo que te pregunto antes de recomendarte una | 19 h |
-| Mar 6/1 | #5 El botón que nadie toca | 19 h |
-| Vie 9/1 | #7 Cómo elegir café en grano en el súper | 19 h |
-| Mar 13/1 | #10 No te compres una si… | 19 h |
-| Vie 16/1 | #8 ¿Cuántos cafés salen de un kilo? | 19 h |
+| Mié 30/12 (era el 29) | #6 ¿Tu espresso sale aguado? | 19 h |
+| Sáb 2/1 | #4 Lo que te pregunto antes de recomendarte una | 19 h |
+| Mié 6/1 | #5 El botón que nadie toca | 19 h |
+| Sáb 9/1 | #7 Cómo elegir café en grano en el súper | 19 h |
+| Mié 13/1 | #10 No te compres una si… | 19 h |
+| Sáb 16/1 | #8 ¿Cuántos cafés salen de un kilo? | 19 h |
 
 **Para grabar en dos tandas, con la misma ropa y la misma luz:**
 - **Tanda 1 (lun 22 o mar 23, en la cocina, 40 min):** #1, #2, #6 y #4. Necesitás la máquina con el cajón de la borra y
@@ -143,7 +143,7 @@ Confirmá en el manual cómo se gira la perilla (en la Magnifica, con el molinil
 | 4 | La taza grande debajo del pico | "Tres: le pedís una taza larga a un espresso." | 3 · Mucha agua | 14–19 |
 | 5 | Taza con crema, al lado de la primera | "Así tiene que salir. ¿Cuál era la tuya?" | **¿Cuál era la tuya: 1, 2 o 3? 👇** | 19–25 |
 
-**Caption:** ¿Tu espresso sale aguado? Casi siempre es café viejo, molienda muy gruesa o mucha agua. ☕ Guardalo para cuando te pase. ¿Cuál era la tuya: 1, 2 o 3? 👇
+**Caption:** ¿Tu espresso sale aguado? Casi siempre es café viejo, molienda muy gruesa o mucha agua. ☕ Mandáselo a quien se queja de que el café le sale aguado. ¿Cuál era la tuya: 1, 2 o 3? 👇
 **Portada:** la toma 5, con las dos tazas.
 
 ## #7 · "Cómo elegir café en grano en el súper (en 20 segundos)"

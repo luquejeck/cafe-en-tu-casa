@@ -53,8 +53,18 @@ Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del 
 **Herramientas nuevas (21/12):** widget de iPhone "Números de Instagram" (https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW,
 se actualiza en cada mesa) y tablero con datos de Metricool (https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7).
 
-**Lo que queda de la semana (mesa del mié 23/12, todo desde la app, 0 créditos):** jue 24, 10 h, historia con "Café para 15" y encuesta · vie 25, 19 h, reel "Magnifica S en 3D" (`assets/img/ig/serie-3d/11-magnifica-3d.mp4`) · sáb 26, 12 h, historia con sticker de preguntas.
-**Pendiente para la mesa del vie 25/12:** si salió el reel #1 de Lucas, vistas del reel del 24, y su respuesta sobre los cambios en Metricool.
+**Finde (mesa del vie 25/12, todo desde la app, 0 créditos):**
+| Día | Qué | Archivo |
+|---|---|---|
+| Vie 25, 19 h | Reel Magnifica S en 3D | `assets/img/ig/serie-3d/11-magnifica-3d.mp4` |
+| Vie 25, 20 h | Historia "La Magnifica S ya está acá" + sticker de link | `assets/img/ig/historias/finde/vie-25-stock.jpg` |
+| Sáb 26, 11 h | Reel a cámara de Lucas, si está grabado | — |
+| Sáb 26, 12 h | Historia con sticker de preguntas | `.../finde/sab-26-preguntas.jpg` |
+| Dom 27, 11 h | Reel La cuenta del bar | `assets/img/ig/reels-dic/la-cuenta-bar.mp4` |
+| Dom 27, 19 h | Historia corto o largo, encuesta | `.../finde/dom-27-corto-o-largo.jpg` |
+
+**Semana del 28/12 al 3/1 (borrador para el lunes):** lun 28 10 h iced latte · mar 29 18 h reel de las cápsulas (id 484938313, no lo cargó el equipo) · mié 30 11 h historia compartiendo "Café para 15" y 19 h reel #6 de Lucas · jue 31 11 h reel del año · sáb 2/1 reel #4 de Lucas.
+**Pendiente para la mesa del lun 28/12:** respuestas de Lucas (¿reels del 23 de prueba?, ¿grabó?, ¿quién cargó el del 29?), revisión de ML, números de las historias, reel 3D a 48 h.
 
 ## Experimentos activos
 
@@ -85,6 +95,8 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Idea | Formato | Pilar | Por qué podría salir de la burbuja |
 |---|---|---|---|
+| "Medí tu mesada" de nuevo, como reel normal y con la historia "¿Entra en tu mesada?" (`historias/finde/dom-03-mesada.jpg`) (crecimiento y comunidad 25/12) | Reel + historia | Producto | Fue el que menos se salteó de los dos del 23 (63 % contra 80 %), con muestra chica. Ojo: el 5/1 y el 14/1 tocan lo mismo. |
+| Un video de prueba en TikTok, si hay cuenta (crecimiento 25/12) | Reel ya hecho | Producto | Público nuevo sin gastar. Sin base: solo anotar. |
 | "Cosas que hacen los que tienen cafetera en casa" (humor de identidad) | Reel 8-12 s | Experiencias | Identidad + humor, se manda a un amigo. |
 | "El café de la oficina vs. el de casa" | Reel | Comparación | Conflicto cotidiano, se comparte. |
 | "Lo que pasa adentro en 30 segundos" (versión nueva del "por dentro") | Reel | Educativo | El "por dentro" ya hizo 1.310. |
@@ -128,3 +140,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 14-18/12 (cierre vie) | 814 | +1 | ~491 (14-16/12; 17-18/12 sin cargar) | sin dato | sin dato | 0 (meta 0/3: 13, 14, 15 y 17/12 en 0) | sin dato | ventas ML sin dato · WA sin dato · consultas sin dato · visitas ML sin dato · clics bio sin dato · trial aguinaldo 2 views (no pasa 272) · 1.º comentario agregado a 22 y 24/12 |
 | 14-20/12 | 815 | +1 | 1.009 (14-19/12, −60 %; 20/12 sin cargar) | 28 cuentas que interactuaron | sin dato | 2 (Diccionario 2; aguinaldo 0) | sin dato | ventas sin dato · WA sin dato · Diccionario trial 79 vistas, 3,6 s · aguinaldo carrusel 132 vistas · 29/12 a borrador · 5/1 precio corregido |
 | 21-23/12 (mié) | 815 | 0 | 622 (21 y 22/12; 23/12 sin cargar) | 249 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 261 vistas (1,5×); Traductor: 141 (0,8×) · reel de Lucas #1 sin salir a las 18:12 · ventas ML: ningún mail |
+| 21-25/12 (cierre vie) | 815 | 0 | 1.009 (21 al 24/12) | 482 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 294 (1,7×) · reels de producto del 23: 33 y 29 (¿de prueba?) · La mañana del 25: 61 a 26 h · ventas ML: ningún mail · resto sin dato |

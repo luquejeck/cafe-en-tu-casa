@@ -15,6 +15,7 @@
 | 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 | 18/12 | Pauta chica en enero para salir de los mismos 814 | Sí: promocionar el mejor reel de la semana si pasa 3× la mediana, con un tope a definir por Lucas, avisando antes |
+| 25/12 | Reels a cámara #1 y #2 | Si están grabados, subir uno el sáb 26 a las 11 h. Si no, correr toda la serie una semana (empieza el mié 30/12) y no rellenar |
 
 ## Decisiones de Lucas
 
@@ -37,6 +38,28 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 25/12/2026 · Mesa del viernes (cierre de semana)
+**Números (25/12, 13:14):** 815 seguidores (0 netos). Vistas del 21 al 24: 1.009, con 1 compartido y 0 guardados. Café para 15: 294 (1,7× la mediana de carruseles, 173). Traductor: 144 (0,8×). Los dos reels de producto del 23 a la noche: 33 y 29 vistas a las 44 h. La mañana del 25: 61 a las 26 h (no cumplió 48). El reel a cámara de Lucas del 23 no aparece. Ventas ML: ningún mail. WhatsApp e historias: sin dato.
+**Base de reels:** el analista propuso bajarla de 272 a 122. El gerente no la baja: los 122 mezclan reels de prueba (2 y 79 vistas) y los tres de esta semana. Sin esos cinco, la mediana de diciembre es 275 (7 reels). **Regla:** los reels normales se miden contra 272; los de prueba, aparte. No sabemos si los dos del 23 fueron de prueba: se le pregunta a Lucas.
+**Programado:** apareció un reel que no cargó este equipo, mar 29/12 18 h, "Para dejar en 2026: las cápsulas" (id 484938313, cargado el 24/12 20:30). No se toca. Tiene un tramo de fondo negro y 5 hashtags. Con él, diciembre podría pasar de 20: Metricool no nos muestra el contador.
+
+| Propuesta | Quién | Crítica | Decisión |
+|---|---|---|---|
+| Historia vie 20 h, "La Magnifica S ya está acá. Hay una disponible" | Ventas | Todos a favor. Ventas quería sumarle una encuesta; el resto, una sola historia | **Sí**, sola |
+| Encuesta vie, "¿Cuál sale?" con capuchino y latte | Comunidad | Creativo: da a entender que la máquina hace la leche sola | No (retirada) |
+| Historia sáb 12 h, sticker de preguntas | (del mié 23) | Se mantiene | **Sí** |
+| Historia dom 19 h: "¿Cuál sale?" corto o largo, o "Cápsula o grano" | Creativo / comunidad | Tres eligen la de la máquina. Creativo la retira y prefiere la otra | **Corto o largo**: muestra la máquina y el martes ya sale el reel de cápsulas |
+| Compartir "Café para 15" en historia, mié 30, 11 h | Creativo | Todos a favor | **Sí** |
+| Carrusel nuevo "Café para la mesa del 31" | Crecimiento | Repite el anterior y suma trabajo; crecimiento lo retira | No |
+| Reel #6 de Lucas, del mar 29 al mié 30, 19 h | Creativo | A favor: el martes 18 h ya sale otro reel | **Sí**, si lo graba |
+| Resubir "Medí tu mesada" con historia "¿Entra en tu mesada?" | Crecimiento y comunidad | Fecha en discusión (sáb 2 o dom 3) | Al lunes: el 5/1 y el 14/1 ya tocan el tema. La historia quedó hecha |
+| TikTok a mano | Crecimiento | Todos la achican a un video | Al backlog |
+| Revisar las publicaciones de ML | Ventas | Todos a favor, lo más urgente | **Sí**, Lucas |
+
+**Hecho por el equipo:** cuatro historias en `assets/img/ig/historias/finde/` (`node instagram/maquina/historias.cjs`); guion de WhatsApp sin "en camino"; días de la semana corregidos en el calendario de reels a cámara.
+**En Metricool no se cambió nada.**
+**Se mide:** dom 27/12, 19 h, el reel "Magnifica S en 3D" contra 272 vistas y 6 s.
 
 ### 23/12/2026 · Mesa del miércoles (seguimiento)
 **Números (23/12, 18:12):** Traductor del café (21/12) 141 vistas, alcance 38, 0 guardados y 0 compartidos: 0,8× la mediana de carruseles (172). Café para 15 (22/12) 261 vistas, alcance 117, 1 compartido: 1,5× con unas 32 h. 815 seguidores. Vistas de la cuenta: 153 el 21 y 469 el 22. Sin historias en Metricool desde el 19/12. Sin mails de venta de ML. WhatsApp: sin dato.

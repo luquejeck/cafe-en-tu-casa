@@ -44,12 +44,10 @@ Después de que contestó las tres preguntas:
 > listo, la superautomática es para vos"].
 > Es de esas compras que se disfrutan todas las mañanas. Por transferencia te queda en [precio].
 
-Mientras no haya unidades en depósito (desde el 30/11: Magnifica S, una en camino; Dedica, sin stock), no
-prometas despacho ni fechas. Si pregunta "¿llega para Navidad?":
+Magnifica S: hay **una, ya en mano** (desde el 24/12). Dedica y Krups, sin stock. No prometas fecha de entrega. Si
+pregunta si hay:
 
-> Te soy sincero: la Magnifica S está en camino y la despachamos apenas llega, con número de seguimiento.
-> Fecha no te puedo prometer. Si es para regalar, ¿te sirve igual si llega después del 24? Te aviso el día
-> que sale.
+> ¡Hola! Sí, la Magnifica S ya está en stock: tenemos una. ¿Cómo tomás el café, solo o con leche?
 
 Si pregunta por la Dedica: "Hoy no tenemos. Si vuelve, te aviso."
 

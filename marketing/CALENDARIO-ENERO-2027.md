@@ -56,4 +56,4 @@ Escribinos y te contamos qué hay disponible. Los precios están en el link de l
 
 ## Cómo se mide
 A las 48 h, contra la base: carrusel de aguinaldo 132 vistas y 0 guardados; mediana de reels 272 vistas. Revisión el vie 15/1: si las piezas sueltas no superan 132 vistas, se pasan a reel corto con la misma imagen.
-Krups y Dedica quedan afuera hasta que haya stock. Magnifica S: hay una sola unidad en camino; confirmar con Lucas antes del 5/1.
+Krups y Dedica quedan afuera hasta que haya stock. Magnifica S: hay una sola unidad, ya en mano (Lucas, 24/12).
