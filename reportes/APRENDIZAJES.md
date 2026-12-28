@@ -22,6 +22,8 @@ Firmeza: **señal** (1–2 piezas) · **probado** (3+ piezas o 3+ semanas) · **
 | Sin montos en videos, salvo el reel de "la cuenta", que lleva los números en pantalla con fecha ("precios del sitio al 27/10") y "valores aproximados". | Los videos quedan viejos; la cuenta es el gancho que funciona. | regla |
 | **Zona segura de los reels (1080×1920):** nada de texto ni dato en los 250 px de arriba (usuario) ni en los 350 px de abajo (texto y botones); a la derecha, nada más allá de x = 940 desde y = 1000 (columna de me gusta, comentar, compartir). Márgenes laterales de 150 px y el logo a 285 px del borde. | Reel de las cápsulas (19/11): "espera meses" se salía del cuadro y la grilla quedaba debajo de los botones. Se controla con un script que mide cada escena. | regla |
 | **Prueba de duración (19/11):** reel de las cápsulas en 9 s contra 20 s con quiz, re-gancho a mitad y final que empalma con el principio (`instagram/reel-capsulas-kilo/`). Mismo texto y horario; se mide a las 72 h. Gana la de 20 s si duplica el tiempo medio sin perder más del 30 % a los 3 s. | Pedido de Lucas, 19/11. La skill `reels-script` pone el punto justo entre 15 y 35 s; nuestros datos dicen 9 s. | prueba |
+| **Lo que depende de subir a mano no sale.** Todo reel que se pueda va programado en Metricool; a mano, solo lo que Metricool no puede hacer (historias con sticker). | 25-27/12: ninguno de los reels planeados para subir desde la app aparece publicado. | señal |
+| Reel de fiestas "La mañana del 25" (24/12): 68 vistas, 5,2 s y 81 % saltea en 3 s. No repetir escenas de fiestas. | Una pieza, publicada en Nochebuena: 0,25× la base de 272. | señal |
 
 ## Carruseles
 

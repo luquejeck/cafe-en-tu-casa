@@ -10,71 +10,55 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 
 ## Semana actual
 
-**Semana del 21 al 27/12/2026 (Navidad)** · arranca el plan nuevo (Lucas, 18/12): 3 reels por semana, 2 filmados
-por Lucas + 1 animado del equipo. Sin relatos con IA ni carruseles de lista nuevos.
-**Foco:** que Lucas filme y suba los dos reels de la semana. Es lo único que movió los números en dos meses
-(su reel del 8/12: 480 vistas, 13 s de retención, 8 guardados).
-**Metas (analista):**
-- cada reel filmado por encima de 272 vistas (mediana) a las 48 h, con retención > 6 s y al menos 1 guardado o
-  compartido;
-- 815 → 815-818 seguidores;
-- WhatsApp desde IG: que Lucas pase el número el viernes 25 o el sábado 26.
-**Por qué:** la semana pasada cayó a 1.009 vistas (−60 %), 2 guardados + compartidos (de 12) y +1 seguidor. El
-Diccionario (trial) hizo 79 vistas, 3,6 s, 85 % salteó en 3 s. El carrusel del aguinaldo: 132 vistas, 0 guardados.
-**Reels en 3D (22/12):** `assets/img/ig/reels-3d/`, captions en `marketing/mesa-3d/CAPTIONS.md`. Listos y a la espera de Lucas: `domino`, `carrera`, `cortado`, `boton`. `pileta` descartado por Lucas ("no lo entendí"). No están programados (20/20 en diciembre): los sube Lucas desde la app, de a uno, y se mide cada uno a 48 h contra 272 vistas.
-**Reels de la semana** (Lucas eligió el 21/12 los guiones de `marketing/guiones/reels-lucas-vuelve-a-camara.md`: 8 reels a cámara, dos por semana hasta el 16/1; F1 y F2 quedan de reserva):
-| Día | Reel | Quién lo sube |
-|---|---|---|
-| Mié 23/12 19 h | #1 "Lo que nadie te dice antes de comprar una cafetera de grano" (Lucas a cámara) | Lucas, desde la app |
-| Sáb 26/12 11 h | #2 "¿Vale la pena una cafetera de grano?" (Lucas a cámara) | Lucas, desde la app |
-| Dom 27/12 11 h | "La cuenta del bar" (animado, `assets/img/ig/reels-dic/la-cuenta-bar.mp4`) | Lucas, desde la app |
+**Semana del 28/12/2026 al 3/1/2027 (Año Nuevo)**
+**Foco:** que lo importante salga solo. Los reels en 3D pasan a Metricool y Lucas queda con tres tareas.
+**Por qué:** nada de lo que había que subir a mano aparece publicado después del 24/12.
+**Metas (analista):** 1.150 vistas · 816 a 818 seguidores · 3 guardados + compartidos · 25 cuentas que interactúan · iced latte 173 vistas · reels del 29 y 31, 272 a las 48 h · conseguir los números de WhatsApp y ventas.
 
-**Programado en Metricool (de transición, 0 créditos; diciembre 20/20):**
+**Lucas, esta semana:** contestar las consultas; mandar un mensaje con 4 números; subir la historia del lunes.
+| Día | Historia (desde la app, 0 créditos) | Archivo en `assets/img/ig/historias/finde/` |
+|---|---|---|
+| Lun 28, 20 h | "La Magnifica S ya está acá" + sticker de link a WhatsApp | `vie-25-stock.jpg` |
+| Mié 30, 20 h (opcional) | Sticker de preguntas | `sab-26-preguntas.jpg` |
+| Dom 3/1, 19 h (opcional) | Encuesta "Entra justo" / "Tengo que medir" | `dom-03-mesada.jpg` |
+
+**En Metricool (diciembre completo; enero 8 de 20 según nuestra cuenta, 12 libres):**
 | Fecha | Pieza | Estado |
 |---|---|---|
-| Lun 21/12 10 h | Traductor del café (carrusel) | activa |
-| Mar 22/12 10 h | Café para 15 (carrusel) | activa (id 474728758) |
-| Jue 24/12 11 h | La mañana del 25 (reel) | publicada |
-| Lun 28/12 10 h | Iced latte en 3 pasos, versión nueva en 3D (carrusel) | activa (id 484423800) |
-| Mar 29/12 10 h | Propósitos 2027 | **borrador desde el 21/12** (id 478375446): tenía porcentajes inventados. El hueco lo cubre el reel #6 de Lucas (19 h). |
-| Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel nuevo) | activa (id 484423964) |
+| Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 484423800) |
+| Mar 29/12 10 h | Propósitos 2027 | borrador (id 478375446) |
+| Mar 29/12 18 h | Para dejar en 2026: las cápsulas (reel) | activa (id 484938313). No la cargó el equipo: no tocar |
+| Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa (id 484423964) |
+| **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **borrador, espera OK** (id 489823120) |
 | Mar 5/1 10 h | Antes de elegir, mirá tres cosas (carrusel) | activa (id 484424980) |
 | Jue 7/1 10 h | ¿Qué café sos? | activa (id 484425378) |
+| **Sáb 9/1 18 h** | **60 granos (reel 3D)** | **borrador, espera OK** (id 489825253) |
 | Mar 12/1 10 h | Mitos de la cafetera automática (carrusel) | activa (id 484427570) |
 | Jue 14/1 10 h | Todo esto en 24 cm | activa (id 484427682) |
 | Mar 19/1 10 h | ¿Quién hace qué? | activa (id 484427799) |
 | Jue 21/1 10 h | ¿Cuánta leche lleva? | activa (id 484427914) |
 | Mar 26/1 10 h | Lo que no vas a necesitar | activa (id 484428029) |
 | Jue 28/1 10 h | Tu semana en cafés | activa (id 484428220) |
-| Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | **borrador** desde el 24/12 |
+| Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | borrador desde el 24/12 |
 
-**Pauta:** no hay en diciembre (Lucas, 14/12). Enero: pendiente el tope (ver Pendientes de Lucas).
-**Stock:** Dedica sin stock, fuera de todo. Magnifica S: **una unidad, ya en mano** (Lucas, 24/12). Cuando se venda: `stock: false` en el sitio y mover los posteos de enero que falten. Krups: no.
-**Herramientas nuevas (21/12):** widget de iPhone "Números de Instagram" (https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW,
-se actualiza en cada mesa) y tablero con datos de Metricool (https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7).
+**Sin cargar:** 03 Mismo grano (sáb 16/1) y 08 Moliendas (sáb 23/1). Se deciden el 12/1. Textos:
+- 03: "¿Cuál es más fuerte? El corto: menos agua, más intenso. El largo queda más suave. Mandáselo a quien lo pide siempre al revés que vos."
+- 08: "Un grano, 13 formas de molerlo. Más fino, más intenso. Más grueso, más suave. ¿Vos cómo lo preferís?"
 
-**Finde (mesa del vie 25/12, todo desde la app, 0 créditos):**
-| Día | Qué | Archivo |
-|---|---|---|
-| Vie 25, 19 h | Reel Magnifica S en 3D | `assets/img/ig/serie-3d/11-magnifica-3d.mp4` |
-| Vie 25, 20 h | Historia "La Magnifica S ya está acá" + sticker de link | `assets/img/ig/historias/finde/vie-25-stock.jpg` |
-| Sáb 26, 11 h | Reel a cámara de Lucas, si está grabado | — |
-| Sáb 26, 12 h | Historia con sticker de preguntas | `.../finde/sab-26-preguntas.jpg` |
-| Dom 27, 11 h | Reel La cuenta del bar | `assets/img/ig/reels-dic/la-cuenta-bar.mp4` |
-| Dom 27, 19 h | Historia corto o largo, encuesta | `.../finde/dom-27-corto-o-largo.jpg` |
-
-**Semana del 28/12 al 3/1 (borrador para el lunes):** lun 28 10 h iced latte · mar 29 18 h reel de las cápsulas (id 484938313, no lo cargó el equipo) · mié 30 11 h historia compartiendo "Café para 15" y 19 h reel #6 de Lucas · jue 31 11 h reel del año · sáb 2/1 reel #4 de Lucas.
-**Pendiente para la mesa del lun 28/12:** respuestas de Lucas (¿reels del 23 de prueba?, ¿grabó?, ¿quién cargó el del 29?), revisión de ML, números de las historias, reel 3D a 48 h.
+**Pauta:** cerrada por ahora (mesa 28/12).
+**Stock:** una Magnifica S en mano. Dedica y Krups, sin stock. Si se vende: ver el acta del 28/12.
+**Páginas:** calendario https://claude.ai/artifact/2qFrjUcXoV2f2L6Kz3gXyE (desde el 28/12 se edita en `marketing/calendario/enero.js`) · cambios https://claude.ai/artifact/BovLAMqHGWbzZitwXRfE6c · widget https://claude.ai/artifact/3q54MjhwUp6EjYyEMR8WvW · tablero de Metricool https://claude.ai/artifact/3rZ3DY2yccenDhsioVJtP7.
 
 ## Experimentos activos
 
 | # | Experimento | Hipótesis | Cómo se mide | Empieza | Veredicto el |
 |---|---|---|---|---|---|
-| E3 | Rutina diaria de comunidad (15 min de Lucas). | Sube el alcance de las piezas propias entre seguidores. | Alcance medio de fotos y carruseles (sin cambiar la métrica). Se anotan los días cumplidos: con menos de 3, "no concluyente por ejecución". | 30/11 | 21/12 (va perdiendo: +13 %) |
-| E6 | Reels filmados por Lucas (2 por semana, guion del equipo). | Pasan la mediana y retienen más que los relatos con IA. | Vistas a 48 h vs 272, retención > 6 s y ≥1 guardado o compartido. | 23/12 | 4/1 |
-| E5 | Rutina de 10 min de lunes a viernes, con historia con sticker y "Mandáselo a…". | Las cuentas que interactuaron suben sobre la base de 45 por semana. | Cuentas que interactuaron + días cumplidos (historias y captura del viernes). | 4/1 | 15/1 |
+| E6 | Reels filmados por Lucas (2 por semana). | Pasan la mediana y retienen más que los relatos con IA. | Vistas a 48 h vs 272, retención > 6 s y ≥1 guardado o compartido. | 23/12 | 4/1 (0 de 2 visibles: si no hay reels al 3/1, no concluyente) |
+| E7 | Reels en 3D por Metricool, sábados 18 h (01, 06, 03, 08). | Sin depender de subir a mano, igualan o pasan a un reel normal. | A 48 h: 272 vistas, > 6 s y ≥1 guardado o compartido. Gana con 544; se corta si los dos primeros quedan < 136. | 2/1, si Lucas da el OK | 12/1 |
+| E5 | Dos historias por semana (lunes y miércoles). | Suben las cuentas que interactúan sobre la base de 25 por semana. | Gana con 50; de 38 a 49, señal. Con menos de 3 de 4 historias, no concluyente. | 4/1 | 15/1 |
 | E4 | Primer reel en colaboración con una cuenta de café o cocina. | Una colaboración trae más seguidores que un mes de piezas. | Seguidores ganados la semana del reel. | a definir | — |
 
+Cerrado el 28/12: **E3 no ganó** (+13 % contra la meta de 2×; días cumplidos sin dato).
 Cerrados el 14/12 (ver `reportes/APRENDIZAJES.md`): **E1 ganó** (reels sin precio a 3,1× la mediana) y **E2 ganó en total**, pero el resultado es frágil (10 de los 12 guardados + compartidos son de una sola pieza).
 Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): test de horario 10:00 vs
 18:00, duración de reels 9 vs 20 s.
@@ -83,18 +67,20 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Pedido | Para qué | Desde |
 |---|---|---|
-| Pasar estos archivos a main (aprobar el PR de la rama claude/funny-rubin-8e9bnn) cuando le guste. Mientras tanto el Gerente lee la rama. | Que todo quede en un solo lugar. | 28/11 |
-| Números del viernes (el primero, el 18/12), con la plantilla del acta del 14/12. | Ventas por canal, consultas, visitas ML, días con historia. | 13/12 |
-| Rutina de 10 min de lunes a viernes (viene en el mail). | E3 (cierra el 21/12) y E5. | 30/11 (ajustada 14/12) |
-| Reel "El café de mi viejo" desde la app + comentario fijado con pregunta y link a WhatsApp. | Que los compartidos no dependan de una sola pieza. | 14/12 |
-| DMs a @almadelnorte.tostadores y @dcocinas.arg el mié 17 (antes, 1-2 comentarios reales). | Colaboración: historias ahora, reel en enero (E4). | 14/12 |
-| Ver el prototipo "La cuenta del bar" (`assets/img/ig/reels-dic/la-cuenta-bar.mp4`): subirlo desde la app o guardarlo para enero. | Serie de enero con texto cinético. | 14/12 |
-| Confirmar que el carrusel del 14/12 (amigo invisible) salió: a la mañana seguía PENDING en Metricool. | Control. | 14/12 |
+| OK para activar los dos reels 3D (sáb 2/1 y sáb 9/1). | Que haya reels sin subirlos a mano. | 28/12 |
+| Costo y plazo de otra Magnifica S. | No quedar sin nada para vender. | 28/12 |
+| Cuatro números, los lunes: WhatsApp de Instagram, ventas por WhatsApp, ventas ML, visitas a la Magnifica S en ML. | Saber si Instagram vende. | 13/12 (simplificado 28/12) |
+| ¿Los dos reels del 23/12 fueron de prueba? ¿Quién cargó el del 29/12? | Medir bien y cuidar los créditos. | 25/12 |
+| Revisar la categoría y el stock de las publicaciones de ML. | Que la única máquina se encuentre. | 25/12 |
+| Pasar estos archivos a main cuando le guste. | Que todo quede en un solo lugar. | 28/11 |
 
 ## Backlog de ideas (el Creativo suma, el Gerente prioriza)
 
 | Idea | Formato | Pilar | Por qué podría salir de la burbuja |
 |---|---|---|---|
+| "La carta de casa": cinco cafés numerados para mandar al grupo familiar (mesa 28/12: **sí, en enero**) | Posteo | Comunidad | Se comparte solo: cada uno contesta con un número. |
+| Sitio: precio y "Consultanos por WhatsApp" en la portada; "Tengo una duda" junto a comprar (ventas 28/12) | Sitio | Ventas | Mirarlo en un celular el mié 30/12. Va con PR y el OK de Lucas. |
+| DM a @dcocinas.arg, sin prestar la máquina (lun 11/1) | Colaboración | Crecimiento | Público de cocina. Lo manda Lucas. |
 | "Medí tu mesada" de nuevo, como reel normal y con la historia "¿Entra en tu mesada?" (`historias/finde/dom-03-mesada.jpg`) (crecimiento y comunidad 25/12) | Reel + historia | Producto | Fue el que menos se salteó de los dos del 23 (63 % contra 80 %), con muestra chica. Ojo: el 5/1 y el 14/1 tocan lo mismo. |
 | Un video de prueba en TikTok, si hay cuenta (crecimiento 25/12) | Reel ya hecho | Producto | Público nuevo sin gastar. Sin base: solo anotar. |
 | "Cosas que hacen los que tienen cafetera en casa" (humor de identidad) | Reel 8-12 s | Experiencias | Identidad + humor, se manda a un amigo. |
@@ -141,3 +127,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 14-20/12 | 815 | +1 | 1.009 (14-19/12, −60 %; 20/12 sin cargar) | 28 cuentas que interactuaron | sin dato | 2 (Diccionario 2; aguinaldo 0) | sin dato | ventas sin dato · WA sin dato · Diccionario trial 79 vistas, 3,6 s · aguinaldo carrusel 132 vistas · 29/12 a borrador · 5/1 precio corregido |
 | 21-23/12 (mié) | 815 | 0 | 622 (21 y 22/12; 23/12 sin cargar) | 249 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 261 vistas (1,5×); Traductor: 141 (0,8×) · reel de Lucas #1 sin salir a las 18:12 · ventas ML: ningún mail |
 | 21-25/12 (cierre vie) | 815 | 0 | 1.009 (21 al 24/12) | 482 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 294 (1,7×) · reels de producto del 23: 33 y 29 (¿de prueba?) · La mañana del 25: 61 a 26 h · ventas ML: ningún mail · resto sin dato |
+| 21-27/12 | 816 | +1 | 1.151 (21 al 26/12) | 601 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 312 (1,8×) · Traductor: 160 (0,9×) · La mañana del 25: 68 (0,25×) · nada a mano visible después del 24/12 · ventas ML: ningún mail · resto sin dato |

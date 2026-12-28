@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cambios en Instagram</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,21 +67,35 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
   <h1>Cambios en Instagram</h1>
   <p class="lead">Qué cambió el equipo en lo programado y cómo quedó cada placa. Lo nuevo va arriba; cada mesa suma una entrada.</p>
   <div class="cifras" id="cifras"></div>
-  <section class="creditos" aria-label="Créditos de Metricool en diciembre">
-    <h2>Diciembre: 20 de 20 créditos</h2>
-    <p>Tope duro, no se compran. Los 8 libres se usaron el 2/12 en 5 reels y 3 carruseles. De acá en adelante, los cambios se hacen editando (no gasta).</p>
+  <section class="creditos" aria-label="Créditos de Metricool en enero">
+    <h2>Enero: 8 de 20 créditos</h2>
+    <p>Tope duro, no se compran. Hay 2 reels en borrador, que usan crédito solo si se activan. Diciembre está completo.</p>
     <div class="tira" id="tira"></div>
-    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>Usada el 2/12</span></div>
+    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>En borrador</span></div>
   </section>
 </div>
 
 <div class="band" id="registro" style="padding-top:0"></div>
 
-<div class="band" style="padding-top:0"><p class="pie">Las placas nuevas ya están cargadas en Metricool. Corregir una placa no gasta créditos.</p></div>
+<div class="band" style="padding-top:0"><p class="pie">Corregir una placa no gasta créditos.</p></div>
 
 <script>
 {
 const R = [
+  {fecha:'Lunes 28/12', titulo:'Dos reels en 3D, en borrador', motivo:'Los reels que había que subir a mano no aparecen publicados. La mesa propone que salgan solos por Metricool. No salen hasta que Lucas dé el OK.',
+   piezas:[
+    {dia:'Sáb 2/1 · 18:00', nombre:'Reel "Pausá el video"', estado:'En borrador · espera tu OK', nueva:true, sola:'img/d-01-pausa.jpg', cambios:['Nuevo. Usa 1 crédito de enero solo si se activa.']},
+    {dia:'Sáb 9/1 · 18:00', nombre:'Reel "60 granos"', estado:'En borrador · espera tu OK', nueva:true, sola:'img/d-06-60-granos.jpg', cambios:['Nuevo. Usa 1 crédito de enero solo si se activa.']}
+   ]},
+  {fecha:'Jueves 24/12', titulo:'Enero con la línea nueva', motivo:'OK de Lucas: "Hacé todos los cambios". La máquina es la protagonista, con fondos claros y sin escenas de casa.',
+   piezas:[
+    {dia:'Lun 28/12 · 10:00', nombre:'Carrusel "Iced latte"', estado:'Activa · nueva versión', cambios:['Cinco placas nuevas. Texto sin precios ni Dedica.'], pares:[['img/a-2812.jpg','img/d-2812.jpg','Tapa']]},
+    {dia:'Mar 5/1 · 10:00', nombre:'Carrusel "Antes de elegir, mirá tres cosas"', estado:'Activa · nueva versión', cambios:['Reemplaza a "Cápsula o grano", que pasó a borrador.'], pares:[['img/a-0501.jpg','img/d-0501.jpg','Tapa']]},
+    {dia:'Jue 7/1 · 10:00', nombre:'Posteo "¿Qué café sos?"', estado:'Activa · nueva versión', cambios:['Reemplaza a "Tu pedido del bar", que pasó a borrador.'], pares:[['img/a-0701.jpg','img/d-0701.jpg','Tapa']]},
+    {dia:'Mar 12/1 · 10:00', nombre:'Carrusel "Mitos de la cafetera automática"', estado:'Activa · nueva versión', cambios:['Reemplaza a "Mitos del café", que pasó a borrador.'], pares:[['img/a-1201.jpg','img/d-1201.jpg','Tapa']]},
+    {dia:'Jue 14/1 · 10:00', nombre:'Posteo "Todo esto en 24 cm"', estado:'Activa · nueva versión', cambios:['Reemplaza a "Cuidá tu cafetera", que pasó a borrador.'], pares:[['img/a-1401.jpg','img/d-1401.jpg','Tapa']]},
+    {dia:'Mar 19/1 · 10:00', nombre:'Posteo "¿Quién hace qué?"', estado:'Activa · nueva versión', cambios:['Reemplaza a "Un día con la Magnifica S", que pasó a borrador y tenía un precio viejo.'], pares:[['img/a-1901.jpg','img/d-1901.jpg','Tapa']]}
+   ]},
   {fecha:'Lunes 14/12', titulo:'Sin promesas de fecha y un quiz en el 17/12', motivo:'Mesa del lunes: no prometemos fechas de entrega, y los carruseles de lista no guardan (0,9× y 0 guardados). El de plata con quiz dio 2,6×.',
    piezas:[
     {dia:'Mar 15/12 · 10:00', nombre:'Carrusel "Faltan 10 días"', estado:'Activa · editada',
@@ -183,9 +200,9 @@ document.getElementById('registro').innerHTML=R.map(e=>`
   </section>`).join('');
 
 const todas=R.flatMap(e=>e.piezas);
-const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['0','créditos libres']];
+const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['12','créditos libres en enero']];
 document.getElementById('cifras').innerHTML=cif.map(([n,t])=>`<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
 
-document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<12?'usado':'liberado'}" title="Crédito ${i+1}"></div>`).join('');
+document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<8?'usado':i<10?'liberado':''}" title="Crédito ${i+1}"></div>`).join('');
 }
 </script>

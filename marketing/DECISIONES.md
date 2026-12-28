@@ -8,14 +8,12 @@
 | Desde | Decisión | Opción recomendada |
 |---|---|---|
 | 28/11 | Grano para el tostador socio | Sí, hasta $60.000 por mes |
-| 28/11 | Pauta solo sobre reels que pasen 3× la mediana | Sí, hasta $112.000 por mes y $56.000 por empuje, avisando antes de cada uno |
 | 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
-| 30/11 | ¿Hay reposición de Dedica antes de Navidad? | Avisar si sí: vuelve a las piezas |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
-| 09/12 | (Cerrada 11/12: el reel del 7/12 llegó a 455, no a 540; no se pauta.) Pauta: ¿$25.000 sobre Rubén ep.1 (pedido del 7/12) o $18.000 sobre tu reel "¿Cuál es tu preferido?" del 7/12? | La segunda, solo si el vie 11 a las 12 h pasa 540 vistas (3× la mediana de 180), no se ve una Krups ni la Dedica, sacás #krups y ya está fijado el comentario. $6.000 por día, vie 11 a dom 13, objetivo visitas al perfil. Si no llega, no se gasta. Rubén ep.1 no: 1,9× y 0 guardados |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
-| 18/12 | Pauta chica en enero para salir de los mismos 814 | Sí: promocionar el mejor reel de la semana si pasa 3× la mediana, con un tope a definir por Lucas, avisando antes |
-| 25/12 | Reels a cámara #1 y #2 | Si están grabados, subir uno el sáb 26 a las 11 h. Si no, correr toda la serie una semana (empieza el mié 30/12) y no rellenar |
+| 28/12 | Dos reels en 3D en borrador en Metricool: "Pausá el video" (sáb 2/1, 18 h) y "60 granos" (sáb 9/1, 18 h) | Activarlos: usan 2 de los 12 créditos libres de enero |
+| 28/12 | Reposición de la Magnifica S: ¿cuánto cuesta otra y cuántos días tarda? | Averiguarlo ahora y encargar cuando se venda la única o haya 3 consultas reales en 14 días (umbral práctico, sin datos atrás) |
+| 28/12 | Reels a cámara (#1 y #2 no aparecen publicados) | Pausarlos sin fecha y seguir con los 3D, que no dependen de que se suban a mano |
 
 ## Decisiones de Lucas
 
@@ -38,6 +36,25 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 28/12/2026 · Mesa completa del lunes
+**Números (21 al 26/12):** 1.151 vistas (1.009 la anterior), alcance 601 en suma diaria (537), 816 seguidores (+1), 1 guardado o compartido (2), 22 cuentas que interactuaron (28). Café para 15: 312 vistas (1,8× la base de 173). Traductor: 160 (0,9×). La mañana del 25: 68 vistas y 81 % la saltea (0,25× la base de 272). Ventas ML: ningún mail. WhatsApp, visitas ML e historias: sin dato.
+**Lectura del gerente:** Metricool no muestra nada publicado después del 24/12: ni el reel 3D de la Magnifica S, ni La cuenta del bar, ni los dos reels a cámara. El plan dependía de que Lucas subiera piezas a mano. Es un problema de ejecución: lo que se pueda, sale solo por Metricool.
+
+| Propuesta | Quién | Crítica | Decisión |
+|---|---|---|---|
+| Reels 3D por Metricool | Creativo (4) y crecimiento (8) | Analista: cargar dos y medir. En la segunda ronda, todos con 4 | **4, sábados 18 h**: 01 Pausa (2/1), 06 60 granos (9/1), 03 Mismo grano (16/1), 08 Moliendas (23/1). Cargados solo los dos primeros, **en borrador** |
+| Pauta de $18.000 en enero | Crecimiento | Ventas y analista: hay una sola máquina. Crecimiento la retira | **Cerrada por ahora.** Se reabre con reposición confirmada, consultas medidas y el OK de Lucas |
+| "La carta de casa": cinco cafés numerados para el grupo familiar | Creativo | Comunidad prefiere un día de semana | **Sí, en enero**, sin fecha. Falta hacerla |
+| DM a @dcocinas.arg | Crecimiento | Comunidad: suma trabajo a Lucas | Al lunes 11/1 |
+| Menos tareas para Lucas | Comunidad y ventas | Todos a favor | **Sí**: consultas, 4 números y la historia del lunes. Las otras dos historias, opcionales |
+| Reposición de la Magnifica S | Ventas | Todos a favor, lo más urgente | **Se le pregunta a Lucas** costo y plazo |
+| Precio y WhatsApp en la portada del sitio; "Tengo una duda" junto a comprar | Ventas | Leído en el código, sin probar en un celular | Al backlog, para el miércoles |
+
+**Regla para los reels 3D:** cada uno se mide a 48 h contra 272 vistas, más de 6 s y al menos 1 guardado o compartido. Gana con 544. Si los dos primeros quedan debajo de 136, no salen los otros. Si uno pasa 272, se evalúa sumar. En el medio, se completan los 4. Se decide el 12/1.
+**Si se vende la única Magnifica S:** pausar ML, `stock: false` en el sitio (con el OK de Lucas) y frenar las piezas que invitan a comprar.
+**Experimentos:** E3 cerrado, no ganó (+13 % contra 2×; días cumplidos sin dato). E6 no se ejecutó: 0 de 2 visibles.
+**En Metricool:** dos borradores nuevos (489823120 y 489825253). Lo programado no cambió.
 
 ### 25/12/2026 · Mesa del viernes (cierre de semana)
 **Números (25/12, 13:14):** 815 seguidores (0 netos). Vistas del 21 al 24: 1.009, con 1 compartido y 0 guardados. Café para 15: 294 (1,7× la mediana de carruseles, 173). Traductor: 144 (0,8×). Los dos reels de producto del 23 a la noche: 33 y 29 vistas a las 44 h. La mañana del 25: 61 a las 26 h (no cumplió 48). El reel a cámara de Lucas del 23 no aparece. Ventas ML: ningún mail. WhatsApp e historias: sin dato.
