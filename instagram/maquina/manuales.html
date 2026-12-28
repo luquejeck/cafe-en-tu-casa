@@ -1,0 +1,66 @@
+<!doctype html><meta charset="utf-8"><title>Posteos hechos con los manuales de los tres modelos</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+body{display:flex;flex-wrap:wrap;gap:24px;width:4400px;background:#fff}
+.full{position:absolute;left:0;top:0;width:1080px;height:1350px;background-repeat:no-repeat}
+.t{left:60px;right:60px;top:66px;text-align:center}
+.e{font-size:36px;font-weight:600;letter-spacing:-.02em;color:#5b6e32;margin-bottom:14px}
+h1{font-size:100px;line-height:1;letter-spacing:-.045em}
+.t p{font-size:46px;line-height:1.2;margin-top:24px;color:#4a4a4d}
+.crema{background:#f3efe7}.salvia{background:linear-gradient(#e9eedd,#cfdcae)}
+.card{position:absolute;left:60px;right:60px;top:500px;bottom:64px;border-radius:48px;background:#fff no-repeat}
+.m{position:absolute;mix-blend-mode:multiply}
+.g{position:absolute;left:60px;right:60px;bottom:64px;display:grid;gap:18px}
+.g div{background:#fff;border-radius:36px;padding:28px 34px;font-size:42px;letter-spacing:-.02em;color:#4a4a4d;line-height:1.2}
+.g b{display:block;font-weight:600;font-size:54px;letter-spacing:-.04em;color:#33431a;line-height:1.1}
+.tres{position:absolute;left:44px;right:44px;top:330px;bottom:64px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tres div{background:#fff;border-radius:40px;padding:26px 18px;text-align:center;font-size:36px;line-height:1.22;letter-spacing:-.02em;color:#4a4a4d;display:flex;flex-direction:column}
+.tres i{display:block;height:400px;background:center/auto 560px no-repeat;margin-bottom:22px}
+.tres b{font-weight:600;font-size:44px;letter-spacing:-.04em;color:#33431a;line-height:1.05;height:104px}
+.tres span{border-top:2px solid #e6e9dc;padding:20px 0;height:128px;display:flex;align-items:center;justify-content:center}
+</style><script>
+const F='../fotos/',A='../../assets/img/',MS='De’Longhi Magnifica S',DE='De’Longhi Dedica',KR='Krups Roma';
+const img={cocina:F+'ms-cocina.jpg',panel:F+'ms-panel.jpg',cafes:F+'ms-cafes.jpg',living:F+'ms-living.jpg',limpia:F+'limpieza-magnifica.jpg',granos:F+'granos-oscuros.jpg',leche:A+'magnifica-s-3.webp',arriba:F+'producto/maq3d-c.webp',b3:F+'producto/maq3d-b.webp',frente:F+'producto/frente.webp',esp:F+'espresso-magnifica.jpg',ded:A+'dedica.webp',dedf:F+'dedica-espresso-travertino.jpg',dedl:F+'dedica-iced-latte-living.jpg',kr:A+'krups-roma.webp'};
+const T=(h,p='',e='')=>`<div class="t">${e?`<div class="e">${e}</div>`:''}<h1>${h}</h1>${p?`<p>${p}</p>`:''}</div>`;
+const P=(n,c,h)=>document.write(`<div class="p ${c}" data-n="${n}">${h}</div>`);
+const foto=(n,i,t,s='cover',pos='center')=>P(n,'',`<div class="full" style="background-image:url(${img[i]});background-size:${s};background-position:${pos}"></div>${t}`);
+const card=(n,c,i,s,pos,t,top=500)=>P(n,c,`${t}<div class="card" style="top:${top}px;background-image:url(${img[i]});background-size:${s};background-position:${pos}"></div>`);
+const maq={m:['frente',1150,-35,-1],d:['ded',430,325,0],k:['kr',800,140,-1]};
+const lista=(n,c,t,xs)=>{const [i,w,x]=maq[n[0]],y=(t.match(/<br>/g)||[]).length*100+(t.includes('<p>')?80:0)+(n[0]=='m'?130:n[0]=='k'?165:215);P(n,c,`<img class="m" data-m="${n[0]}" src="${img[i]}" style="width:${w}px;left:${x}px;top:${y}px">${t}<div class="g">${xs.map(([b,x])=>`<div><b>${b}</b>${x}</div>`).join('')}</div>`)};
+// 7/1 diferencial
+foto('m0107','panel',T('Se acuerda de<br>tu medida.','La guardás una vez. Después, un botón.',MS));
+// 14/1 manual
+foto('m0114-1','cocina',T('5 cosas del manual<br>que casi nadie lee.','',MS));
+card('m0114-2','crema','cocina','1900px auto','-420px -1330px',T('1. Bajá el surtidor.','Cuanto más cerca de la taza,<br>mejor sale la crema.'),400);
+card('m0114-3','salvia','arriba','900px auto','center -30px',T('2. La molienda, solo<br>mientras muele.','Cambiala de a un punto.<br>Se nota después de 2 cafés.'));
+card('m0114-4','crema','cafes','1500px auto','-210px -1130px',T('3. Los primeros 4 o 5<br>no cuentan.','Recién estrenada, dale unos cafés<br>para que agarre el punto.'),570);
+card('m0114-5','salvia','esp','1500px auto','-330px -900px',T('4. ¿Lo querés<br>más caliente?','Enjuague antes de hacerlo<br>y taza calentada con agua.'),570);
+card('m0114-6','crema','panel','1250px auto','-150px -480px',T('5. Se apaga sola.','Vos elegís cuándo:<br>de 15 minutos a 3 horas.'),460);
+// 21/1 espuma
+card('m0121-1','crema','leche','1330px auto','-190px -100px',T('Así sale la espuma<br>del capuchino.','',MS),400);
+lista('m0121-2','salvia',T('Antes de empezar.','La leche hace casi todo.'),[['Bien fría','Directo de la heladera, a unos 5 °C.'],['Descremada o semi','Hace una espuma más densa.'],['100 g por taza','Usá una jarra grande: crece al doble o al triple.']]);
+lista('m0121-3','crema',T('Cómo se hace.'),[['1. El café primero','En una taza grande.'],['2. El vaporizador, en la leche','Mové la jarra despacio, de abajo hacia arriba.'],['3. Cortá el vapor','Y recién después sacá la jarra.'],['4. Volcá la espuma','Arriba del café. Listo.']]);
+foto('m0121-4','cafes',T('Y al terminar,<br>limpiá el vaporizador.','Un chorrito de agua caliente y listo.'));
+// 26/1 torrado
+card('m0126','crema','granos','1080px auto','center -330px',T('¿Café torrado?<br>En esta máquina, no.','Se tuesta con azúcar, se pega<br>en el molinillo y lo puede dañar.',MS),560);
+// 28/1 cuidado
+foto('m0128-1','limpia',T('Cuidarla es fácil.','',MS),'1080px auto','center top');
+lista('m0128-2','salvia',T('Lo hace sola.'),[['Se enjuaga','Cada vez que la prendés y la apagás.'],['Te avisa','Una luz te dice cuándo vaciar los restos.'],['Te lo pide','Otra luz titila cuando hay que sacarle el sarro.']]);
+lista('m0128-3','crema',T('Lo hacés vos.'),[['Después de cada capuchino','Limpiá el vaporizador.'],['Una vez por mes','El grupo de café, 5 minutos en agua.'],['Una vez por mes','Un paño húmedo al tanque de agua.']]);
+lista('m0128-4','salvia',T('Lo que no.'),[['Sin detergente','En el grupo de café: solo agua.'],['Sin lavavajillas','Ninguna pieza va ahí.'],['Sin apuro','No saques el grupo con la máquina prendida.']]);
+foto('m0128-5','living',`<div style="--x:0">${T('<span style="color:#fff">Tu café de mañana<br>te lo agradece.</span>')}</div>`);
+// Dedica (cuando haya stock)
+card('dedica-1','salvia','dedf','1180px auto','-150px -330px',T('El café que<br>hacés vos.','',DE),400);
+lista('dedica-2','crema',T('Tu café te dice<br>qué cambiar.'),[['¿Sale rápido y claro?','Apretaste poco el café, o pusiste poco.'],['¿Sale lento y oscuro?','Apretaste de más, o pusiste mucho.'],['¿Sale parejo?','Ese es tu punto. Repetilo igual.']]);
+lista('dedica-3','crema',T('Más caliente,<br>en 3 pasos.'),[['1. Pasá agua sola','Con el portafiltro puesto y sin café.'],['2. Usá esa agua','Para calentar la taza.'],['3. Subí la temperatura','Tiene tres niveles para elegir.']]);
+card('dedica-4','crema','dedl','1250px auto','-130px -420px',T('¿Vaso alto?<br>También entra.','Sacás la bandeja y lo apoyás abajo.'),480);
+P('dedica-5','salvia',T('15 cm de ancho.','Entra en cualquier mesada.',DE)+`<div class="card" style="top:400px;background-image:url(${img.ded});background-size:auto 820px;background-position:center"></div>`);
+// Krups (cuando haya stock)
+card('krups-1','crema','kr','860px auto','center',T('Grano, un botón,<br>café.','',KR),400);
+lista('krups-2','crema',T('Del ristretto<br>a la taza grande.','Elegís cuánto café sale.'),[['30 a 70 ml','Espresso'],['80 a 220 ml','Café largo'],['Dos tazas','Las hace seguidas, una después de la otra.']]);
+lista('krups-3','crema',T('Qué café ponerle.'),[['Sí: en grano','De tueste natural, sin azúcar.'],['No: ya molido','El recipiente es solo para granos.'],['No: torrado, aceitoso o saborizado','Puede dañar el molinillo.']]);
+card('krups-4','salvia','kr','1300px auto','center -260px',T('Te avisa cuándo<br>limpiarla.','Cada unos 300 cafés, ella te lo pide.'),500);
+// comparación
+P('cual','crema',T('¿Cuál es para vos?')+`<div class="tres" style="top:230px">${[['frente','Magnifica S','La hace ella','En grano o molido','24 cm de ancho','Para el que quiere todo'],['kr','Krups Roma','La hace ella','Solo en grano','24,5 cm de ancho','Para dejar las cápsulas'],['ded','Dedica','La hacés vos','Molido','15 cm de ancho','Para el que disfruta el ritual']].map(([i,b,...x])=>`<div><i style="background-image:url(${img[i]});background-size:auto ${i=='ded'?400:i=='kr'?430:450}px"></i><b>${b}</b>${x.map(y=>`<span>${y}</span>`).join('')}</div>`).join('')}</div>`);
+addEventListener('load',()=>document.querySelectorAll('.m').forEach(m=>{if(m.dataset.m=='m')m.style.mixBlendMode='normal';const g=m.parentNode.querySelector('.g');m.style.clipPath=`inset(0 0 ${Math.max(0,m.offsetTop+m.offsetHeight-g.offsetTop-60)}px 0)`}));
+</script>

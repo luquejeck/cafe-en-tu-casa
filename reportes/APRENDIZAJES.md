@@ -117,3 +117,4 @@ de acá.
 
 - **28/12/2026 · Foco de venta (Lucas).** Cada posteo muestra la cafetera y vende una sola cosa: beneficio, característica, uso o lugar. Nombre del modelo arriba. Piezas en `instagram/maquina/enero-venta.html`, fotos `instagram/fotos/ms-*.jpg` (hechas con la foto real de la máquina como referencia: así salen bien las seis teclas).
 - **No recomendar la Magnifica S para oficinas ni comercios.** El manual de la ECAM22.110 (misma familia) la limita a uso doméstico y excluye cocinas de personal en tiendas y oficinas. Falta confirmar en el manual de la ECAM11112B. Sí vale "trabajás desde casa".
+- 28/12: Lucas pidió basar los posteos en los manuales de los tres modelos (uso, cuidados, diferenciales). Los datos con página y link están en `marketing/MANUALES.md`; lo que no esté ahí ni en `productos.js` no se publica.
