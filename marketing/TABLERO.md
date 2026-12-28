@@ -22,17 +22,17 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mié 30, 20 h (opcional) | Sticker de preguntas | `sab-26-preguntas.jpg` |
 | Dom 3/1, 19 h (opcional) | Encuesta "Entra justo" / "Tengo que medir" | `dom-03-mesada.jpg` |
 
-**En Metricool (diciembre completo; enero 8 de 20 según nuestra cuenta, 12 libres):**
+**En Metricool (diciembre completo; enero 9 de 20 según nuestra cuenta, 11 libres):**
 | Fecha | Pieza | Estado |
 |---|---|---|
 | Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 484423800) |
 | Mar 29/12 10 h | Propósitos 2027 | borrador (id 478375446) |
 | Mar 29/12 18 h | Para dejar en 2026: las cápsulas (reel) | activa (id 484938313). No la cargó el equipo: no tocar |
 | Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa (id 484423964) |
-| **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **borrador, espera OK** (id 489823120) |
+| **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
 | Mar 5/1 10 h | Antes de elegir, mirá tres cosas (carrusel) | activa (id 484424980) |
 | Jue 7/1 10 h | ¿Qué café sos? | activa (id 484425378) |
-| **Sáb 9/1 18 h** | **60 granos (reel 3D)** | **borrador, espera OK** (id 489825253) |
+| **Sáb 9/1 18 h** | **60 granos (reel 3D)** | **borrador**: a Lucas le gustó menos; se le propuso 03 Mismo grano en su lugar (id 489825253) |
 | Mar 12/1 10 h | Mitos de la cafetera automática (carrusel) | activa (id 484427570) |
 | Jue 14/1 10 h | Todo esto en 24 cm | activa (id 484427682) |
 | Mar 19/1 10 h | ¿Quién hace qué? | activa (id 484427799) |
@@ -67,7 +67,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Pedido | Para qué | Desde |
 |---|---|---|
-| OK para activar los dos reels 3D (sáb 2/1 y sáb 9/1). | Que haya reels sin subirlos a mano. | 28/12 |
+| Elegir el reel 3D del sáb 9/1: "¿Cuál es más fuerte?" o "60 granos". | Que haya reels sin subirlos a mano. | 28/12 |
 | Costo y plazo de otra Magnifica S. | No quedar sin nada para vender. | 28/12 |
 | Cuatro números, los lunes: WhatsApp de Instagram, ventas por WhatsApp, ventas ML, visitas a la Magnifica S en ML. | Saber si Instagram vende. | 13/12 (simplificado 28/12) |
 | ¿Los dos reels del 23/12 fueron de prueba? ¿Quién cargó el del 29/12? | Medir bien y cuidar los créditos. | 25/12 |

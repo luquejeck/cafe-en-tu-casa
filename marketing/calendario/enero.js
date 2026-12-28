@@ -97,11 +97,11 @@ window.ENERO = {
    "fecha": "2027-01-02",
    "hora": "18:00",
    "tipo": "reel",
-   "titulo": "Pausá el video (borrador)",
+   "titulo": "Pausá el video",
    "archivo": "01-02-n0102-pausa",
    "semana": 13,
    "texto": "Pausá el video: ese es tu café de hoy. ☕\n\n¿Cuál te tocó? Mandáselo a alguien y que pruebe.\n\nSi lleva leche, la espuma la hacés vos.\n\n#cafeencasa #magnificas #delonghi",
-   "nota": "EN BORRADOR en Metricool: no sale hasta que Lucas dé el OK.",
+   "nota": "Programado en Metricool: sale solo.",
    "placas": [],
    "video": {
     "src": "media/n0102-pausa.mp4",
