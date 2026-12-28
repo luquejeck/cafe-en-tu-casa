@@ -40,7 +40,13 @@ El precio está en el link de la bio.
 - `manuales/cual`: comparación de los tres modelos, cuando haya stock de los tres.
 - `enero-venta/v0107, v0114, v0121, v0126, v0128`: quedan para febrero.
 
-## Versión estética (28/12, a la espera del OK de Lucas)
-Mismos ocho posteos y mismas captions, con diseño nuevo: `assets/img/ig/enero-estetica/`
-(e0105-1..5, e0107, e0112-1..5, e0114-1..6, e0119, e0121-1..4, e0126, e0128-1..5).
-Se hacen con `node instagram/maquina/enero-estetica.cjs`. Dedica, Krups y comparación siguen con el diseño anterior.
+## Diseño vigente: `assets/img/ig/plan-estetica/` (28/12, a la espera del OK de Lucas)
+Todo lo planificado, 62 placas. Se hace con `node instagram/maquina/plan-estetica.cjs [prefijo]`. Reemplaza a `enero-venta`, `manuales` y `enero-estetica`.
+- Enero, mismas captions de arriba: e0105-1..5, e0107, e0112-1..5, e0114-1..6, e0119, e0121-1..4, e0126, e0128-1..5.
+- Febrero: f1 Sin pantallas, f2 Todo en una, f3 Home office, f4 Dos a la vez, f5 Grano o molido.
+- Esperan stock: ded-1..5, kr-1..4, cual.
+- Carruseles que estaban en borrador, rehechos sin precios (sin fecha):
+  - cap-1..4: "La cápsula se muele en fábrica. El grano, en tu cocina, taza por taza. ¿Vos qué usás? Mandáselo a quien todavía compra cápsulas."
+  - bar-1..5: "Cortado, capuchino o latte. El espresso lo hace la máquina; la leche la espumás vos. ¿Cuál es el tuyo?"
+  - mit-1..5: "Heladera, tostado, agua y cafeína: cuatro cosas del café que se repiten y no son así. ¿Cuál creías?"
+  - dia-1..5: "Espresso, cortado, capuchino y uno corto de sobremesa. ¿A qué hora es el tuyo? El precio está en el link de la bio."

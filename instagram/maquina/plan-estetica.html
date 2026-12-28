@@ -1,0 +1,132 @@
+<!doctype html><meta charset="utf-8"><title>Todo lo planificado con un solo estilo: fotos con madera, crema y verde + placas con letra gigante. Sin amarillo.</title>
+<style>
+@font-face{font-family:I;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;font-family:I;font-weight:500;background:#fff}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:#26331a}
+.p>*{position:absolute}
+.ph{left:0;top:0;width:1080px;height:1350px}
+/* set de estudio: pared + piso + luz de ventana */
+.pis{--w:#c9dd97;--v:#b4cc7b;--f:#dbeab5}.oli{--w:#66793a;--v:#55682d;--f:#7b8f4a;color:#f6f4e6}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
+.w{inset:0;background:radial-gradient(circle at 35% 30%,var(--w),var(--v) 95%)}
+.fl{left:0;right:0;bottom:0;height:340px;background:linear-gradient(var(--v),var(--f) 34%)}
+.luz{left:-240px;top:-260px;width:1500px;height:1500px;transform:rotate(-24deg) skewX(-14deg);filter:blur(17px);opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 60px,#fffbe6 60px 330px),transparent;-webkit-mask:repeating-linear-gradient(transparent 0 40px,#000 40px 390px)}
+.oli .luz{opacity:.13}
+.som{border-radius:50%;background:#1a2208;filter:blur(24px);opacity:.42}
+.G{left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.065em;line-height:.82;white-space:nowrap}
+.T{left:64px;right:64px;top:72px;font-weight:700;font-size:112px;letter-spacing:-.055em;line-height:.94}
+.S{left:0;right:0;text-align:center;font-size:46px;letter-spacing:-.03em;line-height:1.18}
+.mm{left:0;right:0;text-align:center;top:60px;font-size:34px;letter-spacing:-.02em;font-weight:500}
+.bl{color:#fffdf2}.L{left:64px;width:600px;font-size:46px;line-height:1.16;letter-spacing:-.03em}
+.L div{margin-bottom:44px}.L b{display:block;font-weight:700;font-size:62px;letter-spacing:-.05em;line-height:1.02;margin-bottom:8px}
+.q>*{position:absolute}.v{background:linear-gradient(#0000,#0008)}
+</style><script>
+const F='../fotos/',R=F+'producto/',MS='De’Longhi Magnifica S';
+const P=(n,c,h)=>document.write(`<div class="p ${c}" data-n="${n}">${h}</div>`);
+const set=`<div class="w"></div><div class="fl"></div><div class="luz"></div>`;
+const G=(t,s,y,c='')=>`<div class="G" style="font-size:${s}px;top:${y}px;${c}">${t}</div>`;
+const S=(t,y,c='')=>`<div class="S" style="top:${y}px;${c}">${t}</div>`;
+const T=(t,c='')=>`<div class="T" style="${c}">${t}</div>`;
+const mm=(c='')=>`<div class="mm" style="${c}">${MS}</div>`;
+const o=(f,x,y,w,c='')=>`<img src="${R+f}.webp" style="left:${x}px;top:${y}px;width:${w}px;${c}">`;
+const som=(x,y,w,h,a='')=>`<div class="som" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${a}"></div>`;
+// máquina de estudio: cx centro, by piso, w ancho real
+const maq=(cx,by,w,f='lado')=>{const k=f=='frente'?1158:1471,l=f=='frente'?521:364,b=f=='frente'?2083:2081,s=w/k;return som(cx-w*.52,by-52,w*1.06,84)+o(f,cx-(l+k/2)*s,by-b*s,2200*s)};
+const gr=(i,x,y,w,b=0,r=0)=>o('grano-'+String(i).padStart(2,'0'),x,y,w,`filter:blur(${b}px) brightness(1.12);transform:rotate(${r}deg)`);
+const vaso=(f,cx,by,w)=>som(cx-w*.36,by-62,w*.72,44,'opacity:.3')+o(f,cx-w/2,by-w*1.19,w);
+// foto con letras por detrás (z: escala, x,y corrimiento)
+const foto=(n,f,z,x,y,det,del='',cl='')=>{const st=`left:${x}px;top:${y}px;width:${1080*z}px;height:${1350*z}px`;P(n,cl,`<img src="${F+f}.jpg" style="${st}">${det}<img src="${F}capas/${f}.webp" style="${st}">${del}`)};
+const zoom=(n,f,z,x,y,h,cl='bl')=>P(n,cl,`<img src="${F+f}.jpg" style="left:${x}px;top:${y}px;width:${1080*z}px">${h}`);
+const bloque=(n,c,f,z,x,y,h)=>P(n,c,`<div style="left:0;top:430px;width:1080px;height:920px;overflow:hidden"><img src="${F+f}.jpg" style="position:absolute;left:${x}px;top:${y}px;width:${1080*z}px"></div><div style="left:0;top:0;width:1080px;height:430px;overflow:hidden"><div style="position:absolute;left:0;top:0;width:1080px;height:1350px" class="q">${set}</div></div>${h}`);
+// escenas reales vacías donde se apoya la máquina: rob (crema y roble) sal (salvia y nogal) tra (blanco y travertino) azu (azulejo oliva)
+const esc=f=>`<img class="ph" src="${F}escenas/${f}.jpg">`;
+const apo=(x,by,w)=>som(x-w*.5,by-34,w,46,'filter:blur(9px);opacity:.75;background:#1c120a')+som(x-w*.56,by-44,w*1.2,88,'opacity:.45;background:#1c120a');
+const maqE=(cx,by,w,f)=>apo(cx,by,w*.94)+`<div class="q" style="inset:0;--s:0">${maq(cx,by,w,f).replace('<div class="som" style="','<div class="som" style="display:none;')}</div>`;
+const otra=(f,cx,by,w)=>{const h=w*({dedica:1061/520,krups:888/601}[f]);return apo(cx,by,w*.86)+o(f,cx-w/2,by-h,w)};
+const V='color:#33431a',B='color:#fffdf2',N='font-weight:700;';
+const sub=(t,y,c='')=>`<div class="L" style="top:${y}px;width:950px;${c}">${t}</div>`;
+const mo=(t,c='')=>`<div class="mm" style="${c}">${t}</div>`;
+const lista=(xs,y)=>`<div class="L" style="top:${y}px">${xs.map(([b,t])=>`<div><b>${b}</b>${t}</div>`).join('')}</div>`;
+
+// ---- 5/1
+foto('e0105-1','ms-cocina',1,0,0,mm('color:#4b5a26;top:48px')+G('Café de',196,104,'color:#fffaf0')+G('cafetería',196,262,'color:#fffaf0'),S('En tu cocina.',1262,'font-weight:700;font-size:58px;color:#33431a'));
+P('e0105-2','pis',set+T('Muele el grano<br>en cada taza.','text-align:center')+som(170,1210,760,90)+o('maq3d-c',150,425,780)+gr(8,60,330,150,0,20)+gr(3,850,300,190,0,-30)+gr(14,-60,760,290,9)+gr(20,900,880,330,12,40)+gr(11,905,560,110,2,80));
+bloque('e0105-3','oli','ms-panel',1.25,-135,-520,G('Un botón',222,82,'color:#dff0ae')+S('y sale tu café',300,'font-size:58px;font-weight:700'));
+P('e0105-4','lec',set+G('Con leche',222,96,'color:#66793a')+maq(400,1160,560)+vaso('capuchino-23',800,1290,560)+S('',0));
+foto('e0105-5','ms-living',1,0,0,G('¿Te la',200,62)+G('imaginás?',200,222),S('El precio está en el link de la bio.',1255,'font-weight:700'),'bl');
+// ---- 7/1
+P('e0107','bl',esc('sal')+mm(V)+G('Tu medida',218,140,V)+maqE(540,1130,560)+vaso('espresso-23',180,1240,330)+vaso('largo-16',540,1250,330)+vaso('largo-23',900,1240,330)+S('La guardás una vez. Queda en el botón.',1272,N));
+// ---- 12/1
+foto('e0112-1','ms-living',1,0,0,mm()+G('¿Dónde la',200,122)+G('pondrías?',200,278),'','bl');
+foto('e0112-2','ms-cocina',1,0,0,G('Cocina',310,185,'color:#fffaf0'),S('Lista para la primera taza del día.',1262,'color:#33431a;font-weight:700'));
+P('e0112-3','bl',`<img class="ph" src="${F}ms-escritorio.jpg">`+G('Escritorio',222,90)+S('Para los que trabajan desde casa.',300,'font-weight:700'));
+foto('e0112-4','ms-cafes',1,0,0,S('Cada invitado con el suyo.',104,'color:#33431a;font-weight:700')+G('Comedor',238,232,'color:#fffdf2'));
+P('e0112-5','pis',set+G('24 cm',330,72,'color:#fffdf2')+maq(540,1160,520,'frente')+`<div style="left:280px;top:1208px;width:520px;height:5px;background:#33431a"></div><div style="left:280px;top:1190px;width:5px;height:41px;background:#33431a"></div><div style="left:795px;top:1190px;width:5px;height:41px;background:#33431a"></div>`+S('de ancho. 44 de fondo, 36 de alto.',1246,'font-weight:700'));
+// ---- 14/1
+P('e0114-1','pis',set+mm()+G('5',1080,150,'color:#fffdf2;letter-spacing:0;line-height:.8;text-align:left;left:10px')+maq(735,1160,590)+S('cosas del manual que casi nadie lee',1232,'font-weight:700;font-size:56px'));
+bloque('e0114-2','oli','ms-cocina',2,-560,-1400,T('1. Bajá<br>el surtidor.')+`<div class="L" style="top:314px;width:940px">Más cerca de la taza, mejor crema.</div>`);
+P('e0114-3','lec',set+T('2. La molienda,<br>solo mientras muele.','font-size:100px')+`<div class="L" style="top:296px;width:940px">De a un punto. Se nota después de 2 cafés.</div>`+som(90,1210,900,90)+o('maq3d-c',150,440,740)+gr(5,870,470,170,0,40)+gr(17,-50,900,260,9)+gr(9,930,960,260,11,20)+gr(12,70,480,110,2,10));
+P('e0114-4','',esc('tra')+T('3. Los primeros<br>4 o 5 no cuentan.','font-size:108px')+sub('Recién estrenada, después agarra el punto.',300)+maqE(540,1130,520)+[110,325,540,755,970].map((x,i)=>vaso('espresso-23',x,1290,i<4?220:300)).join(''));
+bloque('e0114-5','pis','espresso-magnifica',1.5,-400,-1040,T('4. ¿Lo querés<br>más caliente?')+`<div class="L" style="top:314px;width:940px">Enjuague antes y taza calentada con agua.</div>`);
+bloque('e0114-6','lec','ms-panel',1.25,-135,-520,T('5. Se apaga<br>sola.')+`<div class="L" style="top:314px;width:940px">Vos elegís: de 15 minutos a 3 horas.</div>`);
+// ---- 19/1
+P('e0119','oli',set+mm()+G('Todos',215,122,'color:#dff0ae')+G('tus cafés',215,280,'color:#dff0ae')+maq(540,1012,440)+[['espresso-23','Espresso'],['cortado-23','Cortado'],['capuchino-23','Capuchino'],['latte-23','Latte']].map(([f,t],i)=>vaso(f,148+i*261,1232,330)+`<div class="S" style="left:${18+i*261}px;width:261px;right:auto;top:1262px;font-weight:700;font-size:42px">${t}</div>`).join(''));
+// ---- 21/1
+P('e0121-1','',esc('rob')+mm()+G('Espuma',282,130,V)+maqE(320,1170,500)+vaso('capuchino-23',745,1300,650)+S('como la del bar, en casa',420,N+'font-size:54px;'+V));
+P('e0121-2','pis',set+T('La leche hace<br>casi todo.')+lista([['Bien fría','De la heladera, a unos 5 °C'],['Descremada o semi','Espuma más densa'],['100 g por taza','Crece al doble o al triple']],440)+vaso('leche-23',830,1290,620));
+P('e0121-3','oli',set+T('Cómo se hace.')+lista([['1. El café primero','En una taza grande'],['2. Vaporizador en la leche','La jarra, despacio de abajo hacia arriba'],['3. Cortá el vapor','Y recién después sacá la jarra'],['4. Volcá la espuma','Arriba del café']],290)+vaso('latte-23',890,1310,560));
+foto('e0121-4','ms-cafes',1,0,0,S('Un chorrito de agua y el vaporizador queda limpio.',104,'color:#33431a;font-weight:700;font-size:40px')+G('Y al final',238,232,'color:#fffdf2'));
+// ---- 26/1
+P('e0126','lec',set+mm()+G('¿Torrado?',232,130,'color:#66793a')+S('En esta máquina, no.',338,'font-weight:700;font-size:64px;color:#33431a')+S('Tiene azúcar: se pega en el molinillo<br>y lo puede dañar.',424,'color:#33431a')+som(150,1200,800,90)+o('maq3d-c',165,560,740)+gr(8,40,600,180,0,20)+gr(3,850,540,160,0,-30)+gr(14,-90,860,310,9)+gr(20,900,800,320,10,40)+gr(11,60,1170,140,1,80)+gr(6,925,1160,120,0,10));
+// ---- 28/1
+P('e0128-1','bl',`<img src="${F}limpieza-magnifica.jpg" style="left:0;top:0;width:1080px"><div class="ph" style="background:linear-gradient(#5b4a35aa,#0000 32%)"></div>`+mm()+G('Cuidarla<br>es fácil',150,100,'line-height:.86'));
+const lat=(n,c,t,xs)=>P(n,c,set+T(t,'font-size:150px')+som(620,1220,640,90)+o('maq3d-b',610,330,650)+`<div class="L" style="top:400px;width:530px">${xs.map(([b,x])=>`<div><b>${b}</b>${x}</div>`).join('')}</div>`);
+lat('e0128-2','pis','Lo hace sola.',[['Se enjuaga','Al prenderla y al apagarla'],['Te avisa','Una luz te dice cuándo vaciar los restos'],['Te lo pide','Otra titila cuando hay que sacar el sarro']]);
+lat('e0128-3','lec','Lo hacés vos.',[['Con cada capuchino','Limpiar el vaporizador'],['Una vez por mes','El grupo de café, 5 minutos en agua'],['Una vez por mes','Un paño húmedo al tanque']]);
+lat('e0128-4','oli','Lo que no.',[['Sin detergente','En el grupo de café, solo agua'],['Sin lavavajillas','Ninguna pieza va ahí'],['Sin apuro','El grupo se saca con la máquina apagada']]);
+foto('e0128-5','ms-living',1,0,0,G('Así de fácil',205,190),S('Mandáselo a quien tiene una.',1255,'font-weight:700'),'bl');
+// ==== FEBRERO
+bloque('f1','pis','ms-panel',1.25,-135,-520,G('Sin pantallas',166,92,V)+S('Botones, una perilla y listo.',282,N+'font-size:52px'));
+P('f2','',esc('azu')+mm(B)+G('Todo en una',182,132,B)+maqE(540,1160,590)+[['13','moliendas'],['2','cafés a la vez'],['1,8 L','de agua'],['250 g','de granos']].map(([a,b],i)=>`<div class="S" style="left:${20+i*260}px;width:260px;right:auto;top:1192px;font-size:33px;${V}"><b style="font-size:72px;letter-spacing:-.05em;line-height:1">${a}</b><br>${b}</div>`).join(''));
+zoom('f3','ms-escritorio',1.25,-250,-337,mm(V)+G('Home office',186,130,V)+S('con café rico, sin salir a buscarlo',1262,N+B),'');
+bloque('f4','oli','ms-cocina',1.8,-440,-1230,G('Dos a la vez',186,92,'color:#dff0ae')+S('El tuyo y el de al lado.',290,N+'font-size:52px'));
+P('f5','',esc('tra')+mm()+G('Grano o molido',146,136,V)+S('Usás el café que más te gusta.',282,N)+maqE(540,1150,540)+vaso('frasco-71',165,1290,330)+som(720,1220,330,60)+o('pila-12',700,1085,340));
+// ==== DEDICA (esperan stock)
+const DE='De’Longhi Dedica';
+zoom('ded-1','dedica-espresso-travertino',1,0,-20,mo(DE,V)+G('Lo hacés vos',168,122,V),'');
+P('ded-2','pis',set+T('Tu café te dice<br>qué cambiar.')+lista([['¿Rápido y claro?','Apretaste poco, o pusiste poco café'],['¿Lento y oscuro?','Apretaste de más, o pusiste mucho'],['¿Parejo?','Ese es tu punto: repetilo igual']],430)+otra('dedica',850,1270,400));
+P('ded-3','oli',set+T('Más caliente,<br>en 3 pasos.')+lista([['1. Pasá agua sola','Con el portafiltro puesto, sin café'],['2. Usá esa agua','Para calentar la taza'],['3. Subí la temperatura','Tiene tres niveles']],430)+otra('dedica',850,1270,400));
+zoom('ded-4','dedica-iced-latte',1,0,0,G('¿Vaso alto?',150,64,V+';text-align:left;left:44px')+S('Sacás la bandeja y entra.',206,N+V+';text-align:left;left:56px'),'');
+P('ded-5','bl',esc('sal')+mo(DE,V)+G('15 cm',330,130,V)+otra('dedica',540,1180,370)+S('de ancho. Entra en cualquier mesada.',1225,N));
+// ==== KRUPS (esperan stock)
+const KR='Krups Roma';
+P('kr-1','bl',esc('azu')+mo(KR)+G('Un botón',250,130)+otra('krups',540,1200,560)+S('muele el grano y te hace el café',1250,N+V));
+P('kr-2','lec',set+T('Del espresso<br>a la taza grande.')+lista([['30 a 70 ml','Espresso'],['80 a 220 ml','Café largo'],['Dos tazas','Las hace seguidas, una después de la otra']],440)+otra('krups',830,1250,520));
+P('kr-3','pis',set+T('Qué café ponerle.','font-size:116px')+lista([['Sí: en grano','De tueste natural, sin azúcar'],['No: ya molido','El recipiente es solo para granos'],['No: aceitoso o saborizado','Puede dañar el molinillo']],330)+otra('krups',830,1270,480));
+P('kr-4','',esc('rob')+mo(KR)+G('Te avisa',270,130,V)+S('Cada unos 300 cafés te pide la limpieza.',384,N+V)+otra('krups',540,1200,480));
+// ==== LAS TRES
+P('cual','',esc('tra')+G('¿Cuál es<br>para vos?',186,70,V+';line-height:.88')+maqE(215,1120,345,'frente')+otra('krups',585,1120,375)+otra('dedica',915,1120,255)+[['Magnifica S','Un botón. En grano o molido.',30,370],['Krups Roma','Un botón. Solo en grano.',400,370],['Dedica','El café lo hacés vos.',770,290]].map(([a,b,x,w])=>`<div class="S" style="left:${x}px;width:${w}px;right:auto;top:1150px;font-size:37px;${V}"><b style="font-size:50px">${a}</b><br>${b}</div>`).join(''));
+// ==== ¿CÁPSULA O GRANO?
+zoom('cap-1','capsula-vs-grano',1,0,0,G('¿Cápsula<br>o grano?',224,720,V+';line-height:.88'),'');
+bloque('cap-2','lec','capsula-vs-grano',2.4,-55,-470,T('La cápsula se muele<br>en fábrica.','font-size:104px')+sub('Después viaja y espera en la alacena.',300));
+bloque('cap-3','pis','manana-manos-taza',1.3,-250,-480,T('El grano, recién<br>molido en tu taza.','font-size:112px;'+V)+sub('Lo muele la máquina, café por café.',314,V));
+P('cap-4','bl',esc('sal')+G('¿Y en tu casa?',156,80,V)+S('Contanos: cápsula o grano.',238,N+'font-size:54px;'+V)+maqE(540,1210,620));
+// ==== LO QUE PEDÍS EN EL BAR
+zoom('bar-1','pedido-bar-tazas',1.05,-25,0,G('Lo del bar,',164,1046,B)+G('en casa',164,1180,B),'');
+[['bar-2','rob','cortado-23','Cortado','Espresso y un poco de leche.',V],['bar-3','azu','capuchino-23','Capuchino','Espresso, leche y mucha espuma.',B],['bar-4','sal','latte-23','Latte','Mucha leche y espuma finita.',V]].forEach(([n,e,f,t,x,c])=>P(n,'',esc(e)+G(t,t.length>8?206:258,90,c)+S(x,t.length>8?290:330,N+'font-size:52px;'+c)+vaso(f,540,1240,680)));
+zoom('bar-5','pedido-bar-tazas-2',1.05,-25,0,G('¿Cuál es',164,1046,B)+G('el tuyo?',164,1180,B),'');
+// ==== 4 MITOS
+zoom('mit-1','mitos-frasco',1,0,0,G('4 mitos',290,90,V)+S('del café que casi todos creemos',356,N+'font-size:54px;'+V),'');
+zoom('mit-2','cafe-heladera',1,0,-240,G('¿Heladera?',212,90,V)+S('No. Mejor un frasco hermético,<br>lejos de la luz y del calor.',310,N+V),'');
+zoom('mit-3','granos-oscuros',1,0,-230,T('Más oscuro<br>no es más fuerte.',V)+sub('El tostado cambia sobre todo el sabor.',314,V),'');
+P('mit-4','',esc('azu')+G('90 °C',330,86,B)+S('Para un espresso, el agua no hierve.',400,N+B)+vaso('espresso-23',540,1240,640));
+P('mit-5','lec',set+T('El espresso no tiene<br>más cafeína.','font-size:104px')+sub('Es más concentrado, pero es poquito.<br>Un café de filtro suele tener más.',300)+maqE(330,1190,480)+vaso('espresso-23',780,1290,500));
+// ==== UN DÍA CON LA MAGNIFICA S
+zoom('dia-1','manana-manos-taza-b',1.02,-10,0,`<div class="ph" style="background:linear-gradient(#e9dcc6f2,#e9dcc600 36%)"></div>`+mm(V)+G('Un día',250,120,V)+S('con la Magnifica S',335,N+'font-size:58px;'+V),'');
+const hora=(n,f,z,x,y,h,t,c)=>zoom(n,f,z,x,y,G(h,260,62,c)+S(t,292,N+'font-size:54px;'+c),'');
+hora('dia-2','espresso-magnifica',1.0,0,0,'7:30','Espresso, para arrancar.',V);
+hora('dia-3','ms-escritorio',1,0,0,'11:00','Cortado, entre dos reuniones.',V);
+hora('dia-4','ms-cafes',1,0,0,'17:00','Capuchino de merienda.',B);
+zoom('dia-5','magnifica-sobremesa-noche',1,0,0,G('22:00',220,672)+S('Uno corto, de sobremesa.',866,N+'font-size:54px'));
+</script>
