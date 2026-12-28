@@ -22,7 +22,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mié 30, 20 h (opcional) | Sticker de preguntas | `sab-26-preguntas.jpg` |
 | Dom 3/1, 19 h (opcional) | Encuesta "Entra justo" / "Tengo que medir" | `dom-03-mesada.jpg` |
 
-**En Metricool (diciembre completo; enero 10 de 20 según nuestra cuenta, 10 libres):**
+**En Metricool (diciembre completo; enero 20 de 20 desde el 28/12: no entra nada más sin sacar algo):**
 | Fecha | Pieza | Estado |
 |---|---|---|
 | Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 484423800) |
@@ -30,19 +30,30 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mar 29/12 18 h | Para dejar en 2026: las cápsulas (reel) | activa (id 484938313). No la cargó el equipo: no tocar |
 | Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa (id 484423964) |
 | **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
-| Mar 5/1 10 h | Antes de elegir, mirá tres cosas (carrusel) | activa (id 484424980) |
-| Jue 7/1 10 h | ¿Qué café sos? | activa (id 484425378) |
-| **Sáb 9/1 18 h** | **¿Cuál es más fuerte? (reel 3D 03)** | **activa** (id 489837588, elegido por Lucas el 28/12) |
-| Mar 12/1 10 h | Mitos de la cafetera automática (carrusel) | activa (id 484427570) |
-| Jue 14/1 10 h | Todo esto en 24 cm | activa (id 484427682) |
-| Mar 19/1 10 h | ¿Quién hace qué? | activa (id 484427799) |
-| Jue 21/1 10 h | ¿Cuánta leche lleva? | activa (id 484427914) |
-| Mar 26/1 10 h | Lo que no vas a necesitar | activa (id 484428029) |
-| Jue 28/1 10 h | Tu semana en cafés | activa (id 484428220) |
-| Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | borrador desde el 24/12 |
+| Dom 3/1 11 h | Un día con la Magnifica S (carrusel) | activa (id 489992841) |
+| Mar 5/1 10 h | Café de cafetería, en tu cocina (carrusel) | activa (id 489991192) |
+| Jue 7/1 10 h | Tu medida (post) | activa (id 489991223) |
+| Vie 8/1 10 h | Sin pantallas (post) | activa (id 489992966) |
+| Sáb 9/1 18 h | ¿Cuál es más fuerte? (reel) | activa (id 489837588) |
+| Lun 11/1 10 h | Home office (post) | activa (id 489992987) |
+| Mar 12/1 10 h | ¿Dónde la pondrías? (carrusel) | activa (id 489991304) |
+| Jue 14/1 10 h | 5 cosas del manual que casi nadie lee (carrusel) | activa (id 489991345) |
+| Sáb 16/1 18 h | Un grano, 13 formas de molerlo (reel) | activa (id 489993017) |
+| Dom 17/1 11 h | 4 mitos del café (carrusel) | activa (id 489992871) |
+| Mar 19/1 10 h | Todos tus cafés (post) | activa (id 489991371) |
+| Mié 20/1 10 h | Dos a la vez (post) | activa (id 489993036) |
+| Jue 21/1 10 h | Espuma como la del bar (carrusel) | activa (id 489991407) |
+| Sáb 23/1 11 h | ¿Cápsula o grano? (carrusel) | activa (id 489992903) |
+| Lun 25/1 10 h | Todo en una (post) | activa (id 489994231) |
+| Mar 26/1 10 h | ¿Torrado? En esta máquina, no (post) | activa (id 489991442) |
+| Jue 28/1 10 h | Cuidarla es fácil (carrusel) | activa (id 489991478) |
+| Sáb 30/1 11 h | Grano o molido (post) | activa (id 489993094) |
+| Dom 31/1 11 h | Lo del bar, en casa (carrusel) | activa (id 489992936) |
+| Jue 14/1 | Cuidá tu cafetera (viejo) | borrador (id 484424612) |
 
-**Sin cargar:** 08 Moliendas (sáb 16/1) y otro 3D a elegir (sáb 23/1). Se deciden el 12/1. "60 granos" quedó guardado: a Lucas le gustó menos (es siempre la misma escena). Le gustan los que tienen un juego. Texto:
-- 08: "Un grano, 13 formas de molerlo. Más fino, más intenso. Más grueso, más suave. ¿Vos cómo lo preferís?"
+**Historias de enero (Lucas las sube a mano; 0 créditos):** 12 en `assets/img/ig/historias/enero/`, lunes, miércoles y viernes del 4 al 29/1. Guía de stickers: `marketing/cambios/img/historias-enero-guia.jpg`. E5 se mide con las del 4 al 15/1.
+
+**Sin cargar:** otro 3D (el del 23/1 no entra en el cupo). "60 granos" quedó guardado. El 12/1 se decide con E7 si el reel del 16/1 sale o pasa a borrador.
 
 **Pauta:** cerrada por ahora (mesa 28/12).
 **Stock:** una Magnifica S en mano. Dedica y Krups, sin stock. Si se vende: ver el acta del 28/12.
@@ -54,7 +65,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 |---|---|---|---|---|---|
 | E6 | Reels filmados por Lucas (2 por semana). | Pasan la mediana y retienen más que los relatos con IA. | Vistas a 48 h vs 272, retención > 6 s y ≥1 guardado o compartido. | 23/12 | 4/1 (0 de 2 visibles: si no hay reels al 3/1, no concluyente) |
 | E7 | Reels en 3D por Metricool, sábados 18 h (01, 03, después 08). | Sin depender de subir a mano, igualan o pasan a un reel normal. | A 48 h: 272 vistas, > 6 s y ≥1 guardado o compartido. Gana con 544; se corta si los dos primeros quedan < 136. | 2/1 | 12/1 |
-| E5 | Dos historias por semana (lunes y miércoles). | Suben las cuentas que interactúan sobre la base de 25 por semana. | Gana con 50; de 38 a 49, señal. Con menos de 3 de 4 historias, no concluyente. | 4/1 | 15/1 |
+| E5 | Tres historias por semana (lunes, miércoles y viernes, desde el paquete del 28/12). | Suben las cuentas que interactúan sobre la base de 25 por semana. | Gana con 50; de 38 a 49, señal. Con menos de 4 de 6 historias, no concluyente. | 4/1 | 15/1 |
 | E4 | Primer reel en colaboración con una cuenta de café o cocina. | Una colaboración trae más seguidores que un mes de piezas. | Seguidores ganados la semana del reel. | a definir | — |
 
 Cerrado el 28/12: **E3 no ganó** (+13 % contra la meta de 2×; días cumplidos sin dato).

@@ -18,6 +18,7 @@
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 28/12 | Rediseño de enero con cocinas, verdes y crema, sin amarillo | "si, reemplaza, completa todo el cupo de publicaciones en enero" y un paquete de historias para subir a mano. Aplicado: ocho reemplazados, cuatro borradores viejos convertidos en su versión nueva y seis piezas nuevas. 20 de 20. Los originales están en `marketing/respaldos/`. |
 | 28/12 | Reels 3D "Pausá el video" y "60 granos" | "Me gustan, el segundo menos que el primero". El primero quedó activo (sáb 2/1, 18 h). Para el 9/1 eligió "¿Cuál es más fuerte?" ("me gusta mas ese"), también activo. |
 | 24/12 | ¿Hay una Magnifica S para vender antes del 5/1? | "Hay stock" y "ya la tengo, una unidad". Los ocho posteos de enero quedan como están. Dedica y Krups siguen sin stock. |
 | 24/12 | Actualizar lo programado en Metricool al estilo nuevo | Sí: "Hacé todos los cambios" (contestado desde otra sesión). Aplicado el 24/12: 28/12 y 31/12 con versiones nuevas, los cinco viejos de enero a borrador y ocho nuevos programados (5 al 28/1, martes y jueves 10 h). Enero: 8 de 20 créditos según nuestra cuenta. |

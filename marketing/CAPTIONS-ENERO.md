@@ -1,4 +1,4 @@
-# Textos de enero (propuesta 28/12, falta el OK de Lucas)
+# Textos de enero (cargados el 28/12 con el OK de Lucas; la versión final está en `marketing/calendario/enero.js`)
 
 Todos cierran con: `#cafeencasa #magnificas #delonghi`
 
@@ -40,12 +40,12 @@ El precio está en el link de la bio.
 - `manuales/cual`: comparación de los tres modelos, cuando haya stock de los tres.
 - `enero-venta/v0107, v0114, v0121, v0126, v0128`: quedan para febrero.
 
-## Diseño vigente: `assets/img/ig/plan-estetica/` (28/12, a la espera del OK de Lucas)
+## Diseño vigente: `assets/img/ig/plan-estetica/` (28/12, en Metricool con el OK de Lucas)
 Todo lo planificado, 62 placas. Se hace con `node instagram/maquina/plan-estetica.cjs [prefijo]`. Reemplaza a `enero-venta`, `manuales` y `enero-estetica`.
 - Enero, mismas captions de arriba: e0105-1..5, e0107, e0112-1..5, e0114-1..6, e0119, e0121-1..4, e0126, e0128-1..5.
-- Febrero: f1 Sin pantallas, f2 Todo en una, f3 Home office, f4 Dos a la vez, f5 Grano o molido.
+- También en enero (f1 8/1, f3 11/1, f4 20/1, f2 25/1, f5 30/1): f1 Sin pantallas, f2 Todo en una, f3 Home office, f4 Dos a la vez, f5 Grano o molido.
 - Esperan stock: ded-1..5, kr-1..4, cual.
-- Carruseles que estaban en borrador, rehechos sin precios (sin fecha):
+- Carruseles que estaban en borrador, rehechos sin precios (dia 3/1, mit 17/1, cap 23/1, bar 31/1):
   - cap-1..4: "La cápsula se muele en fábrica. El grano, en tu cocina, taza por taza. ¿Vos qué usás? Mandáselo a quien todavía compra cápsulas."
   - bar-1..5: "Cortado, capuchino o latte. El espresso lo hace la máquina; la leche la espumás vos. ¿Cuál es el tuyo?"
   - mit-1..5: "Heladera, tostado, agua y cafeína: cuatro cosas del café que se repiten y no son así. ¿Cuál creías?"
