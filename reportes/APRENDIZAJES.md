@@ -120,3 +120,5 @@ de acá.
 - 28/12: Lucas pidió basar los posteos en los manuales de los tres modelos (uso, cuidados, diferenciales). Los datos con página y link están en `marketing/MANUALES.md`; lo que no esté ahí ni en `productos.js` no se publica.
 
 - **28/12, estilo elegido por Lucas:** le gustaron "bastante todos" los diseños con letra gigante. Mezclar dos familias: fotos realistas de cocina (madera, paredes blancas, beige, crema y verdes; fondos vacíos en `instagram/fotos/escenas/`) y placas de color con texto, siempre en la línea Apple. **Sin amarillo ni naranja de fondo:** no va con la marca. Solo verdes y crema.
+
+- **28/12, historias:** a Lucas no le gustaron las de fondo liso con lugar para stickers. No quiere encuestas ni deslizadores: solo link, y solo donde haga falta. Van con foto a pantalla completa y una frase gigante. El link de compra es la página del producto: abre con los botones "WhatsApp" y "Cuotas" fijos abajo.

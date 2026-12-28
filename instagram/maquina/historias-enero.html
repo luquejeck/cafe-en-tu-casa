@@ -1,66 +1,27 @@
-<!doctype html><meta charset="utf-8"><title>Historias de enero 2027 para subir a mano: hueco libre para el sticker</title>
+<!doctype html><meta charset="utf-8"><title>Historias de enero 2027: foto a pantalla completa, una frase, sin stickers (link solo los viernes)</title>
 <style>
 @font-face{font-family:I;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
 @font-face{font-family:I;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
-*{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;font-family:I;font-weight:500;background:#fff}
-.p{width:1080px;height:1920px;position:relative;overflow:hidden;color:#26331a}
-.p>*{position:absolute}
-.ph{left:0;top:0;width:1080px;height:1920px;object-fit:cover}
-/* set de estudio: pared + piso + luz de ventana */
-.pis{--w:#c9dd97;--v:#b4cc7b;--f:#dbeab5}.oli{--w:#66793a;--v:#55682d;--f:#7b8f4a;color:#f6f4e6}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
-.w{inset:0;background:radial-gradient(circle at 35% 30%,var(--w),var(--v) 95%)}
-.fl{left:0;right:0;bottom:0;height:560px;background:linear-gradient(var(--v),var(--f) 34%)}
-.luz{left:-240px;top:-260px;width:1700px;height:2300px;transform:rotate(-24deg) skewX(-14deg);filter:blur(17px);opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 60px,#fffbe6 60px 330px),transparent;-webkit-mask:repeating-linear-gradient(transparent 0 40px,#000 40px 390px)}
-.oli .luz{opacity:.13}
-.som{border-radius:50%;background:#1a2208;filter:blur(24px);opacity:.42}
-.G{left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.065em;line-height:.82;white-space:nowrap}
-.T{left:64px;right:64px;top:72px;font-weight:700;font-size:112px;letter-spacing:-.055em;line-height:.94}
-.S{left:0;right:0;text-align:center;font-size:46px;letter-spacing:-.03em;line-height:1.18}
-.mm{left:0;right:0;text-align:center;top:60px;font-size:34px;letter-spacing:-.02em;font-weight:500}
-.bl{color:#fffdf2}.L{left:64px;width:600px;font-size:46px;line-height:1.16;letter-spacing:-.03em}
-.L div{margin-bottom:44px}.L b{display:block;font-weight:700;font-size:62px;letter-spacing:-.05em;line-height:1.02;margin-bottom:8px}
-.q>*{position:absolute}.v{background:linear-gradient(#0000,#0008)}
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;font-family:I}
+.p{width:1080px;height:1920px;position:relative;overflow:hidden}.p>*{position:absolute}
+.t{font-weight:700;letter-spacing:-.065em;line-height:.84;white-space:nowrap}
+.s{font-weight:700;font-size:58px;letter-spacing:-.04em;line-height:1.1}
 </style><script>
-const F='../fotos/',R=F+'producto/',MS='De’Longhi Magnifica S';
-const P=(n,c,h)=>document.write(`<div class="p ${c}" data-n="${n}">${h}</div>`);
-const set=`<div class="w"></div><div class="fl"></div><div class="luz"></div>`;
-const G=(t,s,y,c='')=>`<div class="G" style="font-size:${s}px;top:${y}px;${c}">${t}</div>`;
-const S=(t,y,c='')=>`<div class="S" style="top:${y}px;${c}">${t}</div>`;
-const T=(t,c='')=>`<div class="T" style="${c}">${t}</div>`;
-const mm=(c='')=>`<div class="mm" style="${c}">${MS}</div>`;
-const o=(f,x,y,w,c='')=>`<img src="${R+f}.webp" style="left:${x}px;top:${y}px;width:${w}px;${c}">`;
-const som=(x,y,w,h,a='')=>`<div class="som" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${a}"></div>`;
-// máquina de estudio: cx centro, by piso, w ancho real
-const maq=(cx,by,w,f='lado')=>{const k=f=='frente'?1158:1471,l=f=='frente'?521:364,b=f=='frente'?2083:2081,s=w/k;return som(cx-w*.52,by-52,w*1.06,84)+o(f,cx-(l+k/2)*s,by-b*s,2200*s)};
-const gr=(i,x,y,w,b=0,r=0)=>o('grano-'+String(i).padStart(2,'0'),x,y,w,`filter:blur(${b}px) brightness(1.12);transform:rotate(${r}deg)`);
-const vaso=(f,cx,by,w)=>som(cx-w*.36,by-62,w*.72,44,'opacity:.3')+o(f,cx-w/2,by-w*1.19,w);
-// foto con letras por detrás (z: escala, x,y corrimiento)
-const foto=(n,f,z,x,y,det,del='',cl='')=>{const st=`left:${x}px;top:${y}px;width:${1080*z}px;height:${1350*z}px`;P(n,cl,`<img src="${F+f}.jpg" style="${st}">${det}<img src="${F}capas/${f}.webp" style="${st}">${del}`)};
-const zoom=(n,f,z,x,y,h,cl='bl')=>P(n,cl,`<img src="${F+f}.jpg" style="left:${x}px;top:${y}px;width:${1080*z}px">${h}`);
-const bloque=(n,c,f,z,x,y,h)=>P(n,c,`<div style="left:0;top:430px;width:1080px;height:920px;overflow:hidden"><img src="${F+f}.jpg" style="position:absolute;left:${x}px;top:${y}px;width:${1080*z}px"></div><div style="left:0;top:0;width:1080px;height:430px;overflow:hidden"><div style="position:absolute;left:0;top:0;width:1080px;height:1350px" class="q">${set}</div></div>${h}`);
-// escenas reales vacías donde se apoya la máquina: rob (crema y roble) sal (salvia y nogal) tra (blanco y travertino) azu (azulejo oliva)
-const esc=f=>`<img class="ph" src="${F}escenas/${f}.jpg">`;
-const apo=(x,by,w)=>som(x-w*.5,by-34,w,46,'filter:blur(9px);opacity:.75;background:#1c120a')+som(x-w*.56,by-44,w*1.2,88,'opacity:.45;background:#1c120a');
-const maqE=(cx,by,w,f)=>apo(cx,by,w*.94)+`<div class="q" style="inset:0;--s:0">${maq(cx,by,w,f).replace('<div class="som" style="','<div class="som" style="display:none;')}</div>`;
-const otra=(f,cx,by,w)=>{const h=w*({dedica:1061/520,krups:888/601}[f]);return apo(cx,by,w*.86)+o(f,cx-w/2,by-h,w)};
-const V='color:#33431a',B='color:#fffdf2',N='font-weight:700;';
-const sub=(t,y,c='')=>`<div class="L" style="top:${y}px;width:950px;${c}">${t}</div>`;
-const mo=(t,c='')=>`<div class="mm" style="${c}">${t}</div>`;
-const lista=(xs,y)=>`<div class="L" style="top:${y}px">${xs.map(([b,t])=>`<div><b>${b}</b>${t}</div>`).join('')}</div>`;
-
-// Zonas: texto desde y=270; sticker entre y=600 y 880; nada importante debajo de 1620.
-const fh=(f,h,x,y=0)=>`<img src="${F+f}.jpg" style="left:${x}px;top:${y}px;height:${h}px">`;
-P('01-lun-04-espresso-o-leche','',esc('rob')+G('¿Solo<br>o con leche?',176,280,V+';line-height:.9')+vaso('espresso-23',290,1640,480)+vaso('capuchino-23',785,1640,520));
-P('02-mie-06-entra-en-tu-mesada','',esc('rob')+G('¿Entra en<br>tu mesada?',186,270,V+';line-height:.9')+S('Son 24 cm de ancho.',620,N+'font-size:56px;'+V)+maqE(540,1660,520));
-P('03-vie-08-un-boton','oli',set+mm('top:270px')+G('Un botón',228,350,'color:#dff0ae')+S('Muele el grano y te sirve el café.',560,N+'font-size:52px')+maq(540,1640,600));
-P('04-lun-11-cuanto-cafe','',`<img src="${F}ms-escritorio.jpg" style="left:-330px;top:-1690px;height:1920px;transform:scaleY(-1)">`+fh('ms-escritorio',1920,-330,230)+G('Lunes',300,270,V)+S('¿Cuánto café necesitás hoy?',550,N+'font-size:58px;'+V));
-P('05-mie-13-donde-la-pondrias','bl',esc('azu')+G('¿Dónde la<br>pondrías?',194,270,'line-height:.9')+maqE(540,1640,560));
-P('06-vie-15-recien-molido','',esc('sal')+mm(V+';top:270px')+G('Recién<br>molido',220,350,V+';line-height:.86')+maqE(540,1640,500));
-P('07-lun-18-heladera','lec',`<div class="ph" style="background:#ede6d8"></div>`+fh('cafe-heladera',1920,0,280)+`<div style="left:0;top:270px;width:1080px;height:200px;background:linear-gradient(#ede6d8 10%,#ede6d800)"></div>`+G('¿Heladera?',206,280,V)+S('¿Ahí guardás el café?',480,N+'font-size:58px;'+V));
-P('08-mie-20-fino-o-grueso','pis',set+G('¿Fino o<br>grueso?',250,270,V+';line-height:.86')+som(60,1390,420,50)+o('pila-01',-130,1010,800)+som(600,1390,420,50)+o('pila-12',410,1010,800)+`<div class="S" style="left:0;width:540px;right:auto;top:1540px;font-size:48px;${N}">Más intenso</div><div class="S" style="left:540px;width:540px;right:auto;top:1540px;font-size:48px;${N}">Más suave</div>`);
-P('09-vie-22-preguntanos','lec',set+G('¿Dudás?',244,270,V)+S('Preguntanos lo que quieras.',520,N+'font-size:58px;'+V)+maq(540,1640,580));
-P('10-lun-25-capsula-o-grano','',`<div class="ph" style="background:#e8e2d9"></div>`+fh('capsula-vs-grano',1920,-228)+G('¿Cápsula<br>o grano?',224,1020,V+';line-height:.88'));
-P('11-mie-27-torrado','lec',set+G('¿Torrado?',222,280,'color:#66793a')+S('En el molinillo, no. ¿Sabés por qué?',500,N+'font-size:54px;'+V)+som(150,1620,800,90)+o('maq3d-c',120,980,830)+gr(8,40,960,170,0,20)+gr(3,860,940,160,0,-30)+gr(14,-80,1290,280,9)+gr(20,900,1240,300,10,40));
-P('12-vie-29-dos-a-la-vez','oli',`<img src="${F}ms-cocina.jpg" style="left:-440px;top:-505px;width:1944px"><div style="left:0;top:0;width:1080px;height:900px;overflow:hidden"><div class="q" style="position:absolute;left:0;top:0;width:1080px;height:1920px">${set}</div></div>`+mm('top:270px')+G('Dos a la vez',186,360,'color:#dff0ae')+S('El tuyo y el de al lado.',540,N+'font-size:54px'));
+const F='../fotos/',V='#2f4018',B='#fffaf0';
+// foto a alto h con corrimiento x,y (si y>0, la pared de arriba se completa en espejo) · t: [texto,tamaño,x|'c',y,color] · s igual · capa: máquina por delante de las letras · vel: velo de color
+const H=(n,f,h,x,y,{t=[],s=[],capa=0,vel=''})=>{const im=(q,e)=>`<img src="${F+q}.${e}" style="height:${h}px;left:${x}px;top:${y}px">`,
+tx=(c,[a,z,l,u,k])=>`<div class="${c}" style="top:${u}px;color:${k};${z?`font-size:${z}px;`:''}${l=='c'?'left:0;right:0;text-align:center':`left:${l}px`}">${a}</div>`;
+document.write(`<div class="p" data-n="${n}">${im(f,'jpg')}${y>0?`<img src="${F+f}.jpg" style="height:${h}px;left:${x}px;top:${y-h+1}px;transform:scaleY(-1)">`:''}${vel?`<div style="inset:0;background:${vel}"></div>`:''}${t.map(a=>tx('t',a)).join('')}${capa?im('capas/'+f,'webp'):''}${s.map(a=>tx('s',a)).join('')}</div>`)};
+H('01-lun-04-el-primero-del-dia','manana-manos-taza-b',1920,-70,170,{t:[['El primero<br>del día',214,'c',250,V]],vel:'linear-gradient(#efe4d2f5,#efe4d2d0 26%,#efe4d200 46%)'});
+H('02-mie-06-un-boton','ms-panel',2300,-380,0,{t:[['Un botón',250,'c',262,V]],s:[['Y sale tu café.',62,'c',510,V]],capa:1});
+H('03-vie-08-LINK-recien-molido','ms-cocina',1920,-228,185,{t:[['Recién',290,'c',255,B],['molido',290,'c',500,B]],capa:1});
+H('04-lun-11-home-office','home-office-magnifica',1920,-300,0,{t:[['Home<br>office',290,56,250,V]]});
+H('05-mie-13-cual-queres-hoy','ms-cafes',1800,-180,235,{t:[['¿Cuál',290,'c',245,V],['querés?',290,'c',500,V]],capa:1});
+H('06-vie-15-LINK-queda-linda','ms-living',1920,-228,185,{t:[['Queda',300,'c',255,B],['linda',300,'c',510,B]],capa:1});
+H('07-dom-17-domingo','pareja-domingo-60',1920,-200,190,{t:[['Domingo',256,'c',270,V]]});
+H('08-mie-20-con-hielo','iced-latte-magnifica',1920,-300,270,{t:[['Con hielo',236,'c',255,V]],s:[['Espresso, leche fría y mucho hielo.',58,'c',490,V]]});
+H('09-vie-22-LINK-de-a-dos','pareja-magnifica',1920,-170,60,{t:[['De a dos',256,'c',255,V]]});
+H('10-lun-25-hecho-en-casa','espresso-magnifica',1920,-210,210,{t:[['Hecho<br>en casa',240,'c',250,V]]});
+H('11-mie-27-la-visita-elige','pedido-bar-tazas',1920,-180,0,{t:[['La visita<br>elige',230,'c',1330,B]],vel:'linear-gradient(#0000 60%,#5a381899)'});
+H('12-vie-29-LINK-un-cafecito','magnifica-sobremesa-noche',1920,-290,0,{t:[['¿Cafecito?',196,60,975,B]]});
 </script>
