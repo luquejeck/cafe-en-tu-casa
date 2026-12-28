@@ -39,3 +39,8 @@ El precio está en el link de la bio.
 - `manuales/dedica-1..5` y `manuales/krups-1..4`: recién cuando haya stock.
 - `manuales/cual`: comparación de los tres modelos, cuando haya stock de los tres.
 - `enero-venta/v0107, v0114, v0121, v0126, v0128`: quedan para febrero.
+
+## Versión estética (28/12, a la espera del OK de Lucas)
+Mismos ocho posteos y mismas captions, con diseño nuevo: `assets/img/ig/enero-estetica/`
+(e0105-1..5, e0107, e0112-1..5, e0114-1..6, e0119, e0121-1..4, e0126, e0128-1..5).
+Se hacen con `node instagram/maquina/enero-estetica.cjs`. Dedica, Krups y comparación siguen con el diseño anterior.
