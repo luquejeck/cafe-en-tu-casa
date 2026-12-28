@@ -68,10 +68,10 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
   <p class="lead">Qué cambió el equipo en lo programado y cómo quedó cada placa. Lo nuevo va arriba; cada mesa suma una entrada.</p>
   <div class="cifras" id="cifras"></div>
   <section class="creditos" aria-label="Créditos de Metricool en enero">
-    <h2>Enero: 9 de 20 créditos</h2>
-    <p>Tope duro, no se compran. Hay 1 reel en borrador, que usa crédito solo si se activa. Diciembre está completo.</p>
+    <h2>Enero: 10 de 20 créditos</h2>
+    <p>Tope duro, no se compran. Diciembre está completo.</p>
     <div class="tira" id="tira"></div>
-    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--oliva-s);border:1.5px dashed var(--oliva)"></i>En borrador</span></div>
+    <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--gris)"></i>Libre</span></div>
   </section>
 </div>
 
@@ -82,10 +82,10 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
 <script>
 {
 const R = [
-  {fecha:'Lunes 28/12', titulo:'Dos reels en 3D', motivo:'Los reels que había que subir a mano no aparecen publicados. La mesa propone que salgan solos por Metricool. El primero ya está activo; el segundo espera el OK de Lucas.',
+  {fecha:'Lunes 28/12', titulo:'Dos reels en 3D', motivo:'Los reels que había que subir a mano no aparecen publicados. La mesa propone que salgan solos por Metricool. Los dos están activos, con el OK de Lucas.',
    piezas:[
     {dia:'Sáb 2/1 · 18:00', nombre:'Reel "Pausá el video"', estado:'Activa · nueva', nueva:true, sola:'img/d-01-pausa.jpg', cambios:['Activada el 28/12 con el OK de Lucas. Usa 1 crédito de enero.']},
-    {dia:'Sáb 9/1 · 18:00', nombre:'Reel "60 granos"', estado:'En borrador · espera tu OK', nueva:true, sola:'img/d-06-60-granos.jpg', cambios:['Nuevo. Usa 1 crédito de enero solo si se activa.']}
+    {dia:'Sáb 9/1 · 18:00', nombre:'Reel "¿Cuál es más fuerte?"', estado:'Activa · nueva', nueva:true, sola:'img/d-03-mas-fuerte.jpg', cambios:['Lucas lo eligió el 28/12 en lugar de "60 granos". Usa 1 crédito de enero.']}
    ]},
   {fecha:'Jueves 24/12', titulo:'Enero con la línea nueva', motivo:'OK de Lucas: "Hacé todos los cambios". La máquina es la protagonista, con fondos claros y sin escenas de casa.',
    piezas:[
@@ -200,9 +200,9 @@ document.getElementById('registro').innerHTML=R.map(e=>`
   </section>`).join('');
 
 const todas=R.flatMap(e=>e.piezas);
-const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['11','créditos libres en enero']];
+const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['10','créditos libres en enero']];
 document.getElementById('cifras').innerHTML=cif.map(([n,t])=>`<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
 
-document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<9?'usado':i<10?'liberado':''}" title="Crédito ${i+1}"></div>`).join('');
+document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<10?'usado':''}" title="Crédito ${i+1}"></div>`).join('');
 }
 </script>

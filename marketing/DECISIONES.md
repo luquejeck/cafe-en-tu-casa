@@ -11,7 +11,6 @@
 | 28/11 | ¿Prestar una máquina para una colaboración con una cafetería? | No por ahora: hay una sola Magnifica |
 | 04/12 | Los 2 reels de la Dedica vs cápsulas del 2/12 (subidos desde la app, uno con precio de la Dedica, que no tiene stock) | Editar el texto del de $632.000 desde la app: sacar el precio y dejar "Escribinos y te contamos qué hay disponible". El otro queda (ya dice "te confirmamos la disponibilidad") |
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
-| 28/12 | Qué reel 3D va el sáb 9/1, 18 h: "60 granos" (en borrador) o "¿Cuál es más fuerte?" | "¿Cuál es más fuerte?": tiene una pregunta para jugar, como el que más le gustó |
 | 28/12 | Reposición de la Magnifica S: ¿cuánto cuesta otra y cuántos días tarda? | Averiguarlo ahora y encargar cuando se venda la única o haya 3 consultas reales en 14 días (umbral práctico, sin datos atrás) |
 | 28/12 | Reels a cámara (#1 y #2 no aparecen publicados) | Pausarlos sin fecha y seguir con los 3D, que no dependen de que se suban a mano |
 
@@ -19,7 +18,7 @@
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
-| 28/12 | Reels 3D "Pausá el video" y "60 granos" | "Me gustan, el segundo menos que el primero". El primero quedó activo (sáb 2/1, 18 h); el segundo sigue en borrador. |
+| 28/12 | Reels 3D "Pausá el video" y "60 granos" | "Me gustan, el segundo menos que el primero". El primero quedó activo (sáb 2/1, 18 h). Para el 9/1 eligió "¿Cuál es más fuerte?" ("me gusta mas ese"), también activo. |
 | 24/12 | ¿Hay una Magnifica S para vender antes del 5/1? | "Hay stock" y "ya la tengo, una unidad". Los ocho posteos de enero quedan como están. Dedica y Krups siguen sin stock. |
 | 24/12 | Actualizar lo programado en Metricool al estilo nuevo | Sí: "Hacé todos los cambios" (contestado desde otra sesión). Aplicado el 24/12: 28/12 y 31/12 con versiones nuevas, los cinco viejos de enero a borrador y ocho nuevos programados (5 al 28/1, martes y jueves 10 h). Enero: 8 de 20 créditos según nuestra cuenta. |
 | 18/12 | Cambio de plan por números planos (815 → 814 seguidores en 2 meses; relatos con IA 2,2–2,4 s de retención; carruseles 0,4–0,8×) | Sí: 3 reels por semana (2 filmados por Lucas con guion del equipo + 1 animado del equipo). Se dejan los relatos con IA y los carruseles de lista. En enero se reciclan los dos mejores de octubre. Guiones de la semana del 21/12: `marketing/guiones/reels-filmados-semana-21-12.md`. Pauta de enero: pendiente. |

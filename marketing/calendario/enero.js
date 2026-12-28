@@ -166,23 +166,23 @@ window.ENERO = {
    "tapa": "media/n0107-que-cafe-sos-1.jpg"
   },
   {
-   "id": "n0109-60-granos",
+   "id": "n0109-mas-fuerte",
    "fecha": "2027-01-09",
    "hora": "18:00",
    "tipo": "reel",
-   "titulo": "60 granos (borrador)",
-   "archivo": "01-09-n0109-60-granos",
+   "titulo": "¿Cuál es más fuerte?",
+   "archivo": "01-09-mas-fuerte",
    "semana": 14,
-   "texto": "Dicen que Beethoven contaba 60 granos para cada café. ☕\n\nVos apretás un botón.\n\nMandáselo a quien es así de meticuloso.\n\n#cafeencasa #magnificas #delonghi",
-   "nota": "EN BORRADOR en Metricool: no sale hasta que Lucas dé el OK.",
+   "texto": "¿Cuál es más fuerte? ☕\n\nEl corto: menos agua, más intenso. El largo queda más suave.\n\nMandáselo a quien lo pide siempre al revés que vos.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
    "placas": [],
    "video": {
-    "src": "media/n0109-60-granos.mp4",
-    "nombre": "01-09-n0109-60-granos.mp4",
-    "portada": "media/n0109-60-granos-portada.jpg",
-    "portadaNombre": "01-09-n0109-60-granos-portada.jpg"
+    "src": "media/n0109-mas-fuerte.mp4",
+    "nombre": "01-09-mas-fuerte.mp4",
+    "portada": "media/n0109-mas-fuerte-portada.jpg",
+    "portadaNombre": "01-09-mas-fuerte-portada.jpg"
    },
-   "tapa": "media/n0109-60-granos-portada.jpg"
+   "tapa": "media/n0109-mas-fuerte-portada.jpg"
   },
   {
    "id": "n0112-mitos",

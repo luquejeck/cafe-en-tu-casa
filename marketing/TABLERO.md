@@ -22,7 +22,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mié 30, 20 h (opcional) | Sticker de preguntas | `sab-26-preguntas.jpg` |
 | Dom 3/1, 19 h (opcional) | Encuesta "Entra justo" / "Tengo que medir" | `dom-03-mesada.jpg` |
 
-**En Metricool (diciembre completo; enero 9 de 20 según nuestra cuenta, 11 libres):**
+**En Metricool (diciembre completo; enero 10 de 20 según nuestra cuenta, 10 libres):**
 | Fecha | Pieza | Estado |
 |---|---|---|
 | Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 484423800) |
@@ -32,7 +32,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
 | Mar 5/1 10 h | Antes de elegir, mirá tres cosas (carrusel) | activa (id 484424980) |
 | Jue 7/1 10 h | ¿Qué café sos? | activa (id 484425378) |
-| **Sáb 9/1 18 h** | **60 granos (reel 3D)** | **borrador**: a Lucas le gustó menos; se le propuso 03 Mismo grano en su lugar (id 489825253) |
+| **Sáb 9/1 18 h** | **¿Cuál es más fuerte? (reel 3D 03)** | **activa** (id 489837588, elegido por Lucas el 28/12) |
 | Mar 12/1 10 h | Mitos de la cafetera automática (carrusel) | activa (id 484427570) |
 | Jue 14/1 10 h | Todo esto en 24 cm | activa (id 484427682) |
 | Mar 19/1 10 h | ¿Quién hace qué? | activa (id 484427799) |
@@ -41,8 +41,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Jue 28/1 10 h | Tu semana en cafés | activa (id 484428220) |
 | Enero | Los cinco posteos viejos (5, 7, 12, 14 y 19/1) | borrador desde el 24/12 |
 
-**Sin cargar:** 03 Mismo grano (sáb 16/1) y 08 Moliendas (sáb 23/1). Se deciden el 12/1. Textos:
-- 03: "¿Cuál es más fuerte? El corto: menos agua, más intenso. El largo queda más suave. Mandáselo a quien lo pide siempre al revés que vos."
+**Sin cargar:** 08 Moliendas (sáb 16/1) y otro 3D a elegir (sáb 23/1). Se deciden el 12/1. "60 granos" quedó guardado: a Lucas le gustó menos (es siempre la misma escena). Le gustan los que tienen un juego. Texto:
 - 08: "Un grano, 13 formas de molerlo. Más fino, más intenso. Más grueso, más suave. ¿Vos cómo lo preferís?"
 
 **Pauta:** cerrada por ahora (mesa 28/12).
@@ -54,7 +53,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | # | Experimento | Hipótesis | Cómo se mide | Empieza | Veredicto el |
 |---|---|---|---|---|---|
 | E6 | Reels filmados por Lucas (2 por semana). | Pasan la mediana y retienen más que los relatos con IA. | Vistas a 48 h vs 272, retención > 6 s y ≥1 guardado o compartido. | 23/12 | 4/1 (0 de 2 visibles: si no hay reels al 3/1, no concluyente) |
-| E7 | Reels en 3D por Metricool, sábados 18 h (01, 06, 03, 08). | Sin depender de subir a mano, igualan o pasan a un reel normal. | A 48 h: 272 vistas, > 6 s y ≥1 guardado o compartido. Gana con 544; se corta si los dos primeros quedan < 136. | 2/1, si Lucas da el OK | 12/1 |
+| E7 | Reels en 3D por Metricool, sábados 18 h (01, 03, después 08). | Sin depender de subir a mano, igualan o pasan a un reel normal. | A 48 h: 272 vistas, > 6 s y ≥1 guardado o compartido. Gana con 544; se corta si los dos primeros quedan < 136. | 2/1 | 12/1 |
 | E5 | Dos historias por semana (lunes y miércoles). | Suben las cuentas que interactúan sobre la base de 25 por semana. | Gana con 50; de 38 a 49, señal. Con menos de 3 de 4 historias, no concluyente. | 4/1 | 15/1 |
 | E4 | Primer reel en colaboración con una cuenta de café o cocina. | Una colaboración trae más seguidores que un mes de piezas. | Seguidores ganados la semana del reel. | a definir | — |
 
@@ -67,7 +66,6 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Pedido | Para qué | Desde |
 |---|---|---|
-| Elegir el reel 3D del sáb 9/1: "¿Cuál es más fuerte?" o "60 granos". | Que haya reels sin subirlos a mano. | 28/12 |
 | Costo y plazo de otra Magnifica S. | No quedar sin nada para vender. | 28/12 |
 | Cuatro números, los lunes: WhatsApp de Instagram, ventas por WhatsApp, ventas ML, visitas a la Magnifica S en ML. | Saber si Instagram vende. | 13/12 (simplificado 28/12) |
 | ¿Los dos reels del 23/12 fueron de prueba? ¿Quién cargó el del 29/12? | Medir bien y cuidar los créditos. | 25/12 |
