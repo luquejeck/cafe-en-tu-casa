@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Historias de enero 2027, opción B: mismas fotos, letra más chica y una frase con idea</title>
+<style>
+@font-face{font-family:I;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;font-family:I}
+.p{width:1080px;height:1920px;position:relative;overflow:hidden}.p>*{position:absolute}
+.b{left:84px;right:60px}.b h1{font-weight:700;font-size:104px;letter-spacing:-.048em;line-height:1.0}
+.b p{font-weight:500;font-size:50px;letter-spacing:-.025em;line-height:1.22;margin-top:30px}
+</style><script>
+const F='../fotos/',V='#2f4018',B='#fffaf0';
+// foto a alto h, corrida x,y (y>0: pared de arriba en espejo) · u: alto del texto · c: color · a: título · d: bajada
+const H=(n,f,h,x,y,u,c,a,d='',vel='')=>document.write(`<div class="p" data-n="${n}"><img src="${F+f}.jpg" style="height:${h}px;left:${x}px;top:${y}px">${y>0?`<img src="${F+f}.jpg" style="height:${h}px;left:${x}px;top:${y-h+1}px;transform:scaleY(-1)">`:''}${vel?`<div style="inset:0;background:${vel}"></div>`:''}<div class="b" style="top:${u}px;color:${c}"><h1>${a}</h1>${d?`<p>${d}</p>`:''}</div></div>`);
+H('01-lun-04-primero-el-cafe','manana-manos-taza-b',1920,-70,170,262,V,'Primero el café.<br>Después, el lunes.','','linear-gradient(#efe4d2f5,#efe4d2d0 26%,#efe4d200 46%)');
+H('02-mie-06-un-boton','ms-panel',2300,-380,0,262,V,'Apretás un botón.<br>Ella hace el resto.','Muele el grano y te sirve el café.');
+H('03-vie-08-LINK-recien-molido','ms-cocina',1920,-228,185,262,V,'Muele el grano<br>cuando lo pedís.','Ni antes, ni ayer.');
+H('04-lun-11-reunion','home-office-magnifica',1920,-300,0,262,V,'La reunión<br>puede esperar<br>un café.');
+H('05-mie-13-como-lo-tomas','ms-cafes',1800,-180,235,262,V,'Cuatro cafés.<br>Una sola máquina.','¿Cómo tomás el tuyo?');
+H('06-vie-15-LINK-queda-linda','ms-living',1920,-228,185,262,B,'Queda linda<br>hasta apagada.','24 cm de ancho.');
+H('07-dom-17-domingo','pareja-domingo-60',1920,-200,190,262,V,'Domingo sin salir<br>a buscar café.','','linear-gradient(#f3ecdfd9,#f3ecdfb0 28%,#f3ecdf00 42%)');
+H('08-mie-20-con-hielo','iced-latte-magnifica',1920,-300,270,262,V,'En enero,<br>con mucho hielo.','Espresso, leche fría y listo.');
+H('09-vie-22-LINK-de-a-dos','pareja-magnifica',1920,-170,60,262,V,'Uno para vos.<br>Uno para compartir.','Salen los dos juntos.');
+H('10-lun-25-sin-hacer-fila','espresso-magnifica',1920,-210,210,262,V,'El café del bar,<br>sin hacer fila.');
+H('11-mie-27-cada-visita','pedido-bar-tazas',1920,-180,0,1360,B,'Cada visita<br>pide uno distinto.','Acá hay para todos.','linear-gradient(#0000 58%,#5a3818a6 78%)');
+H('12-vie-29-LINK-sobremesa','magnifica-sobremesa-noche',1920,-290,0,920,B,'¿Otro cafecito?','','');
+</script>
