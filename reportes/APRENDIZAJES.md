@@ -124,3 +124,4 @@ de acá.
 - **28/12, historias:** a Lucas no le gustaron las de fondo liso con lugar para stickers. No quiere encuestas ni deslizadores: solo link, y solo donde haga falta. Van con foto a pantalla completa y una frase gigante. El link de compra es la página del producto: abre con los botones "WhatsApp" y "Cuotas" fijos abajo.
 
 - **28/12, historias A y B:** las de foto a pantalla completa le gustaron a Lucas; algunos textos le quedaron muy grandes. Opción A = `historias/enero-fotos/` (título gigante); opción B = `historias/enero-b/` (mismas fotos, letra más chica, frase con idea). Falta que elija. Su Magnifica S tiene los botones **negros**; las fotos los muestran plateados. Dijo que en las historias lo deja pasar.
+- **28/12, historias, decisión de Lucas:** mezclar letra grande y letra chica en la misma tanda. Las definitivas están en `historias/enero-final/`.

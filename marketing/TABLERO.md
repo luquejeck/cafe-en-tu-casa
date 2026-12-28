@@ -51,7 +51,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Dom 31/1 11 h | Lo del bar, en casa (carrusel) | activa (id 489992936) |
 | Jue 14/1 | Cuidá tu cafetera (viejo) | borrador (id 484424612) |
 
-**Historias de enero (Lucas las sube a mano; 0 créditos):** 12 en `assets/img/ig/historias/enero-fotos/`, del 4 al 29/1. Sin encuestas ni deslizadores (pedido de Lucas, 28/12). Solo las cuatro que dicen LINK (8, 15, 22 y 29/1) llevan el link a `https://cafe-en-tu-casa.vercel.app/magnifica-s.html?utm_source=instagram&utm_medium=historia`. La carpeta `historias/enero/` es la versión descartada: no usar.
+**Historias de enero (Lucas las sube a mano; 0 créditos):** 12 en `assets/img/ig/historias/enero-final/` (mezcla elegida por Lucas: 6 con letra grande y 6 con letra chica), del 4 al 29/1. Sin encuestas ni deslizadores (pedido de Lucas, 28/12). Solo las cuatro que dicen LINK (8, 15, 22 y 29/1) llevan el link a `https://cafe-en-tu-casa.vercel.app/magnifica-s.html?utm_source=instagram&utm_medium=historia`. La carpeta `historias/enero/` es la versión descartada: no usar.
 
 **Sin cargar:** otro 3D (el del 23/1 no entra en el cupo). "60 granos" quedó guardado. El 12/1 se decide con E7 si el reel del 16/1 sale o pasa a borrador.
 
