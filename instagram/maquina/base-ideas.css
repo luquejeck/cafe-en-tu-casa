@@ -1,0 +1,25 @@
+@font-face{font-family:I;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;font-family:I;font-weight:500;background:#fff}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:#26331a}
+.p>*{position:absolute}
+.ph{left:0;top:0;width:1080px;height:1350px}
+/* set de estudio: pared + piso + luz de ventana */
+.pis{--w:#c9dd97;--v:#b4cc7b;--f:#dbeab5}.oli{--w:#66793a;--v:#55682d;--f:#7b8f4a;color:#f6f4e6}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
+.w{inset:0;background:radial-gradient(circle at 35% 30%,var(--w),var(--v) 95%)}
+.fl{left:0;right:0;bottom:0;height:340px;background:linear-gradient(var(--v),var(--f) 34%)}
+.luz{left:-240px;top:-260px;width:1500px;height:1500px;transform:rotate(-24deg) skewX(-14deg);filter:blur(17px);opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 60px,#fffbe6 60px 330px),transparent;-webkit-mask:repeating-linear-gradient(transparent 0 40px,#000 40px 390px)}
+.oli .luz{opacity:.13}
+.som{border-radius:50%;background:#1a2208;filter:blur(24px);opacity:.42}
+.G{left:0;right:0;text-align:center;font-weight:700;letter-spacing:-.065em;line-height:.82;white-space:nowrap}
+.T{left:64px;right:64px;top:72px;font-weight:700;font-size:112px;letter-spacing:-.055em;line-height:.94}
+.S{left:0;right:0;text-align:center;font-size:46px;letter-spacing:-.03em;line-height:1.18}
+.mm{left:0;right:0;text-align:center;top:60px;font-size:34px;letter-spacing:-.02em;font-weight:500}
+.bl{color:#fffdf2}.L{left:64px;width:600px;font-size:46px;line-height:1.16;letter-spacing:-.03em}
+.L div{margin-bottom:44px}.L b{display:block;font-weight:700;font-size:62px;letter-spacing:-.05em;line-height:1.02;margin-bottom:8px}
+.q>*{position:absolute}.v{background:linear-gradient(#0000,#0008)}
+.cab{left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.cab .m{font-size:34px;letter-spacing:-.02em;margin-bottom:16px}.cab .t{font-weight:700;letter-spacing:-.062em;line-height:.88;white-space:nowrap;padding-bottom:.1em}
+.cab .t span{display:inline-block}.cab .s{font-size:56px;font-weight:700;letter-spacing:-.035em;line-height:1.14;margin-top:14px;max-width:1010px}
+.li{left:72px;right:72px}.li div{font-size:50px;line-height:1.14;letter-spacing:-.03em;margin-bottom:46px}.li b{display:block;font-size:78px;letter-spacing:-.05em;line-height:1;margin-bottom:10px}

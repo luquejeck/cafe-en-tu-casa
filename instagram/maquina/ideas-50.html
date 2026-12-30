@@ -1,0 +1,189 @@
+<!doctype html><meta charset="utf-8"><title>50 ideas de posteos (30/12/2026)</title><link rel="stylesheet" href="base-ideas.css"><body><script src="base-ideas.js"></script><script>
+const tz='pedido-bar-tazas',G2=(a,b)=>a+b;
+// 1 armá tu desayuno
+p('01-1',{f:'pareja-domingo-60-b',k:'o',y:-60},['Armá tu','desayuno'],{ab:40,max:200});
+p('01-2','lec',['¿Qué café?'],{x:vaso('espresso-23',200,1120,370)+vaso('capuchino-23',540,1120,370)+vaso('latte-23',880,1120,370)+rot('A. Espresso',200,1150)+rot('B. Capuchino',540,1150)+rot('C. Latte',880,1150)});
+p('01-3','oli',['¿Con qué?'],{x:maq(850,1290,330)+li([['1. Medialunas','Dulces o de grasa, vos sabés'],['2. Tostadas','Con lo que haya'],['3. Nada','El café solo alcanza']],400,'color:#fffdf2')});
+p('01-4','rob',['Escribí','el tuyo'],{x:mE(500),pie:'Por ejemplo: B con 1'});
+// 2 proporciones
+p('02-1','pis',['¿Café con leche','o leche con café?'],{x:vaso('cortado-23',300,1160,500)+vaso('latte-23',780,1160,500)+rot('Más café',300,1190)+rot('Más leche',780,1190)});
+// 3 azúcar
+p('03-1',{f:'visita-azucar',y:-130},['¿Con azúcar?'],{y:56});
+p('03-2','lec',['Nada'],{s:'Como sale de la cafetera.',x:vaso('espresso-23',540,1270,700)});
+p('03-3','pis',['Media'],{s:'Para no perder la costumbre.',x:vaso('cortado-23',540,1270,680)});
+p('03-4',{f:'visita-azucar-b',y:-60},['No me juzgues'],{y:56});
+// 4 mundial
+p('04-1','oli',['El mundial','del café'],{x:mq(560)});
+const duelo=(n,bg,a,ta,b,tb)=>p(n,bg,[ta,'o '+tb],{max:190,x:vaso(a,300,1270,520)+vaso(b,780,1270,520)});
+duelo('04-2','lec','espresso-23','Espresso','largo-23','largo');duelo('04-3','pis','cortado-23','Cortado','capuchino-23','capuchino');duelo('04-4','oli','latte-23','Latte','helado-3','latte helado');
+p('04-5','rob',['¿Quién','es campeón?'],{s:'Votá en los comentarios.',x:mE(500)});
+// 5 taza vaso jarrito
+p('05-1',{f:tz,y:-90},['¿Taza, vaso','o jarrito?'],{y:985,max:190});
+// 6 último café
+p('06-1',{f:'hora-23-insomne',y:180},['¿A qué hora','el último café?'],{max:180,y:56});
+// 7 verdad o mito
+p('07-1','pis',['¿Verdad','o mito?'],{x:mq(560)});
+p('07-2',{f:'cunado-opina',y:80},['“El más oscuro','tiene más cafeína.”'],{y:56});
+p('07-3','oli',['Mito'],{max:330,s:'A igual peso, tienen casi la misma.<br>Lo que cambia es el sabor.',x:gr(3,150,760,330,0,-20)+gr(9,560,820,360,0,30)});
+p('07-4',{f:'cafe-heladera',y:-280},['“El café dura más','en la heladera.”'],{y:70});
+p('07-5','lec',['Mito'],{max:330,s:'Va en un frasco cerrado,<br>a temperatura ambiente.',x:vaso('frasco-71',540,1270,620)});
+p('07-6','oli',['¿Cuál','te creías?'],{x:mq(530)});
+// 8 el botón que nadie toca
+p('08-1',{f:'ms-panel',k:'c',w:1200,x:-60,y:90},['El botón','que nadie toca'],{max:190,y:50});
+p('08-2','oli',['1. Mantenelo','apretado'],{max:170,s:'El botón de la taza que tomás siempre.',x:mq(560,540,1300)});
+p('08-3','pis',['2. Apretá','de nuevo'],{max:190,s:'Cuando el café llega a tu medida.',x:vaso('largo-12',540,1280,640)});
+p('08-4','rob',['Y queda','guardada'],{max:200,s:'Tu medida, en cada café.',x:mE(500)});
+// 9 perilla
+p('09-1',{f:'ms-panel',k:'c',w:1500,x:-190,y:-60},['Girá la perilla'],{y:60,s:'Cambia cuánto grano muele.'});
+p('09-2','lec',['Suave'],{s:'Menos grano por taza.',x:pila(3,540,1190,330)});
+p('09-3','oli',['Fuerte'],{s:'Más grano por taza.',x:pila(3,540,1210,1050)});
+p('09-4','sal',['¿Dónde','la dejás?'],{x:mE(520)});
+// 10 primeros cinco
+p('10-1','tra',['Los primeros','cinco no cuentan'],{s:'Recién estrenada, necesita 4 o 5 cafés<br>hasta que sale bien.',x:mE(540)});
+// 11 este grano no
+p('11-1',{f:'granos-oscuros',y:-330},['Este grano no'],{s:'Si lleva caramelo o viene confitado.',y:80});
+p('11-2','oli',['Se pega'],{s:'Queda en el molinillo y lo daña.',x:pila(12,540,1210,980)});
+p('11-3','lec',['Este sí'],{s:'Café natural, sin nada agregado.',x:gr(3,120,640,380,0,-20)+gr(9,560,720,420,0,30)+gr(20,250,930,330,0,60)});
+p('11-4',{f:'oler-paquete',y:90},['Leé el paquete'],{s:'Antes de llenar la tolva.',y:64});
+// 12 molienda
+p('12-1','pis',['La molienda','se cambia así'],{x:pila(0,290,1190,620)+pila(12,790,1190,620)});
+p('12-2','oli',['1. Mientras','muele'],{max:200,s:'Nunca con el molinillo quieto.',x:mq(540,540,1290)});
+p('12-3','lec',['2. De a','un punto'],{max:220,s:'Una posición por vez.',x:pila(4,290,1220,600)+pila(6,790,1220,600)});
+p('12-4','rob',['3. Esperá','dos cafés'],{max:200,s:'Recién ahí se nota.',x:vE('espresso-23',320,1210,500)+vE('espresso-23',760,1210,500)});
+// 13 gotea o vuela
+p('13-1','lec',['¿Gotea o sale','volando?'],{max:190,x:mq(570)});
+p('13-2','oli',['¿Gotea?'],{s:'Molienda un punto más gruesa.',x:pila(12,540,1210,1000)});
+p('13-3','pis',['¿Poca crema?'],{s:'Molienda un punto más fina.',x:pila(0,540,1210,1000)});
+// 14 molido
+p('14-1',{f:'visita-descafeinado-b',y:150},['“¿Tenés','descafeinado?”'],{max:180,y:50});
+p('14-2','azu',['También acepta','molido'],{s:'Un medidor raso, de a una taza.',x:mE(520)});
+// 15 leche fría
+p('15-1','oli',['Leche de','la heladera'],{x:vaso('leche-00',540,1270,680)});
+p('15-2','pis',['Crece','al doble'],{s:'Con el vapor. Y puede llegar al triple.',x:vaso('leche-23',540,1290,640)});
+// 16 capuchino
+p('16-1','lec',['Capuchino','en 3 pasos'],{x:vaso('capuchino-23',540,1270,650)});
+p('16-2','pis',['1. Leche fría'],{s:'Unos 100 g por taza, de la heladera.',x:vaso('leche-00',540,1270,720)});
+p('16-3','oli',['2. Espuma'],{s:'Con el vaporizador, hasta 3 minutos.',x:vaso('leche-16',540,1270,720)});
+p('16-4','lec',['3. Café'],{s:'Los juntás, y la espuma va arriba.',x:vaso('capuchino-23',540,1270,720)});
+// 17 se apaga
+p('17-1','sal',['Se apaga sola'],{max:200,s:'A las 2 horas. O a los 15 minutos,<br>si la programás.',x:mE(590)});
+// 18 vaporizador
+p('18-1',{f:'limpieza-magnifica',k:'c',y:225},['Un minuto','después'],{lim:520,y:50,max:220,s:'Limpiá el vaporizador apenas terminás.'});
+// 19 una vez por mes
+p('19-1','pis',['Una vez','por mes'],{x:maq(540,1262,470,'frente')});
+p('19-2','lec',['El grupo','de café'],{s:'Es la pieza que prensa el café.<br>Apagá la cafetera y sacala.',x:mq(480,540,1290)});
+p('19-3','oli',['5 minutos','en agua'],{s:'Después la enjuagás.',x:`<div class="q" style="inset:0;clip-path:inset(660px 0 0 0)">${vaso('frasco-00',540,1290,600)}</div>`});
+p('19-4','rob',['Sin','detergente'],{s:'Agua sola, y vuelve a su lugar.',x:mE(500)});
+// 20 lavavajillas
+p('20-1','oli',['Nada','va al lavavajillas'],{max:190,s:'Agua, un paño y listo.',x:mq(570)});
+// 21 luces
+const IC={temp:'<path d="M42 12a10 10 0 0 1 20 0v46a18 18 0 1 1-20 0z"/><path d="M72 16h14M72 30h9M72 44h14"/>',agua:'<path d="M36 34 58 12l34 32-28 38-36-24z"/><path d="M58 12c10-8 28 6 34 18"/><path d="M14 66c-8 12-6 20 0 20s8-8 0-20z"/>',poso:'<path d="M8 12v58q0 16 16 16h52q16 0 16-16V12"/><g fill="currentColor" stroke="none"><circle cx="26" cy="44" r="6"/><circle cx="42" cy="44" r="6"/><circle cx="58" cy="44" r="6"/><circle cx="74" cy="44" r="6"/><circle cx="26" cy="64" r="6"/><circle cx="42" cy="64" r="6"/><circle cx="58" cy="64" r="6"/><circle cx="74" cy="64" r="6"/></g>',sarro:'<path d="M26 8v84M74 8v84"/><path d="m26 16 14 9-14 9 14 9-14 9 14 9-14 9 14 9-14 9M74 16l-14 9 14 9-14 9 14 9-14 9 14 9-14 9 14 9"/>'};
+const luz=(k,c)=>`<div style="left:190px;top:530px;width:700px;height:700px;border-radius:50%;background:radial-gradient(#fffbe0,#fffbe000 68%);opacity:.75"></div><svg style="left:310px;top:650px;width:460px;height:460px;color:${c}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+p('21-1',{f:'ms-panel',k:'c',w:1200,x:-60,y:90},['Qué te dicen','las luces'],{max:190,y:60});
+p('21-2','lec',['Esperá'],{s:'Titila porque está calentando.',x:luz('temp','#33431a')});
+p('21-3','pis',['Falta agua'],{s:'Llená el tanque y encajalo bien.',x:luz('agua','#33431a')});
+p('21-4','oli',['Vaciá','los restos'],{max:210,s:'El cajón del café usado está lleno.',x:luz('poso','#26331a')});
+p('21-5','lec',['Sacale','el sarro'],{max:220,s:'Te pide descalcificar.',x:luz('sarro','#33431a')});
+p('21-6','rob',['Y listo'],{x:mE(600),pie:'Mandáselo a quien tiene una.'});
+// 22 lista
+p('22-1','sal',['Para pegar en','la heladera'],{max:180,s:'El cuidado, en una lista.',x:mE(540)});
+p('22-2','lec',[],{x:li([['Con cada capuchino','Limpiar el vaporizador'],['Una vez por mes','El grupo de café: 5 minutos en agua'],['Cuando avisa el cajón','Vaciar los restos de café'],['Cuando avisa el sarro','Descalcificar: unos 30 minutos'],['Nunca','Detergente en el grupo, ni lavavajillas']],110,V)});
+// 23 espacio
+const cota=(x,y,w,h,t,tx,ty)=>`<div style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:#dff0aecc;border-radius:8px"></div><div style="left:${tx}px;top:${ty}px;width:200px;text-align:center;font-weight:700;font-size:52px;letter-spacing:-.04em;color:#33431a">${t}</div>`;
+p('23-1','rob',['Dejale 15 arriba'],{max:190,lim:330,x:cota(320,345,440,245,'15 cm',440,435)+cota(255,620,55,560,'3 cm',50,870)+cota(770,620,55,560,'3 cm',832,870)+maqE(540,1205,440),pie:'Y 3 cm atrás, para que respire.'});
+// 24 hoja A4 (21 x 29,7) contra 24 x 36
+p('24-1','oli',['Medila con','una hoja'],{max:200,s:'La hoja mide 21 cm. Ella, 24.',x:som(110,1236,430,40)+`<div style="left:110px;top:706px;width:396px;height:560px;background:#fffdf6;box-shadow:0 12px 30px #0003"></div>`+rot('A4',308,940,'color:#b9b49f',90)+maq(778,1268,500*.905,'frente')});
+// 25 dónde
+p('25-1','pis',['¿Dónde','la pondrías?'],{max:200,x:mq(560)});
+[['rob',1],['sal',2],['tra',3],['azu',4]].forEach(([e,i])=>p('25-'+(i+1),e,[''+i],{max:330,x:mE(590),pie:i==4?'Dejá tu número.':''}));
+// 26 rincón
+p('26-1',{f:'ms-living',k:'o'},['El rincón','del café'],{max:210,lim:415});
+p('26-2','lec',['60 cm'],{max:300,s:'Alcanzan para armarlo.',x:mq(480,360)+vaso('frasco-71',850,1262,360)});
+p('26-3',{f:'mitos-frasco',k:'c',y:-60},['Un frasco'],{s:'Cerrado, con el café a mano.'});
+p('26-4',{f:'pedido-bar-tazas-2',y:-90},['Tus tazas'],{y:985,max:180,s:'Las que usás. Y nada más.'});
+// 27 antes y después
+const rec=(f,x,y,w)=>`<img src="${F}recortes/${f}.png" style="left:${x}px;top:${y}px;width:${w}px">`;
+p('27-1','tra',['Antes'],{s:'Microondas, cápsulas y vasito.',x:som(60,1120,560,60,'opacity:.5;filter:blur(14px);background:#1c120a')+rec('taza-microondas',30,690,640)+rec('pedis-latte-real',690,800,300)+o('capsulag-10',610,1030,190,'filter:hue-rotate(50deg) saturate(.55)')+o('capsulag-20',520,1080,170,'filter:hue-rotate(50deg) saturate(.55)')+o('capsulag-10',720,1100,170,'filter:hue-rotate(50deg) saturate(.55)')});
+p('27-2','tra',['Después'],{s:'Una sola.',x:mE(590)});
+// 28 dice que no quiere
+p('28-1',{f:'suegra-70',y:60},['“Yo no quiero.”'],{y:80});
+p('28-2','oli',['Y te toma','la mitad'],{max:220,x:vaso('capuchino-23',300,1270,520)+vaso('capuchino-08',780,1270,520)});
+// 29 yo me hago
+p('29-1',{f:'tiene-todo-60',y:110},['“Dejá,','yo me hago.”'],{max:180,y:50,s:'Y nunca se lo hace.'});
+// 30 visita
+p('30-1',{f:'visita-mate',y:160},['“Cinco minutos','y me voy.”'],{y:60});
+p('30-2',{f:'pedido-bar-tazas-2',y:-90},['Dos horas','después'],{y:960,max:200});
+// 31 domingo
+p('31-1',{f:'pareja-domingo-60-c',k:'o',y:-90},['Domingo'],{s:'Sin despertador.'});
+// 32 desde casa
+p('32-1',{f:'home-office-magnifica',k:'c',w:1080,y:30},['Trabajás','desde casa'],{max:200});
+p('32-2',{f:'manana-manos-taza',k:'c',y:-90},['El de las 9'],{ab:70,s:'Para arrancar.'});
+p('32-3',{f:'hora-11-compu',y:60},['El de las 11'],{s:'Para seguir.',y:80});
+p('32-4',{f:'jefe-55',y:190},['“Una reunión','más.”'],{s:'Este también cuenta.',y:50,max:170});
+// 33 llueve
+p('33-1',{f:'sofa-dedica',k:'c',y:-60},['Llueve'],{ab:70,s:'Hoy el plan es este.'});
+// 34 vuelta
+p('34-1',{f:'ms-escritorio',k:'c'},['Volviste'],{s:'Primero un café. La valija, después.'});
+// 35 clases
+p('35-1',{f:'primer-sorbo',y:0},['Ya se fueron'],{s:'Todos al colegio. Ahora te toca a vos.',y:80});
+// 36 cuenta
+p('36-1','azu',['¿Cuántos cafés','hacen falta?'],{max:180,s:'Para que se pague sola.',x:mE(530)});
+p('36-2',{f:'pedis-cortado-ideal',y:-210},['$4.000'],{s:'Un café en el bar.',y:80});
+p('36-3','pis',['$460'],{s:'Un café en tu casa.',x:vaso('espresso-23',540,1270,660)});
+p('36-4','oli',['340 cafés'],{s:'Con dos por día, menos de seis meses.',x:mq(560),});
+p('36-5','rob',['Hacé la tuya'],{s:'La cuenta con tus números, gratis,<br>en el link de la bio.',x:mE(520),pie:'Valores aproximados, diciembre de 2026.'});
+// 37 automática o manual
+const ded=(w,cx,by=1262)=>otra('dedica',cx,by,w);
+p('37-1','lec',['¿Automática','o manual?'],{max:190,x:mq(500,330)+ded(330,815)});
+p('37-2','oli',['Automática'],{m:1,s:'Vos apretás un botón.<br>Ella muele y prepara.',x:mq(540)});
+p('37-3','pis',['Manual'],{m:'De’Longhi Dedica',s:'Vos ponés el café molido y lo prensás.<br>El ritual es tuyo.',x:ded(360,540)});
+p('37-4','rob',['¿Cuál','va con vos?'],{max:200,x:maqE(340,1205,480)+`<div class="q" style="inset:0">${otra('dedica',800,1205,310)}</div>`});
+// 38 antes de que llegue
+p('38-1','sal',['Antes de','que llegue'],{max:210,x:mE(530)});
+p('38-2','lec',['Tené listo'],{max:190,x:li([['El lugar','24 cm de ancho y 44 de fondo'],['La altura','36 cm, más 15 libres arriba'],['El enchufe','De 220 V, con descarga a tierra'],['El café','En grano, natural y sin caramelo']],330,V)});
+// 39 cinco dudas
+p('39-1','oli',['Cinco dudas'],{max:190,s:'Antes de comprarla.',x:mq(600)});
+[['lec','¿Usa cápsulas?','No. Café en grano, y también molido.',vaso('frasco-71',540,1270,640)],['pis','¿Hace espuma?','Sí. La hacés vos con el vaporizador.',vaso('leche-23',540,1270,640)],['oli','¿Es ruidosa?','',''],['lec','¿Es difícil?','No tiene pantalla. Elegís la taza<br>y apretás un botón.',maq(540,1262,440,'frente')],['oli','¿Lleva trabajo?','Se enjuaga sola. El vaporizador<br>lo limpiás vos.',mq(530)]].filter(x=>x[2]).forEach(([b,t,s,x],i)=>p('39-'+(i+2),b,[t],{s,x}));
+p('39-6','rob',['¿Y en cuotas?'],{s:'Sí, por Mercado Libre.<br>El link está en la bio.',x:mE(520)});
+// 40 para cuántos
+p('40-1',{f:'familia-cafe-mesa',y:120},['¿Para cuántos?'],{s:'Pareja, familia o visitas. En casa.'});
+// 41 lo que no hace
+p('41-1','pis',['Lo que','no hace'],{x:mq(560)});
+p('41-2',{f:'ms-panel',k:'c',w:1200,x:-60,y:90},['No tiene pantalla'],{y:80,s:'Botones y una perilla.'});
+p('41-3','oli',['No usa cápsulas'],{s:'Muele el grano en cada taza.',x:gr(3,120,640,380,0,-20)+gr(9,560,720,420,0,30)+gr(20,250,930,330,0,60)});
+p('41-4','lec',['No hace la','leche sola'],{max:190,s:'La espuma la hacés vos.',x:vaso('leche-16',540,1280,620)});
+// 42 cómo comprás
+p('42-1','tra',['Cómo','comprás'],{max:230,x:mE(540)});
+p('42-2','oli',['1. Escribís'],{s:'El WhatsApp está en el link de la bio.',x:mq(560)});
+p('42-3','lec',['2. Elegís'],{s:'Te ayudamos a ver cuál va con vos.',x:mq(400,250,1262)+ded(245,585)+otra('krups',870,1262,340)});
+p('42-4','pis',['3. Pagás'],{x:li([['Por transferencia','20% OFF'],['Con tarjeta','En cuotas sin interés, por Mercado Libre']],320,V)+maq(540,1290,340)});
+p('42-5','rob',['4. Coordinamos'],{s:'Te confirmamos disponibilidad y envío<br>antes de que pagues.',x:mE(510)});
+// 43 un grano por dentro
+const rom=(i,y=300,w=1000)=>o('rompe-'+i,540-w/2,y,w);
+p('43-1','lec',['Un grano'],{s:'Entero, guarda el aroma.',x:gr(3,190,560,700,0,-15)});
+p('43-2','pis',['Se rompe'],{s:'Adentro de la cafetera.',x:rom(30,560,1100)});
+p('43-3','oli',['Molido'],{s:'Recién, para esta taza.',x:pila(3,540,1210,1000)});
+p('43-4','rob',['Y es café'],{x:mE(590)});
+// 44 qué crema
+const crema=(f)=>vaso('espresso-23',540,1270,760).replace('width:760px;','width:760px;filter:'+f+';');
+p('44-1','oli',['¿Qué crema','te salió?'],{x:vaso('espresso-23',540,1270,640)});
+p('44-2','oli',['Clara y poca'],{s:'Probá la molienda un punto más fina.',x:crema('brightness(1.28) saturate(.75)')});
+p('44-3','pis',['Avellana'],{s:'Pareja y firme. No toques nada.',x:crema('none')});
+p('44-4','lec',['Muy oscura'],{s:'Si además gotea, un punto más gruesa.',x:crema('brightness(.62) saturate(1.05)')});
+p('44-5','rob',['¿Cuál es','la tuya?'],{x:mE(520)});
+// 45 trece moliendas
+p('45-1','lec',['13 moliendas'],{s:'De la más fina a la más gruesa.',x:[...Array(13)].map((_,i)=>{const f=i<4?0:i<8?1:2,n=[4,4,5][f],j=i-[0,4,8][f];return pila(i,540+(j-(n-1)/2)*(n==5?205:245),700+f*245,n==5?240:290)}).join(''),pie:'Magnifica S'});
+// 46 mismo grano
+p('46-1','pis',['Mismo grano,','dos cafés'],{max:190,x:vaso('largo-23',300,1160,500).replace('width:500px;','width:500px;filter:brightness(1.4) saturate(.85);')+vaso('largo-23',780,1160,500).replace('width:500px;','width:500px;filter:brightness(.72);')+rot('Suave',300,1190)+rot('Fuerte',780,1190)});
+// 47 dónde guardar
+p('47-1',{f:'mitos-frasco',k:'c',y:80},['¿Dónde','lo guardás?'],{max:180});
+p('47-2','oli',['Cerrado'],{s:'El aire le saca sabor.',x:vaso('frasco-71',540,1270,660)});
+p('47-3','lec',['A oscuras'],{s:'Adentro de la alacena,<br>lejos del horno y del sol.',x:gr(3,190,600,340,0,-20)+gr(9,520,690,380,0,30)+gr(20,280,900,330,0,60)});
+p('47-4',{f:'cafe-heladera',y:-280},['Heladera, no'],{s:'Junta humedad y olores.',y:80});
+// 48 el café de hoy
+p('48-1','pis',['¿Cuál','toca hoy?'],{max:230,x:[['espresso-23','Lunes'],['cortado-23','Martes'],['largo-23','Miércoles'],['capuchino-23','Jueves'],['latte-23','Viernes']].map(([f,t],i)=>{const a=i<3,x=a?200+i*340:370+(i-3)*340,y=a?830:1230;return vaso(f,x,y,300)+rot(t,x,y+4,V,42)}).join('')});
+// 49 preguntame
+p('49-1','tra',['Preguntá','lo que quieras'],{max:180,s:'Te contestamos en los comentarios.',x:mE(540)});
+// 50 la tuya
+p('50-1',{f:'pareja-magnifica',k:'c',y:-20},['¿Tenés una?','Mandá tu foto'],{max:200,y:50});
+</script>
