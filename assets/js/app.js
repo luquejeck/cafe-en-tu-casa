@@ -16,13 +16,20 @@ const ICO = {
   grano: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="6" ry="9" transform="rotate(35 12 12)"/><path d="M8 17c3-2.5 5-7 5-10"/></svg>'
 };
 
+/* ---------- Tres estados: en stock, a pedido o sin stock ---------- */
+const apagado = p => p.stock || p.aPedido ? '' : ' sin-stock';
+const textoAccion = p => p.aPedido ? 'Encargar por WhatsApp' : 'Consultar disponibilidad';
+const cintaSinStock = p => p.aPedido
+  ? '<span class="tile-cinta tile-cinta-pedido">A pedido</span>'
+  : '<span class="tile-cinta tile-cinta-agotado">Sin stock</span>';
+
 /* ---------- Bloque de opciones de pago ---------- */
 function pagosHTML(p) {
   const transf = P.transferencia(p);
   const off = TIENDA.descuentoTransferencia * 100;
 
   if (!p.stock) return `
-  <div class="pagos pagos-2 sin-stock">
+  <div class="pagos pagos-2 sin-compra${apagado(p)}">
     <article class="pago pago-destacado">
       <h2 class="pago-titulo">${ICO.banco} Transferencia o efectivo</h2>
       <div class="pago-monto">${fmt(transf)}</div>
@@ -36,7 +43,7 @@ function pagosHTML(p) {
   <a class="btn btn-wa btn-bloque pago-cta" href="${waConsulta(p)}"
      target="_blank" rel="noopener"
      data-evento="wa-consultar" data-producto="${p.id}">
-    ${ICO.wa} Consultar disponibilidad
+    ${ICO.wa} ${textoAccion(p)}
   </a>`;
 
   return `
@@ -87,15 +94,15 @@ function renderTiles(cont) {
     const ancho = i === 0 ? ' tile-ancho' : '';
     const cinta = p.stock
       ? `<span class="tile-cinta">${BF_ACTIVO ? 'Black Friday · ' : ''}${TIENDA.descuentoTransferencia * 100}% OFF transferencia</span>`
-      : `<span class="tile-cinta tile-cinta-agotado">Sin stock</span>`;
+      : cintaSinStock(p);
     const accion = p.stock
       ? `<a class="enlace" href="${waProducto(p)}" target="_blank" rel="noopener"
              data-evento="wa-tile" data-producto="${p.id}">Comprar con ${TIENDA.descuentoTransferencia * 100}% OFF</a>`
       : `<a class="enlace" href="${waConsulta(p)}" target="_blank" rel="noopener"
-             data-evento="wa-consultar" data-producto="${p.id}">Consultar disponibilidad</a>`;
+             data-evento="wa-consultar" data-producto="${p.id}">${textoAccion(p)}</a>`;
 
     return `
-    <article class="tile${ancho}${p.stock ? '' : ' sin-stock'} aparece" data-retraso="${Math.min(i, 3)}">
+    <article class="tile${ancho}${apagado(p)} aparece" data-retraso="${Math.min(i, 3)}">
       ${cinta}
       <div class="tile-cab">
         <p class="tile-etiqueta">${p.etiqueta}<span class="solo-compu"> · ${p.tipo}</span></p>
@@ -162,7 +169,7 @@ function renderPDP(id) {
   const galeria = document.querySelector('[data-slot="galeria"]');
   if (galeria) {
     galeria.innerHTML = `
-      <div class="galeria-marco${p.stock ? '' : ' sin-stock'}">
+      <div class="galeria-marco${apagado(p)}">
         <img id="img-principal" src="${p.imgs[0]}" alt="${nombre}" width="900" height="900">
       </div>
       ${p.imgs.length > 1 ? `
@@ -190,8 +197,8 @@ function renderPDP(id) {
       <h1>${nombre}</h1>
       <p class="compra-tagline">${p.tagline}</p>
 
-      <p class="estado-stock${p.stock ? '' : ' agotado'}">
-        ${p.stock ? (p.disponibilidad || 'Stock disponible · Envío inmediato') : 'Sin stock · Consultá disponibilidad'}
+      <p class="estado-stock${p.stock || p.aPedido ? '' : ' agotado'}">
+        ${p.stock ? (p.disponibilidad || 'Stock disponible · Envío inmediato') : p.aPedido ? 'A pedido · Te confirmamos precio y demora por WhatsApp' : 'Sin stock · Consultá disponibilidad'}
       </p>
 
       ${pagosHTML(p)}
@@ -223,8 +230,8 @@ function renderPDP(id) {
   const otros = document.querySelector('[data-slot="otros"]');
   if (otros) {
     otros.innerHTML = PRODUCTOS.filter(o => o.id !== p.id).map((o, i) => `
-      <article class="tile${o.stock ? '' : ' sin-stock'} aparece" data-retraso="${i}">
-        ${o.stock ? '' : '<span class="tile-cinta tile-cinta-agotado">Sin stock</span>'}
+      <article class="tile${apagado(o)} aparece" data-retraso="${i}">
+        ${o.stock ? '' : cintaSinStock(o)}
         <div class="tile-cab">
           <p class="tile-etiqueta">${o.tipo}</p>
           <h3>${o.marca} ${o.modelo}</h3>
@@ -243,11 +250,11 @@ function renderPDP(id) {
   if (barra) {
     barra.innerHTML = !p.stock ? `
       <div class="barra-movil-precio">
-        <b>Sin stock</b>
-        <small>Consultá disponibilidad</small>
+        <b>${p.aPedido ? 'A pedido' : 'Sin stock'}</b>
+        <small>${p.aPedido ? 'Consultá precio y demora' : 'Consultá disponibilidad'}</small>
       </div>
       <a class="btn btn-wa" href="${waConsulta(p)}" target="_blank" rel="noopener"
-         data-evento="wa-consultar" data-producto="${p.id}">${ICO.wa} Consultar</a>` : `
+         data-evento="wa-consultar" data-producto="${p.id}">${ICO.wa} ${p.aPedido ? 'Encargar' : 'Consultar'}</a>` : `
       <div class="barra-movil-precio">
         <b>${fmt(P.transferencia(p))}</b>
         <small>${TIENDA.descuentoTransferencia * 100}% OFF transferencia</small>
@@ -287,7 +294,7 @@ function renderPDP(id) {
       price: P.transferencia(p),
       availability: p.stock
         ? 'https://schema.org/InStock'
-        : 'https://schema.org/OutOfStock',
+        : p.aPedido ? 'https://schema.org/BackOrder' : 'https://schema.org/OutOfStock',
       seller: { '@type': 'Organization', name: TIENDA.nombre }
     }
   });
