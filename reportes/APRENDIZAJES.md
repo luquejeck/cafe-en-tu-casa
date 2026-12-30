@@ -133,4 +133,4 @@ de acá.
 
 - **30/12, "reels con todos los modelos que tenemos" (Lucas):** 50 reels de prueba más: 20 Dedica, 20 Krups Roma, 10 con las tres (`marketing/REELS-DE-PRUEBA-MODELOS.md`). Dedica y Krups siguen sin stock: los textos no invitan a comprar. Subirlos lo decide Lucas.
 
-- **30/12, Lucas:** la Dedica y la Krups se consiguen "a pedido porque no tengo stock". Ya se pueden mostrar en contenido. El sitio todavía dice "Sin stock"; propuesto cambiarlo a "A pedido", falta su OK.
+- **30/12, Lucas:** la Dedica y la Krups se consiguen "a pedido porque no tengo stock". Ya se pueden mostrar en contenido. El sitio ya dice "A pedido" en las dos (publicado el 30/12, pedido de cambios 12). Precios confirmados por Lucas ese día: Dedica $790.000 y Krups $1.145.299 en Mercado Libre.
