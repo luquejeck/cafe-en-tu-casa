@@ -1,0 +1,142 @@
+<!doctype html><meta charset="utf-8"><title>Reels de prueba: 5 ideas × 5 arranques × 2 estilos</title>
+<style>
+@font-face{font-family:I;font-weight:500;src:url(../fotos/fuentes/Inter-normal-500.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(../fotos/fuentes/Inter-normal-700.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:I;background:#fff}
+#r,.e{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#r *{position:absolute}
+.pis{--w:#c9dd97;--v:#b4cc7b;--f:#dbeab5}.oli{--w:#66793a;--v:#55682d;--f:#7b8f4a}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
+.w{inset:0;background:radial-gradient(circle at 35% 30%,var(--w),var(--v) 95%)}
+.fl{left:0;right:0;bottom:0;height:560px;background:linear-gradient(var(--v),var(--f) 34%)}
+.luz{left:-240px;top:-260px;width:1500px;height:2300px;transform:rotate(-24deg) skewX(-14deg);filter:blur(17px);opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 60px,#fffbe6 60px 330px);-webkit-mask:repeating-linear-gradient(transparent 0 40px,#000 40px 390px)}
+.oli .luz{opacity:.13}
+.som{border-radius:50%;background:#1a1408;filter:blur(20px)}
+.h{left:0;width:1080px;text-align:center;font-weight:700;letter-spacing:-.06em;line-height:.93;white-space:nowrap}
+.s{left:0;width:1080px;text-align:center;font-weight:700;letter-spacing:-.035em;line-height:1.14}
+</style><div id="r"></div><script>
+const q=new URLSearchParams(location.search),IDEA=q.get('i'),HK=+q.get('h')-1,A=q.get('l')=='a',R=document.getElementById('r');
+const F='../fotos/',PR=F+'producto/';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-(1-cl(x))**4,io=x=>{x=cl(x);return x<.5?8*x**4:1-(-2*x+2)**4/2},mix=(a,b,k)=>a+(b-a)*k;
+const V='#33431a',C='#fffaf0',LI='#dff0ae',cx=document.createElement('canvas').getContext('2d');
+const z2=i=>String(cl(Math.round(i),0,99)).padStart(2,'0');
+const im=(f,x,y,w,c='')=>`<img src="${f}" style="left:${x}px;top:${y}px;width:${w}px;${c}">`;
+// título: todas las líneas del mismo tamaño, el más grande que entra
+const cuerpo=(ls,max=250,an=960)=>{cx.font='700 100px I';const m=Math.max(...ls.map(l=>cx.measureText(l).width-6*l.length));return Math.min(max,an/m*100)};
+const T=(ls,y,col,max,extra='')=>{const s=cuerpo(ls,max);return `<div class="h" style="top:${y}px;font-size:${s}px;color:${col};${extra}">${ls.join('<br>')}</div>`};
+const S=(t,y,col,sz=58,extra='')=>`<div class="s" style="top:${y}px;font-size:${sz}px;color:${col};${extra}">${t}</div>`;
+const alto=(ls,max)=>cuerpo(ls,max)*.93*ls.length;
+const en=(t,a,d=40)=>{const k=eo((t-a)/.45);return `opacity:${k};transform:translateY(${(1-k)*d}px)`};
+const som=(x,y,w,h=60,o=.45)=>`<div class="som" style="left:${x-w/2}px;top:${y-h/2}px;width:${w}px;height:${h}px;opacity:${o}"></div>`;
+// fondos. A: cocina real; B: color liso con luz de ventana
+const COC={azu:C,rob:V,sal:V,tra:V},COL={oli:LI,pis:V,lec:V};
+const fondo=(n,t)=>A?`<div class="e" style="transform:scale(${1.02+t*.006});transform-origin:50% 75%">${im(F+`escenas/${n}.jpg`,-412+(n=='rob'?-60:n=='tra'?-30:0),-460,1904)}</div>${n=='tra'?'<div class="e" style="background:linear-gradient(#f3ebdde8 22%,#f3ebdd00 46%)"></div>':''}`:`<div class="e ${n}"><div class="w"></div><div class="fl"></div><div class="luz" style="margin-left:${t*9}px"></div></div>`;
+const tin=n=>(A?COC:COL)[n];
+const PISO=1475;
+const maq=(x,by,w,f='lado',c='')=>{const s=w/1471,k=s*2200;return som(x,by-10,w*1.02,70,.5)+im(`img/${f}.webp`,x-(364+735.5)*s,by-2081*s,k,c)};
+const vaso=(n,k,x,by,w,tot=23)=>som(x,by-w*.082,w*.66,w*.07,.5)+im(PR+`${n}-${z2(k*tot)}.webp`,x-w/2,by-w*1.19,w);
+const mo='De’Longhi Magnifica S';
+const cierre=(t,fo,ls,sub,f='lado',extra='')=>{const c=tin(fo),y=250,h=alto(ls,210),p=eo(t/.6);return fondo(fo,t)+S(mo,y-66,c,38,'font-weight:500;')+T(ls,y,c,210,en(t,.05))+maq(540,PISO+(1-p)*70,Math.min(860,(PISO-y-h+(ls.length>1?6:20))/1.36)*mix(.97,1,cl(t/3)),f)+S(sub,1540,A?(fo=='sal'?C:V):c,54,en(t,.45,20))+extra};
+
+// ---------- 1 · ¿Cuál sos? ----------
+const CAF=[['espresso','Espresso'],['cortado','Cortado'],['largo','Largo'],['capuchino','Capuchino'],['latte','Latte']];
+const CUAL=[
+ [['¿Cuál','sos?'],['Directo al punto','Ni mucho ni poco','Sin ningún apuro','Primero, la espuma','Mañana tranquila'],['¿Cuál sos?'],'Todos, en tu cocina.',[0,1,2,3,4]],
+ [['Elegí uno','para siempre'],['Corto','Con un poco de leche','Con más agua','Con mucha espuma','Con mucha leche'],['¿Con cuál','te quedás?'],'Acá no hace falta elegir.',[4,3,2,1,0]],
+ [['¿Cuál pide','tu pareja?'],['No le gusta esperar','Siempre lo mismo','Le dura toda la charla','Se queda con bigote','Lo pide bien grande'],['Mandáselo'],'A ver si acertaste.',[1,3,0,4,2]],
+ [['Tu café','habla de vos'],['Vas al grano','Sos de equilibrio','Te gusta quedarte','Disfrutás los detalles','Buscás el mimo'],['¿Le pegó?'],'Todos, en tu cocina.',[2,0,4,1,3]],
+ [['¿1, 2, 3,','4 o 5?'],['Espresso','Cortado','Largo','Capuchino','Latte'],['¿Cuál es','tu número?'],'Todos, en tu cocina.',[0,3,1,4,2]]][HK];
+const cual=t=>{
+ const fa=['rob','sal','tra','azu','sal'],fb=['lec','pis','oli','lec','pis'],P=A?fa:fb,B0=1.9,D=1.15;
+ if(t<B0){const f=P[HK],c=tin(f);let g='';[1,3,0,2,4].forEach(i=>{const w=i%2?400:430,x=150+i*195,k=eo((t+.95-i*.07)/2.2);g+=vaso(CAF[CUAL[4][i]][0],k,x,i%2?PISO-130:PISO+60,w)});
+  return fondo(f,t)+T(CUAL[0],300,c,250,`transform:scale(${1+.04*(1-eo(t/.5))})`)+g}
+ const u=t-B0,i=Math.floor(u/D);
+ if(i<5){const w=u-i*D,n=CUAL[4][i],f=P[(HK+i+1)%5],c=tin(f),k=eo((w+.12)/.8),num=HK==4;
+  return fondo(f,w)+(A?maq(300,PISO-90,560,'lado-sin-chorro','filter:blur(5px)'):'')+T([num?String(i+1):CAF[n][1]],num?170:220,c,num?330:230,en(w,-.12))+S(num?CAF[n][1]:CUAL[1][n],num?480:450,c,num?78:64,en(w,.05,20))+vaso(CAF[n][0],k,A?700:540,PISO+50,(A?760:800)*(1+.025*w))}
+ return cierre(u-5*D,A?'azu':'oli',CUAL[2],CUAL[3])};
+
+// ---------- 2 · Un año de cápsulas ----------
+const CAPS=[
+ [['Un café','por día'],365,'cápsulas por año',['Cero','cápsulas'],'Café en grano y un botón.'],
+ [['Dos cafés','por día'],730,'cápsulas por año',['Cero','cápsulas'],'Café en grano y un botón.'],
+ [['¿Adónde van','tus cápsulas?'],365,'por año, con una por día',['A ningún','lado'],'Con café en grano no hay cápsulas.'],
+ [['En casa','somos cuatro'],1460,'cápsulas por año, una cada uno',['Ninguna'],'Café en grano y un botón.'],
+ [['Un año','en tu tacho'],365,'cápsulas, con una por día',['Hay otra','forma'],'Café en grano y un botón.']][HK];
+let sd=7+HK*13;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const NC=Math.min(560,Math.round(CAPS[1]*1)),pil=[];
+{const ne=NC>400?560:365,an=NC>400?66:76;let fila=0,col=0;while(pil.length<Math.min(NC,ne)){const por=17-(fila%2);if(col>=por){col=0;fila++;continue}
+  pil.push({x:-10+(col+(fila%2)*.5)*an+rnd()*26-13,y:1850-fila*(NC>400?29:33)+rnd()*22,r:rnd()*6.28,f:Math.floor(rnd()*36),w:150+rnd()*22,v:rnd()});col++}
+ // orden de caída por fila, mezclado dentro de cada fila
+ pil.sort((a,b)=>(b.y+b.v*60)-(a.y+a.v*60));pil.forEach((p,i)=>p.t=.15+3.3*(i/pil.length)**.8)}
+let gris=[];
+const caps=t=>{
+ const f=A?['rob','azu','tra','sal','rob'][HK]:['lec','oli','pis','lec','oli'][HK],c=tin(f),FIN=4.9;
+ if(t>=FIN)return cierre(t-FIN,A?['azu','rob','azu','tra','sal'][HK]:['oli','pis','oli','pis','lec'][HK],CAPS[3],CAPS[4]);
+ const n=Math.round(CAPS[1]*cl((t-.15)/3.5)**.9),cnt=t>.9;
+ return fondo(f,t)+`<canvas id="c" width="1080" height="1920"></canvas>`+(cnt?T([n.toLocaleString('es-AR').replace(/^1460$/,'1.460')],250,c,400)+S(CAPS[2],620,c,56):T(CAPS[0],300,c,250,`opacity:${1-cl((t-.75)/.15)}`))};
+const pinta=t=>{const k=document.getElementById('c');if(!k)return;const g=k.getContext('2d'),sal=cl((t-4.35)/.55);
+ for(const p of pil){const d=t-p.t;if(d<-.55)continue;const q0=cl((d+.55)/.55),y=p.y-(1-q0**2)*1900+(d>0&&d<.16?-12*Math.sin(d/.16*3.14):0);
+  const dx=(p.x-540)*sal**2*2.6,dy=-sal*600*(1-sal)*2+sal**3*2600;g.save();g.translate(p.x+dx,y+dy);g.rotate(p.r+(1-q0)*3+sal*p.v*5);g.drawImage(gris[(p.f+Math.floor((1-q0)*18))%36+36*Math.floor(p.v*2.999)],-p.w/2,-p.w/2,p.w,p.w);g.restore()}};
+
+// ---------- 3 · Del grano a la taza ----------
+const GRA=[
+ [['Este grano','está por ser','café'],['Lo muele','Lo prepara'],['Un botón'],'Del grano a la taza, en casa.'],
+ [['¿Qué pasa','cuando apretás?'],['Muele','Sale'],['Eso pasa'],'Con un solo botón.'],
+ [['¿Molido o','en grano?'],['En grano','Molido en el momento'],['Ella lo muele'],'Cada vez que hacés uno.'],
+ [['Del grano','a la taza'],['El grano','El café'],['Todo acá','adentro'],'Muele y prepara con un botón.'],
+ [['Un café,','un puñado','de granos'],['Se muelen','Y listo'],['Recién molido'],'Todas las mañanas, en tu casa.']][HK];
+const grano=t=>{
+ const f=A?['sal','azu','tra','rob','azu'][HK]:['pis','lec','oli','pis','lec'][HK],c=tin(f),f2=A?['azu','rob','azu','sal','tra'][HK]:['oli','pis','lec','oli','pis'][HK],c2=tin(f2);
+ if(t<4.05){const hk=t<1.7,k=t<1.7?t/1.7*22:22+cl((t-1.7)/2.1)*41,q0=io((t-1.5)/.5),z=mix(1500+60*t,900,q0),yt=mix(1220-.174*z*1.333,1580-900*1.333,q0);
+  return fondo(f,t)+(k>38?som(540,PISO-98,660*cl((k-38)/16),60,.35*cl((k-38)/16)):'')+im(PR+`rompe-${z2(k)}.webp`,540-z/2,yt,z)+(hk?T(GRA[0],250,c,GRA[0].length>2?185:220):T([GRA[1][0]],225,c,210,en(t,1.72)))}
+ if(t<6.2){const u=t-4.05,k=cl((u+.05)/1.75);return fondo(f2,u)+(A?maq(300,PISO-90,560,'lado-sin-chorro','filter:blur(5px)'):'')+T(GRA[1][1].length>12?['Molido en','el momento']:[GRA[1][1]],225,c2,GRA[1][1].length>12?170:210,en(u,0))+`<div style="left:${(A?700:540)-9}px;top:${640}px;width:18px;height:${(PISO+50)-640-130-k*140}px;border-radius:9px;background:linear-gradient(90deg,#5b2f14,#b0713a 50%,#5b2f14);opacity:${cl(u/.1)*cl((1.8-u)/.12)}"></div>`+vaso('espresso',k,A?700:540,PISO+50,A?760:800)}
+ return cierre(t-6.2,A?['tra','sal','rob','azu','sal'][HK]:['lec','oli','pis','lec','oli'][HK],GRA[2],GRA[3])};
+
+// ---------- 4 · Antes del café ----------
+// foto, recorte, texto, mirada: ancho y corrimiento en cada estilo
+const ANT=[
+ ['hora-23-insomne',['Todavía','no me hables'],'Ahora sí','Buen día.',1330,-125,250],
+ ['jefe-55',['Reunión','a las 8'],'Ya voy','Con café, claro.',1330,-125,330],
+ ['hora-11-compu',['Las 11.','Y sin café.'],'Ahora sí','Sin moverte de casa.',1330,-160,330],
+ ['cara-decepcion-60',['¿Esto era','café?'],'Esto es café','En grano, molido en el momento.',1330,-125,250],
+ ['relato-apurado-flow-916',['Llego tarde.','¿Y el café?'],'Listo','Un botón y salís con café.',1380,-160,260]][HK];
+const REC={1:[1240,0],2:[1240,0],3:[1240,0],4:[1240,0],5:[1240,0]};
+const antes=t=>{
+ const T1=2.1,T2=2.75,T3=3.35,T4=4.75;
+ const f=['pis','oli','lec','oli','pis'][HK],c=A?(HK==4?C:V):tin(f);
+ // el café sube, tapa todo y baja
+ const cafe=a=>{let p='';const y0=1990-a*2160;for(let x=0;x<=1080;x+=40)p+=`${x},${y0+34*Math.sin(x/170+t*7)+16*Math.sin(x/70-t*9)} `;return `<svg width="1080" height="1920" style="left:0;top:0"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4522"/><stop offset="1" stop-color="#3a1d0c"/></linearGradient></defs><polygon points="${p} 1080,1980 0,1980" fill="url(#g)"/><polyline points="${p}" fill="none" stroke="#c98d54" stroke-width="60" stroke-linejoin="round"/></svg>`};
+ const ola=t<T1?0:t<T2?io((t-T1)/(T2-T1)):t<T3?1-io((t-T2)/(T3-T2)):0;let h;
+ if(t<T2){const z=1+.03*t,m=REC[HK+1];
+  h=(A?`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/ant-${HK+1}.jpg`,0,0,1080)}</div>`+(HK==4?'<div class="e" style="background:linear-gradient(#26331ad0,#26331a00 42%)"></div>':'')
+   :fondo(f,t)+`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/per-${HK+1}.webp`,0,0,1080)}</div>`)+T(ANT[1],205,c,185)}
+ else if(t<T4){const u=t-T2,ap=cl(1-Math.abs(u-1.3)/.14),on=cl((u-1.3)/.5),z=1+.035*u,W=1640,y=1920-W*1.25,bx=W*BOT[0]-280,by=y+W*BOT[1];
+  h=`<div class="e" style="transform:scale(${z});transform-origin:50% 70%">${im(F+'ms-panel.jpg',-280,y,W)}${im(F+'ms-panel.jpg',-280,y-W*1.25+1,W,'transform:scaleY(-1)')}<div style="left:${bx-70}px;top:${by-70}px;width:140px;height:140px;border-radius:34px;border:9px solid #dff0ae;opacity:${cl((u-.55)/.25)};transform:scale(${1-ap*.14})"></div><div style="left:${bx-70}px;top:${by-70}px;width:140px;height:140px;border-radius:34px;background:#dff0ae;opacity:${u>1.3?.6*(1-on):0};transform:scale(${1+on*1.8})"></div></div>`+T(['Un botón.'],230,V,210,en(u,.2))}
+ else h=cierre(t-T4,A?['rob','azu','tra','sal','azu'][HK]:['oli','pis','oli','lec','oli'][HK],[ANT[2]],ANT[3]);
+ return h+(ola>0?cafe(ola):'')};
+const BOT=[.325,.881];
+
+// ---------- 5 · Frenalo en la línea ----------
+const FRE=[
+ [['Pausá en','la línea'],'largo','Tocá la pantalla justo ahí.',['¿Te salió?'],'Ella frena sola, en tu medida.'],
+ [['¿Tenés','buen pulso?'],'latte','Pausá justo en la línea.',['Ella sí'],'Frena sola, en la medida que elijas.'],
+ [['Tenés tres','intentos'],'largo','Pausá justo en la línea.',['¿Cuántos','usaste?'],'Ella frena sola, en tu medida.'],
+ [['Ganale a','la cafetera'],'capuchino','Pausá justo en la línea.',['Ella no falla'],'Le guardás tu medida y frena sola.'],
+ [['¿Lo frenás','a tiempo?'],'largo','Pausá justo en la línea.',['Tu medida'],'La guardás una vez y frena sola.']][HK];
+const frena=t=>{
+ const f=A?['tra','sal','rob','azu','sal'][HK]:['pis','lec','oli','pis','lec'][HK],c=tin(f),D=HK==2?6.9:7.2;
+ if(t>=D)return cierre(t-D,A?['azu','rob','azu','tra','rob'][HK]:['oli','pis','lec','oli','pis'][HK],FRE[3],FRE[4]);
+ // sube y baja cada vez más rápido
+ const x=t<.6?t*.35/.6:.35+(t-.6)*.62+(t-.6)**2*.075,k=.5-.5*Math.cos(x*6.283),X=A?670:540,W=A?780:800,by=PISO+90,ly=by-W*({largo:.62,latte:.56,capuchino:.6}[FRE[1]]);
+ const n=HK==2?Math.min(3,1+Math.floor(Math.max(0,x-.25)/1.35)):0;
+ return fondo(f,t)+(A?maq(280,PISO-90,520,'lado-sin-chorro','filter:blur(6px)'):'')+T(FRE[0],200,c,175)+S(n?`Intento ${n}`:FRE[2],200+alto(FRE[0],175)+26,c,54)+vaso(FRE[1],k,X,by,W)
+ +`<div style="left:${X-W*.47}px;top:${ly-5}px;width:${W*.94}px;height:10px;background:repeating-linear-gradient(90deg,${A?'#fffaf0':f=='oli'?'#fffaf0':V} 0 34px,transparent 34px 54px);border-radius:5px;filter:drop-shadow(0 2px 5px #0006)"></div>`};
+
+const IDEAS={cual:[cual,10],caps:[caps,7.4],grano:[grano,8.7],antes:[antes,7.4],frena:[frena,9.4]};
+window.DUR=IDEAS[IDEA][1];
+window.seek=t=>{R.innerHTML=IDEAS[IDEA][0](t);if(IDEA=='caps')pinta(t)};
+window.listo=(async()=>{await document.fonts.load('700 40px I');await document.fonts.load('500 40px I');
+ if(IDEA=='caps')for(const FI of['saturate(0) brightness(1.3)','hue-rotate(42deg) saturate(.6) brightness(1.05)','hue-rotate(34deg) saturate(.42) brightness(1.5)'])for(let i=0;i<36;i++){const m=new Image();m.src=PR+`capsulag-${z2(i)}.webp`;await m.decode();const k=document.createElement('canvas');k.width=k.height=200;const g=k.getContext('2d');g.filter=FI;g.drawImage(m,0,0,200,200);gris.push(k)}
+ // precarga: todas las imágenes que usa el video quedan decodificadas
+ const vis=new Map();for(let t=0;t<DUR;t+=1/30){const h=IDEAS[IDEA][0](t);for(const m of h.matchAll(/src="([^"]+)"/g))if(!vis.has(m[1])){const i=new Image();i.src=m[1];vis.set(m[1],i)}}
+ window._g=vis;await Promise.all([...vis.entries()].map(([s,i])=>i.decode().catch(()=>{throw Error('falta '+s)})))})();
+</script>

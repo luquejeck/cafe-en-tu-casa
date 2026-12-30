@@ -127,3 +127,6 @@ de acá.
 - **28/12, historias, decisión de Lucas:** mezclar letra grande y letra chica en la misma tanda. Las definitivas están en `historias/enero-final/`.
 
 - **30/12, banco de 33 ideas (canal agente-marketing, pedido de Lucas):** tanda 1 = ideas 3, 6, 8, 9, 10, 11, 13, 21, 25 y 26, en `assets/img/ig/ideas-1/`, textos en `CAPTIONS-IDEAS-1.md`. Sin programar. La 4 y la 16 esperan material real; la 19 ya sale el 20/1 (Dos a la vez). Corrección con el manual: descalcificar lleva unos 30 min más el enjuague, no 5.
+
+- **30/12, reels de prueba (pedido de Lucas: "5 reels con 10 variantes cada idea… subir muchísimos"):** 50 videos en `assets/img/ig/prueba/`, motor en `instagram/prueba/`. Cada idea = 5 arranques × 2 estilos (a = cocina real, b = verdes y crema), para saber qué arranque y qué estilo retienen. Textos y orden de subida en `marketing/REELS-DE-PRUEBA-50.md`. Temas elegidos por los datos de diciembre: "¿Cuál es tu preferido?" 496 vistas, 9 guardados, 13,1 s; la cuenta y cápsulas, unas 350.
+- **30/12:** 50 ideas nuevas en `marketing/IDEAS-50.md` (sin repetir las 33 ni enero).
