@@ -14,7 +14,7 @@
 .h{left:0;width:1080px;text-align:center;font-weight:700;letter-spacing:-.06em;line-height:.93;white-space:nowrap}
 .s{left:0;width:1080px;text-align:center;font-weight:700;letter-spacing:-.035em;line-height:1.14}
 </style><div id="r"></div><script>
-const q=new URLSearchParams(location.search),IDEA=q.get('i'),HK=+q.get('h')-1,A=q.get('l')=='a',R=document.getElementById('r');
+const q=new URLSearchParams(location.search),IDEA=q.get('i'),HK=+q.get('h')-1,A=q.get('l')=='a',M=q.get('m')||'',R=document.getElementById('r');
 const F='../fotos/',PR=F+'producto/';
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-(1-cl(x))**4,io=x=>{x=cl(x);return x<.5?8*x**4:1-(-2*x+2)**4/2},mix=(a,b,k)=>a+(b-a)*k;
 const V='#33431a',C='#fffaf0',LI='#dff0ae',cx=document.createElement('canvas').getContext('2d');
@@ -32,9 +32,11 @@ const COC={azu:C,rob:V,sal:V,tra:V},COL={oli:LI,pis:V,lec:V};
 const fondo=(n,t)=>A?`<div class="e" style="transform:scale(${1.02+t*.006});transform-origin:50% 75%">${im(F+`escenas/${n}.jpg`,-412+(n=='rob'?-60:n=='tra'?-30:0),-460,1904)}</div>${n=='tra'?'<div class="e" style="background:linear-gradient(#f3ebdde8 22%,#f3ebdd00 46%)"></div>':''}`:`<div class="e ${n}"><div class="w"></div><div class="fl"></div><div class="luz" style="margin-left:${t*9}px"></div></div>`;
 const tin=n=>(A?COC:COL)[n];
 const PISO=1475;
-const maq=(x,by,w,f='lado',c='')=>{const s=w/1471,k=s*2200;return som(x,by-10,w*1.02,70,.5)+im(`img/${f}.webp`,x-(364+735.5)*s,by-2081*s,k,c)};
+const maqM=(m,x,by,H,c='')=>{if(m=='mag'){const s=H/1712,k=s*2200;return som(x,by-10,H*.75,70,.5)+im('img/lado.webp',x-(364+735.5)*s,by-2081*s,k,c)}const w=H*RAZ[m];return som(x,by-12,w*1.04,64,.5)+im(`img/${m}.webp`,x-w/2,by-H,w,c)};
+const RAZ={dedica:0.4896,krups:0.6748};
+const maq=(x,by,w,f='lado',c='')=>{if(M&&M!='tres')return maqM(M,x,by,w*1.2,c);const s=w/1471,k=s*2200;return som(x,by-10,w*1.02,70,.5)+im(`img/${f}.webp`,x-(364+735.5)*s,by-2081*s,k,c)};
 const vaso=(n,k,x,by,w,tot=23)=>som(x,by-w*.082,w*.66,w*.07,.5)+im(PR+`${n}-${z2(k*tot)}.webp`,x-w/2,by-w*1.19,w);
-const mo='De’Longhi Magnifica S';
+const mo={dedica:'De’Longhi Dedica',krups:'Krups Roma'}[M]||'De’Longhi Magnifica S';
 const cierre=(t,fo,ls,sub,f='lado',extra='')=>{const c=tin(fo),y=250,h=alto(ls,210),p=eo(t/.6);return fondo(fo,t)+S(mo,y-66,c,38,'font-weight:500;')+T(ls,y,c,210,en(t,.05))+maq(540,PISO+(1-p)*70,Math.min(860,(PISO-y-h+(ls.length>1?6:20))/1.36)*mix(.97,1,cl(t/3)),f)+S(sub,1540,A?(fo=='sal'?C:V):c,54,en(t,.45,20))+extra};
 
 // ---------- 1 · ¿Cuál sos? ----------
@@ -45,6 +47,28 @@ const CUAL=[
  [['¿Cuál pide','tu pareja?'],['No le gusta esperar','Siempre lo mismo','Le dura toda la charla','Se queda con bigote','Lo pide bien grande'],['Mandáselo'],'A ver si acertaste.',[1,3,0,4,2]],
  [['Tu café','habla de vos'],['Vas al grano','Sos de equilibrio','Te gusta quedarte','Disfrutás los detalles','Buscás el mimo'],['¿Le pegó?'],'Todos, en tu cocina.',[2,0,4,1,3]],
  [['¿1, 2, 3,','4 o 5?'],['Espresso','Cortado','Largo','Capuchino','Latte'],['¿Cuál es','tu número?'],'Todos, en tu cocina.',[0,3,1,4,2]]][HK];
+const OT=M&&M!='tres'?{
+ 1:{cual:[['¿Con cuál','arrancás?'],['Corto y a otra cosa','El de siempre','Para leer el diario','El de la espuma','El más suave'],['¿Con cuál','arrancás?'],'Los cinco, en 15 cm de mesada.',[3,1,4,0,2]],
+  caps:[['Tres cafés','por día'],1095,'cápsulas por año',['Café molido'],'Sin cápsulas, en 15 cm de mesada.'],
+  grano:[['Lo hacés','vos'],['Prensás','Y cae'],['Tu ritual'],'Con tus manos, en 15 cm.'],
+  antes:['6',['Otra vez','recalentado'],'Recién hecho','Con tus manos.'],
+  frena:[['Cortalo en','la línea'],'largo','Pausá justo ahí.',['Tu medida'],'La guardás en el botón.']},
+ 2:{cual:[['En tu casa,','¿cuál gana?'],['El rápido','El de todos los días','El del domingo','El de la visita','El de la merienda'],['¿Cuál','gana?'],'Los cinco, con la misma cafetera.',[2,3,1,4,0]],
+  caps:[['Las cápsulas','de un año'],365,'con una por día',['Ni una'],'Café molido y tus manos.'],
+  grano:[['Café con','tus manos'],['Suave y parejo','Y sale'],['Te salió','a vos'],'Molido, prensado y listo.'],
+  antes:['7',['¿Y esto','qué es?'],'Espresso','El de verdad, en tu casa.'],
+  frena:[['A ver esos','reflejos'],'largo','Pausá justo en la línea.',['¿Te salió?'],'Ella guarda tu medida en el botón.']},
+ 3:{cual:[['¿Cuál le hacés','a la visita?'],['Al apurado','Al indeciso','Al que se queda','Para la merienda','Al que no toma café'],['¿Cuál te','sale mejor?'],'Los cinco, en tu cocina.',[0,4,1,3,2]],
+  caps:[['Somos dos','en casa'],730,'cápsulas por año, una cada uno',['Café en','grano'],'Sin cápsulas y con un botón.'],
+  grano:[['Adentro','pasa esto'],['Muele','Sale'],['Y listo'],'Grano, un botón y café.'],
+  antes:['1',['No dormí','nada'],'Ahora sí','Muele, prepara y listo.'],
+  frena:[['¿Llegás','justo?'],'largo','Pausá justo en la línea.',['Elegís cuánto'],'De 20 a 220 ml, con la perilla.']},
+ 4:{cual:[['Ordenalos','del 1 al 5'],['¿Segundo?','¿Quinto?','¿Tercero?','¿Cuarto?','¿Primero?'],['¿Cuál quedó','primero?'],'Los cinco, en tu cocina.',[4,0,2,3,1]],
+  caps:[['¿Cuántas','usás vos?'],365,'por año, con una por día',['Cero'],'Café en grano y un botón.'],
+  grano:[['¿Y si lo','molés recién?'],['Se muele','Se prepara'],['Ella lo muele'],'Con tres niveles de molienda.'],
+  antes:['2',['Ya es','tarde'],'Llegás','Un botón y salís con café.'],
+  frena:[['Frenalo','vos'],'largo','Pausá justo en la línea.',['O lo elegís'],'De 20 a 220 ml, con la perilla.']}}[HK+1]:null;
+if(OT)CUAL.splice(0,5,...OT.cual);
 const cual=t=>{
  const fa=['rob','sal','tra','azu','sal'],fb=['lec','pis','oli','lec','pis'],P=A?fa:fb,B0=1.9,D=1.15;
  if(t<B0){const f=P[HK],c=tin(f);let g='';[1,3,0,2,4].forEach(i=>{const w=i%2?400:430,x=150+i*195,k=eo((t+.95-i*.07)/2.2);g+=vaso(CAF[CUAL[4][i]][0],k,x,i%2?PISO-130:PISO+60,w)});
@@ -61,6 +85,7 @@ const CAPS=[
  [['¿Adónde van','tus cápsulas?'],365,'por año, con una por día',['A ningún','lado'],'Con café en grano no hay cápsulas.'],
  [['En casa','somos cuatro'],1460,'cápsulas por año, una cada uno',['Ninguna'],'Café en grano y un botón.'],
  [['Un año','en tu tacho'],365,'cápsulas, con una por día',['Hay otra','forma'],'Café en grano y un botón.']][HK];
+if(OT)CAPS.splice(0,5,...OT.caps);
 let sd=7+HK*13;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const NC=Math.min(560,Math.round(CAPS[1]*1)),pil=[];
 {const ne=NC>400?560:365,an=NC>400?66:76;let fila=0,col=0;while(pil.length<Math.min(NC,ne)){const por=17-(fila%2);if(col>=por){col=0;fila++;continue}
@@ -84,8 +109,14 @@ const GRA=[
  [['¿Molido o','en grano?'],['En grano','Molido en el momento'],['Ella lo muele'],'Cada vez que hacés uno.'],
  [['Del grano','a la taza'],['El grano','El café'],['Todo acá','adentro'],'Muele y prepara con un botón.'],
  [['Un café,','un puñado','de granos'],['Se muelen','Y listo'],['Recién molido'],'Todas las mañanas, en tu casa.']][HK];
+if(OT)GRA.splice(0,4,...OT.grano);
+// Dedica: no muele; se prensa a mano
+const prensa=(t,f,c)=>{const hk=t<1.6,b=1640,d=t<1.6?0:io((t-1.6)/.7),up=io((t-3.15)/.5),y=mix(-420,0,d)-up*900,ap=cl((t-2.12)/.2),alt=mix(1,.42,ap),W=1250,h=W*.65;
+ return fondo(f,t)+som(540,b-150,800,60,.45)+`<div style="left:${540-W/2}px;top:${b-h*.93}px;width:${W}px;height:${h}px;transform-origin:50% 93%;transform:scaleY(${alt})">${im(PR+'pila-00.webp',0,0,W)}</div>`
+ +(t>1.5?im('img/pison.webp',540-300,b-150-560+y,600):'')+T(hk?GRA[0]:[GRA[1][0]],hk?250:225,c,hk?230:210,hk?'':en(t,1.62))};
 const grano=t=>{
  const f=A?['sal','azu','tra','rob','azu'][HK]:['pis','lec','oli','pis','lec'][HK],c=tin(f),f2=A?['azu','rob','azu','sal','tra'][HK]:['oli','pis','lec','oli','pis'][HK],c2=tin(f2);
+ if(t<4.05&&M=='dedica')return prensa(t,f,c);
  if(t<4.05){const hk=t<1.7,k=t<1.7?t/1.7*22:22+cl((t-1.7)/2.1)*41,q0=io((t-1.5)/.5),z=mix(1500+60*t,900,q0),yt=mix(1220-.174*z*1.333,1580-900*1.333,q0);
   return fondo(f,t)+(k>38?som(540,PISO-98,660*cl((k-38)/16),60,.35*cl((k-38)/16)):'')+im(PR+`rompe-${z2(k)}.webp`,540-z/2,yt,z)+(hk?T(GRA[0],250,c,GRA[0].length>2?185:220):T([GRA[1][0]],225,c,210,en(t,1.72)))}
  if(t<6.2){const u=t-4.05,k=cl((u+.05)/1.75);return fondo(f2,u)+(A?maq(300,PISO-90,560,'lado-sin-chorro','filter:blur(5px)'):'')+T(GRA[1][1].length>12?['Molido en','el momento']:[GRA[1][1]],225,c2,GRA[1][1].length>12?170:210,en(u,0))+`<div style="left:${(A?700:540)-9}px;top:${640}px;width:18px;height:${(PISO+50)-640-130-k*140}px;border-radius:9px;background:linear-gradient(90deg,#5b2f14,#b0713a 50%,#5b2f14);opacity:${cl(u/.1)*cl((1.8-u)/.12)}"></div>`+vaso('espresso',k,A?700:540,PISO+50,A?760:800)}
@@ -99,16 +130,18 @@ const ANT=[
  ['hora-11-compu',['Las 11.','Y sin café.'],'Ahora sí','Sin moverte de casa.',1330,-160,330],
  ['cara-decepcion-60',['¿Esto era','café?'],'Esto es café','En grano, molido en el momento.',1330,-125,250],
  ['relato-apurado-flow-916',['Llego tarde.','¿Y el café?'],'Listo','Un botón y salís con café.',1380,-160,260]][HK];
+if(OT)ANT.splice(0,4,...OT.antes);const PX=OT?ANT[0]:HK+1;
 const REC={1:[1240,0],2:[1240,0],3:[1240,0],4:[1240,0],5:[1240,0]};
 const antes=t=>{
  const T1=2.1,T2=2.75,T3=3.35,T4=4.75;
- const f=['pis','oli','lec','oli','pis'][HK],c=A?(HK==4?C:V):tin(f);
+ const f=['pis','oli','lec','oli','pis'][HK],c=A?(!OT&&HK==4?C:V):tin(f);
  // el café sube, tapa todo y baja
  const cafe=a=>{let p='';const y0=1990-a*2160;for(let x=0;x<=1080;x+=40)p+=`${x},${y0+34*Math.sin(x/170+t*7)+16*Math.sin(x/70-t*9)} `;return `<svg width="1080" height="1920" style="left:0;top:0"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4522"/><stop offset="1" stop-color="#3a1d0c"/></linearGradient></defs><polygon points="${p} 1080,1980 0,1980" fill="url(#g)"/><polyline points="${p}" fill="none" stroke="#c98d54" stroke-width="60" stroke-linejoin="round"/></svg>`};
  const ola=t<T1?0:t<T2?io((t-T1)/(T2-T1)):t<T3?1-io((t-T2)/(T3-T2)):0;let h;
  if(t<T2){const z=1+.03*t,m=REC[HK+1];
-  h=(A?`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/ant-${HK+1}.jpg`,0,0,1080)}</div>`+(HK==4?'<div class="e" style="background:linear-gradient(#26331ad0,#26331a00 42%)"></div>':'')
-   :fondo(f,t)+`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/per-${HK+1}.webp`,0,0,1080)}</div>`)+T(ANT[1],205,c,185)}
+  h=(A?`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/ant-${PX}.jpg`,0,0,1080)}</div>`+(!OT&&HK==4?'<div class="e" style="background:linear-gradient(#26331ad0,#26331a00 42%)"></div>':'')
+   :fondo(f,t)+`<div class="e" style="transform:scale(${z});transform-origin:50% 100%">${im(`img/per-${PX}.webp`,0,0,1080)}</div>`)+T(ANT[1],205,c,185)}
+ else if(t<T4&&OT){const u=t-T2,fo=A?['tra','sal','tra','rob'][HK]:['lec','pis','lec','pis'][HK];h=fondo(fo,u)+`<div class="e" style="transform:scale(${1+.04*u});transform-origin:50% 60%">${maqM(M,M=='dedica'?600:540,M=='dedica'?2560:2300,M=='dedica'?2050:1780)}</div>`+T([M=='dedica'?'Tres botones.':'Un botón.'],230,tin(fo),210,en(u,.2))}
  else if(t<T4){const u=t-T2,ap=cl(1-Math.abs(u-1.3)/.14),on=cl((u-1.3)/.5),z=1+.035*u,W=1640,y=1920-W*1.25,bx=W*BOT[0]-280,by=y+W*BOT[1];
   h=`<div class="e" style="transform:scale(${z});transform-origin:50% 70%">${im(F+'ms-panel.jpg',-280,y,W)}${im(F+'ms-panel.jpg',-280,y-W*1.25+1,W,'transform:scaleY(-1)')}<div style="left:${bx-70}px;top:${by-70}px;width:140px;height:140px;border-radius:34px;border:9px solid #dff0ae;opacity:${cl((u-.55)/.25)};transform:scale(${1-ap*.14})"></div><div style="left:${bx-70}px;top:${by-70}px;width:140px;height:140px;border-radius:34px;background:#dff0ae;opacity:${u>1.3?.6*(1-on):0};transform:scale(${1+on*1.8})"></div></div>`+T(['Un botón.'],230,V,210,en(u,.2))}
  else h=cierre(t-T4,A?['rob','azu','tra','sal','azu'][HK]:['oli','pis','oli','lec','oli'][HK],[ANT[2]],ANT[3]);
@@ -122,6 +155,7 @@ const FRE=[
  [['Tenés tres','intentos'],'largo','Pausá justo en la línea.',['¿Cuántos','usaste?'],'Ella frena sola, en tu medida.'],
  [['Ganale a','la cafetera'],'capuchino','Pausá justo en la línea.',['Ella no falla'],'Le guardás tu medida y frena sola.'],
  [['¿Lo frenás','a tiempo?'],'largo','Pausá justo en la línea.',['Tu medida'],'La guardás una vez y frena sola.']][HK];
+if(OT)FRE.splice(0,5,...OT.frena);
 const frena=t=>{
  const f=A?['tra','sal','rob','azu','sal'][HK]:['pis','lec','oli','pis','lec'][HK],c=tin(f),D=HK==2?6.9:7.2;
  if(t>=D)return cierre(t-D,A?['azu','rob','azu','tra','rob'][HK]:['oli','pis','lec','oli','pis'][HK],FRE[3],FRE[4]);
@@ -131,7 +165,23 @@ const frena=t=>{
  return fondo(f,t)+(A?maq(280,PISO-90,520,'lado-sin-chorro','filter:blur(6px)'):'')+T(FRE[0],200,c,175)+S(n?`Intento ${n}`:FRE[2],200+alto(FRE[0],175)+26,c,54)+vaso(FRE[1],k,X,by,W)
  +`<div style="left:${X-W*.47}px;top:${ly-5}px;width:${W*.94}px;height:10px;background:repeating-linear-gradient(90deg,${A?'#fffaf0':f=='oli'?'#fffaf0':V} 0 34px,transparent 34px 54px);border-radius:5px;filter:drop-shadow(0 2px 5px #0006)"></div>`};
 
-const IDEAS={cual:[cual,10],caps:[caps,7.4],grano:[grano,8.7],antes:[antes,7.4],frena:[frena,9.4]};
+// ---------- 6 · Las tres ----------
+const MOS={mag:'De’Longhi Magnifica S',dedica:'De’Longhi Dedica',krups:'Krups Roma'};
+const TRES=[
+ [['¿Cuál va','con vos?'],{mag:['Apretás','y listo'],dedica:['Lo hacés','vos'],krups:['Grano y','un botón']},['¿Cuál va','con vos?'],['mag','dedica','krups']],
+ [['Elegí','una sola'],{mag:['Trece','moliendas'],dedica:['Tus manos'],krups:['De 20 a','220 ml']},['¿Con cuál','te quedás?'],['krups','mag','dedica']],
+ [['¿Cuánto','lugar tenés?'],{mag:['24 cm'],dedica:['15 cm'],krups:['24,5 cm']},['¿Cuál entra','en la tuya?'],['dedica','krups','mag']],
+ [['¿Apurado o','con tiempo?'],{mag:['Un botón'],dedica:['Un ritual'],krups:['Grano','y botón']},['¿Cuál va','con vos?'],['mag','krups','dedica']],
+ [['¿La 1, la 2','o la 3?'],{mag:['1'],dedica:['2'],krups:['3']},['¿Cuál es','la tuya?'],['mag','dedica','krups']]][HK]||[];
+const trio=(by,k,t)=>{const o=TRES[3],a={mag:36,dedica:30.4,krups:33},x=[205,545,870];const an={mag:27,dedica:15.5,krups:22.5},tot=o.reduce((z,m)=>z+an[m],0)+4;let z=(1080-tot*k)/2,h='';o.forEach((m,i)=>{const p=eo((t+.2-i*.1)/.5);h+=maqM(m,z+an[m]*k/2,by+(1-p)*60,a[m]*k);z+=(an[m]+2)*k});return h};
+const tres=t=>{const fa=['rob','sal','tra','azu','rob'],fb=['lec','pis','oli','lec','pis'],P=A?fa:fb,B0=1.9,D=1.75;
+ if(t<B0){const f=P[HK];return fondo(f,t)+T(TRES[0],280,tin(f),240,`transform:scale(${1+.04*(1-eo(t/.5))})`)+trio(PISO+20,14.6,t+.5)}
+ const u=t-B0,i=Math.floor(u/D);
+ if(i<3){const w=u-i*D,m=TRES[3][i],f=P[(HK+i+1)%5],c=tin(f),ls=TRES[1][m],num=HK==4,cm=HK==2,y=num?170:220,mx=num?330:ls.length>1?195:240,h=alto(ls,mx),p=eo((w+.1)/.5);
+  return fondo(f,w)+T(ls,y,c,mx,en(w,-.12))+S(cm?'de ancho':MOS[m],y+h+22,c,cm?66:52,en(w,.02,20))+maqM(m,540,PISO+20+(1-p)*60,Math.min(m=='dedica'?960:m=='mag'?860:1000,(PISO+20-(y+h+110))*(m=='mag'?.88:1))*(1+.012*w))+(cm?S(MOS[m],1555,A?(f=='sal'?C:V):c,50,en(w,.1,20)):'')}
+ const w=u-3*D,f=A?'azu':'oli',c=tin(f),p=eo(w/.6);return fondo(f,w)+T(TRES[2],220,c,220,en(w,.05))+trio(PISO,14.6,w)+S('Contestá 4 preguntas y sabelo.<br>El link está en la bio.',1540,A?V:c,50,en(w,.4,20))};
+
+const IDEAS={tres:[tres,9.35],cual:[cual,10],caps:[caps,7.4],grano:[grano,8.7],antes:[antes,7.4],frena:[frena,9.4]};
 window.DUR=IDEAS[IDEA][1];
 window.seek=t=>{R.innerHTML=IDEAS[IDEA][0](t);if(IDEA=='caps')pinta(t)};
 window.listo=(async()=>{await document.fonts.load('700 40px I');await document.fonts.load('500 40px I');

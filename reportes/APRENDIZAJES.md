@@ -130,3 +130,5 @@ de acá.
 
 - **30/12, reels de prueba (pedido de Lucas: "5 reels con 10 variantes cada idea… subir muchísimos"):** 50 videos en `assets/img/ig/prueba/`, motor en `instagram/prueba/`. Cada idea = 5 arranques × 2 estilos (a = cocina real, b = verdes y crema), para saber qué arranque y qué estilo retienen. Textos y orden de subida en `marketing/REELS-DE-PRUEBA-50.md`. Temas elegidos por los datos de diciembre: "¿Cuál es tu preferido?" 496 vistas, 9 guardados, 13,1 s; la cuenta y cápsulas, unas 350.
 - **30/12:** 50 ideas nuevas en `marketing/IDEAS-50.md` (sin repetir las 33 ni enero).
+
+- **30/12, "reels con todos los modelos que tenemos" (Lucas):** 50 reels de prueba más: 20 Dedica, 20 Krups Roma, 10 con las tres (`marketing/REELS-DE-PRUEBA-MODELOS.md`). Dedica y Krups siguen sin stock: los textos no invitan a comprar. Subirlos lo decide Lucas.
