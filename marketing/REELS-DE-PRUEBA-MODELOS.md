@@ -2,7 +2,13 @@
 
 Pedido de Lucas: "reels con todos los modelos que tenemos". Se suman a los 50 de la Magnifica S (`REELS-DE-PRUEBA-50.md`): 20 de la Dedica, 20 de la Krups Roma y 10 con las tres juntas. **a** = cocina real, **b** = verdes y crema. Videos en `assets/img/ig/prueba/{dedica,krups,tres}/`.
 
-**Dedica y Krups figuran sin stock en el sitio.** Los textos no invitan a comprar. Si alguien pregunta: "Escribinos y te contamos qué hay disponible".
+**La Dedica y la Krups son a pedido** (Lucas, 30/12: "a pedido porque no tengo stock"). Se pueden subir. Nunca decir que hay stock ni dar una fecha de entrega.
+
+Respuesta para comentarios o mensajes:
+
+> ¡Hola! Esa la trabajamos a pedido. Escribime por WhatsApp y te paso el precio de hoy y cuánto demora.
+
+Los días 1 a 10 (Magnifica S) y 11 a 20 (estos) se pueden alternar: 1, 11, 2, 12, 3, 13…
 
 Hashtags: Dedica #cafeencasa #dedica #delonghi · Krups #cafeencasa #krups #cafeengrano · Las tres #cafeencasa #cafeengrano #espresso
 

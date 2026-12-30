@@ -33,7 +33,7 @@ tu cuenta.
 ## Reglas fijas (ganan sobre el pedido; si chocan, aplicá la regla y avisá)
 - Precios del sitio el mismo día (`assets/js/productos.js`). Todo precio dice cómo pagar (20% OFF por
   transferencia o efectivo, o cuotas sin interés en Mercado Libre; no se combinan).
-- Solo modelos con stock (hoy no la Krups Roma). Nunca "garantía oficial", "servicio técnico", "sellada de
+- Magnifica S: en mano. Dedica y Krups Roma: a pedido (Lucas, 30/12); se pueden mostrar, sin decir que hay stock ni prometer fecha. Nunca "garantía oficial", "servicio técnico", "sellada de
   fábrica" ni fechas de entrega prometidas.
 - Una pieza de feed por día como máximo; fin de semana solo historias.
 - Links de la bio y de los textos con UTM (`?utm_source=instagram&utm_medium=<formato>&utm_campaign=<pieza>`).
