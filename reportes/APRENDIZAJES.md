@@ -125,3 +125,5 @@ de acá.
 
 - **28/12, historias A y B:** las de foto a pantalla completa le gustaron a Lucas; algunos textos le quedaron muy grandes. Opción A = `historias/enero-fotos/` (título gigante); opción B = `historias/enero-b/` (mismas fotos, letra más chica, frase con idea). Falta que elija. Su Magnifica S tiene los botones **negros**; las fotos los muestran plateados. Dijo que en las historias lo deja pasar.
 - **28/12, historias, decisión de Lucas:** mezclar letra grande y letra chica en la misma tanda. Las definitivas están en `historias/enero-final/`.
+
+- **30/12, banco de 33 ideas (canal agente-marketing, pedido de Lucas):** tanda 1 = ideas 3, 6, 8, 9, 10, 11, 13, 21, 25 y 26, en `assets/img/ig/ideas-1/`, textos en `CAPTIONS-IDEAS-1.md`. Sin programar. La 4 y la 16 esperan material real; la 19 ya sale el 20/1 (Dos a la vez). Corrección con el manual: descalcificar lleva unos 30 min más el enjuague, no 5.
