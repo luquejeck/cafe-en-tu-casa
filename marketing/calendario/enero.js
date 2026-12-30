@@ -81,7 +81,7 @@ window.ENERO = {
    "titulo": "¿Cuántos cafés tomaste en 2026?",
    "archivo": "12-31-n1231-tu-2026-en-cafes",
    "semana": 13,
-   "texto": "Con dos por día, tu 2026 tuvo unos 730 cafés. ☕ Los mejores, acompañados.\n\n¡Feliz 2027 de parte de Café en tu Casa!\n\nMandáselo a tu compañía de café.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "¿Vos fuiste de uno, de dos o de perder la cuenta? ☕\n\nUno por día: 365 en el año. Dos: unos 730.\n\nLos mejores, acompañados: mandáselo a tu compañía de café.\n\n¡Feliz 2027 de parte de Café en tu Casa!\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [],
    "video": {

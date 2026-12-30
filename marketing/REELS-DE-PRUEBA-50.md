@@ -5,7 +5,7 @@ Usar el mismo texto en las versiones a y b, para que solo cambie el estilo. Hash
 
 ## Orden para subir
 
-Cinco por día, uno de cada idea, durante diez días. Anotar a las 72 h: vistas, tiempo medio y compartidos.
+Cinco por día, uno de cada idea, durante diez días. Si no llegás a cinco, primero `cual` y `antes`, y `frena` después del lunes 4/1. Anotar a las 72 h: vistas, tiempo medio y compartidos.
 
 | Día | Versión |
 |---|---|
@@ -26,11 +26,11 @@ Cinco por día, uno de cada idea, durante diez días. Anotar a las 72 h: vistas,
 
 | N.º | Arranque | Texto |
 |---|---|---|
-| 1 | ¿Cuál sos? | ¿Cuál sos? Decime en los comentarios. |
+| 1 | ¿Cuál sos? | ¿Cuál sos? Mandáselo a alguien y que te diga si acertaste. |
 | 2 | Elegí uno para siempre | Uno solo, para siempre. ¿Con cuál te quedás? |
 | 3 | ¿Cuál pide tu pareja? | Mandáselo a tu pareja y fijate si acertaste. |
 | 4 | Tu café habla de vos | Tu café habla de vos. ¿Le pegó? |
-| 5 | ¿1, 2, 3, 4 o 5? | Dejá tu número en los comentarios. |
+| 5 | ¿1, 2, 3, 4 o 5? | ¿Cuál es el tuyo? Mandáselo a tu familia y que cada uno elija. |
 
 ### Un año de cápsulas (`caps`)
 

@@ -68,7 +68,7 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
   <p class="lead">Qué cambió el equipo en lo programado y cómo quedó cada placa. Lo nuevo va arriba; cada mesa suma una entrada.</p>
   <div class="cifras" id="cifras"></div>
   <section class="creditos" aria-label="Créditos de Metricool en enero">
-    <h2>Enero: 10 de 20 créditos</h2>
+    <h2>Enero: 20 de 20 créditos</h2>
     <p>Tope duro, no se compran. Diciembre está completo.</p>
     <div class="tira" id="tira"></div>
     <div class="leyenda"><span><i style="background:var(--oliva)"></i>Programada</span><span><i style="background:var(--gris)"></i>Libre</span></div>
@@ -82,6 +82,10 @@ figcaption{font-size:13px;font-weight:600;color:var(--ink2);display:flex;justify
 <script>
 {
 const R = [
+  {fecha:'Miércoles 30/12', titulo:'Texto nuevo para el reel del 31', motivo:'Las dos piezas de la semana sumaron vistas, pero nadie comentó ni compartió. El texto ahora arranca con una pregunta. El video es el mismo.',
+   piezas:[
+    {dia:'Jue 31/12 · 11:00', nombre:'Reel "¿Cuántos cafés tomaste en 2026?"', estado:'Activa · texto corregido', sola:'img/d-3112.jpg', cambios:['<del>Con dos por día, tu 2026 tuvo unos 730 cafés.</del>','<ins>¿Vos fuiste de uno, de dos o de perder la cuenta? Uno por día: 365 en el año. Dos: unos 730.</ins>','No gasta créditos.']}
+   ]},
   {fecha:'Lunes 28/12', titulo:'Dos reels en 3D', motivo:'Los reels que había que subir a mano no aparecen publicados. La mesa propone que salgan solos por Metricool. Los dos están activos, con el OK de Lucas.',
    piezas:[
     {dia:'Sáb 2/1 · 18:00', nombre:'Reel "Pausá el video"', estado:'Activa · nueva', nueva:true, sola:'img/d-01-pausa.jpg', cambios:['Activada el 28/12 con el OK de Lucas. Usa 1 crédito de enero.']},
@@ -200,9 +204,9 @@ document.getElementById('registro').innerHTML=R.map(e=>`
   </section>`).join('');
 
 const todas=R.flatMap(e=>e.piezas);
-const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['10','créditos libres en enero']];
+const cif=[[todas.length,'piezas tocadas'],[todas.filter(p=>p.borrador).length,'a borrador'],[todas.filter(p=>p.pares||p.nueva).length,'con placas o videos nuevos'],['0','créditos libres en enero']];
 document.getElementById('cifras').innerHTML=cif.map(([n,t])=>`<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
 
-document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<10?'usado':''}" title="Crédito ${i+1}"></div>`).join('');
+document.getElementById('tira').innerHTML=Array.from({length:20},(_,i)=>`<div class="c ${i<20?'usado':''}" title="Crédito ${i+1}"></div>`).join('');
 }
 </script>

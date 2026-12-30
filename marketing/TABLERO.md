@@ -15,12 +15,10 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 **Por qué:** nada de lo que había que subir a mano aparece publicado después del 24/12.
 **Metas (analista):** 1.150 vistas · 816 a 818 seguidores · 3 guardados + compartidos · 25 cuentas que interactúan · iced latte 173 vistas · reels del 29 y 31, 272 a las 48 h · conseguir los números de WhatsApp y ventas.
 
-**Lucas, esta semana:** contestar las consultas; mandar un mensaje con 4 números; subir la historia del lunes.
+**Lucas, esta semana:** contestar las consultas; mandar un mensaje con 4 números; subir la historia del lunes (si no salió, sirve cualquier día mientras la máquina siga disponible). Las dos opcionales con sticker se sacaron el 30/12: Lucas pidió historias sin encuestas ni preguntas.
 | Día | Historia (desde la app, 0 créditos) | Archivo en `assets/img/ig/historias/finde/` |
 |---|---|---|
 | Lun 28, 20 h | "La Magnifica S ya está acá" + sticker de link a WhatsApp | `vie-25-stock.jpg` |
-| Mié 30, 20 h (opcional) | Sticker de preguntas | `sab-26-preguntas.jpg` |
-| Dom 3/1, 19 h (opcional) | Encuesta "Entra justo" / "Tengo que medir" | `dom-03-mesada.jpg` |
 
 **En Metricool (diciembre completo; enero 20 de 20 desde el 28/12: no entra nada más sin sacar algo):**
 | Fecha | Pieza | Estado |
@@ -28,7 +26,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Lun 28/12 10 h | Iced latte en 3 pasos (carrusel) | activa (id 484423800) |
 | Mar 29/12 10 h | Propósitos 2027 | borrador (id 478375446) |
 | Mar 29/12 18 h | Para dejar en 2026: las cápsulas (reel) | activa (id 484938313). No la cargó el equipo: no tocar |
-| Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa (id 484423964) |
+| Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa, texto nuevo el 30/12 (id 494978438) |
 | **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
 | Dom 3/1 11 h | Un día con la Magnifica S (carrusel) | activa (id 489992841) |
 | Mar 5/1 10 h | Café de cafetería, en tu cocina (carrusel) | activa (id 489991192) |
@@ -88,7 +86,7 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 | Idea | Formato | Pilar | Por qué podría salir de la burbuja |
 |---|---|---|---|
 | "La carta de casa": cinco cafés numerados para mandar al grupo familiar (mesa 28/12: **sí, en enero**) | Posteo | Comunidad | Se comparte solo: cada uno contesta con un número. |
-| Sitio: precio y "Consultanos por WhatsApp" en la portada; "Tengo una duda" junto a comprar (ventas 28/12) | Sitio | Ventas | Mirarlo en un celular el mié 30/12. Va con PR y el OK de Lucas. |
+| Sitio: precio y "Consultanos por WhatsApp" en la portada; "Tengo una duda" junto a comprar (ventas 28/12) | Sitio | Ventas | Visto el 30/12 a 390 px (copia local): la portada no muestra precio y WhatsApp es solo un ícono; la ficha no tiene "Tengo una duda". Espera el OK de Lucas para armarlo. |
 | DM a @dcocinas.arg, sin prestar la máquina (lun 11/1) | Colaboración | Crecimiento | Público de cocina. Lo manda Lucas. |
 | "Medí tu mesada" de nuevo, como reel normal y con la historia "¿Entra en tu mesada?" (`historias/finde/dom-03-mesada.jpg`) (crecimiento y comunidad 25/12) | Reel + historia | Producto | Fue el que menos se salteó de los dos del 23 (63 % contra 80 %), con muestra chica. Ojo: el 5/1 y el 14/1 tocan lo mismo. |
 | Un video de prueba en TikTok, si hay cuenta (crecimiento 25/12) | Reel ya hecho | Producto | Público nuevo sin gastar. Sin base: solo anotar. |
@@ -137,3 +135,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 21-23/12 (mié) | 815 | 0 | 622 (21 y 22/12; 23/12 sin cargar) | 249 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 261 vistas (1,5×); Traductor: 141 (0,8×) · reel de Lucas #1 sin salir a las 18:12 · ventas ML: ningún mail |
 | 21-25/12 (cierre vie) | 815 | 0 | 1.009 (21 al 24/12) | 482 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 294 (1,7×) · reels de producto del 23: 33 y 29 (¿de prueba?) · La mañana del 25: 61 a 26 h · ventas ML: ningún mail · resto sin dato |
 | 21-27/12 | 816 | +1 | 1.151 (21 al 26/12) | 601 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 312 (1,8×) · Traductor: 160 (0,9×) · La mañana del 25: 68 (0,25×) · nada a mano visible después del 24/12 · ventas ML: ningún mail · resto sin dato |
+| 28-30/12 (mié) | 816 | 0 | 773 (28 y 29/12; 30/12 sin cargar) | 393 (suma diaria) | sin dato | 0 | sin dato | Iced latte: 242 a ~56 h (1,3×, meta 173 cumplida) · Cápsulas (reel): 230 a ~24 h, 4,4 s · 8 cuentas que interactúan de 25 · sin historias registradas · ventas ML y WA: sin dato |

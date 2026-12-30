@@ -13,6 +13,7 @@
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 | 28/12 | Reposición de la Magnifica S: ¿cuánto cuesta otra y cuántos días tarda? | Averiguarlo ahora y encargar cuando se venda la única o haya 3 consultas reales en 14 días (umbral práctico, sin datos atrás) |
 | 28/12 | Reels a cámara (#1 y #2 no aparecen publicados) | Pausarlos sin fecha y seguir con los 3D, que no dependen de que se suban a mano |
+| 30/12 | Sitio: precio y WhatsApp en la portada, y "Tengo una duda" en la ficha de la Magnifica S | Armarlo y mostrarle la captura antes de publicar |
 
 ## Decisiones de Lucas
 
@@ -37,6 +38,22 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 30/12/2026 · Mesa del miércoles (seguimiento)
+**Números (30/12, 18:15; la cuenta llega al 29/12):** 773 vistas de las 1.150 de la meta, 816 seguidores (0 netos), 8 cuentas que interactúan de 25. Iced latte (28/12): 242 vistas a ~56 h, 1,3× la mediana de carruseles (180, N=11), meta de 173 cumplida. Cápsulas (reel, 29/12): 230 a ~24 h contra la vara de 272 a 48 h, 4,4 s de tiempo medio. En las dos, 0 guardados, 0 compartidos y 0 comentarios. Historias: ninguna registrada. WhatsApp y ventas: sin dato.
+**Lectura del gerente:** las vistas van bien; lo que falta es respuesta. Con una pieza por formato no se juzga ni el estilo ni el tema.
+**Programado del 31/12 al 12/1:** sin errores, precios, frases prohibidas ni modelos a pedido. Tres hashtags y etiqueta de IA en todas. Diciembre 20 de 20 y enero 20 de 20, según el planificador.
+
+| Propuesta | Quién | Crítica | Decisión |
+|---|---|---|---|
+| Texto nuevo para el reel del 31/12 | Creativo y comunidad | Todos a favor de cambiarlo. Comunidad retiró el suyo; creativo mezcló los dos. El analista prefería el de comunidad | **Sí**, la mezcla: "¿Vos fuiste de uno, de dos o de perder la cuenta?". Aplicado, 0 créditos |
+| Sacar las historias con sticker de hoy y del 3/1 | Comunidad | Todos a favor | **Sí**: Lucas pidió historias sin encuestas ni preguntas |
+| Reels de prueba: 2 por día y otro orden | Crecimiento | Creativo y comunidad: Lucas ya tiene un orden. Analista: sin datos que lo respalden. Crecimiento lo retira | **No se reordena.** Consejo: si no llega a cinco, primero "cual" y "antes" |
+| Dos textos de los reels de prueba "cual" | Crecimiento | Todos a favor; el analista ve respaldo parcial | **Sí**: ya no piden comentar |
+| Portada con precio y "Consultanos por WhatsApp"; "Tengo una duda" en la ficha | Ventas | Todos a favor, con el precio tomado del catálogo. Analista: que sume consultas, sin dato | **Sube a Lucas** |
+| Texto del 3/1 con "tocá Ver cafeteras" | Ventas | Creativo en contra: suena a instructivo. Falta confirmar a dónde lleva la bio | No |
+
+**Se mide:** jue 31/12, 18 h, Cápsulas a 48 h contra 272. Sáb 2/1 arranca E7 (se mide lun 4/1, 18 h).
 
 ### 28/12/2026 · Mesa completa del lunes
 **Números (21 al 26/12):** 1.151 vistas (1.009 la anterior), alcance 601 en suma diaria (537), 816 seguidores (+1), 1 guardado o compartido (2), 22 cuentas que interactuaron (28). Café para 15: 312 vistas (1,8× la base de 173). Traductor: 160 (0,9×). La mañana del 25: 68 vistas y 81 % la saltea (0,25× la base de 272). Ventas ML: ningún mail. WhatsApp, visitas ML e historias: sin dato.
