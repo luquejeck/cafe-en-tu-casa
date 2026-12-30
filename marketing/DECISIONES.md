@@ -13,12 +13,13 @@
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 | 28/12 | Reposición de la Magnifica S: ¿cuánto cuesta otra y cuántos días tarda? | Averiguarlo ahora y encargar cuando se venda la única o haya 3 consultas reales en 14 días (umbral práctico, sin datos atrás) |
 | 28/12 | Reels a cámara (#1 y #2 no aparecen publicados) | Pausarlos sin fecha y seguir con los 3D, que no dependen de que se suban a mano |
-| 30/12 | Sitio: precio y WhatsApp en la portada, y "Tengo una duda" en la ficha de la Magnifica S | Armarlo y mostrarle la captura antes de publicar |
+| 30/12 | Publicar los tres cambios del sitio (armados, captura mostrada) | Publicar |
 
 ## Decisiones de Lucas
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 30/12 | Sitio: precio y WhatsApp en la portada, y "Tengo una duda" en la ficha de la Magnifica S | "Los tres cambios" (contestado desde otra sesión). Armados en la rama de trabajo; falta su OK para publicar. |
 | 28/12 | Rediseño de enero con cocinas, verdes y crema, sin amarillo | "si, reemplaza, completa todo el cupo de publicaciones en enero" y un paquete de historias para subir a mano. Aplicado: ocho reemplazados, cuatro borradores viejos convertidos en su versión nueva y seis piezas nuevas. 20 de 20. Los originales están en `marketing/respaldos/`. |
 | 28/12 | Reels 3D "Pausá el video" y "60 granos" | "Me gustan, el segundo menos que el primero". El primero quedó activo (sáb 2/1, 18 h). Para el 9/1 eligió "¿Cuál es más fuerte?" ("me gusta mas ese"), también activo. |
 | 24/12 | ¿Hay una Magnifica S para vender antes del 5/1? | "Hay stock" y "ya la tengo, una unidad". Los ocho posteos de enero quedan como están. Dedica y Krups siguen sin stock. |

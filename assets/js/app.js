@@ -64,6 +64,11 @@ function pagosHTML(p) {
          data-evento="wa-comprar" data-producto="${p.id}">
         ${ICO.wa} Comprar por WhatsApp
       </a>
+      <a class="btn btn-fantasma btn-bloque pago-duda" href="${waDuda(p)}"
+         target="_blank" rel="noopener"
+         data-evento="wa-duda" data-producto="${p.id}">
+        Tengo una duda
+      </a>
     </article>
 
     <article class="pago">
@@ -122,6 +127,16 @@ function renderTiles(cont) {
       </div>
     </article>`;
   }).join('');
+}
+
+/* ---------- Precio en la portada ----------
+   Muestra el primer modelo en stock. Sin stock, queda oculto. */
+function renderHeroPrecio(el) {
+  const p = PRODUCTOS.find(x => x.stock);
+  if (!p) return;
+  el.href = P.url(p);
+  el.innerHTML = `<span>${P.nombre(p)}</span><b>${fmt(P.transferencia(p))}</b><span>por transferencia</span>`;
+  el.hidden = false;
 }
 
 /* ---------- Tabla comparativa ---------- */
@@ -436,6 +451,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const tiles = document.querySelector('[data-slot="tiles"]');
   if (tiles) renderTiles(tiles);
+
+  const heroPrecio = document.querySelector('[data-slot="hero-precio"]');
+  if (heroPrecio) renderHeroPrecio(heroPrecio);
 
   const comp = document.querySelector('[data-slot="comparativa"]');
   if (comp) renderComparativa(comp);

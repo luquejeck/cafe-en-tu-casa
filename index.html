@@ -85,9 +85,13 @@
       <p class="plomo">Café en grano, recién molido, con un botón.<span class="solo-compu"> Superautomáticas y espresso
       De'Longhi y Krups, con envío gratis a todo el país.</span></p>
 
+      <!-- El precio sale de productos.js; si no hay nada en stock, no se muestra -->
+      <a class="hero-precio" data-slot="hero-precio" hidden></a>
+
       <div class="hero-ctas">
         <a class="btn btn-primario btn-lg" href="#productos">Ver cafeteras</a>
-        <a class="enlace" href="#comprar">Cómo comprar y pagar</a>
+        <a class="btn btn-fantasma btn-lg" href="#" data-wa-general="Hola! Quiero hacer una consulta sobre las cafeteras."
+           target="_blank" rel="noopener" data-evento="wa-hero"><span data-ico="wa"></span> Consultanos por WhatsApp</a>
       </div>
 
       <div class="hero-sellos">

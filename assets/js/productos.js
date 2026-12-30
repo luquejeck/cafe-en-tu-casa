@@ -225,6 +225,8 @@ const waProducto = p => waLink(
   `${TIENDA.descuentoTransferencia * 100}% OFF (${fmt(P.transferencia(p))}). ¿Me pasás los datos?`
 );
 
+const waDuda = p => waLink(`Hola! Tengo una duda sobre la ${P.nombre(p)}.`);
+
 const waConsulta = p => waLink(p.aPedido
   ? `Hola! Me interesa la ${P.nombre(p)} a pedido. ¿Me pasás el precio y cuánto demora?`
   : `Hola! Vi que la ${P.nombre(p)} figura sin stock. ¿Cuándo vuelve a estar disponible?`
