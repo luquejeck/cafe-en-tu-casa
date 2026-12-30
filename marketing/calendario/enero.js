@@ -16,6 +16,22 @@ window.ENERO = {
   {
    "tema": "Cierre de enero",
    "bajada": "Lo simple de todos los días"
+  },
+  {
+   "tema": "Vuelta de las vacaciones",
+   "bajada": "Empieza febrero, tres o cuatro piezas por semana"
+  },
+  {
+   "tema": "Cómo lo toma cada uno",
+   "bajada": "Azúcar, taza y el que dice que no quiere"
+  },
+  {
+   "tema": "Trucos y dudas",
+   "bajada": "Con datos del manual"
+  },
+  {
+   "tema": "Cierre de febrero",
+   "bajada": "Quedan 7 lugares del mes para reels"
   }
  ],
  "piezas": [
@@ -182,23 +198,35 @@ window.ENERO = {
    "tapa": "media/n0105-cafe-de-cafeteria-en-tu-cocina-1.jpg"
   },
   {
-   "id": "n0107-tu-medida",
+   "id": "n0107-el-boton",
    "fecha": "2027-01-07",
    "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Tu medida",
-   "archivo": "01-07-n0107-tu-medida",
+   "tipo": "carrusel",
+   "titulo": "El botón que nadie toca",
+   "archivo": "01-07-n0107-el-boton",
    "semana": 14,
-   "texto": "¿Corto, largo, justo hasta el borde de tu taza? ☕\n\nMantenés apretado el botón, lo volvés a tocar cuando llega a tu medida y queda guardado.\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "La Magnifica S guarda tu medida. ☕\n\nMantené apretado el botón de esa taza y volvé a apretarlo cuando llega.\n\nMandáselo a quien tiene una.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0107-tu-medida-1.jpg",
-     "nombre": "01-07-n0107-tu-medida-01.jpg"
+     "src": "media/n0107-el-boton-1.jpg",
+     "nombre": "01-07-n0107-el-boton-01.jpg"
+    },
+    {
+     "src": "media/n0107-el-boton-2.jpg",
+     "nombre": "01-07-n0107-el-boton-02.jpg"
+    },
+    {
+     "src": "media/n0107-el-boton-3.jpg",
+     "nombre": "01-07-n0107-el-boton-03.jpg"
+    },
+    {
+     "src": "media/n0107-el-boton-4.jpg",
+     "nombre": "01-07-n0107-el-boton-04.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0107-tu-medida-1.jpg"
+   "tapa": "media/n0107-el-boton-1.jpg"
   },
   {
    "id": "n0108-sin-pantallas",
@@ -239,58 +267,70 @@ window.ENERO = {
    "tapa": "media/n0109-mas-fuerte-portada.jpg"
   },
   {
-   "id": "n0111-home-office",
+   "id": "n0111-trabajas-desde-casa",
    "fecha": "2027-01-11",
    "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Home office",
-   "archivo": "01-11-n0111-home-office",
+   "tipo": "carrusel",
+   "titulo": "Trabajás desde casa",
+   "archivo": "01-11-n0111-trabajas-desde-casa",
    "semana": 15,
-   "texto": "Lunes, reunión a las 10 y el café a dos pasos. ☕\n\nMandáselo a quien también trabaja desde casa. El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "El de las 9, el de las 11 y el de la reunión que podía ser un mail. ☕\n\n¿Cuántos van hoy? Mandáselo a quien también trabaja desde casa.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0111-home-office-1.jpg",
-     "nombre": "01-11-n0111-home-office-01.jpg"
+     "src": "media/n0111-trabajas-desde-casa-1.jpg",
+     "nombre": "01-11-n0111-trabajas-desde-casa-01.jpg"
+    },
+    {
+     "src": "media/n0111-trabajas-desde-casa-2.jpg",
+     "nombre": "01-11-n0111-trabajas-desde-casa-02.jpg"
+    },
+    {
+     "src": "media/n0111-trabajas-desde-casa-3.jpg",
+     "nombre": "01-11-n0111-trabajas-desde-casa-03.jpg"
+    },
+    {
+     "src": "media/n0111-trabajas-desde-casa-4.jpg",
+     "nombre": "01-11-n0111-trabajas-desde-casa-04.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0111-home-office-1.jpg"
+   "tapa": "media/n0111-trabajas-desde-casa-1.jpg"
   },
   {
-   "id": "n0112-donde-la-pondrias",
+   "id": "n0112-cuatro-cocinas",
    "fecha": "2027-01-12",
    "hora": "10:00",
    "tipo": "carrusel",
    "titulo": "¿Dónde la pondrías?",
-   "archivo": "01-12-n0112-donde-la-pondrias",
+   "archivo": "01-12-n0112-cuatro-cocinas",
    "semana": 15,
-   "texto": "Cocina, escritorio o comedor. Son 24 cm de ancho: medí y contanos dónde la pondrías. ☕\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Cuatro cocinas y una cafetera. ¿1, 2, 3 o 4? ☕\n\nSon 24 cm de ancho. El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0112-donde-la-pondrias-1.jpg",
-     "nombre": "01-12-n0112-donde-la-pondrias-01.jpg"
+     "src": "media/n0112-cuatro-cocinas-1.jpg",
+     "nombre": "01-12-n0112-cuatro-cocinas-01.jpg"
     },
     {
-     "src": "media/n0112-donde-la-pondrias-2.jpg",
-     "nombre": "01-12-n0112-donde-la-pondrias-02.jpg"
+     "src": "media/n0112-cuatro-cocinas-2.jpg",
+     "nombre": "01-12-n0112-cuatro-cocinas-02.jpg"
     },
     {
-     "src": "media/n0112-donde-la-pondrias-3.jpg",
-     "nombre": "01-12-n0112-donde-la-pondrias-03.jpg"
+     "src": "media/n0112-cuatro-cocinas-3.jpg",
+     "nombre": "01-12-n0112-cuatro-cocinas-03.jpg"
     },
     {
-     "src": "media/n0112-donde-la-pondrias-4.jpg",
-     "nombre": "01-12-n0112-donde-la-pondrias-04.jpg"
+     "src": "media/n0112-cuatro-cocinas-4.jpg",
+     "nombre": "01-12-n0112-cuatro-cocinas-04.jpg"
     },
     {
-     "src": "media/n0112-donde-la-pondrias-5.jpg",
-     "nombre": "01-12-n0112-donde-la-pondrias-05.jpg"
+     "src": "media/n0112-cuatro-cocinas-5.jpg",
+     "nombre": "01-12-n0112-cuatro-cocinas-05.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0112-donde-la-pondrias-1.jpg"
+   "tapa": "media/n0112-cuatro-cocinas-1.jpg"
   },
   {
    "id": "n0114-5-cosas-del-manual-que-casi-nadie-lee",
@@ -386,23 +426,35 @@ window.ENERO = {
    "tapa": "media/n0117-4-mitos-del-cafe-1.jpg"
   },
   {
-   "id": "n0119-todos-tus-cafes",
+   "id": "n0119-arma-tu-desayuno",
    "fecha": "2027-01-19",
    "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Todos tus cafés",
-   "archivo": "01-19-n0119-todos-tus-cafes",
+   "tipo": "carrusel",
+   "titulo": "Armá tu desayuno",
+   "archivo": "01-19-n0119-arma-tu-desayuno",
    "semana": 16,
-   "texto": "Espresso, cortado, capuchino o latte. ☕\n\nEl café lo hace la máquina; la leche la espumás vos con el vaporizador.\n\n¿Cuál es el tuyo? El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Un café y algo para acompañar. ¿Cuál es el tuyo? ☕\n\nEl café lo hace la máquina; la leche la espumás vos.\n\nMandáselo a quien desayuna con vos.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0119-todos-tus-cafes-1.jpg",
-     "nombre": "01-19-n0119-todos-tus-cafes-01.jpg"
+     "src": "media/n0119-arma-tu-desayuno-1.jpg",
+     "nombre": "01-19-n0119-arma-tu-desayuno-01.jpg"
+    },
+    {
+     "src": "media/n0119-arma-tu-desayuno-2.jpg",
+     "nombre": "01-19-n0119-arma-tu-desayuno-02.jpg"
+    },
+    {
+     "src": "media/n0119-arma-tu-desayuno-3.jpg",
+     "nombre": "01-19-n0119-arma-tu-desayuno-03.jpg"
+    },
+    {
+     "src": "media/n0119-arma-tu-desayuno-4.jpg",
+     "nombre": "01-19-n0119-arma-tu-desayuno-04.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0119-todos-tus-cafes-1.jpg"
+   "tapa": "media/n0119-arma-tu-desayuno-1.jpg"
   },
   {
    "id": "n0120-dos-a-la-vez",
@@ -424,35 +476,35 @@ window.ENERO = {
    "tapa": "media/n0120-dos-a-la-vez-1.jpg"
   },
   {
-   "id": "n0121-espuma-como-la-del-bar",
+   "id": "n0121-capuchino-en-3-pasos",
    "fecha": "2027-01-21",
    "hora": "10:00",
    "tipo": "carrusel",
-   "titulo": "Espuma como la del bar",
-   "archivo": "01-21-n0121-espuma-como-la-del-bar",
+   "titulo": "Capuchino en 3 pasos",
+   "archivo": "01-21-n0121-capuchino-en-3-pasos",
    "semana": 16,
-   "texto": "Leche fría, jarra grande y sin apuro. Así sale la espuma en casa. ☕\n\nMandáselo a quien pide capuchino siempre.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Unos 100 g de leche fría, vapor (3 minutos como máximo) y café. ☕\n\nMandáselo a quien lo pide siempre afuera.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0121-espuma-como-la-del-bar-1.jpg",
-     "nombre": "01-21-n0121-espuma-como-la-del-bar-01.jpg"
+     "src": "media/n0121-capuchino-en-3-pasos-1.jpg",
+     "nombre": "01-21-n0121-capuchino-en-3-pasos-01.jpg"
     },
     {
-     "src": "media/n0121-espuma-como-la-del-bar-2.jpg",
-     "nombre": "01-21-n0121-espuma-como-la-del-bar-02.jpg"
+     "src": "media/n0121-capuchino-en-3-pasos-2.jpg",
+     "nombre": "01-21-n0121-capuchino-en-3-pasos-02.jpg"
     },
     {
-     "src": "media/n0121-espuma-como-la-del-bar-3.jpg",
-     "nombre": "01-21-n0121-espuma-como-la-del-bar-03.jpg"
+     "src": "media/n0121-capuchino-en-3-pasos-3.jpg",
+     "nombre": "01-21-n0121-capuchino-en-3-pasos-03.jpg"
     },
     {
-     "src": "media/n0121-espuma-como-la-del-bar-4.jpg",
-     "nombre": "01-21-n0121-espuma-como-la-del-bar-04.jpg"
+     "src": "media/n0121-capuchino-en-3-pasos-4.jpg",
+     "nombre": "01-21-n0121-capuchino-en-3-pasos-04.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0121-espuma-como-la-del-bar-1.jpg"
+   "tapa": "media/n0121-capuchino-en-3-pasos-1.jpg"
   },
   {
    "id": "n0123-capsula-o-grano",
@@ -486,42 +538,70 @@ window.ENERO = {
    "tapa": "media/n0123-capsula-o-grano-1.jpg"
   },
   {
-   "id": "n0125-todo-en-una",
+   "id": "n0125-el-mundial-del-cafe",
    "fecha": "2027-01-25",
    "hora": "10:00",
-   "tipo": "post",
-   "titulo": "Todo en una",
-   "archivo": "01-25-n0125-todo-en-una",
+   "tipo": "carrusel",
+   "titulo": "El mundial del café",
+   "archivo": "01-25-n0125-el-mundial-del-cafe",
    "semana": 17,
-   "texto": "Muele el grano, hace el café y tiene vaporizador para que espumes la leche. ☕\n\n13 moliendas, dos cafés a la vez, 1,8 litros de agua y 250 g de granos.\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Tres partidos y un solo campeón. ☕\n\n¿Quién gana en tu casa? Mandáselo a quien va a votar al revés que vos.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0125-todo-en-una-1.jpg",
-     "nombre": "01-25-n0125-todo-en-una-01.jpg"
+     "src": "media/n0125-el-mundial-del-cafe-1.jpg",
+     "nombre": "01-25-n0125-el-mundial-del-cafe-01.jpg"
+    },
+    {
+     "src": "media/n0125-el-mundial-del-cafe-2.jpg",
+     "nombre": "01-25-n0125-el-mundial-del-cafe-02.jpg"
+    },
+    {
+     "src": "media/n0125-el-mundial-del-cafe-3.jpg",
+     "nombre": "01-25-n0125-el-mundial-del-cafe-03.jpg"
+    },
+    {
+     "src": "media/n0125-el-mundial-del-cafe-4.jpg",
+     "nombre": "01-25-n0125-el-mundial-del-cafe-04.jpg"
+    },
+    {
+     "src": "media/n0125-el-mundial-del-cafe-5.jpg",
+     "nombre": "01-25-n0125-el-mundial-del-cafe-05.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0125-todo-en-una-1.jpg"
+   "tapa": "media/n0125-el-mundial-del-cafe-1.jpg"
   },
   {
-   "id": "n0126-torrado-en-esta-maquina-no",
+   "id": "n0126-este-grano-no",
    "fecha": "2027-01-26",
    "hora": "10:00",
-   "tipo": "post",
-   "titulo": "¿Torrado? En esta máquina, no",
-   "archivo": "01-26-n0126-torrado-en-esta-maquina-no",
+   "tipo": "carrusel",
+   "titulo": "Este grano no",
+   "archivo": "01-26-n0126-este-grano-no",
    "semana": 17,
-   "texto": "El café torrado se tuesta con azúcar. En un molinillo se pega y lo puede dañar. ☕\n\nPara estas máquinas, buscá en el paquete que diga \"tostado natural\".\n\nMandáselo a quien compra café en grano.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "El café con caramelo o confitado se pega en el molinillo y lo daña. ☕\n\nMirá el paquete antes de llenar la tolva.\n\nMandáselo a quien compra café en grano.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0126-torrado-en-esta-maquina-no-1.jpg",
-     "nombre": "01-26-n0126-torrado-en-esta-maquina-no-01.jpg"
+     "src": "media/n0126-este-grano-no-1.jpg",
+     "nombre": "01-26-n0126-este-grano-no-01.jpg"
+    },
+    {
+     "src": "media/n0126-este-grano-no-2.jpg",
+     "nombre": "01-26-n0126-este-grano-no-02.jpg"
+    },
+    {
+     "src": "media/n0126-este-grano-no-3.jpg",
+     "nombre": "01-26-n0126-este-grano-no-03.jpg"
+    },
+    {
+     "src": "media/n0126-este-grano-no-4.jpg",
+     "nombre": "01-26-n0126-este-grano-no-04.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0126-torrado-en-esta-maquina-no-1.jpg"
+   "tapa": "media/n0126-este-grano-no-1.jpg"
   },
   {
    "id": "n0128-cuidarla-es-facil",
@@ -559,23 +639,27 @@ window.ENERO = {
    "tapa": "media/n0128-cuidarla-es-facil-1.jpg"
   },
   {
-   "id": "n0130-grano-o-molido",
+   "id": "n0130-tambien-acepta-molido",
    "fecha": "2027-01-30",
    "hora": "11:00",
-   "tipo": "post",
-   "titulo": "Grano o molido",
-   "archivo": "01-30-n0130-grano-o-molido",
+   "tipo": "carrusel",
+   "titulo": "También acepta molido",
+   "archivo": "01-30-n0130-tambien-acepta-molido",
    "semana": 17,
-   "texto": "En grano o ya molido: usás el café que más te gusta. ☕\n\n¿Qué hay hoy en tu alacena?\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Para la visita que pide descafeinado. ☕\n\nUn medidor raso, de a una taza y con la máquina prendida.\n\n¿Quién lo pide en tu casa?\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
-     "src": "media/n0130-grano-o-molido-1.jpg",
-     "nombre": "01-30-n0130-grano-o-molido-01.jpg"
+     "src": "media/n0130-tambien-acepta-molido-1.jpg",
+     "nombre": "01-30-n0130-tambien-acepta-molido-01.jpg"
+    },
+    {
+     "src": "media/n0130-tambien-acepta-molido-2.jpg",
+     "nombre": "01-30-n0130-tambien-acepta-molido-02.jpg"
     }
    ],
    "video": null,
-   "tapa": "media/n0130-grano-o-molido-1.jpg"
+   "tapa": "media/n0130-tambien-acepta-molido-1.jpg"
   },
   {
    "id": "n0131-lo-del-bar-en-casa",
@@ -611,6 +695,317 @@ window.ENERO = {
    ],
    "video": null,
    "tapa": "media/n0131-lo-del-bar-en-casa-1.jpg"
+  },
+  {
+   "id": "n0201-volviste",
+   "fecha": "2027-02-01",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "Volviste",
+   "archivo": "02-01-n0201-volviste",
+   "semana": 18,
+   "texto": "La valija puede esperar. ☕\n\nMandáselo a quien vuelve hoy de las vacaciones.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0201-volviste-1.jpg",
+     "nombre": "02-01-n0201-volviste-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0201-volviste-1.jpg"
+  },
+  {
+   "id": "n0203-gira-la-perilla",
+   "fecha": "2027-02-03",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "Girá la perilla",
+   "archivo": "02-03-n0203-gira-la-perilla",
+   "semana": 18,
+   "texto": "De extra suave a extra fuerte: la perilla cambia cuánto grano muele para tu taza. ☕\n\n¿Dónde la dejás?\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0203-gira-la-perilla-1.jpg",
+     "nombre": "02-03-n0203-gira-la-perilla-01.jpg"
+    },
+    {
+     "src": "media/n0203-gira-la-perilla-2.jpg",
+     "nombre": "02-03-n0203-gira-la-perilla-02.jpg"
+    },
+    {
+     "src": "media/n0203-gira-la-perilla-3.jpg",
+     "nombre": "02-03-n0203-gira-la-perilla-03.jpg"
+    },
+    {
+     "src": "media/n0203-gira-la-perilla-4.jpg",
+     "nombre": "02-03-n0203-gira-la-perilla-04.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0203-gira-la-perilla-1.jpg"
+  },
+  {
+   "id": "n0205-cafe-con-leche",
+   "fecha": "2027-02-05",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "¿Café con leche o leche con café?",
+   "archivo": "02-05-n0205-cafe-con-leche",
+   "semana": 18,
+   "texto": "Parece lo mismo y no lo es. ☕\n\n¿De qué lado estás? Mandáselo a quien está del otro.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0205-cafe-con-leche-1.jpg",
+     "nombre": "02-05-n0205-cafe-con-leche-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0205-cafe-con-leche-1.jpg"
+  },
+  {
+   "id": "n0207-domingo",
+   "fecha": "2027-02-07",
+   "hora": "11:00",
+   "tipo": "post",
+   "titulo": "Domingo",
+   "archivo": "02-07-n0207-domingo",
+   "semana": 18,
+   "texto": "Sin despertador y sin apuro. ☕\n\nMandáselo a quien te hace el café.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0207-domingo-1.jpg",
+     "nombre": "02-07-n0207-domingo-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0207-domingo-1.jpg"
+  },
+  {
+   "id": "n0209-con-azucar",
+   "fecha": "2027-02-09",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "¿Con azúcar?",
+   "archivo": "02-09-n0209-con-azucar",
+   "semana": 19,
+   "texto": "Nada, media o no me juzgues. ☕\n\nMandáselo a quien le pone tres.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0209-con-azucar-1.jpg",
+     "nombre": "02-09-n0209-con-azucar-01.jpg"
+    },
+    {
+     "src": "media/n0209-con-azucar-2.jpg",
+     "nombre": "02-09-n0209-con-azucar-02.jpg"
+    },
+    {
+     "src": "media/n0209-con-azucar-3.jpg",
+     "nombre": "02-09-n0209-con-azucar-03.jpg"
+    },
+    {
+     "src": "media/n0209-con-azucar-4.jpg",
+     "nombre": "02-09-n0209-con-azucar-04.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0209-con-azucar-1.jpg"
+  },
+  {
+   "id": "n0211-yo-no-quiero",
+   "fecha": "2027-02-11",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "“Yo no quiero”",
+   "archivo": "02-11-n0211-yo-no-quiero",
+   "semana": 19,
+   "texto": "Y te toma la mitad. ☕\n\nMandáselo, va a saber por qué.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0211-yo-no-quiero-1.jpg",
+     "nombre": "02-11-n0211-yo-no-quiero-01.jpg"
+    },
+    {
+     "src": "media/n0211-yo-no-quiero-2.jpg",
+     "nombre": "02-11-n0211-yo-no-quiero-02.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0211-yo-no-quiero-1.jpg"
+  },
+  {
+   "id": "n0213-taza-vaso-o-jarrito",
+   "fecha": "2027-02-13",
+   "hora": "11:00",
+   "tipo": "post",
+   "titulo": "¿Taza, vaso o jarrito?",
+   "archivo": "02-13-n0213-taza-vaso-o-jarrito",
+   "semana": 19,
+   "texto": "Todos tenemos uno preferido. ☕\n\n¿Cuál es el tuyo?\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0213-taza-vaso-o-jarrito-1.jpg",
+     "nombre": "02-13-n0213-taza-vaso-o-jarrito-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0213-taza-vaso-o-jarrito-1.jpg"
+  },
+  {
+   "id": "n0216-gotea-o-sale-volando",
+   "fecha": "2027-02-16",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "¿Gotea o sale volando?",
+   "archivo": "02-16-n0216-gotea-o-sale-volando",
+   "semana": 20,
+   "texto": "Si gotea, molienda más gruesa. Si sale con poca crema, más fina. ☕\n\nSiempre de a un punto y mientras muele.\n\nMandáselo a quien tiene una.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0216-gotea-o-sale-volando-1.jpg",
+     "nombre": "02-16-n0216-gotea-o-sale-volando-01.jpg"
+    },
+    {
+     "src": "media/n0216-gotea-o-sale-volando-2.jpg",
+     "nombre": "02-16-n0216-gotea-o-sale-volando-02.jpg"
+    },
+    {
+     "src": "media/n0216-gotea-o-sale-volando-3.jpg",
+     "nombre": "02-16-n0216-gotea-o-sale-volando-03.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0216-gotea-o-sale-volando-1.jpg"
+  },
+  {
+   "id": "n0218-cinco-dudas",
+   "fecha": "2027-02-18",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "Cinco dudas antes de comprarla",
+   "archivo": "02-18-n0218-cinco-dudas",
+   "semana": 20,
+   "texto": "Las cinco que más conviene sacarse antes de comprarla. ☕\n\n¿Te quedó otra? Escribinos y te contamos qué hay disponible.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0218-cinco-dudas-1.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-01.jpg"
+    },
+    {
+     "src": "media/n0218-cinco-dudas-2.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-02.jpg"
+    },
+    {
+     "src": "media/n0218-cinco-dudas-3.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-03.jpg"
+    },
+    {
+     "src": "media/n0218-cinco-dudas-4.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-04.jpg"
+    },
+    {
+     "src": "media/n0218-cinco-dudas-5.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-05.jpg"
+    },
+    {
+     "src": "media/n0218-cinco-dudas-6.jpg",
+     "nombre": "02-18-n0218-cinco-dudas-06.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0218-cinco-dudas-1.jpg"
+  },
+  {
+   "id": "n0220-leche-de-la-heladera",
+   "fecha": "2027-02-20",
+   "hora": "11:00",
+   "tipo": "carrusel",
+   "titulo": "Leche de la heladera",
+   "archivo": "02-20-n0220-leche-de-la-heladera",
+   "semana": 20,
+   "texto": "Fría y descremada o semi: con el vapor crece al doble, y puede llegar al triple. ☕\n\nMandáselo a quien ama la espuma.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0220-leche-de-la-heladera-1.jpg",
+     "nombre": "02-20-n0220-leche-de-la-heladera-01.jpg"
+    },
+    {
+     "src": "media/n0220-leche-de-la-heladera-2.jpg",
+     "nombre": "02-20-n0220-leche-de-la-heladera-02.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0220-leche-de-la-heladera-1.jpg"
+  },
+  {
+   "id": "n0222-el-ultimo-cafe",
+   "fecha": "2027-02-22",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "¿A qué hora el último café?",
+   "archivo": "02-22-n0222-el-ultimo-cafe",
+   "semana": 21,
+   "texto": "Hay quien corta a las cuatro y quien toma después de cenar. ☕\n\n¿Vos?\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0222-el-ultimo-cafe-1.jpg",
+     "nombre": "02-22-n0222-el-ultimo-cafe-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0222-el-ultimo-cafe-1.jpg"
+  },
+  {
+   "id": "n0224-cinco-minutos",
+   "fecha": "2027-02-24",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "“Cinco minutos y me voy”",
+   "archivo": "02-24-n0224-cinco-minutos",
+   "semana": 21,
+   "texto": "Dos horas y unos cuantos cafés después. ☕\n\n¿Quién es en tu familia? Mandáselo.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0224-cinco-minutos-1.jpg",
+     "nombre": "02-24-n0224-cinco-minutos-01.jpg"
+    },
+    {
+     "src": "media/n0224-cinco-minutos-2.jpg",
+     "nombre": "02-24-n0224-cinco-minutos-02.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0224-cinco-minutos-1.jpg"
+  },
+  {
+   "id": "n0226-cual-toca-hoy",
+   "fecha": "2027-02-26",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "¿Cuál toca hoy?",
+   "archivo": "02-26-n0226-cual-toca-hoy",
+   "semana": 21,
+   "texto": "Uno para cada día. ☕\n\n¿Cuál cambiarías?\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0226-cual-toca-hoy-1.jpg",
+     "nombre": "02-26-n0226-cual-toca-hoy-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0226-cual-toca-hoy-1.jpg"
   }
  ]
 };

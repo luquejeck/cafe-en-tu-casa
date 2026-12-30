@@ -19,6 +19,7 @@
 
 | Fecha | Decisión | Respuesta |
 |---|---|---|
+| 30/12 | Cargar los posteos nuevos en Metricool | "Subir los nuevos posteos y reemplazar los que creas necesarios". Aplicado: ocho reemplazados en enero (7, 11, 12, 19, 21, 25, 26 y 30/1; sigue en 20 de 20) y trece en febrero (13 de 20). Las versiones viejas están en `respaldos/enero-reemplazadas-2026-12-30.json`. |
 | 30/12 | Sitio: precio y WhatsApp en la portada, y "Tengo una duda" en la ficha de la Magnifica S | "Los tres cambios" (contestado desde otra sesión). Armados en la rama de trabajo; falta su OK para publicar. |
 | 28/12 | Rediseño de enero con cocinas, verdes y crema, sin amarillo | "si, reemplaza, completa todo el cupo de publicaciones en enero" y un paquete de historias para subir a mano. Aplicado: ocho reemplazados, cuatro borradores viejos convertidos en su versión nueva y seis piezas nuevas. 20 de 20. Los originales están en `marketing/respaldos/`. |
 | 28/12 | Reels 3D "Pausá el video" y "60 granos" | "Me gustan, el segundo menos que el primero". El primero quedó activo (sáb 2/1, 18 h). Para el 9/1 eligió "¿Cuál es más fuerte?" ("me gusta mas ese"), también activo. |

@@ -30,24 +30,44 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
 | Dom 3/1 11 h | Un día con la Magnifica S (carrusel) | activa (id 489992841) |
 | Mar 5/1 10 h | Café de cafetería, en tu cocina (carrusel) | activa (id 489991192) |
-| Jue 7/1 10 h | Tu medida (post) | activa (id 489991223) |
+| Jue 7/1 10 h | El botón que nadie toca (idea 08) | activa (id 495183418) |
 | Vie 8/1 10 h | Sin pantallas (post) | activa (id 489992966) |
 | Sáb 9/1 18 h | ¿Cuál es más fuerte? (reel) | activa (id 489837588) |
-| Lun 11/1 10 h | Home office (post) | activa (id 489992987) |
-| Mar 12/1 10 h | ¿Dónde la pondrías? (carrusel) | activa (id 489991304) |
+| Lun 11/1 10 h | Trabajás desde casa (idea 32) | activa (id 495184281) |
+| Mar 12/1 10 h | ¿Dónde la pondrías? (idea 25) | activa (id 495184304) |
 | Jue 14/1 10 h | 5 cosas del manual que casi nadie lee (carrusel) | activa (id 489991345) |
 | Sáb 16/1 18 h | Un grano, 13 formas de molerlo (reel) | activa (id 489993017) |
 | Dom 17/1 11 h | 4 mitos del café (carrusel) | activa (id 489992871) |
-| Mar 19/1 10 h | Todos tus cafés (post) | activa (id 489991371) |
+| Mar 19/1 10 h | Armá tu desayuno (idea 01) | activa (id 495184324) |
 | Mié 20/1 10 h | Dos a la vez (post) | activa (id 489993036) |
-| Jue 21/1 10 h | Espuma como la del bar (carrusel) | activa (id 489991407) |
+| Jue 21/1 10 h | Capuchino en 3 pasos (idea 16) | activa (id 495184342) |
 | Sáb 23/1 11 h | ¿Cápsula o grano? (carrusel) | activa (id 489992903) |
-| Lun 25/1 10 h | Todo en una (post) | activa (id 489994231) |
-| Mar 26/1 10 h | ¿Torrado? En esta máquina, no (post) | activa (id 489991442) |
+| Lun 25/1 10 h | El mundial del café (idea 04) | activa (id 495184363) |
+| Mar 26/1 10 h | Este grano no (idea 11) | activa (id 495184384) |
 | Jue 28/1 10 h | Cuidarla es fácil (carrusel) | activa (id 489991478) |
-| Sáb 30/1 11 h | Grano o molido (post) | activa (id 489993094) |
+| Sáb 30/1 11 h | También acepta molido (idea 14) | activa (id 495184397) |
 | Dom 31/1 11 h | Lo del bar, en casa (carrusel) | activa (id 489992936) |
 | Jue 14/1 | Cuidá tu cafetera (viejo) | borrador (id 484424612) |
+
+**Febrero: 13 de 20 créditos.** Quedan 7 para reels.
+
+| Cuándo | Pieza | Estado |
+|---|---|---|
+| Lun 1/2 10 h | Volviste (idea 34) | activa (id 495184424) |
+| Mié 3/2 10 h | Girá la perilla (idea 09) | activa (id 495185368) |
+| Vie 5/2 10 h | ¿Café con leche o leche con café? (idea 02) | activa (id 495185394) |
+| Dom 7/2 11 h | Domingo (idea 31) | activa (id 495185872) |
+| Mar 9/2 10 h | ¿Con azúcar? (idea 03) | activa (id 495185417) |
+| Jue 11/2 10 h | “Yo no quiero” (idea 28) | activa (id 495185908) |
+| Sáb 13/2 11 h | ¿Taza, vaso o jarrito? (idea 05) | activa (id 495185429) |
+| Mar 16/2 10 h | ¿Gotea o sale volando? (idea 13) | activa (id 495185445) |
+| Jue 18/2 10 h | Cinco dudas antes de comprarla (idea 39) | activa (id 495185957) |
+| Sáb 20/2 11 h | Leche de la heladera (idea 15) | activa (id 495185465) |
+| Lun 22/2 10 h | ¿A qué hora el último café? (idea 06) | activa (id 495185483) |
+| Mié 24/2 10 h | “Cinco minutos y me voy” (idea 30) | activa (id 495185995) |
+| Vie 26/2 10 h | ¿Cuál toca hoy? (idea 48) | activa (id 495186027) |
+
+**Reels de prueba:** se pueden publicar por Windsor (plan gratis, cuenta de Instagram conectada) como Trial Reel, sin créditos de Metricool. Publica en el momento, no programa. Sin usar todavía: falta el OK de Lucas.
 
 **Historias de enero (Lucas las sube a mano; 0 créditos):** 12 en `assets/img/ig/historias/enero-final/` (mezcla elegida por Lucas: 6 con letra grande y 6 con letra chica), del 4 al 29/1. Sin encuestas ni deslizadores (pedido de Lucas, 28/12). Solo las cuatro que dicen LINK (8, 15, 22 y 29/1) llevan el link a `https://cafe-en-tu-casa.vercel.app/magnifica-s.html?utm_source=instagram&utm_medium=historia`. La carpeta `historias/enero/` es la versión descartada: no usar.
 

@@ -1,6 +1,6 @@
 # 50 ideas de posteos (30/12/2026)
 
-Placas en `assets/img/ig/ideas-50/` (`NN-k.jpg`: idea y número de placa). Sin programar: Lucas las mira primero. Datos: manual de la Magnifica S y `productos.js`; las fuentes de 7, 44 y 47 están al final.
+Placas en `assets/img/ig/ideas-50/` (`NN-k.jpg`: idea y número de placa). Programadas el 30/12: 01, 04, 08, 11, 14, 16, 25 y 32 en enero; 02, 03, 05, 06, 09, 13, 15, 28, 30, 31, 34, 39 y 48 en febrero. El resto queda libre. Datos: manual de la Magnifica S y `productos.js`; las fuentes de 7, 44 y 47 están al final.
 Hashtags en todas: #cafeencasa #magnificas #delonghi
 
 **1. Armá tu desayuno** · Un café y algo para acompañar. ¿Cuál es el tuyo? Escribilo con la letra y el número.

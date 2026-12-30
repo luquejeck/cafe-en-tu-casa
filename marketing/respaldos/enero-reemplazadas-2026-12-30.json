@@ -1,0 +1,185 @@
+{
+ "motivo": "Versiones de enero reemplazadas el 30/12/2026 (OK de Lucas). Las imágenes siguen en marketing/calendario/media/.",
+ "piezas": [
+  {
+   "id": "n0107-tu-medida",
+   "fecha": "2027-01-07",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "Tu medida",
+   "archivo": "01-07-n0107-tu-medida",
+   "semana": 14,
+   "texto": "¿Corto, largo, justo hasta el borde de tu taza? ☕\n\nMantenés apretado el botón, lo volvés a tocar cuando llega a tu medida y queda guardado.\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0107-tu-medida-1.jpg",
+     "nombre": "01-07-n0107-tu-medida-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0107-tu-medida-1.jpg"
+  },
+  {
+   "id": "n0111-home-office",
+   "fecha": "2027-01-11",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "Home office",
+   "archivo": "01-11-n0111-home-office",
+   "semana": 15,
+   "texto": "Lunes, reunión a las 10 y el café a dos pasos. ☕\n\nMandáselo a quien también trabaja desde casa. El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0111-home-office-1.jpg",
+     "nombre": "01-11-n0111-home-office-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0111-home-office-1.jpg"
+  },
+  {
+   "id": "n0112-donde-la-pondrias",
+   "fecha": "2027-01-12",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "¿Dónde la pondrías?",
+   "archivo": "01-12-n0112-donde-la-pondrias",
+   "semana": 15,
+   "texto": "Cocina, escritorio o comedor. Son 24 cm de ancho: medí y contanos dónde la pondrías. ☕\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0112-donde-la-pondrias-1.jpg",
+     "nombre": "01-12-n0112-donde-la-pondrias-01.jpg"
+    },
+    {
+     "src": "media/n0112-donde-la-pondrias-2.jpg",
+     "nombre": "01-12-n0112-donde-la-pondrias-02.jpg"
+    },
+    {
+     "src": "media/n0112-donde-la-pondrias-3.jpg",
+     "nombre": "01-12-n0112-donde-la-pondrias-03.jpg"
+    },
+    {
+     "src": "media/n0112-donde-la-pondrias-4.jpg",
+     "nombre": "01-12-n0112-donde-la-pondrias-04.jpg"
+    },
+    {
+     "src": "media/n0112-donde-la-pondrias-5.jpg",
+     "nombre": "01-12-n0112-donde-la-pondrias-05.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0112-donde-la-pondrias-1.jpg"
+  },
+  {
+   "id": "n0119-todos-tus-cafes",
+   "fecha": "2027-01-19",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "Todos tus cafés",
+   "archivo": "01-19-n0119-todos-tus-cafes",
+   "semana": 16,
+   "texto": "Espresso, cortado, capuchino o latte. ☕\n\nEl café lo hace la máquina; la leche la espumás vos con el vaporizador.\n\n¿Cuál es el tuyo? El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0119-todos-tus-cafes-1.jpg",
+     "nombre": "01-19-n0119-todos-tus-cafes-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0119-todos-tus-cafes-1.jpg"
+  },
+  {
+   "id": "n0121-espuma-como-la-del-bar",
+   "fecha": "2027-01-21",
+   "hora": "10:00",
+   "tipo": "carrusel",
+   "titulo": "Espuma como la del bar",
+   "archivo": "01-21-n0121-espuma-como-la-del-bar",
+   "semana": 16,
+   "texto": "Leche fría, jarra grande y sin apuro. Así sale la espuma en casa. ☕\n\nMandáselo a quien pide capuchino siempre.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0121-espuma-como-la-del-bar-1.jpg",
+     "nombre": "01-21-n0121-espuma-como-la-del-bar-01.jpg"
+    },
+    {
+     "src": "media/n0121-espuma-como-la-del-bar-2.jpg",
+     "nombre": "01-21-n0121-espuma-como-la-del-bar-02.jpg"
+    },
+    {
+     "src": "media/n0121-espuma-como-la-del-bar-3.jpg",
+     "nombre": "01-21-n0121-espuma-como-la-del-bar-03.jpg"
+    },
+    {
+     "src": "media/n0121-espuma-como-la-del-bar-4.jpg",
+     "nombre": "01-21-n0121-espuma-como-la-del-bar-04.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0121-espuma-como-la-del-bar-1.jpg"
+  },
+  {
+   "id": "n0125-todo-en-una",
+   "fecha": "2027-01-25",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "Todo en una",
+   "archivo": "01-25-n0125-todo-en-una",
+   "semana": 17,
+   "texto": "Muele el grano, hace el café y tiene vaporizador para que espumes la leche. ☕\n\n13 moliendas, dos cafés a la vez, 1,8 litros de agua y 250 g de granos.\n\nEl precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0125-todo-en-una-1.jpg",
+     "nombre": "01-25-n0125-todo-en-una-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0125-todo-en-una-1.jpg"
+  },
+  {
+   "id": "n0126-torrado-en-esta-maquina-no",
+   "fecha": "2027-01-26",
+   "hora": "10:00",
+   "tipo": "post",
+   "titulo": "¿Torrado? En esta máquina, no",
+   "archivo": "01-26-n0126-torrado-en-esta-maquina-no",
+   "semana": 17,
+   "texto": "El café torrado se tuesta con azúcar. En un molinillo se pega y lo puede dañar. ☕\n\nPara estas máquinas, buscá en el paquete que diga \"tostado natural\".\n\nMandáselo a quien compra café en grano.\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0126-torrado-en-esta-maquina-no-1.jpg",
+     "nombre": "01-26-n0126-torrado-en-esta-maquina-no-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0126-torrado-en-esta-maquina-no-1.jpg"
+  },
+  {
+   "id": "n0130-grano-o-molido",
+   "fecha": "2027-01-30",
+   "hora": "11:00",
+   "tipo": "post",
+   "titulo": "Grano o molido",
+   "archivo": "01-30-n0130-grano-o-molido",
+   "semana": 17,
+   "texto": "En grano o ya molido: usás el café que más te gusta. ☕\n\n¿Qué hay hoy en tu alacena?\n\n#cafeencasa #magnificas #delonghi",
+   "nota": "Programado en Metricool: sale solo.",
+   "placas": [
+    {
+     "src": "media/n0130-grano-o-molido-1.jpg",
+     "nombre": "01-30-n0130-grano-o-molido-01.jpg"
+    }
+   ],
+   "video": null,
+   "tapa": "media/n0130-grano-o-molido-1.jpg"
+  }
+ ]
+}
