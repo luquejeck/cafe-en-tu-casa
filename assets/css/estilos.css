@@ -203,7 +203,7 @@ h1, h2, h3, h4 {
 }
 .bf-cuenta { white-space: nowrap; }
 .bf-cuenta b { color: var(--oliva-claro); font-variant-numeric: tabular-nums; }
-.bf .tile-cinta:not(.tile-cinta-agotado) {
+.bf .tile-cinta:not(.tile-cinta-agotado):not(.tile-cinta-pedido) {
   background: var(--dark); color: var(--oliva-claro);
 }
 .pildora.pildora-bf { background: #000; color: #fff; padding-left: 6px; }
@@ -404,11 +404,12 @@ h1, h2, h3, h4 {
 
 /* Sin stock: se ve con transparencia */
 .tile-cinta-agotado { background: var(--ink); z-index: 1; }
+.tile-cinta-pedido { z-index: 1; }
 /* En la tarjeta solo se apaga la foto: el texto queda legible y la cinta dice "Sin stock" */
 .tile.sin-stock .tile-img,
 .galeria-marco.sin-stock img,
 .pagos.sin-stock { opacity: .45; }
-.pagos.sin-stock + .pago-cta { margin-top: 14px; }
+.pagos.sin-compra + .pago-cta { margin-top: 14px; }
 
 /* ---------- 11. Selector de pago (el corazón) ---------- */
 .pagos { display: grid; gap: 12px; }

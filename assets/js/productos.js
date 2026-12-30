@@ -7,6 +7,7 @@
      · cambiar el % transferencia -> TIENDA.descuentoTransferencia
      · cambiar links de ML        -> linkML
      · marcar sin stock           -> stock: false
+     · se consigue por encargo    -> stock: false y aPedido: true
      · aviso de disponibilidad    -> disponibilidad: 'texto' (opcional)
    Todo lo demás (valor de cuota, precio con descuento, ahorro,
    porcentaje OFF) se calcula solo.
@@ -115,6 +116,7 @@ const PRODUCTOS = [
     precioML:    1145299,
     cuotas: 6,
     stock: false,
+    aPedido: true,
     color: 'Negro',
     medidas: { ancho: 24.5, profundidad: 36.5, alto: 33 },
     linkML: 'https://www.mercadolibre.com.ar/cafetera-krups-roma-ea8105-full-auto-negra-220v/up/MLAU3507170292',
@@ -154,6 +156,7 @@ const PRODUCTOS = [
     precioML:    790000,
     cuotas: 9,
     stock: false,
+    aPedido: true,
     color: '',                          // no se indica el color
     medidas: { ancho: 14.9, profundidad: 33, alto: 30.4 },
     linkML: 'https://articulo.mercadolibre.com.ar/MLA-1785846595-cafetera-portatil-delonghi-dedica-ec685-automatica-blanca-expreso-blanco-_JM',
@@ -222,8 +225,9 @@ const waProducto = p => waLink(
   `${TIENDA.descuentoTransferencia * 100}% OFF (${fmt(P.transferencia(p))}). ¿Me pasás los datos?`
 );
 
-const waConsulta = p => waLink(
-  `Hola! Vi que la ${P.nombre(p)} figura sin stock. ¿Cuándo vuelve a estar disponible?`
+const waConsulta = p => waLink(p.aPedido
+  ? `Hola! Me interesa la ${P.nombre(p)} a pedido. ¿Me pasás el precio y cuánto demora?`
+  : `Hola! Vi que la ${P.nombre(p)} figura sin stock. ¿Cuándo vuelve a estar disponible?`
 );
 
 const getProducto = id => PRODUCTOS.find(p => p.id === id);

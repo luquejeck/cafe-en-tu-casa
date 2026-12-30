@@ -155,7 +155,7 @@ function pintarResultado() {
   const mensajeWa = waLink(
     `Hola! Hice el test en la web: ${resumen}. ` +
     `Me recomendó la ${P.nombre(p)} a ${fmt(P.transferencia(p))} por transferencia. ` +
-    `¿Me contás cómo sigo?`
+    (p.stock ? `¿Me contás cómo sigo?` : `¿Me confirmás el precio y cuánto demora?`)
   );
 
   $('#quiz').innerHTML = `
@@ -180,12 +180,13 @@ function pintarResultado() {
             <span class="ganadora-transf">${fmt(P.transferencia(p))}</span>
             <span class="ganadora-etiqueta">con transferencia · ${TIENDA.descuentoTransferencia * 100}% OFF</span>
             <span class="ganadora-cuotas">o ${p.cuotas} cuotas sin interés de ${fmt(P.cuota(p))}</span>
+            ${p.aPedido ? '<span class="ganadora-cuotas">A pedido: te confirmamos precio y demora por WhatsApp</span>' : ''}
           </div>
 
           <div class="ganadora-botones">
             <a class="btn btn-wa btn-bloque" href="${mensajeWa}" target="_blank" rel="noopener"
                data-evento="wa-quiz" data-producto="${p.id}">
-              ${ICO.wa} Quiero comprarla
+              ${ICO.wa} ${p.stock ? 'Quiero comprarla' : textoAccion(p)}
             </a>
             <a class="btn btn-fantasma btn-bloque" href="${P.url(p)}"
                data-evento="ficha-quiz" data-producto="${p.id}">Ver la ficha completa</a>
@@ -193,7 +194,7 @@ function pintarResultado() {
         </div>
       </div>
 
-      ${segunda && !segunda.fuera && segunda.p.stock ? `
+      ${segunda && !segunda.fuera && (segunda.p.stock || segunda.p.aPedido) ? `
         <div class="segunda">
           <p class="segunda-titulo">También podría servirte</p>
           <a class="segunda-caja" href="${P.url(segunda.p)}" data-evento="ficha-quiz-2" data-producto="${segunda.p.id}">
@@ -201,7 +202,7 @@ function pintarResultado() {
             <span class="segunda-datos">
               <b>${P.nombre(segunda.p)}</b>
               <span class="segunda-tagline">${segunda.p.tagline}</span>
-              <span class="segunda-precio">Desde ${fmt(P.transferencia(segunda.p))} con transferencia</span>
+              <span class="segunda-precio">Desde ${fmt(P.transferencia(segunda.p))} con transferencia${segunda.p.aPedido ? ' · A pedido' : ''}</span>
             </span>
             <span class="segunda-flecha">›</span>
           </a>
