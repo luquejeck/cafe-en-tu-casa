@@ -6,7 +6,7 @@ body{width:1080px;font-family:I;font-weight:500;background:#fff}
 .p>*{position:absolute}
 .ph{left:0;top:0;width:1080px;height:1350px}
 /* set de estudio: pared + piso + luz de ventana */
-.pis{--w:#c9dd97;--v:#b4cc7b;--f:#dbeab5}.oli{--w:#66793a;--v:#55682d;--f:#7b8f4a;color:#f6f4e6}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
+.pis{--w:#ced9b0;--v:#b7c692;--f:#d3deb8}.oli{--w:#5f6d3f;--v:#505e33;--f:#717f50;color:#f6f4e6}.lec{--w:#efe7d6;--v:#e3d8c1;--f:#f8f2e6}
 .w{inset:0;background:radial-gradient(circle at 35% 30%,var(--w),var(--v) 95%)}
 .fl{left:0;right:0;bottom:0;height:340px;background:linear-gradient(var(--v),var(--f) 34%)}
 .luz{left:-240px;top:-260px;width:1500px;height:1500px;transform:rotate(-24deg) skewX(-14deg);filter:blur(17px);opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 60px,#fffbe6 60px 330px),transparent;-webkit-mask:repeating-linear-gradient(transparent 0 40px,#000 40px 390px)}
@@ -23,3 +23,9 @@ body{width:1080px;font-family:I;font-weight:500;background:#fff}
 .cab .m{font-size:34px;letter-spacing:-.02em;margin-bottom:16px}.cab .t{font-weight:700;letter-spacing:-.062em;line-height:.88;white-space:nowrap;padding-bottom:.1em}
 .cab .t span{display:inline-block}.cab .s{font-size:56px;font-weight:700;letter-spacing:-.035em;line-height:1.14;margin-top:14px;max-width:1010px}
 .li{left:72px;right:72px}.li div{font-size:50px;line-height:1.14;letter-spacing:-.03em;margin-bottom:46px}.li b{display:block;font-size:78px;letter-spacing:-.05em;line-height:1;margin-bottom:10px}
+
+.hoj{top:-60px;width:4320px;filter:grayscale(1) contrast(1.25);mix-blend-mode:soft-light;opacity:.55}.oli .hoj{opacity:.4}
+.fl{height:250px;background:linear-gradient(color-mix(in srgb,var(--v) 88%,#24300f),var(--f) 60%)}
+.cab.l{align-items:flex-start;text-align:left;left:66px}.cab.l .t{margin-left:-.03em}
+.cab .s{font-size:54px;font-weight:500;line-height:1.16;margin-top:18px}
+.li2 div{font-size:44px;line-height:1.14;letter-spacing:-.03em;margin-bottom:38px}.li2 b{display:block;font-size:66px;letter-spacing:-.05em;line-height:1;margin-bottom:6px}

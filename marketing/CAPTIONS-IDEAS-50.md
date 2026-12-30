@@ -50,7 +50,7 @@ Hashtags en todas: #cafeencasa #magnificas #delonghi
 **45. 13 moliendas** · De la más fina a la más gruesa, en una misma cafetera.
 **46. Mismo grano, dos cafés** · Mové la perilla de sabor y cambia la taza. ¿Suave o fuerte?
 **47. ¿Dónde lo guardás?** · Cerrado, a oscuras y a temperatura ambiente. La heladera, no.
-**48. ¿Cuál toca hoy?** · Uno para cada día de la semana. ¿Cuál cambiarías?
+**48. ¿Cuál toca hoy?** · Uno para cada día. ¿Cuál cambiarías?
 **49. Preguntá lo que quieras** · Sobre cafeteras, café o cuál va con tu casa. Contestamos todas.
 **50. ¿Tenés una? Mandá tu foto** · Queremos ver dónde la pusiste. Si nos das permiso, la compartimos.
 
