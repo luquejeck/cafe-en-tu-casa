@@ -13,7 +13,8 @@
 | 09/12 | Reel "Sonando ahora" (el café como canción, tu video de la Dedica) | Guardarlo para cuando vuelva la Dedica o rehacerlo con un video de la Magnifica sirviendo (lo filmás vos o se genera). Con la Dedica en todo el cuadro no entra en diciembre |
 | 28/12 | Reposición de la Magnifica S: ¿cuánto cuesta otra y cuántos días tarda? | Averiguarlo ahora y encargar cuando se venda la única o haya 3 consultas reales en 14 días (umbral práctico, sin datos atrás) |
 | 28/12 | Reels a cámara (#1 y #2 no aparecen publicados) | Pausarlos sin fecha y seguir con los 3D, que no dependen de que se suban a mano |
-| 30/12 | Publicar los tres cambios del sitio (armados, captura mostrada) | Publicar |
+| 30/12 | Publicar los tres cambios del sitio (armados, captura mostrada) | Publicar, antes del mar 5/1 |
+| 30/12 | Subir reels de prueba por Windsor | Probar con "¿Cuál sos?" el lun 4/1, 18:30 h. Si sale, cuatro más el martes |
 
 ## Decisiones de Lucas
 
@@ -40,6 +41,25 @@
 | 29/11 | Carta de agradecimiento de la Magnifica S | Queda la variante 6 (`marca/carta-agradecimiento/variante-6-magnifica-A4-byn.pdf`). No usar dibujos de la cafetera, ni consejos tipo "primeros cafés", ni el nombre de Lucas en piezas impresas. |
 
 ## Actas
+
+### 1/1/2027 · Mesa del viernes (cierre de semana)
+**Números (1/1, 13:15; la cuenta llega al 31/12):** 1.074 vistas de 1.150, alcance 575, 815 seguidores (−1), 0 guardados y 0 compartidos, 10 cuentas que interactúan de 25. Iced latte 269 (1,5× la mediana de 180). Cápsulas 244 a ~67 h: no pasó 272. ¿Cuántos cafés en 2026? 198 a ~26 h, 5,5 s; se juzga el sáb 2, 11 h. Historias: Metricool no devuelve ninguna desde el 27/11, así que no prueba que no salieran. WhatsApp y ventas: sin dato.
+**Lectura del gerente:** faltan 76 vistas para la meta y queda el finde. El problema es la respuesta: cero compartidos en tres piezas.
+
+| Propuesta | Quién | Crítica | Decisión |
+|---|---|---|---|
+| Historias: vie 20 h con hielo, dom 9:30 h domingo | Creativo y comunidad | Todos a favor. La del sábado se retira: menos tareas para Lucas | **Sí**, dos, sin stickers |
+| Texto del dom 3/1 que pide compartir | Comunidad | Todos a favor. Analista: 23 piezas con "Mandáselo" sumaron 2 compartidos | **Sí**, sin esperar mucho. Aplicado |
+| Texto del mar 5/1 con salida a WhatsApp | Crecimiento y ventas | Se combinan; sale el "Mandáselo" | **Sí**. Aplicado |
+| "La carta de casa" el vie 8/1, en lugar de "Sin pantallas" | Comunidad | Crecimiento y ventas a favor. Creativo: no está diseñada y el 9/1 sale otra parecida | **En febrero**: Lucas acaba de aprobar el calendario y esta placa no la vio |
+| Texto del vie 8/1, "¿Parece complicada?" | Ventas | Crecimiento: pone el problema en la máquina | No |
+| Reels de prueba | Crecimiento (5), creativo (2) | Creativo pasa a 5. Analista prefiere 2 y nada antes del lun 4, 18:30 h. Windsor pausó las lecturas por tener dos cuentas | **Uno primero, después cuatro**, si Lucas dice que sí |
+| Fijar el iced latte en el perfil | Crecimiento | Lo retira: 0 guardados no justifica otra tarea | No |
+| Reel "Escuchá esto" | Creativo | Todos: después del veredicto de E7 | Al 12/1 |
+| Publicar los cambios del sitio | Ventas | Todos a favor | **Sube a Lucas** |
+| Dos respuestas listas para mensajes | Ventas | A favor | **Sí**, en el mail |
+
+**Se mide:** sáb 2/1, 11 h, ¿Cuántos cafés? a 48 h. Lun 4/1, 18 h, Pausá el video (E7). E5 arranca el lun 4: cuenta solo las historias que Lucas confirme.
 
 ### 30/12/2026 · Mesa del miércoles (seguimiento)
 **Números (30/12, 18:15; la cuenta llega al 29/12):** 773 vistas de las 1.150 de la meta, 816 seguidores (0 netos), 8 cuentas que interactúan de 25. Iced latte (28/12): 242 vistas a ~56 h, 1,3× la mediana de carruseles (180, N=11), meta de 173 cumplida. Cápsulas (reel, 29/12): 230 a ~24 h contra la vara de 272 a 48 h, 4,4 s de tiempo medio. En las dos, 0 guardados, 0 compartidos y 0 comentarios. Historias: ninguna registrada. WhatsApp y ventas: sin dato.

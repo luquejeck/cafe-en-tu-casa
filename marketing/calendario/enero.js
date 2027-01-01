@@ -135,7 +135,7 @@ window.ENERO = {
    "titulo": "Un día con la Magnifica S",
    "archivo": "01-03-n0103-un-dia-con-la-magnifica-s",
    "semana": 13,
-   "texto": "Espresso, cortado, capuchino y uno corto de sobremesa. ☕\n\n¿A qué hora es el tuyo? El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Espresso, cortado, capuchino y uno corto de sobremesa. ☕\n\n¿A qué hora es el tuyo? Mandáselo a quien ya va por el tercero.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {
@@ -170,7 +170,7 @@ window.ENERO = {
    "titulo": "Café de cafetería, en tu cocina",
    "archivo": "01-05-n0105-cafe-de-cafeteria-en-tu-cocina",
    "semana": 14,
-   "texto": "Muele el grano en el momento y te lo sirve con un botón. Eso es la Magnifica S. ☕\n\nMandáselo a quien todavía sale a comprar el café. El precio está en el link de la bio.\n\n#cafeencasa #magnificas #delonghi",
+   "texto": "Café en grano, recién molido en casa y con un botón. Eso es la Magnifica S. ☕\n\n¿Te quedó una duda? Escribinos por WhatsApp desde el link de la bio. Ahí está también el precio.\n\n#cafeencasa #magnificas #delonghi",
    "nota": "Programado en Metricool: sale solo.",
    "placas": [
     {

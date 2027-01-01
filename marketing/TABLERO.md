@@ -19,6 +19,8 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Día | Historia (desde la app, 0 créditos) | Archivo en `assets/img/ig/historias/finde/` |
 |---|---|---|
 | Lun 28, 20 h | "La Magnifica S ya está acá" + sticker de link a WhatsApp | `vie-25-stock.jpg` |
+| Vie 1/1, 20 h | "En enero, con mucho hielo", sin link | `../enero-b/08-mie-20-con-hielo.jpg` |
+| Dom 3/1, 9:30 h | "Domingo sin salir a buscar café", sin link | `../enero-b/07-dom-17-domingo.jpg` |
 
 **En Metricool (diciembre completo; enero 20 de 20 desde el 28/12: no entra nada más sin sacar algo):**
 | Fecha | Pieza | Estado |
@@ -28,8 +30,8 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mar 29/12 18 h | Para dejar en 2026: las cápsulas (reel) | activa (id 484938313). No la cargó el equipo: no tocar |
 | Jue 31/12 11 h | ¿Cuántos cafés tomaste en 2026? (reel) | activa, texto nuevo el 30/12 (id 494978438) |
 | **Sáb 2/1 18 h** | **Pausá el video (reel 3D)** | **activa** (id 489835503, OK de Lucas el 28/12) |
-| Dom 3/1 11 h | Un día con la Magnifica S (carrusel) | activa (id 489992841) |
-| Mar 5/1 10 h | Café de cafetería, en tu cocina (carrusel) | activa (id 489991192) |
+| Dom 3/1 11 h | Un día con la Magnifica S (carrusel) | activa (id 497935464, texto nuevo el 1/1) |
+| Mar 5/1 10 h | Café de cafetería, en tu cocina (carrusel) | activa (id 497935522, texto nuevo el 1/1) |
 | Jue 7/1 10 h | El botón que nadie toca (idea 08) | activa (id 495183418) |
 | Vie 8/1 10 h | Sin pantallas (post) | activa (id 489992966) |
 | Sáb 9/1 18 h | ¿Cuál es más fuerte? (reel) | activa (id 489837588) |
@@ -67,7 +69,7 @@ Fase 1 (30/11 al 27/12): arreglar la vidriera y reactivar.
 | Mié 24/2 10 h | “Cinco minutos y me voy” (idea 30) | activa (id 495185995) |
 | Vie 26/2 10 h | ¿Cuál toca hoy? (idea 48) | activa (id 495186027) |
 
-**Reels de prueba:** se pueden publicar por Windsor (plan gratis, cuenta de Instagram conectada) como Trial Reel, sin créditos de Metricool. Publica en el momento, no programa. Sin usar todavía: falta el OK de Lucas.
+**Reels de prueba:** se intentaría por Windsor (Trial Reel, sin créditos de Metricool; sale en el momento). El 1/1 se vio que Windsor **pausó las lecturas**: el plan gratis permite una cuenta y hay dos conectadas (Instagram y TikTok). No sabemos si también frena la publicación. Nada subido: falta el OK de Lucas. Plan: `cual-1a` el lun 4/1 desde las 18:30 y, si sale, el resto del día 1 el mar 5, sin `frena` (repite el reel del 2/1; después del 12/1). Vara a las 72 h: 100 vistas y > 6 s para seguir; 272, > 6 s y ≥1 guardado o compartido para pasarlo al feed. Nada el vie 8 (pisa el reel del 9).
 
 **Historias de enero (Lucas las sube a mano; 0 créditos):** 12 en `assets/img/ig/historias/enero-final/` (mezcla elegida por Lucas: 6 con letra grande y 6 con letra chica), del 4 al 29/1. Sin encuestas ni deslizadores (pedido de Lucas, 28/12). Solo las cuatro que dicen LINK (8, 15, 22 y 29/1) llevan el link a `https://cafe-en-tu-casa.vercel.app/magnifica-s.html?utm_source=instagram&utm_medium=historia`. La carpeta `historias/enero/` es la versión descartada: no usar.
 
@@ -105,6 +107,8 @@ Experimentos cerrados del sistema anterior (ver `reportes/APRENDIZAJES.md`): tes
 
 | Idea | Formato | Pilar | Por qué podría salir de la burbuja |
 |---|---|---|---|
+| "La carta de casa", placa para mostrarle a Lucas (mesa 1/1): va un día de semana de febrero, 1 crédito | Posteo | Comunidad | Cada uno contesta con su número. Ojo: el 4/12 un pedido al "grupo de la familia" tuvo 0 compartidos. |
+| "Escuchá esto": hielo, leche y espresso en 8 s (creativo 1/1). Se decide el 12/1, con E7 | Reel 3D | Entretenimiento | Empuja el iced latte (1,5× la mediana). |
 | "La carta de casa": cinco cafés numerados para mandar al grupo familiar (mesa 28/12: **sí, en enero**) | Posteo | Comunidad | Se comparte solo: cada uno contesta con un número. |
 | Sitio: precio y "Consultanos por WhatsApp" en la portada; "Tengo una duda" junto a comprar (ventas 28/12) | Sitio | Ventas | Visto el 30/12 a 390 px (copia local): la portada no muestra precio y WhatsApp es solo un ícono; la ficha no tiene "Tengo una duda". Espera el OK de Lucas para armarlo. |
 | DM a @dcocinas.arg, sin prestar la máquina (lun 11/1) | Colaboración | Crecimiento | Público de cocina. Lo manda Lucas. |
@@ -156,3 +160,4 @@ Desde el 11/12 cada fila suma, al final: **Ventas ML · Ventas WA/transf · Cons
 | 21-25/12 (cierre vie) | 815 | 0 | 1.009 (21 al 24/12) | 482 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 294 (1,7×) · reels de producto del 23: 33 y 29 (¿de prueba?) · La mañana del 25: 61 a 26 h · ventas ML: ningún mail · resto sin dato |
 | 21-27/12 | 816 | +1 | 1.151 (21 al 26/12) | 601 (suma diaria) | sin dato | 1 (Café para 15) | sin dato | Café para 15: 312 (1,8×) · Traductor: 160 (0,9×) · La mañana del 25: 68 (0,25×) · nada a mano visible después del 24/12 · ventas ML: ningún mail · resto sin dato |
 | 28-30/12 (mié) | 816 | 0 | 773 (28 y 29/12; 30/12 sin cargar) | 393 (suma diaria) | sin dato | 0 | sin dato | Iced latte: 242 a ~56 h (1,3×, meta 173 cumplida) · Cápsulas (reel): 230 a ~24 h, 4,4 s · 8 cuentas que interactúan de 25 · sin historias registradas · ventas ML y WA: sin dato |
+| 28/12-1/1 (cierre vie) | 815 | −1 | 1.074 (28 al 31/12) | 575 (suma diaria) | sin dato | 0 | sin dato | Iced latte: 269 a ~99 h (1,5×) · Cápsulas (reel): 244 a ~67 h, no pasó 272 a 48 h · ¿Cuántos cafés?: 198 a ~26 h, 5,5 s · 10 cuentas que interactúan de 25 · sin historias registradas · ventas ML: ningún mail · WA sin dato |
